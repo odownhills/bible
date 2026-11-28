@@ -229,3 +229,14 @@ builds, and every page loads `offline.js`. Pages and their small files are alway
 chapter or build shows up at once; a copy is kept for when there is no signal. A chapter's recording and Watch
 pictures are kept only when the reader presses "Save for offline". A run does nothing extra for it; never edit those
 built files by hand. To switch it off for every reader, see the comment at the top of `scripts/sw.js`.
+
+# Topic studies
+
+A topic study finds where an idea comes up across Scripture, searched in the Hebrew, Greek and Arabic rather than
+by English words (Obay, 2026-11-28). Studies are published in the Topics section of the analysis site
+(`/topics/`), the Bible and the Quran on separate pages. A study is run when Obay asks for one ("topic study on
+X"); follow `TOPIC_RULES.md` exactly. It is study work, written by Opus (Obay, 2026-11-28: "all the work for
+search can be opus"). The search texts are in `sources/words/` (written once by `scripts/topic_sources.py`;
+never edit them by hand) and the search is `scripts/topic.py`, which costs no model use. `python3 scripts/study.py`
+builds the Topics pages with the rest of `site-study/`. A topic run changes only new files under `topics/` and the
+rebuilt `site-study/`, and never edits a translation, a decision log or a glossary.

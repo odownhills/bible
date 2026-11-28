@@ -20,6 +20,7 @@ os.environ["WORK"] = "bible"   # build.py also builds the Quran's site; the stud
 import build
 import icons
 import search
+import topic
 from build import ROOT, SRC, BOOKS, BY_SLUG, esc, plain
 
 SRC_A = os.path.join(ROOT, "analysis")
@@ -299,11 +300,11 @@ def page(title, body, depth, css=""):
 %s<title>%s</title>
 <style>%s</style></head>
 <body><div class="wrap">
-<nav class="top"><a href="%s">Books</a><span><a class="out" href="%s/">The translation</a>%s</span></nav>
+<nav class="top"><span><a href="%s">Books</a> &nbsp; <a href="%stopics/">Topics</a></span><span><a class="out" href="%s/">The translation</a>%s</span></nav>
 %s
 <footer>%s</footer>
 </div></body></html>
-""" % (icons.tags(up), esc(title), CSS + css, up or "./", BIBLE_URL, search.nav_link(up), body, esc(FOOTER))
+""" % (icons.tags(up), esc(title), CSS + css, up or "./", up, BIBLE_URL, search.nav_link(up), body, esc(FOOTER))
 
 
 def span(a, z):
@@ -403,12 +404,15 @@ def main():
             lb["slug"], ln, esc(lb["name"]), ln)
     sub = ("What each chapter of the translation means, section by section, and the Scripture that lights it up. "
            "%d chapter%s so far." % (len(chapters), "" if len(chapters) == 1 else "s"))
-    body = '<h1>%s</h1><p class="sub">%s</p>%s%s' % (SITE_TITLE, sub, latest, "".join(groups))
+    topics_link = ('<a class="continue" href="topics/"><small>Topics</small><b>Where an idea comes up across Scripture</b></a>')
+    body = '<h1>%s</h1><p class="sub">%s</p>%s%s%s' % (SITE_TITLE, sub, latest, topics_link, "".join(groups))
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page(SITE_TITLE, body, 0))
     # the search page and the study notes' search index (scripts/search.py)
     search.build("study", OUT, {"chapters": chapters, "parse": parse_analysis, "books": BOOKS,
                                 "page": lambda body, css: page("Search", body, 1, css)})
-    print("Built %d chapter%s into %s/" % (len(chapters), "" if len(chapters) == 1 else "s", os.path.basename(OUT)))
+    k = topic.build(OUT, page)   # the Topics section (TOPIC_RULES.md, scripts/topic.py)
+    print("Built %d chapter%s and %d topic stud%s into %s/" % (len(chapters), "" if len(chapters) == 1 else "s",
+                                                             k, "y" if k == 1 else "ies", os.path.basename(OUT)))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,712 @@
+#!/usr/bin/env python3
+"""Topic studies: where an idea comes up in Scripture, found in the Hebrew and Greek (rules: TOPIC_RULES.md).
+
+Finding (no network and no model; reads sources/words/, written by scripts/topic_sources.py):
+    python3 scripts/topic.py lex prophet lie deceive       Strong's entries whose meaning has these words,
+                                                           with how often each occurs (--he / --gr for one side)
+    python3 scripts/topic.py find H5030 H8267              every chapter where these occur, best first
+          --all              only verses that have every term (--within N: within N verses of each other)
+          --ot / --nt / --books jeremiah,ezekiel           where to look
+          --verses           list each verse found, with the words that matched
+    python3 scripts/topic.py read jeremiah 28              a chapter in Hebrew or Greek (plain text), then the
+          [--from 1 --to 9]                                published English if the chapter is published
+    python3 scripts/topic.py quran find كذب نبأ             the same in the Quran, by Arabic root or lemma
+    python3 scripts/topic.py quran read 6
+    python3 scripts/topic.py english "false prophet"       the published English of both translations
+
+A term is a Strong's number (H5030, G5578), a lemma (ψευδοπροφήτης), or re:<regex> on the words as written;
+terms joined by commas are one term that any of them matches (H5030,H5012 = "prophet" or "prophesy").
+
+Writing and building:
+    python3 scripts/topic.py check topics/bible/false-prophets.md     must print OK before publishing
+    python3 scripts/topic.py build                         (run by scripts/study.py) the Topics pages of site-study/
+"""
+import json
+import os
+import re
+import sys
+import signal
+import unicodedata
+
+signal.signal(signal.SIGPIPE, signal.SIG_DFL)   # a search piped into head stops quietly
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WORDS = os.path.join(ROOT, "sources", "words")
+TOPICS = os.path.join(ROOT, "topics")
+BOOKS = json.load(open(os.path.join(ROOT, "data", "books.json"), encoding="utf-8"))
+BY_SLUG = {b["slug"]: b for b in BOOKS}
+BY_NAME = {b["name"]: b for b in BOOKS}
+QURAN = {s["n"]: s for s in json.load(open(os.path.join(ROOT, "data", "quran.json"), encoding="utf-8"))}
+BIBLE_URL = "https://bible.odownhills.workers.dev"
+QURAN_URL = "https://quran.odownhills.workers.dev"
+HARAKAT = re.compile("[ؐ-ًؚ-ٰٟۖ-ۭـ]")
+
+
+# ---------------------------------------------------------------- the texts
+
+def bare(s):
+    """Letters only: no vowels, accents or breathing marks, so that a lemma matches however it is pointed."""
+    s = HARAKAT.sub("", unicodedata.normalize("NFD", s))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch)).lower().replace("ς", "σ")
+    return s.replace("ٱ", "ا").replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
+
+
+def book_file(b):
+    return os.path.join(WORDS, "hebrew" if b["testament"] == "OT" else "greek", b["slug"] + ".txt")
+
+
+_cache = {}
+
+
+def verses_of(b):
+    """[(chapter, verse, [(text, [keys])])] for a book, or for the Quran when b is "quran"."""
+    key = "quran" if b == "quran" else b["slug"]
+    if key not in _cache:
+        path = os.path.join(WORDS, "quran.txt") if b == "quran" else book_file(b)
+        rows = []
+        for line in open(path, encoding="utf-8"):
+            ref, _, rest = line.rstrip("\n").partition("\t")
+            c, v = (int(x) for x in ref.split(":"))
+            ws = []
+            for w in rest.split(" "):
+                if not w:
+                    continue
+                parts = w.split("|")
+                ws.append((parts[0], [p for p in parts[1:] if p and p != "-"]))
+            rows.append((c, v, ws))
+        _cache[key] = rows
+    return _cache[key]
+
+
+def matcher(term):
+    """A function (text, keys) -> bool for one search term. "H5030,H5012" matches either."""
+    if "," in term and not term.startswith("re:"):
+        ms = [matcher(t) for t in term.split(",") if t]
+        return lambda text, keys: any(m(text, keys) for m in ms)
+    if term.startswith("re:"):
+        rx = re.compile(term[3:])
+        return lambda text, keys: bool(rx.search(text)) or bool(rx.search(bare(text)))
+    if re.match(r"^[HG]\d+$", term, re.I):
+        t = term.upper()
+        return lambda text, keys: t in keys
+    t = bare(term)
+    return lambda text, keys: any(bare(k) == t for k in keys)
+
+
+def lexicon(lang):
+    rows = []
+    for line in open(os.path.join(WORDS, "lexicon-%s.tsv" % lang), encoding="utf-8"):
+        if line.startswith("#"):
+            continue
+        p = line.rstrip("\n").split("\t")
+        rows.append(p + [""] * (5 - len(p)))
+    return rows
+
+
+def counts(testament):
+    c = {}
+    for b in BOOKS:
+        if b["testament"] != testament:
+            continue
+        for _, _, ws in verses_of(b):
+            for _, keys in ws:
+                for k in keys:
+                    c[k] = c.get(k, 0) + 1
+    return c
+
+
+def cmd_lex(args):
+    sides = [("hebrew", "OT"), ("greek", "NT")]
+    if "--he" in args:
+        sides = sides[:1]
+    if "--gr" in args:
+        sides = sides[1:]
+    words = [a for a in args if not a.startswith("--")]
+    rx = [re.compile(r"\b%s" % re.escape(w), re.I) for w in words]
+    for lang, t in sides:
+        n = counts(t)
+        hits = []
+        for num, lemma, xlit, gloss, kjv in lexicon(lang):
+            text = gloss + " " + kjv
+            if any(r.search(text) for r in rx) or any(bare(w) == bare(lemma) for w in words):
+                hits.append((n.get(num, 0), num, lemma, xlit, gloss, kjv))
+        hits.sort(key=lambda h: -h[0])
+        print("== %s: %d entries" % (lang, len(hits)))
+        for k, num, lemma, xlit, gloss, kjv in hits:
+            if k:
+                print("%-6s %5dx  %s (%s): %s | %s" % (num, k, lemma, xlit, gloss[:110], kjv[:90]))
+
+
+def where(args):
+    if "--ot" in args:
+        return [b for b in BOOKS if b["testament"] == "OT"]
+    if "--nt" in args:
+        return [b for b in BOOKS if b["testament"] == "NT"]
+    if "--books" in args:
+        return [BY_SLUG[s] for s in args[args.index("--books") + 1].split(",")]
+    return BOOKS
+
+
+def opt(args, name, default=None):
+    return args[args.index(name) + 1] if name in args else default
+
+
+def terms_of(args):
+    out, skip = [], False
+    for a in args:
+        if skip:
+            skip = False
+        elif a in ("--within", "--books", "--from", "--to"):
+            skip = True
+        elif not a.startswith("--"):
+            out.append(a)
+    return out
+
+
+def search(sources, args, label):
+    terms = terms_of(args)
+    if not terms:
+        raise SystemExit("Give at least one term.")
+    ms = [matcher(t) for t in terms]
+    need_all = "--all" in args
+    within = int(opt(args, "--within", 0))
+    results = []   # (label, chapter, {verse: {term index: [words]}})
+    for name, src in sources:
+        rows = verses_of(src)
+        found = {}
+        for c, v, ws in rows:
+            for text, keys in ws:
+                for i, m in enumerate(ms):
+                    if m(text, keys):
+                        found.setdefault((c, v), {}).setdefault(i, []).append(text)
+        if need_all:
+            keep = {}
+            index = {(c, v): k for k, (c, v, _) in enumerate(rows)}
+            for (c, v) in found:
+                k = index[(c, v)]
+                near = [rows[j] for j in range(max(0, k - within), min(len(rows), k + within + 1)) if rows[j][0] == c]
+                have = set()
+                for cc, vv, _ in near:
+                    have |= set(found.get((cc, vv), {}))
+                if len(have) == len(ms):
+                    keep[(c, v)] = found[(c, v)]
+            found = keep
+        by_ch = {}
+        for (c, v), hit in found.items():
+            by_ch.setdefault(c, {})[v] = hit
+        for c, vs in by_ch.items():
+            results.append((name, c, vs))
+    total = lambda vs: sum(len(w) for h in vs.values() for w in h.values())
+    distinct = lambda vs: len({i for h in vs.values() for i in h})
+    results.sort(key=lambda r: (-distinct(r[2]), -total(r[2])))
+    print("%d %s, %d verses (terms: %s%s)" % (len(results), label, sum(len(r[2]) for r in results),
+                                             " ".join("#%d %s" % (i + 1, t) for i, t in enumerate(terms)),
+                                             "; all of them%s" % (" within %d verses" % within if within else " in a verse")
+                                             if need_all else ""))
+    for name, c, vs in results:
+        per = {}
+        for h in vs.values():
+            for i, w in h.items():
+                per[i] = per.get(i, 0) + len(w)
+        print("%s %d: %d (%s) verses %s" % (name, c, total(vs), " ".join("#%d x%d" % (i + 1, k) for i, k in sorted(per.items())),
+                                            ",".join(str(v) for v in sorted(vs))))
+        if "--verses" in args:
+            for v in sorted(vs):
+                print("    %d:%d  %s" % (c, v, " / ".join(" ".join(w) for _, w in sorted(vs[v].items()))))
+
+
+def cmd_find(args):
+    search([(b["name"], b) for b in where(args)], args, "chapters")
+
+
+# ---------------------------------------------------------------- published English
+
+def bible_path(b, c):
+    return os.path.join(ROOT, "translations", b["slug"], "%03d.md" % c)
+
+
+_eng = {}
+
+
+def bible_english(b, c):
+    """A published chapter's verses {n: main text, as read aloud}, or None."""
+    key = (b["slug"], c)
+    if key not in _eng:
+        p = bible_path(b, c)
+        if not os.path.exists(p):
+            _eng[key] = None
+        else:
+            os.environ.setdefault("WORK", "bible")
+            sys.path.insert(0, os.path.join(ROOT, "scripts"))
+            import build
+            _, blocks = build.parse(p)
+            _eng[key] = {vn: build.plain(t) for k, v in blocks if k == "p" for vn, t in v}
+    return _eng[key]
+
+
+def quran_english(s):
+    """A surah's published verses {n: main text}, from all its parts, or None."""
+    key = ("quran", s)
+    if key not in _eng:
+        d = os.path.join(ROOT, "translations", "quran-%d" % s)
+        if not os.path.isdir(d):
+            _eng[key] = None
+        else:
+            sys.path.insert(0, os.path.join(ROOT, "scripts"))
+            import build
+            out = {}
+            for f in sorted(os.listdir(d)):
+                if f.endswith(".md"):
+                    _, blocks = build.parse(os.path.join(d, f))
+                    out.update({vn: build.plain(t) for k, v in blocks if k == "p" for vn, t in v})
+            _eng[key] = out
+    return _eng[key]
+
+
+def cmd_read(args):
+    if args[0] == "quran":
+        s = int(args[1])
+        rows = [(c, v, ws) for c, v, ws in verses_of("quran") if c == s]
+        eng = quran_english(s)
+        title = "Surah %d" % s
+    else:
+        b = BY_SLUG[args[0]]
+        c0 = int(args[1])
+        rows = [(c, v, ws) for c, v, ws in verses_of(b) if c == c0]
+        eng = bible_english(b, c0)
+        title = "%s %d" % (b["name"], c0)
+    lo, hi = int(opt(args, "--from", 0)), int(opt(args, "--to", 10 ** 6))
+    rows = [r for r in rows if lo <= r[1] <= hi]
+    print("== %s, original text" % title)
+    for _, v, ws in rows:
+        print("%d %s" % (v, " ".join(t for t, _ in ws)))
+    if eng:
+        print("\n== %s, published English" % title)
+        for v in sorted(eng):
+            if lo <= v <= hi:
+                print("%d %s" % (v, eng[v].replace("\n", " ")))
+
+
+def cmd_english(args):
+    phrase = " ".join(a for a in args if not a.startswith("--"))
+    rx = re.compile(phrase, re.I)
+    for b in BOOKS:
+        for c in range(1, b["chapters"] + 1):
+            e = bible_english(b, c)
+            for v, t in sorted((e or {}).items()):
+                if rx.search(t):
+                    print("%s %d:%d  %s" % (b["name"], c, v, t.replace("\n", " ")))
+    for s in sorted(QURAN):
+        for v, t in sorted((quran_english(s) or {}).items()):
+            if rx.search(t):
+                print("Surah %d:%d  %s" % (s, v, t.replace("\n", " ")))
+
+
+# ---------------------------------------------------------------- a study file
+
+NAMES = "|".join(re.escape(n) for n in sorted(BY_NAME, key=len, reverse=True))
+BIBLE_REF = re.compile(r"^(%s) (\d+):(\d+)(?:-(\d+))?$" % NAMES)
+QURAN_REF = re.compile(r"^Surah (\d+):(\d+)(?:-(\d+))?$")
+NAMED = re.compile(r"(?<![\w-])(%s) (\d+):(\d+)(?:-(\d+))?" % NAMES)
+SURAH_NAMED = re.compile(r"\bSurah (\d+):(\d+)(?:-(\d+))?")
+GROUPS = ["Supports", "Challenges", "Related"]
+CLOSING = "What Scripture says"
+QUOTE_MAX = 6      # verses quoted for an entry; a longer passage names its key verses
+SUMMARY_MAX = 45   # words in an entry's one sentence
+SCRIPT = r"[֐-׿Ͱ-Ͽἀ-῿؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]"
+ARCHAIC = ["behold", "thee", "thy", "thou", "thine", "hearken", "iniquity", "begat", "lo", "verily", "hath",
+           "doth", "unto", "ye"]
+NOT_EVIDENCE = [r"\bscholar", r"\bcommentar", r"\btheologian", r"\bchurch fathers?\b", r"\bdenominat",
+                r"\btraditionally\b", r"\btradition (says|holds|teaches|has it)\b",
+                r"\b(church|christian|jewish|rabbinic|islamic) tradition\b", r"\bhadith", r"\btafsir",
+                r"\b(KJV|NKJV|NIV|ESV|NASB|NRSV|NLT|King James)\b", r"\bLORD\b", r"\bAllah\b"]
+
+
+def resolve(ref, quran):
+    """An entry's address -> (book or surah number, chapter, first verse, last verse), or None."""
+    if quran:
+        m = QURAN_REF.match(ref)
+        if not m:
+            return None
+        s, a = int(m.group(1)), int(m.group(2))
+        return s, s, a, int(m.group(3) or a)
+    m = BIBLE_REF.match(ref)
+    if not m:
+        return None
+    a = int(m.group(3))
+    return BY_NAME[m.group(1)], int(m.group(2)), a, int(m.group(4) or a)
+
+
+def exists(at, quran):
+    b, c, a, z = at
+    if quran:
+        return b in QURAN and 1 <= a <= z <= QURAN[b]["verses"]
+    return 1 <= c <= b["chapters"] and 1 <= a <= z <= b["verses"][c - 1]
+
+
+def parse(path):
+    """A study: (front matter, opening paragraphs, {group: [entry]}, closing paragraphs). An entry is
+    {"ref", "key": (first, last) or None, "tags", "summary", "quote": [(verse, text)], "paras"}."""
+    raw = open(path, encoding="utf-8").read()
+    m = re.match(r"---\n(.*?)\n---\n(.*)$", raw, re.S)
+    if not m:
+        raise SystemExit("Missing front matter: " + path)
+    meta = {}
+    for line in m.group(1).splitlines():
+        if ":" in line:
+            k, v = line.split(":", 1)
+            meta[k.strip()] = v.strip()
+    opening, groups, closing = [], {}, []
+    paras, entry, fresh, where = opening, None, True, None
+    for line in m.group(2).splitlines():
+        s = line.strip()
+        if not s:
+            fresh = True
+            continue
+        if s.startswith("## "):
+            where = s[3:].strip()
+            entry = None
+            if where == CLOSING:
+                paras = closing
+            else:
+                groups.setdefault(where, [])
+                paras = []
+            fresh = True
+        elif s.startswith("### "):
+            if where is None or where == CLOSING:
+                raise SystemExit("An entry outside a group in %s: %r" % (path, s))
+            entry = {"ref": s[4:].strip(), "key": None, "tags": [], "summary": None, "quote": [], "paras": []}
+            groups[where].append(entry)
+            paras, fresh = entry["paras"], True
+        elif entry is not None and re.match(r"^(key|tags):", s) and not entry["paras"] and entry["summary"] is None:
+            k, v = s.split(":", 1)
+            if k == "key":
+                km = re.match(r"^\s*(\d+)(?:-(\d+))?\s*$", v)
+                entry["key"] = (int(km.group(1)), int(km.group(2) or km.group(1))) if km else ("bad", v.strip())
+            else:
+                entry["tags"] = [t.strip() for t in v.split(",") if t.strip()]
+        elif s.startswith(">"):
+            if entry is None:
+                raise SystemExit("A quote line outside an entry in %s: %r" % (path, s))
+            q = re.match(r"^(\d+)\s+(.*)$", s[1:].strip())
+            entry["quote"].append((int(q.group(1)), q.group(2)) if q else (None, s[1:].strip()))
+            fresh = True
+        else:
+            if entry is not None and entry["summary"] is None:
+                entry["summary"] = s
+                fresh = False
+                continue
+            if entry is not None and entry["summary"] is not None and not fresh and not entry["paras"]:
+                entry["summary"] += " " + s
+                continue
+            if fresh:
+                paras.append(s)
+            else:
+                paras[-1] += " " + s
+            fresh = False
+    tags = {}
+    for part in meta.get("tags", "").split(";"):
+        if "=" in part:
+            k, v = part.split("=", 1)
+            tags[k.strip()] = v.strip()
+    meta["tagnames"] = tags
+    return meta, opening, groups, closing
+
+
+def key_range(e, at):
+    _, _, a, z = at
+    if e["key"]:
+        return e["key"]
+    return a, z
+
+
+def quote_of(e, at, quran):
+    """The verses an entry shows: ([(verse, text)], published or not)."""
+    b, c, _, _ = at
+    ka, kz = key_range(e, at)
+    eng = quran_english(b) if quran else bible_english(b, c)
+    if eng and all(n in eng for n in range(ka, kz + 1)):
+        return [(n, eng[n]) for n in range(ka, kz + 1)], True
+    return e["quote"], False
+
+
+def words(texts):
+    return sum(len(t.split()) for t in texts)
+
+
+def check(path):
+    rel = os.path.relpath(os.path.abspath(path), ROOT).replace(os.sep, "/")
+    m = re.match(r"^topics/(bible|quran)/([a-z0-9-]+)\.md$", rel)
+    if not m:
+        print("FAIL  %s: a study is topics/bible/<topic>.md or topics/quran/<topic>.md" % rel)
+        return 1
+    quran = m.group(1) == "quran"
+    errs = []
+    meta, opening, groups, closing = parse(path)
+    for k in ("title", "question"):
+        if not meta.get(k):
+            errs.append("front matter needs a %s: line" % k)
+    if not opening:
+        errs.append("no opening paragraph")
+    elif words(opening) > 120:
+        errs.append("the opening has %d words; keep it to 120" % words(opening))
+    for g in groups:
+        if g not in GROUPS:
+            errs.append("'## %s': the groups are %s, then '## %s'" % (g, ", ".join(GROUPS), CLOSING))
+    order = [g for g in GROUPS if g in groups]
+    if list(groups) != order:
+        errs.append("the groups go in this order: %s" % ", ".join(GROUPS))
+    if not groups.get("Supports"):
+        errs.append("no entries under '## Supports'")
+    if not closing:
+        errs.append("no '## %s' at the end" % CLOSING)
+    elif words(closing) > 400:
+        errs.append("'%s' has %d words; keep it to 400" % (CLOSING, words(closing)))
+    prose, quoted, seen, pub_n, fresh_n, n = list(opening) + list(closing), [], set(), 0, 0, 0
+    for g, entries in groups.items():
+        for e in entries:
+            n += 1
+            where = "%s, %s" % (g, e["ref"])
+            at = resolve(e["ref"], quran)
+            if not at:
+                errs.append("%s: not an address like %s" % (where, "'Surah 6:93'" if quran else "'Jeremiah 28:1-17' (book names from data/books.json)"))
+                continue
+            if not exists(at, quran):
+                errs.append("%s: there is no such passage" % where)
+                continue
+            if e["ref"] in seen:
+                errs.append("%s: listed twice" % where)
+            seen.add(e["ref"])
+            for t in e["tags"]:
+                if t not in meta["tagnames"]:
+                    errs.append("%s: tag '%s' is not in the front matter's tags: line" % (where, t))
+            if not e["summary"]:
+                errs.append("%s: no one-sentence summary" % where)
+            else:
+                prose.append(e["summary"])
+                if words([e["summary"]]) > SUMMARY_MAX:
+                    errs.append("%s: the summary has %d words; one sentence of at most %d" % (where, words([e["summary"]]), SUMMARY_MAX))
+            if not 1 <= len(e["paras"]) <= 3:
+                errs.append("%s: %d paragraphs of context; an entry has 1 to 3" % (where, len(e["paras"])))
+            prose += e["paras"]
+            _, _, a, z = at
+            if e["key"] and e["key"][0] == "bad":
+                errs.append("%s: key: should be a verse or verses, like 'key: 20-22'" % where)
+                continue
+            ka, kz = key_range(e, at)
+            if not a <= ka <= kz <= z:
+                errs.append("%s: the key verses %d-%d are outside the passage" % (where, ka, kz))
+                continue
+            if kz - ka + 1 > QUOTE_MAX:
+                errs.append("%s: quotes %d verses; name at most %d with a 'key:' line" % (where, kz - ka + 1, QUOTE_MAX))
+            shown, pub = quote_of(e, at, quran)
+            if pub:
+                pub_n += 1
+                if e["quote"]:
+                    errs.append("%s: this passage is published, so write no quote; the site shows the published wording" % where)
+            else:
+                fresh_n += 1
+                if [q[0] for q in e["quote"]] != list(range(ka, kz + 1)):
+                    errs.append("%s: not published yet, so it needs a fresh translation, one '> <verse> ...' line for each of verses %d to %d" % (where, ka, kz))
+                for _, t in e["quote"]:
+                    quoted.append(t)
+                    if "[" in t or "]" in t:
+                        errs.append("%s: a quote is main text only, with no brackets" % where)
+    text = "\n".join(prose)
+    for mm in NAMED.finditer(text):
+        b, c, a = BY_NAME[mm.group(1)], int(mm.group(2)), int(mm.group(3))
+        if not exists((b, c, a, int(mm.group(4) or a)), False):
+            errs.append("there is no %s" % mm.group(0))
+    for mm in SURAH_NAMED.finditer(text):
+        s, a = int(mm.group(1)), int(mm.group(2))
+        if not exists((s, s, a, int(mm.group(3) or a)), True):
+            errs.append("there is no %s" % mm.group(0))
+    if re.search(SCRIPT, open(path, encoding="utf-8").read()):
+        errs.append("contains Hebrew, Greek or Arabic script")
+    everything = text + "\n" + "\n".join(quoted)
+    for w in ARCHAIC:
+        if re.search(r"\b%s\b" % w, everything, re.I):
+            errs.append("archaic word: %s" % w)
+    for pat in NOT_EVIDENCE:
+        hit = re.search(pat, text, 0 if pat in (r"\bLORD\b",) or "KJV" in pat else re.I)
+        if hit:
+            errs.append("only Scripture is evidence (and YHWH is \"Yahweh\", God is \"God\"): found '%s'" % hit.group(0))
+    if errs:
+        print("FAIL  " + rel)
+        for e in errs:
+            print("  - " + e)
+        return 1
+    print("OK  %s: %d entries (%s), %d in the published wording and %d translated fresh; %d words" % (
+        rel, n, ", ".join("%d %s" % (len(groups[g]), g.lower()) for g in groups), pub_n, fresh_n, words(prose) + words(quoted)))
+    return 0
+
+
+# ---------------------------------------------------------------- the pages
+
+CSS = """
+.tq{font-family:var(--sans);font-size:.9rem;color:var(--text-soft);margin:0 0 .4rem}
+.tq b{color:var(--heading);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 0}
+.tag{display:inline-block;font-family:var(--sans);font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);border:1px solid var(--rule);border-radius:999px;padding:.1rem .5rem;line-height:1.5;white-space:nowrap}
+.gnote{font-family:var(--sans);font-size:.82rem;color:var(--text-soft);margin:-.4rem 0 .9rem}
+details.e{background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:8px;margin:0 0 .7rem}
+details.e.challenges{border-left-color:#E0A3C8}
+details.e.related{border-left-color:var(--num)}
+details.e>summary{list-style:none;cursor:pointer;padding:.7rem 2.2rem .75rem 1rem;position:relative}
+details.e>summary::-webkit-details-marker{display:none}
+details.e>summary::after{content:"+";position:absolute;right:.9rem;top:.6rem;font-family:var(--sans);font-size:1.1rem;color:var(--num)}
+details.e[open]>summary::after{content:"\\2212"}
+.e .ref{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .5rem;font-family:var(--sans);font-size:.8rem;letter-spacing:.04em;color:var(--accent);margin:0 0 .2rem}
+.e .one{margin:0;line-height:1.6}
+.e .more{padding:0 1rem .9rem}
+.e .more blockquote{margin:.2rem 0 .8rem;padding:.5rem .8rem;background:var(--shade);border-radius:6px;color:var(--text)}
+.e .more blockquote a{font-family:var(--sans);font-size:.75rem;text-decoration:none;display:block;margin-top:.3rem}
+.e .more p{margin:0 0 .7rem;font-size:.95em;line-height:1.7;color:var(--text-soft)}
+.e .more p:last-child{margin-bottom:0}
+.tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1rem}
+.tools button{font:inherit;font-family:var(--sans);font-size:.78rem;color:var(--accent);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.3rem .8rem;cursor:pointer}
+.sum p{margin:0 0 1rem}
+.side{display:block;margin:1.5rem 0 0;font-family:var(--sans);font-size:.9rem}
+"""
+GROUP_NOTE = {
+    "Supports": "Where Scripture speaks to this most directly, most relevant first.",
+    "Challenges": "Passages that complicate the picture or seem to cut against it.",
+    "Related": "Passages close to the topic that fill it out.",
+}
+JS = """<script>
+document.querySelectorAll('.tools button').forEach(function(b){b.addEventListener('click',function(){
+var open=b.dataset.open==='1';document.querySelectorAll('details.e').forEach(function(d){d.open=open})})});
+</script>"""
+
+
+def esc(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+def studies():
+    """[(kind, slug, path)] for every study, Bible first."""
+    out = []
+    for kind in ("bible", "quran"):
+        d = os.path.join(TOPICS, kind)
+        if os.path.isdir(d):
+            out += [(kind, f[:-3], os.path.join(d, f)) for f in sorted(os.listdir(d)) if f.endswith(".md")]
+    return out
+
+
+def entry_html(e, kind, group, tagnames, k):
+    quran = kind == "quran"
+    at = resolve(e["ref"], quran)
+    b, c, a, z = at
+    shown, pub = quote_of(e, at, quran)
+    ka, kz = key_range(e, at)
+    many = len(shown) > 1
+    words_ = " ".join(('<sup class="n">%d</sup>' % vn if many else "") + esc(t.replace("\n", " ")) for vn, t in shown)
+    if quran:
+        link = "%s/quran-%d/#v%d" % (QURAN_URL, b, ka) if pub else ""
+        label = "Surah %d:%d" % (b, ka) + ("-%d" % kz if kz != ka else "")
+    else:
+        link = "%s/%s/%d.html#v%d" % (BIBLE_URL, b["slug"], c, ka) if pub else ""
+        label = "%s %d:%d" % (b["name"], c, ka) + ("-%d" % kz if kz != ka else "")
+    if (ka, kz) == (a, z):
+        quoted = ""
+    else:
+        quoted = " (quoted: %s)" % ("verse %d" % ka if ka == kz else "verses %d-%d" % (ka, kz))
+    src = ('<a href="%s">%s in the translation &rarr;</a>' % (link, esc(label)) if pub
+           else '<a>Translated fresh for this study</a>')
+    tags = "".join('<span class="tag">%s</span>' % esc(tagnames.get(t, t)) for t in e["tags"])
+    return """<details class="e %s" id="%s-%d"><summary><p class="ref"><span>%s</span>%s</p><p class="one">%s</p></summary>
+<div class="more"><blockquote>%s%s</blockquote>%s</div></details>""" % (
+        group.lower(), group.lower(), k, esc(e["ref"]) + esc(quoted), tags, esc(e["summary"]), words_, src,
+        "".join("<p>%s</p>" % esc(p) for p in e["paras"]))
+
+
+def build(out, page):
+    """Write site-study/topics/: a list of the studies, and one page for each. page(title, body, depth, css)."""
+    d = os.path.join(out, "topics")
+    os.makedirs(d, exist_ok=True)
+    rows = {"bible": [], "quran": []}
+    all_ = studies()
+    have = {(k, s) for k, s, _ in all_}
+    for kind, slug, path in all_:
+        meta, opening, groups, closing = parse(path)
+        n = sum(len(v) for v in groups.values())
+        rows[kind].append((slug, meta, n))
+        questions = [q.strip() for q in meta["question"].split("|") if q.strip()]
+        parts = ['<p class="tq">%s</p>' % " ".join("<b>%s</b>" % esc(q) for q in questions)]
+        parts += ['<p class="v">%s</p>' % esc(p) for p in opening]
+        if meta["tagnames"]:
+            parts.append('<div class="legend">%s</div>' % "".join(
+                '<span class="tag">%s</span>' % esc(v) for v in meta["tagnames"].values()))
+        parts.append('<p class="sub" style="margin-top:1rem">Tap a passage to see its words and its setting.</p>'
+                     '<div class="tools"><button data-open="1">Open all</button><button data-open="0">Close all</button></div>')
+        if closing:
+            parts.append('<p class="sub"><a href="#sum">Jump to what Scripture says overall</a></p>')
+        for g in GROUPS:
+            if g not in groups:
+                continue
+            parts.append('<h2 class="sec" id="%s"><span>%s</span><span>%d</span></h2>' % (g.lower(), g, len(groups[g])))
+            parts.append('<p class="gnote">%s</p>' % GROUP_NOTE[g])
+            parts += [entry_html(e, kind, g, meta["tagnames"], k + 1) for k, e in enumerate(groups[g])]
+        if closing:
+            parts.append('<h2 class="sec" id="sum"><span>%s</span></h2><div class="sum">%s</div>' % (
+                CLOSING, "".join("<p>%s</p>" % esc(p) for p in closing)))
+        if meta.get("searched"):
+            parts.append('<p class="gnote" style="margin-top:2rem">How this was found: %s.</p>' % esc(meta["searched"].rstrip(".")))
+        other = "quran" if kind == "bible" else "bible"
+        if (other, slug) in have:
+            parts.append('<a class="side" href="%s">%s</a>' % (
+                ("quran/%s.html" % slug) if kind == "bible" else ("../%s.html" % slug),
+                "The same topic in the Quran &rarr;" if kind == "bible" else "&larr; The same topic in the Bible"))
+        sub = "A topic study in the %s, from the %s. %d passages." % (
+            "Bible" if kind == "bible" else "Quran", "Hebrew and Greek" if kind == "bible" else "Arabic", n)
+        body = '<p class="sub"><a href="%s">Topics</a></p><h1>%s</h1><p class="sub">%s</p>%s%s' % (
+            "./" if kind == "bible" else "../", esc(meta["title"]), sub, "\n".join(parts), JS)
+        target = os.path.join(d, slug + ".html") if kind == "bible" else os.path.join(d, "quran", slug + ".html")
+        os.makedirs(os.path.dirname(target), exist_ok=True)
+        open(target, "w", encoding="utf-8").write(page(meta["title"], body, 1 if kind == "bible" else 2, CSS))
+
+    def cards(kind):
+        return "".join('<a href="%s%s.html">%s<small>%s</small></a>' % (
+            "" if kind == "bible" else "quran/", slug, esc(meta["title"]), "%d passages" % n)
+            for slug, meta, n in rows[kind]) or '<span>None yet<small>coming</small></span>'
+    body = ('<h1>Topics</h1><p class="sub">Where an idea comes up across Scripture, found in the Hebrew, Greek and '
+            'Arabic, not by English words alone. Each study lists the passages that speak to it, the ones that '
+            'challenge it, and the ones related to it, and ends with what Scripture says overall.</p>'
+            '<h3 class="group">The Bible</h3><div class="grid">%s</div>'
+            '<h3 class="group">The Quran</h3><div class="grid">%s</div>') % (cards("bible"), cards("quran"))
+    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page("Topics", body, 1, CSS))
+    return len(all_)
+
+
+def main(argv):
+    if not argv:
+        print(__doc__)
+        return 0
+    cmd, args = argv[0], argv[1:]
+    if cmd == "lex":
+        cmd_lex(args)
+    elif cmd == "find":
+        cmd_find(args)
+    elif cmd == "read":
+        cmd_read(args)
+    elif cmd == "english":
+        cmd_english(args)
+    elif cmd == "quran" and args and args[0] == "find":
+        search([("Surah", "quran")], args[1:], "surahs")
+    elif cmd == "quran" and args and args[0] == "read":
+        cmd_read(["quran"] + args[1:])
+    elif cmd == "check":
+        return max(check(p) for p in args)
+    elif cmd == "build":
+        os.environ["WORK"] = "bible"
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import study
+        study.main()
+    else:
+        print(__doc__)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
