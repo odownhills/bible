@@ -1,0 +1,84 @@
+{
+  "book": "Genesis",
+  "chapter": 8,
+  "summary": "God remembers Noah, the waters recede, Noah sends out birds and leaves the ark, offers sacrifice, and Yahweh promises never again to curse the ground or strike all life.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "God remembers Noah and the animals, sends a wind, stops the waters, and the ark rests on the mountains of Ararat.",
+      "themes": [
+        "God remembers",
+        "wind over the waters",
+        "end of judgment",
+        "waters recede",
+        "new beginning",
+        "mountains of Ararat"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": [
+        "the ark rests on Ararat"
+      ]
+    },
+    {
+      "verses": "6-14",
+      "about": "Noah sends out a raven and a dove; the dove returns with an olive leaf, then does not return, and the earth dries.",
+      "themes": [
+        "waiting",
+        "raven and dove",
+        "olive leaf",
+        "signs of hope",
+        "patience",
+        "dry land appears"
+      ],
+      "people": [
+        "Noah"
+      ],
+      "events": [
+        "Noah sends out the dove"
+      ]
+    },
+    {
+      "verses": "15-19",
+      "about": "God tells Noah to leave the ark with everyone and every creature, to swarm and multiply on the earth.",
+      "themes": [
+        "God's command",
+        "leaving the ark",
+        "be fruitful and multiply",
+        "new creation",
+        "obedience"
+      ],
+      "people": [
+        "God",
+        "Noah"
+      ],
+      "events": [
+        "Noah leaves the ark"
+      ]
+    },
+    {
+      "verses": "20-22",
+      "about": "Noah builds an altar and offers burnt offerings; Yahweh smells the soothing aroma and promises never again to curse the ground, though man's heart is evil from youth.",
+      "themes": [
+        "altar",
+        "burnt offering",
+        "soothing aroma",
+        "God's promise",
+        "evil heart",
+        "God's patience",
+        "seasons continue",
+        "mercy after judgment",
+        "worship"
+      ],
+      "people": [
+        "Noah",
+        "Yahweh"
+      ],
+      "events": [
+        "Noah offers sacrifice",
+        "Yahweh promises never to strike all life again"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "book": "Genesis",
+  "chapter": 25,
+  "summary": "Abraham's sons by Keturah, his death and burial, Ishmael's twelve princes; then barren Rebekah bears Esau and Jacob, and Esau sells his birthright for stew.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Abraham takes Keturah, who bears Midian and others; he gives all he has to Isaac and sends the concubines' sons east with gifts.",
+      "themes": [
+        "family list",
+        "descendants",
+        "inheritance",
+        "concubine",
+        "the chosen heir",
+        "separation of sons"
+      ],
+      "people": [
+        "Abraham",
+        "Keturah"
+      ],
+      "events": []
+    },
+    {
+      "verses": "7-11",
+      "about": "Abraham dies old and satisfied at 175 and is gathered to his people; Isaac and Ishmael bury him with Sarah; God blesses Isaac.",
+      "themes": [
+        "death",
+        "old age",
+        "gathered to his people",
+        "burial",
+        "brothers together",
+        "blessing",
+        "promise passed on"
+      ],
+      "people": [
+        "Abraham",
+        "Isaac",
+        "Ishmael",
+        "God"
+      ],
+      "events": [
+        "Abraham dies",
+        "Isaac and Ishmael bury Abraham"
+      ]
+    },
+    {
+      "verses": "12-18",
+      "about": "The twelve sons of Ishmael, princes by their tribes; Ishmael dies at 137, and his descendants settle opposite all their kin.",
+      "themes": [
+        "family list",
+        "descendants",
+        "promise kept to Ishmael",
+        "twelve princes",
+        "death",
+        "conflict between peoples"
+      ],
+      "people": [
+        "Ishmael"
+      ],
+      "events": [
+        "Ishmael dies"
+      ]
+    },
+    {
+      "verses": "19-26",
+      "about": "Isaac prays for barren Rebekah and she conceives twins who struggle within her; Yahweh says two nations are in her and the older will serve the younger.",
+      "themes": [
+        "barrenness",
+        "answered prayer",
+        "twins",
+        "struggle in the womb",
+        "inquiring of Yahweh",
+        "two nations",
+        "older serves younger",
+        "God chooses",
+        "naming a child"
+      ],
+      "people": [
+        "Isaac",
+        "Rebekah",
+        "Yahweh",
+        "Esau",
+        "Jacob"
+      ],
+      "events": [
+        "Esau and Jacob are born"
+      ]
+    },
+    {
+      "verses": "27-34",
+      "about": "Esau the hunter is Isaac's favorite, quiet Jacob Rebekah's; famished Esau sells his birthright to Jacob for stew, despising it.",
+      "themes": [
+        "favoritism",
+        "jealousy between brothers",
+        "birthright",
+        "despising what is holy",
+        "appetite",
+        "hunger",
+        "shrewd bargaining",
+        "living for the moment",
+        "oath"
+      ],
+      "people": [
+        "Esau",
+        "Jacob",
+        "Isaac",
+        "Rebekah"
+      ],
+      "events": [
+        "Esau sells his birthright"
+      ]
+    }
+  ]
+}

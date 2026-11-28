@@ -1,0 +1,49 @@
+{
+  "book": "Genesis",
+  "chapter": 30,
+  "summary": "Rachel and Leah compete for children through their servants and mandrakes until God remembers Rachel and she bears Joseph; Jacob then bargains with Laban for spotted flocks and grows very rich.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "Rachel, envious of her sister, demands children; Jacob says he is not in God's place; Rachel gives Bilhah, who bears Dan and Naphtali.",
+      "themes": ["barrenness", "jealousy between sisters", "anger in marriage", "God gives children", "surrogate mother", "rivalry between wives", "names that remember events", "struggle"],
+      "people": ["Rachel", "Jacob", "Bilhah", "God", "Dan", "Naphtali"],
+      "events": ["Bilhah bears Dan and Naphtali"]
+    },
+    {
+      "verses": "9-13",
+      "about": "Leah gives Zilpah to Jacob, who bears Gad and Asher.",
+      "themes": ["surrogate mother", "rivalry between wives", "names that remember events", "good fortune", "happiness"],
+      "people": ["Leah", "Zilpah", "Jacob", "Gad", "Asher"],
+      "events": ["Zilpah bears Gad and Asher"]
+    },
+    {
+      "verses": "14-21",
+      "about": "Rachel trades a night with Jacob for Reuben's mandrakes; God listens to Leah and she bears Issachar, Zebulun and then Dinah.",
+      "themes": ["mandrakes", "bargaining for a husband", "rivalry between wives", "God hears a prayer", "God gives children", "names that remember events", "longing for a husband's honor", "reward"],
+      "people": ["Reuben", "Rachel", "Leah", "Jacob", "God", "Issachar", "Zebulun", "Dinah"],
+      "events": ["Rachel trades for the mandrakes", "Leah bears Issachar, Zebulun and Dinah"]
+    },
+    {
+      "verses": "22-24",
+      "about": "God remembers Rachel and opens her womb; she bears Joseph, saying God has taken away her shame, and asks Yahweh for another son.",
+      "themes": ["God remembers", "God opens the womb", "shame removed", "barrenness ended", "names that remember events", "hope for more"],
+      "people": ["God", "Rachel", "Joseph", "Yahweh"],
+      "events": ["Rachel bears Joseph"]
+    },
+    {
+      "verses": "25-36",
+      "about": "Jacob asks to go home; Laban admits Yahweh blessed him because of Jacob, and they agree Jacob's wages will be the speckled and dark animals, which Laban removes first.",
+      "themes": ["wages", "blessing for another's sake", "divination", "bargaining", "honesty as proof", "an employer who cheats", "wanting to go home", "providing for one's household"],
+      "people": ["Jacob", "Laban", "Yahweh", "Laban's sons"],
+      "events": ["Jacob asks to leave Laban", "Jacob and Laban agree on wages"]
+    },
+    {
+      "verses": "37-43",
+      "about": "Jacob sets peeled rods before the breeding flocks, separates the strong animals for himself, and becomes very rich in flocks, servants, camels and donkeys.",
+      "themes": ["shrewdness", "flocks and herds", "breeding animals", "cunning against a cheat", "wealth", "God blesses with wealth"],
+      "people": ["Jacob"],
+      "events": ["Jacob's peeled rods", "Jacob grows rich"]
+    }
+  ]
+}

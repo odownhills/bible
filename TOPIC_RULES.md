@@ -104,3 +104,51 @@ Another paragraph.
 Paragraphs.
 ```
 Addresses are `Book C:V-V` with book names from `data/books.json`, or `Surah S:V-V` for the Quran.
+
+## The theme index
+A one-time pass gives every chapter of the Bible a short record of what it is about, so that a topic study
+can find passages that never use the topic's words (Obay, 2026-11-28: "let's start doing this"). It is a
+finding aid, never evidence and never shown to readers: every passage it finds is still read in the original
+before it goes into a study. It is written by Opus at medium effort (Obay: "all the work for search can be
+opus").
+
+One file per chapter, `themes/<book-slug>/<NNN>.json`:
+```
+{
+  "book": "Genesis",
+  "chapter": 22,
+  "summary": "God tests Abraham by telling him to offer Isaac, then stops him and provides a ram.",
+  "sections": [
+    {
+      "verses": "1-19",
+      "about": "Abraham is told to offer Isaac on a mountain; an angel stops him and God swears to bless him.",
+      "themes": ["God testing a person", "obedience", "child sacrifice", "trust in God", "God provides",
+                 "substitute sacrifice", "oath of God", "blessing to the nations", "fear of God"],
+      "people": ["Abraham", "Isaac", "the angel of Yahweh"],
+      "events": ["Abraham offers Isaac"]
+    },
+    {"verses": "20-24", "about": "News of the children of Nahor, Abraham's brother, including Rebekah.",
+     "themes": ["family list", "descendants", "preparing for a later story"],
+     "people": ["Nahor", "Milcah", "Bethuel", "Rebekah"], "events": []}
+  ]
+}
+```
+- Read the chapter in the original (`python3 scripts/topic.py read <slug> <n>`), not from memory or an English
+  version. The sections cover every verse in order (English verse numbers), cut where the subject changes:
+  usually 2 to 6 for a chapter.
+- `themes`: 3 to 15 short phrases (at most 6 words) for the ideas a reader might search for, including ones
+  the text shows without naming: "a prophet who lies", "God tests a person", "a true word from an outsider",
+  "jealousy between brothers", "repentance", "God's silence". Include what a section pushes against as well
+  as what it teaches. Plain English, lowercase except names. Reuse a phrase already in use when it means the
+  same thing (`python3 scripts/topic.py theme-vocab 3`).
+- `people`: named people and beings who act or speak (God, Yahweh, the angel of Yahweh, the spirit). `events`:
+  0 to 8 names of what happens, the way a reader would say it ("the binding of Isaac" is a tradition's name;
+  write "Abraham offers Isaac").
+- `about` and `summary` say what the text says, plainly, with no interpretation it does not force. Scripture
+  only: no scholars, traditions or translations.
+- `python3 scripts/topic.py theme-check themes/<slug>` must print OK.
+
+Tag in canonical order (`python3 scripts/topic.py theme-todo`), a batch of about 25 chapters per helper, two
+helpers at a time at most, and no new batch after 9 PM Pacific (the night is for translation). A topic study
+searches the index with `python3 scripts/topic.py themes <words>` beside the word searches; until every
+chapter is tagged, it says how far the index reached.

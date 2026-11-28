@@ -1,0 +1,65 @@
+{
+  "book": "Genesis",
+  "chapter": 10,
+  "summary": "The descendants of Noah's sons Japheth, Ham and Shem, by clans, languages, lands and nations, from whom the nations spread after the flood.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "The sons of Japheth, from whom the coastland nations spread, each with its own language.",
+      "themes": [
+        "family list",
+        "table of nations",
+        "nations and languages",
+        "descendants",
+        "spread of nations"
+      ],
+      "people": [
+        "Japheth"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-20",
+      "about": "The sons of Ham, including Cush, Egypt and Canaan; Nimrod the mighty hunter founds kingdoms in Shinar and Assyria; the borders of Canaan.",
+      "themes": [
+        "family list",
+        "table of nations",
+        "mighty men",
+        "hunter",
+        "kingdoms",
+        "building cities",
+        "Babel",
+        "Philistines",
+        "Canaanites",
+        "borders of the land"
+      ],
+      "people": [
+        "Ham",
+        "Nimrod"
+      ],
+      "events": [
+        "Nimrod founds kingdoms"
+      ]
+    },
+    {
+      "verses": "21-32",
+      "about": "The sons of Shem, father of all the sons of Eber; in Peleg's days the earth was divided; the nations spread from Noah's sons.",
+      "themes": [
+        "family list",
+        "table of nations",
+        "descendants",
+        "the earth divided",
+        "nations and languages",
+        "spread of nations",
+        "preparing for a later story"
+      ],
+      "people": [
+        "Shem",
+        "Eber",
+        "Peleg",
+        "Joktan"
+      ],
+      "events": []
+    }
+  ]
+}

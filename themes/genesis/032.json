@@ -1,0 +1,93 @@
+{
+  "book": "Genesis",
+  "chapter": 32,
+  "summary": "Jacob meets God's messengers, hears that Esau is coming with four hundred men, prays in fear, sends gifts ahead, and at the Jabbok wrestles with a man until dawn, who renames him Israel.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "God's messengers meet Jacob, and he names the place Mahanaim, God's camp.",
+      "themes": [
+        "angels",
+        "God's camp",
+        "naming a place",
+        "God is with a person"
+      ],
+      "people": [
+        "Jacob",
+        "the messengers of God"
+      ],
+      "events": [
+        "Jacob meets God's messengers at Mahanaim"
+      ]
+    },
+    {
+      "verses": "3-12",
+      "about": "Jacob sends a humble message to Esau, hears he comes with four hundred men, divides his camp in fear, and prays to Yahweh, confessing his unworthiness and asking rescue.",
+      "themes": [
+        "fear of a brother",
+        "humility",
+        "prayer in distress",
+        "unworthiness before God",
+        "God's faithful love",
+        "reminding God of his promise",
+        "rescue from danger",
+        "promise of many descendants",
+        "planning for the worst"
+      ],
+      "people": [
+        "Jacob",
+        "Esau",
+        "the messengers",
+        "Yahweh"
+      ],
+      "events": [
+        "Jacob sends word to Esau",
+        "Jacob prays at the approach of Esau"
+      ]
+    },
+    {
+      "verses": "13-21",
+      "about": "Jacob sends drove after drove of animals ahead as a gift to Esau, hoping to appease him before they meet.",
+      "themes": [
+        "gifts to appease",
+        "seeking favor",
+        "fear of a brother",
+        "reconciliation",
+        "shrewdness",
+        "flocks and herds"
+      ],
+      "people": [
+        "Jacob",
+        "Jacob's servants"
+      ],
+      "events": [
+        "Jacob sends gifts to Esau"
+      ]
+    },
+    {
+      "verses": "22-32",
+      "about": "Alone at the Jabbok, Jacob wrestles a man until dawn, is struck in the hip, demands a blessing, is renamed Israel, and says he has seen God face to face.",
+      "themes": [
+        "wrestling with God",
+        "struggle",
+        "a new name",
+        "seeing God face to face",
+        "demanding a blessing",
+        "wounded by God",
+        "prevailing with God",
+        "the name of God hidden",
+        "life spared",
+        "a law remembering an event"
+      ],
+      "people": [
+        "Jacob",
+        "the man",
+        "God"
+      ],
+      "events": [
+        "Jacob wrestles at the Jabbok",
+        "Jacob is renamed Israel"
+      ]
+    }
+  ]
+}
