@@ -1,0 +1,106 @@
+# Topic study rules
+
+A topic study finds where an idea comes up across Scripture: not where an English word appears, but
+where the thing itself is spoken of, shown in a story, or pushed against. Obay asked for it on
+2026-11-28 ("a way to search through the bible for a key topic. not for the exact wording, but where
+the concept comes up"). Studies are published in the Topics section of the analysis site
+(https://analysis.odownhills.workers.dev/topics/), the Bible and the Quran on separate pages.
+These rules are improved over time. Lines marked (Obay, date) are his decisions.
+
+## What Obay asked for (2026-11-28)
+- Search the Hebrew, Aramaic and Greek, never an English translation, so that no translation's choices
+  decide what is found. The results are written in plain English.
+- Only Scripture is evidence: no scholars, commentaries, translations, churches or traditions, and do
+  not name them. The same rule as for the translation and the analysis.
+- Plain language, easy to take in, and not a wall of text: each passage is one sentence, and the reader
+  taps it to open two or three short paragraphs of setting and meaning.
+- Group the passages as Supports (where Scripture speaks to the topic most directly), Challenges (passages
+  that complicate the simple picture or seem to cut against it) and Related (close to the topic, filling
+  it out). Within each group, most relevant first. No limit: keep going until everything is found.
+- End with what Scripture says overall, from the passages only.
+- The Quran is searched the same way, from the Arabic, and published as its own page, never mixed into
+  the Bible's.
+- Public, on the analysis site. Obay asks for a study in the project ("topic study on X"); nothing else
+  needs to be invoked.
+
+## Steps
+1. Frame the question. Write the topic as Obay put it, as one or two plain questions (`question:` in the
+   front matter, separated by `|`). If he asked two things, give each a tag (`tags:`), and tag each
+   entry with the question it answers.
+2. Find the words. `python3 scripts/topic.py lex <English words>` lists the Hebrew and Greek words whose
+   meaning touches the topic, with how often each occurs (Strong's dictionary is a finding aid only,
+   never evidence). Pick the roots that carry the idea, and their neighbors: for "false prophet",
+   prophet and prophesy with lie, deceive, emptiness, divination, dreams, signs, and "speak in my name".
+3. Search. `python3 scripts/topic.py find <terms> [--all --within N] [--ot|--nt] [--verses]` ranks every
+   chapter where they occur; terms joined by commas count as one ("H5030,H5012"), and `--all` keeps only
+   verses where every term is near. Run several searches, narrow and wide. For the Quran,
+   `python3 scripts/topic.py quran find <root>` by Arabic root or lemma.
+4. Add the stories the words miss. A topic often appears without its words (Balaam, the old prophet of
+   Bethel, Hananiah). List every story or passage known to bear on the topic, then confirm each by
+   reading it, the same as a search result.
+5. Read in the original. `python3 scripts/topic.py read <slug> <chapter>` prints the chapter in Hebrew or
+   Greek (and in the published English when there is one). Read every candidate around its hits, and
+   whole stories for stories. Keep only what the text itself says. Leave out a passage that only shares
+   a word.
+6. Sort and rank. Supports, Challenges, Related; most relevant first in each. A challenge is a real
+   tension in the text (a true word from an unlikely mouth, a prophecy that did not happen as spoken,
+   God himself sending a deceiving spirit), stated fairly, not explained away.
+7. Write `topics/bible/<topic>.md` (and `topics/quran/<topic>.md`), in the format below.
+8. `python3 scripts/topic.py check topics/<bible|quran>/<topic>.md` must print OK. Then reread every
+   entry against the original and against the passage it quotes, and take out anything the text does not
+   say.
+9. `python3 scripts/study.py` rebuilds `site-study/` (Topics included). Commit `Add topic: <title>`, pull
+   with rebase, and push.
+
+## Writing
+- The summary is one plain sentence (at most 45 words): what happens or what is said, and why it
+  belongs to the topic.
+- Then one to three short paragraphs: the setting (who, where, what led up to it), what the passage
+  shows about the topic, and the link to other passages when it matters. Point to verses by address
+  (`Jeremiah 28:9`). A claim about the original language must be true of the Hebrew, Aramaic, Greek or
+  Arabic and is said in plain English, with no script and no transliteration.
+- Quote the key verses only: the whole passage when it is six verses or fewer, otherwise a `key:` line
+  naming at most six of them. When the chapter is published in Obay's translation, write no quote: the
+  page shows the published wording and links to it, and switches to it by itself when a chapter is
+  published later. Otherwise translate the key verses fresh from the original, by `TRANSLATION_RULES.md`
+  and the settled wordings in `GLOSSARY.md` (`QURAN_RULES.md` and `QURAN_GLOSSARY.md` for the Quran),
+  main text only, with no brackets. This is the analysis site's one exception to "only Fable
+  translates": these quotes are written by the study's writer.
+- Never present a reading the text does not force. Where a passage can be read two ways that matter to the
+  topic, say so in a sentence.
+- "What Scripture says" (at most 400 words): what the passages say together, the tests Scripture
+  itself gives, and the tensions the Challenges leave open. Only from the passages listed.
+
+## Format
+```
+---
+title: False prophets
+question: Where does Scripture call a prophet false? | Where is someone tested by a false prophet?
+tags: false = False prophet; tested = Someone tested
+searched: prophet and prophesy with lie, deceive, emptiness and divination; the false-prophet words of the Greek
+---
+Opening: one short paragraph (at most 120 words) on what the study covers.
+
+## Supports
+### Deuteronomy 18:15-22
+tags: false
+key: 20-22
+One sentence.
+
+> 20 Fresh translation of each key verse, one line each, only when the chapter is not published.
+> 21 ...
+
+A paragraph of setting and meaning.
+
+Another paragraph.
+
+## Challenges
+### ...
+
+## Related
+### ...
+
+## What Scripture says
+Paragraphs.
+```
+Addresses are `Book C:V-V` with book names from `data/books.json`, or `Surah S:V-V` for the Quran.
