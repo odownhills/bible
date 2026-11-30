@@ -23,69 +23,36 @@
    "meaning": "Esau the hunter and Jacob in the tents; Esau, exhausted, sells his birthright for a bowl of stew."
   }
  ],
- "scenes": [],
- "candidates": [
+ "scenes": [
   {
    "verse": 1,
    "section": "1-6",
    "principle": "And Abraham again took a wife, and her name was Keturah.",
-   "image": "cand/01-01-keturah-a.jpg",
+   "image": "01-01-keturah.jpg",
    "shows": "An elderly man and an elderly woman walking side by side down a quiet orchard path, seen from behind, a small plain weathered tan canvas tent on a simple wooden pole frame far behind them",
    "prompt": "An elderly man and an elderly woman walking side by side down a quiet orchard path, seen from behind, a small plain weathered tan canvas tent on a simple wooden pole frame far behind them, upper part of frame."
   },
   {
-   "verse": 1,
-   "section": "1-6",
-   "principle": "And Abraham again took a wife, and her name was Keturah.",
-   "image": "cand/01-01-keturah-b.jpg",
-   "shows": "An old man's hand holding an old woman's hand over a plain wooden table by a window, a wide valley with flocks beyond",
-   "prompt": "An old man's hand holding an old woman's hand over a plain wooden table by a window, a wide valley with flocks beyond, upper part of frame."
-  },
-  {
    "verse": 5,
    "section": "1-6",
    "principle": "And Abraham gave all that he had to Isaac.",
-   "image": "cand/02-05-gave-all-a.jpg",
+   "image": "02-05-gave-all.jpg",
    "shows": "An old father's weathered hand placing one large iron key into a young man's open palm, while on the table beside them lie several small cloth bundles, a window behind showing a road leading east toward the sunrise",
    "prompt": "An old father's weathered hand placing one large iron key into a young man's open palm, while on the table beside them lie several small cloth bundles, a window behind showing a road leading east toward the sunrise, upper part of frame."
   },
   {
-   "verse": 5,
-   "section": "1-6",
-   "principle": "And Abraham gave all that he had to Isaac.",
-   "image": "cand/02-05-gave-all-b.jpg",
-   "shows": "A long plain wooden table with one large heavy wooden chest at the head and a row of small modest bundles along it, a window behind showing a road leading east into morning light",
-   "prompt": "A long plain wooden table with one large heavy wooden chest at the head and a row of small modest bundles along it, a window behind showing a road leading east into morning light, upper part of frame."
-  },
-  {
    "verse": 7,
    "section": "7-11",
    "principle": "And these are the days of the years of the life of Abraham that he lived: a hundred and seventy-five years.",
-   "image": "cand/03-07-satisfied-a.jpg",
+   "image": "03-07-satisfied.jpg",
    "shows": "An empty weathered wooden chair with a folded blanket beside one huge old oak with a broad gnarled trunk and a wide dark-green crown at sunset, a wide golden valley beyond",
    "prompt": "An empty weathered wooden chair with a folded blanket beside one huge old oak with a broad gnarled trunk and a wide dark-green crown at sunset, a wide golden valley beyond, upper part of frame."
   },
   {
-   "verse": 7,
-   "section": "7-11",
-   "principle": "And these are the days of the years of the life of Abraham that he lived: a hundred and seventy-five years.",
-   "image": "cand/03-07-satisfied-b.jpg",
-   "shows": "An old man's weathered hands resting peacefully, palms up, on his knees, seen from behind under one huge old oak, a wide golden valley of flocks beyond in the evening light",
-   "prompt": "An old man's weathered hands resting peacefully, palms up, on his knees, seen from behind under one huge old oak, a wide golden valley of flocks beyond in the evening light, upper part of frame."
-  },
-  {
    "verse": 9,
    "section": "7-11",
    "principle": "And Isaac and Ishmael, his sons, buried him in the cave of Machpelah, in the field of Ephron the son of Zohar the Hittite, which is facing Mamre,",
-   "image": "cand/04-09-burial-a.jpg",
-   "shows": "Two grown men standing side by side at a fresh mound of earth with shovels in the ground, seen from behind, at the edge of a wheat field before a low natural cave opening in a pale limestone outcrop with old terebinth trees",
-   "prompt": "Two grown men standing side by side at a fresh mound of earth with shovels in the ground, seen from behind, at the edge of a wheat field before a low natural cave opening in a pale limestone outcrop with old terebinth trees, upper part of frame."
-  },
-  {
-   "verse": 9,
-   "section": "7-11",
-   "principle": "And Isaac and Ishmael, his sons, buried him in the cave of Machpelah, in the field of Ephron the son of Zohar the Hittite, which is facing Mamre,",
-   "image": "cand/04-09-burial-b.jpg",
+   "image": "04-09-burial.jpg",
    "shows": "Two men's hands, side by side, each holding a shovel handle planted in the earth beside a fresh grave mound, a low natural cave opening in a pale limestone outcrop at the edge of a wheat field with old terebinth trees in the background",
    "prompt": "Two men's hands, side by side, each holding a shovel handle planted in the earth beside a fresh grave mound, a low natural cave opening in a pale limestone outcrop at the edge of a wheat field with old terebinth trees in the background, upper part of frame."
   },
@@ -93,63 +60,31 @@
    "verse": 11,
    "section": "7-11",
    "principle": "And after the death of Abraham, God blessed Isaac his son. And Isaac lived by Beer-Lahai-Roi.",
-   "image": "cand/05-11-blessed-a.jpg",
+   "image": "05-11-blessed.jpg",
    "shows": "A man standing alone beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, seen from behind, a green valley bathed in warm morning light, a small plain weathered tan canvas tent on a simple wooden pole frame in the distance",
    "prompt": "A man standing alone beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, seen from behind, a green valley bathed in warm morning light, a small plain weathered tan canvas tent on a simple wooden pole frame in the distance, upper part of frame."
   },
   {
-   "verse": 11,
-   "section": "7-11",
-   "principle": "And after the death of Abraham, God blessed Isaac his son. And Isaac lived by Beer-Lahai-Roi.",
-   "image": "cand/05-11-blessed-b.jpg",
-   "shows": "A plain round well ringed with rough fieldstones with a wooden beam, rope and bucket in a lush green valley at sunrise, golden light streaming across the grass, no people",
-   "prompt": "A plain round well ringed with rough fieldstones with a wooden beam, rope and bucket in a lush green valley at sunrise, golden light streaming across the grass, no people, upper part of frame."
-  },
-  {
    "verse": 12,
    "section": "12-18",
    "principle": "And these are the generations of Ishmael the son of Abraham, whom Hagar the Egyptian, Sarah's female slave, bore to Abraham.",
-   "image": "cand/06-12-ishmael-a.jpg",
+   "image": "06-12-ishmael.jpg",
    "shows": "A woman's hands resting on the shoulders of a young boy who stands at the open flap of a small plain weathered tan canvas tent in the desert at dawn, seen from behind",
    "prompt": "A woman's hands resting on the shoulders of a young boy who stands at the open flap of a small plain weathered tan canvas tent in the desert at dawn, seen from behind, upper part of frame."
   },
   {
-   "verse": 12,
-   "section": "12-18",
-   "principle": "And these are the generations of Ishmael the son of Abraham, whom Hagar the Egyptian, Sarah's female slave, bore to Abraham.",
-   "image": "cand/06-12-ishmael-b.jpg",
-   "shows": "A small plain weathered tan canvas tent on a simple wooden pole frame standing alone on a wide pale desert plain at sunrise, a young man's long shadow stretching across the sand toward it",
-   "prompt": "A small plain weathered tan canvas tent on a simple wooden pole frame standing alone on a wide pale desert plain at sunrise, a young man's long shadow stretching across the sand toward it, upper part of frame."
-  },
-  {
    "verse": 16,
    "section": "12-18",
    "principle": "These are the sons of Ishmael, and these are their names, by their villages and by their encampments: twelve chieftains according to their tribes.",
-   "image": "cand/07-16-twelve-tents-a.jpg",
+   "image": "07-16-twelve-tents.jpg",
    "shows": "Twelve small plain tan canvas tents arranged in a wide circle on a pale desert plain at dawn, smoke rising from small campfires, no people",
    "prompt": "Twelve small plain tan canvas tents arranged in a wide circle on a pale desert plain at dawn, smoke rising from small campfires, no people, upper part of frame."
   },
   {
-   "verse": 16,
-   "section": "12-18",
-   "principle": "These are the sons of Ishmael, and these are their names, by their villages and by their encampments: twelve chieftains according to their tribes.",
-   "image": "cand/07-16-twelve-tents-b.jpg",
-   "shows": "Twelve small plain tan canvas tents arranged in a long row across a pale desert plain under a vast sky at dawn, no people",
-   "prompt": "Twelve small plain tan canvas tents arranged in a long row across a pale desert plain under a vast sky at dawn, no people, upper part of frame."
-  },
-  {
    "verse": 17,
    "section": "12-18",
    "principle": "And these are the years of the life of Ishmael: a hundred and thirty-seven years. And he breathed his last and died, and he was gathered to his people.",
-   "image": "cand/08-17-settled-a.jpg",
-   "shows": "A single plain weathered tan canvas tent beside a wide open desert plain at dusk, with a larger encampment of many tents far away across the plain facing it, no people",
-   "prompt": "A single plain weathered tan canvas tent beside a wide open desert plain at dusk, with a larger encampment of many tents far away across the plain facing it, no people, upper part of frame."
-  },
-  {
-   "verse": 17,
-   "section": "12-18",
-   "principle": "And these are the years of the life of Ishmael: a hundred and thirty-seven years. And he breathed his last and died, and he was gathered to his people.",
-   "image": "cand/08-17-settled-b.jpg",
+   "image": "08-17-settled.jpg",
    "shows": "An old man sitting at the door of a plain tan canvas tent in the desert evening, seen from behind, looking toward a distant encampment of many tents across the plain",
    "prompt": "An old man sitting at the door of a plain tan canvas tent in the desert evening, seen from behind, looking toward a distant encampment of many tents across the plain, upper part of frame."
   },
@@ -157,47 +92,23 @@
    "verse": 19,
    "section": "19-26",
    "principle": "And these are the generations of Isaac the son of Abraham. Abraham fathered Isaac.",
-   "image": "cand/09-19-rebekah-a.jpg",
+   "image": "09-19-rebekah.jpg",
    "shows": "Two hands, a man's and a woman's, each wearing a plain wedding band, clasped together on a rough wooden table before a window looking onto a wheat field in morning light",
    "prompt": "Two hands, a man's and a woman's, each wearing a plain wedding band, clasped together on a rough wooden table before a window looking onto a wheat field in morning light, upper part of frame."
   },
   {
-   "verse": 19,
-   "section": "19-26",
-   "principle": "And these are the generations of Isaac the son of Abraham. Abraham fathered Isaac.",
-   "image": "cand/09-19-rebekah-b.jpg",
-   "shows": "A young man and a young woman walking hand in hand through a wide field of ripe wheat, seen from behind, in warm morning light",
-   "prompt": "A young man and a young woman walking hand in hand through a wide field of ripe wheat, seen from behind, in warm morning light, upper part of frame."
-  },
-  {
    "verse": 21,
    "section": "19-26",
    "principle": "And Isaac pleaded with Yahweh in front of his wife [alt: on behalf of his wife], because she was barren, and Yahweh granted his plea, and Rebekah his wife conceived.",
-   "image": "cand/10-21-pleads-a.jpg",
+   "image": "10-21-pleads.jpg",
    "shows": "A man kneeling beside a bed in a plain room in morning light, his head bowed and one of his hands holding his wife's hand that rests on the blanket, seen from behind",
    "prompt": "A man kneeling beside a bed in a plain room in morning light, his head bowed and one of his hands holding his wife's hand that rests on the blanket, seen from behind, upper part of frame."
   },
   {
-   "verse": 21,
-   "section": "19-26",
-   "principle": "And Isaac pleaded with Yahweh in front of his wife [alt: on behalf of his wife], because she was barren, and Yahweh granted his plea, and Rebekah his wife conceived.",
-   "image": "cand/10-21-pleads-b.jpg",
-   "shows": "An empty plain wooden cradle beside a window in soft morning light, a man's and a woman's clasped hands resting on its edge",
-   "prompt": "An empty plain wooden cradle beside a window in soft morning light, a man's and a woman's clasped hands resting on its edge, upper part of frame."
-  },
-  {
    "verse": 22,
    "section": "19-26",
    "principle": "And the sons crushed one another within her, and she said, \"If it is like this, why am I alive?\" [alt: why is this happening to me?] And she went to inquire of Yahweh.",
-   "image": "cand/11-22-struggle-a.jpg",
-   "shows": "A pregnant woman sitting on a flat stone beneath one huge old oak with a broad gnarled trunk and a wide dark-green crown, both her hands pressed to her belly, her head bowed, seen from behind",
-   "prompt": "A pregnant woman sitting on a flat stone beneath one huge old oak with a broad gnarled trunk and a wide dark-green crown, both her hands pressed to her belly, her head bowed, seen from behind, upper part of frame."
-  },
-  {
-   "verse": 22,
-   "section": "19-26",
-   "principle": "And the sons crushed one another within her, and she said, \"If it is like this, why am I alive?\" [alt: why is this happening to me?] And she went to inquire of Yahweh.",
-   "image": "cand/11-22-struggle-b.jpg",
+   "image": "11-22-struggle.jpg",
    "shows": "One clear stream in a valley splitting into two channels that flow away in different directions through grass, one channel wide and strong, one narrow, seen from above, no people",
    "prompt": "One clear stream in a valley splitting into two channels that flow away in different directions through grass, one channel wide and strong, one narrow, seen from above, no people, upper part of frame."
   },
@@ -205,97 +116,50 @@
    "verse": 24,
    "section": "19-26",
    "principle": "And her days to give birth were completed, and look, there were twins in her womb.",
-   "image": "cand/12-24-twins-a.jpg",
+   "image": "12-24-twins.jpg",
    "shows": "Two newborn babies lying side by side in a plain wooden crib, one red and covered with fine hair, the other's tiny hand gripping the first baby's heel, soft window light",
    "prompt": "Two newborn babies lying side by side in a plain wooden crib, one red and covered with fine hair, the other's tiny hand gripping the first baby's heel, soft window light, upper part of frame."
   },
   {
-   "verse": 24,
-   "section": "19-26",
-   "principle": "And her days to give birth were completed, and look, there were twins in her womb.",
-   "image": "cand/12-24-twins-b.jpg",
-   "shows": "A newborn baby's tiny fist gripping another newborn baby's heel, close view, soft window light, plain linen blanket",
-   "prompt": "A newborn baby's tiny fist gripping another newborn baby's heel, close view, soft window light, plain linen blanket, upper part of frame."
-  },
-  {
    "verse": 27,
    "section": "27-34",
    "principle": "And the boys grew up, and Esau became a man who knew hunting, a man of the field, and Jacob was a blameless man, living in tents.",
-   "image": "cand/13-27-two-brothers-a.jpg",
+   "image": "13-27-two-brothers.jpg",
    "shows": "A fork in a country path where two young men walk away from each other, one carrying a bow and quiver toward wild hills, the other toward a small plain weathered tan canvas tent on a simple wooden pole frame, seen from behind",
    "prompt": "A fork in a country path where two young men walk away from each other, one carrying a bow and quiver toward wild hills, the other toward a small plain weathered tan canvas tent on a simple wooden pole frame, seen from behind, upper part of frame."
   },
   {
-   "verse": 27,
-   "section": "27-34",
-   "principle": "And the boys grew up, and Esau became a man who knew hunting, a man of the field, and Jacob was a blameless man, living in tents.",
-   "image": "cand/13-27-two-brothers-b.jpg",
-   "shows": "A young man carrying a bow and quiver walking alone through tall wild grass toward distant wild hills, seen from behind, afternoon light",
-   "prompt": "A young man carrying a bow and quiver walking alone through tall wild grass toward distant wild hills, seen from behind, afternoon light, upper part of frame."
-  },
-  {
    "verse": 28,
    "section": "27-34",
    "principle": "And Isaac loved Esau, because game was in his mouth, but Rebekah loved Jacob.",
-   "image": "cand/14-28-loved-a.jpg",
+   "image": "14-28-loved.jpg",
    "shows": "A father's hand holding a plate of roasted meat out toward one son, while on the other side of the frame a mother's hand rests on her other son's shoulder, plain wooden table, soft light",
    "prompt": "A father's hand holding a plate of roasted meat out toward one son, while on the other side of the frame a mother's hand rests on her other son's shoulder, plain wooden table, soft light, upper part of frame."
   },
   {
-   "verse": 28,
-   "section": "27-34",
-   "principle": "And Isaac loved Esau, because game was in his mouth, but Rebekah loved Jacob.",
-   "image": "cand/14-28-loved-b.jpg",
-   "shows": "A plain table with a plate of roasted game meat on one side and fresh bread on the other, a father's hand and a mother's hand each reaching toward a different young man's shoulder, soft light",
-   "prompt": "A plain table with a plate of roasted game meat on one side and fresh bread on the other, a father's hand and a mother's hand each reaching toward a different young man's shoulder, soft light, upper part of frame."
-  },
-  {
    "verse": 29,
    "section": "27-34",
    "principle": "And Jacob cooked a stew, and Esau came in from the field, and he was exhausted.",
-   "image": "cand/15-29-stew-a.jpg",
+   "image": "15-29-stew.jpg",
    "shows": "A black iron pot of thick red lentil stew steaming over an open fire outside a small plain weathered tan canvas tent on a simple wooden pole frame, a young man's hand stirring with a wooden spoon, a tired hunter with a bow arriving at the edge of the frame at dusk",
    "prompt": "A black iron pot of thick red lentil stew steaming over an open fire outside a small plain weathered tan canvas tent on a simple wooden pole frame, a young man's hand stirring with a wooden spoon, a tired hunter with a bow arriving at the edge of the frame at dusk, upper part of frame."
   },
   {
-   "verse": 29,
-   "section": "27-34",
-   "principle": "And Jacob cooked a stew, and Esau came in from the field, and he was exhausted.",
-   "image": "cand/15-29-stew-b.jpg",
-   "shows": "A steaming pot of thick red lentil stew over a fire, a young man's hand stirring it, a worn hunting bow lying in the grass beside it, evening light",
-   "prompt": "A steaming pot of thick red lentil stew over a fire, a young man's hand stirring it, a worn hunting bow lying in the grass beside it, evening light, upper part of frame."
-  },
-  {
    "verse": 31,
    "section": "27-34",
    "principle": "And Jacob said, \"First sell me your birthright.\"",
-   "image": "cand/16-31-swear-a.jpg",
+   "image": "16-31-swear.jpg",
    "shows": "A bowl of red lentil stew on a rough wooden table between two men, one man's hand raised in a solemn oath above the bowl, the other man's open palm waiting, seen from the side",
    "prompt": "A bowl of red lentil stew on a rough wooden table between two men, one man's hand raised in a solemn oath above the bowl, the other man's open palm waiting, seen from the side, upper part of frame."
   },
   {
-   "verse": 31,
-   "section": "27-34",
-   "principle": "And Jacob said, \"First sell me your birthright.\"",
-   "image": "cand/16-31-swear-b.jpg",
-   "shows": "A single bowl of steaming red lentil stew placed in the middle of a rough wooden table, two men's hands reaching toward each other across it, one open palm held out, soft evening light",
-   "prompt": "A single bowl of steaming red lentil stew placed in the middle of a rough wooden table, two men's hands reaching toward each other across it, one open palm held out, soft evening light, upper part of frame."
-  },
-  {
    "verse": 34,
    "section": "27-34",
    "principle": "And Jacob gave Esau bread and lentil stew, and he ate and drank and rose and went away. And Esau despised the birthright.",
-   "image": "cand/17-34-despised-a.jpg",
+   "image": "17-34-despised.jpg",
    "shows": "An empty bowl and a torn piece of bread on a rough wooden table, a chair pushed back from it, an open doorway behind showing a young man walking away across a field at dusk",
    "prompt": "An empty bowl and a torn piece of bread on a rough wooden table, a chair pushed back from it, an open doorway behind showing a young man walking away across a field at dusk, upper part of frame."
-  },
-  {
-   "verse": 34,
-   "section": "27-34",
-   "principle": "And Jacob gave Esau bread and lentil stew, and he ate and drank and rose and went away. And Esau despised the birthright.",
-   "image": "cand/17-34-despised-b.jpg",
-   "shows": "A young man walking away from a rough wooden table with an empty bowl and bread crumbs, out through an open doorway into the dusk, seen from behind",
-   "prompt": "A young man walking away from a rough wooden table with an empty bowl and bread crumbs, out through an open doorway into the dusk, seen from behind, upper part of frame."
   }
- ]
+ ],
+ "candidates": []
 }

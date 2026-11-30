@@ -27,149 +27,76 @@
    "meaning": "Esau marries two Hittite women, a bitterness to his parents."
   }
  ],
- "scenes": [],
- "candidates": [
+ "scenes": [
   {
    "verse": 1,
    "section": "1-6",
    "principle": "And there was a famine in the land, besides the first famine, which was in the days of Abraham. And Isaac went to Abimelech king of the Philistines, to Gerar.",
-   "image": "cand/01-01-famine-a.jpg",
+   "image": "01-01-famine.jpg",
    "shows": "Cracked dry earth in a barren field with a few withered stalks, a man leading a loaded donkey down a dusty road toward a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), seen from behind, hazy heat",
    "prompt": "Cracked dry earth in a barren field with a few withered stalks, a man leading a loaded donkey down a dusty road toward a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), seen from behind, hazy heat, upper part of frame."
   },
   {
-   "verse": 1,
-   "section": "1-6",
-   "principle": "And there was a famine in the land, besides the first famine, which was in the days of Abraham. And Isaac went to Abimelech king of the Philistines, to Gerar.",
-   "image": "cand/01-01-famine-b.jpg",
-   "shows": "A man's hands holding an empty burlap grain sack open and upside down over dry cracked earth, a parched field behind",
-   "prompt": "A man's hands holding an empty burlap grain sack open and upside down over dry cracked earth, a parched field behind, upper part of frame."
-  },
-  {
    "verse": 2,
    "section": "1-6",
    "principle": "And Yahweh appeared to him and said, \"Do not go down to Egypt. Live in the land that I will tell you of.",
-   "image": "cand/02-02-stay-a.jpg",
+   "image": "02-02-stay.jpg",
    "shows": "A man standing at a fork in a dusty road, one branch leading away south into a pale desert haze, the other leading back toward a green valley, his donkey's rope in his hand, seen from behind",
    "prompt": "A man standing at a fork in a dusty road, one branch leading away south into a pale desert haze, the other leading back toward a green valley, his donkey's rope in his hand, seen from behind, upper part of frame."
   },
   {
-   "verse": 2,
-   "section": "1-6",
-   "principle": "And Yahweh appeared to him and said, \"Do not go down to Egypt. Live in the land that I will tell you of.",
-   "image": "cand/02-02-stay-b.jpg",
-   "shows": "A man planting his feet on a dusty road with his hand holding his donkey's halter, turning his back on a long road that disappears south into desert haze, seen from behind",
-   "prompt": "A man planting his feet on a dusty road with his hand holding his donkey's halter, turning his back on a long road that disappears south into desert haze, seen from behind, upper part of frame."
-  },
-  {
    "verse": 4,
    "section": "1-6",
    "principle": "And I will multiply your offspring like the stars of the sky, and I will give your offspring all these lands, and all the nations of the earth will be blessed in your offspring,",
-   "image": "cand/03-04-stars-land-a.jpg",
+   "image": "03-04-stars-land.jpg",
    "shows": "A wide dark open landscape of rolling hills under a vast sky packed with brilliant stars, a small plain weathered tan canvas tent on a simple wooden pole frame glowing faintly in the distance, no people",
    "prompt": "A wide dark open landscape of rolling hills under a vast sky packed with brilliant stars, a small plain weathered tan canvas tent on a simple wooden pole frame glowing faintly in the distance, no people, upper part of frame."
   },
   {
-   "verse": 4,
-   "section": "1-6",
-   "principle": "And I will multiply your offspring like the stars of the sky, and I will give your offspring all these lands, and all the nations of the earth will be blessed in your offspring,",
-   "image": "cand/03-04-stars-land-b.jpg",
-   "shows": "A man's hand holding a clump of rich dark soil, a wide green land stretching out behind him to the horizon in warm light, seen from behind",
-   "prompt": "A man's hand holding a clump of rich dark soil, a wide green land stretching out behind him to the horizon in warm light, seen from behind, upper part of frame."
-  },
-  {
    "verse": 6,
    "section": "1-6",
    "principle": "And Isaac lived in Gerar.",
-   "image": "cand/04-06-gerar-a.jpg",
+   "image": "04-06-gerar.jpg",
    "shows": "A small plain weathered tan canvas tent on a simple wooden pole frame pitched on a hillside outside a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), a man sitting at its door, seen from behind",
    "prompt": "A small plain weathered tan canvas tent on a simple wooden pole frame pitched on a hillside outside a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), a man sitting at its door, seen from behind, upper part of frame."
   },
   {
-   "verse": 6,
-   "section": "1-6",
-   "principle": "And Isaac lived in Gerar.",
-   "image": "cand/04-06-gerar-b.jpg",
-   "shows": "A man and his donkey stopped on a hill above a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), a small tent being pitched, seen from behind",
-   "prompt": "A man and his donkey stopped on a hill above a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), a small tent being pitched, seen from behind, upper part of frame."
-  },
-  {
    "verse": 7,
    "section": "7-11",
    "principle": "And the men of the place asked about his wife, and he said, \"She is my sister,\" for he was afraid to say, \"My wife\"—\"or the men of the place will kill me over Rebekah, for she is beautiful in appearance.\"",
-   "image": "cand/05-07-sister-a.jpg",
+   "image": "05-07-sister.jpg",
    "shows": "A man's hand pressed over his own mouth as he glances nervously over his shoulder at two men talking near a town gate, a woman's hand resting lightly on his arm, seen from behind",
    "prompt": "A man's hand pressed over his own mouth as he glances nervously over his shoulder at two men talking near a town gate, a woman's hand resting lightly on his arm, seen from behind, upper part of frame."
   },
   {
-   "verse": 7,
-   "section": "7-11",
-   "principle": "And the men of the place asked about his wife, and he said, \"She is my sister,\" for he was afraid to say, \"My wife\"—\"or the men of the place will kill me over Rebekah, for she is beautiful in appearance.\"",
-   "image": "cand/05-07-sister-b.jpg",
-   "shows": "A nervous man looking away at a small walled town gate of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), his wife standing close at his side, both seen from behind, the men of the town watching from a distance",
-   "prompt": "A nervous man looking away at a small walled town gate of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), his wife standing close at his side, both seen from behind, the men of the town watching from a distance, upper part of frame."
-  },
-  {
    "verse": 8,
    "section": "7-11",
    "principle": "And when he had been there a long time, Abimelech king of the Philistines looked down through the window, and he saw, and look, Isaac was laughing with Rebekah his wife [alt: caressing Rebekah his wife]. [In Hebrew \"laughing\" sounds like the name \"Isaac.\"]",
-   "image": "cand/06-08-window-a.jpg",
+   "image": "06-08-window.jpg",
    "shows": "A dark window frame in the foreground, a man's silhouette leaning on the sill looking down at a sunny stone courtyard where a young couple laughs together with their arms around each other, small and seen from above",
    "prompt": "A dark window frame in the foreground, a man's silhouette leaning on the sill looking down at a sunny stone courtyard where a young couple laughs together with their arms around each other, small and seen from above, upper part of frame."
   },
   {
-   "verse": 8,
-   "section": "7-11",
-   "principle": "And when he had been there a long time, Abimelech king of the Philistines looked down through the window, and he saw, and look, Isaac was laughing with Rebekah his wife [alt: caressing Rebekah his wife]. [In Hebrew \"laughing\" sounds like the name \"Isaac.\"]",
-   "image": "cand/06-08-window-b.jpg",
-   "shows": "A narrow window in a plain stone wall with a man's hands on the sill, through it a bright courtyard where a couple stands laughing close together, small and far away",
-   "prompt": "A narrow window in a plain stone wall with a man's hands on the sill, through it a bright courtyard where a couple stands laughing close together, small and far away, upper part of frame."
-  },
-  {
    "verse": 9,
    "section": "7-11",
    "principle": "And Abimelech called Isaac and said, \"Surely, look, she is your wife. And how could you say, 'She is my sister'?\" And Isaac said to him, \"Because I said, 'So that I do not die over her.'\"",
-   "image": "cand/07-09-confront-a.jpg",
+   "image": "07-09-confront.jpg",
    "shows": "Two men facing each other across a plain wooden table in a plain stone hall, one pointing a finger in anger, the other with open hands, seen from the side",
    "prompt": "Two men facing each other across a plain wooden table in a plain stone hall, one pointing a finger in anger, the other with open hands, seen from the side, upper part of frame."
   },
   {
-   "verse": 9,
-   "section": "7-11",
-   "principle": "And Abimelech called Isaac and said, \"Surely, look, she is your wife. And how could you say, 'She is my sister'?\" And Isaac said to him, \"Because I said, 'So that I do not die over her.'\"",
-   "image": "cand/07-09-confront-b.jpg",
-   "shows": "A man in a plain stone hall pointing sternly with one hand at another man who stands with head bowed, seen from the side, window light",
-   "prompt": "A man in a plain stone hall pointing sternly with one hand at another man who stands with head bowed, seen from the side, window light, upper part of frame."
-  },
-  {
    "verse": 11,
    "section": "7-11",
    "principle": "And Abimelech commanded all the people, saying, \"Whoever touches this man or his wife will certainly be put to death.\"",
-   "image": "cand/08-11-command-a.jpg",
+   "image": "08-11-command.jpg",
    "shows": "A man standing on stone steps with one hand raised in a firm command before a crowd of townspeople gathered below him at a heavy timber town gate, seen from behind",
    "prompt": "A man standing on stone steps with one hand raised in a firm command before a crowd of townspeople gathered below him at a heavy timber town gate, seen from behind, upper part of frame."
   },
   {
-   "verse": 11,
-   "section": "7-11",
-   "principle": "And Abimelech commanded all the people, saying, \"Whoever touches this man or his wife will certainly be put to death.\"",
-   "image": "cand/08-11-command-b.jpg",
-   "shows": "A raised hand held up firmly before a silent crowd of townspeople gathered at a town gate, seen from behind the crowd",
-   "prompt": "A raised hand held up firmly before a silent crowd of townspeople gathered at a town gate, seen from behind the crowd, upper part of frame."
-  },
-  {
    "verse": 12,
    "section": "12-16",
    "principle": "And Isaac sowed in that land, and in that year he got a hundredfold, and Yahweh blessed him.",
-   "image": "cand/09-12-hundredfold-a.jpg",
-   "shows": "A farmer standing waist-deep in an unusually thick, tall golden field of ripe wheat, ears heavy and full, seen from behind, late morning sun",
-   "prompt": "A farmer standing waist-deep in an unusually thick, tall golden field of ripe wheat, ears heavy and full, seen from behind, late morning sun, upper part of frame."
-  },
-  {
-   "verse": 12,
-   "section": "12-16",
-   "principle": "And Isaac sowed in that land, and in that year he got a hundredfold, and Yahweh blessed him.",
-   "image": "cand/09-12-hundredfold-b.jpg",
+   "image": "09-12-hundredfold.jpg",
    "shows": "A single wheat plant with a huge heavy cluster of full ears bending under its weight, beside a farmer's open palm holding one small seed, a thick golden wheat field behind",
    "prompt": "A single wheat plant with a huge heavy cluster of full ears bending under its weight, beside a farmer's open palm holding one small seed, a thick golden wheat field behind, upper part of frame."
   },
@@ -177,225 +104,114 @@
    "verse": 13,
    "section": "12-16",
    "principle": "And the man became great, and he went on growing steadily greater until he was very great.",
-   "image": "cand/10-13-great-a.jpg",
+   "image": "10-13-great.jpg",
    "shows": "Hundreds of sheep and cattle filling a green valley between rolling hills, many small figures of servants tending them, a small plain weathered tan canvas tent on a simple wooden pole frame on a hill, golden light",
    "prompt": "Hundreds of sheep and cattle filling a green valley between rolling hills, many small figures of servants tending them, a small plain weathered tan canvas tent on a simple wooden pole frame on a hill, golden light, upper part of frame."
   },
   {
-   "verse": 13,
-   "section": "12-16",
-   "principle": "And the man became great, and he went on growing steadily greater until he was very great.",
-   "image": "cand/10-13-great-b.jpg",
-   "shows": "A very large flock of sheep covering a wide hillside with a herd of cattle below it and many tents, wide aerial view in golden light",
-   "prompt": "A very large flock of sheep covering a wide hillside with a herd of cattle below it and many tents, wide aerial view in golden light, upper part of frame."
-  },
-  {
    "verse": 14,
    "section": "12-16",
    "principle": "And he came to have herds of sheep and herds of cattle and many servants, and the Philistines envied him.",
-   "image": "cand/11-14-envy-a.jpg",
+   "image": "11-14-envy.jpg",
    "shows": "Two men leaning on a rough fence with folded arms, watching a vast distant herd across a field, their faces tight and sour, seen from behind in afternoon light",
    "prompt": "Two men leaning on a rough fence with folded arms, watching a vast distant herd across a field, their faces tight and sour, seen from behind in afternoon light, upper part of frame."
   },
   {
-   "verse": 14,
-   "section": "12-16",
-   "principle": "And he came to have herds of sheep and herds of cattle and many servants, and the Philistines envied him.",
-   "image": "cand/11-14-envy-b.jpg",
-   "shows": "Two men standing at a fence with arms crossed looking toward a large herd on a far hill, one with a clenched jaw, seen from behind",
-   "prompt": "Two men standing at a fence with arms crossed looking toward a large herd on a far hill, one with a clenched jaw, seen from behind, upper part of frame."
-  },
-  {
    "verse": 15,
    "section": "12-16",
    "principle": "Now all the wells that his father's servants had dug in the days of Abraham his father, the Philistines stopped them up and filled them with earth.",
-   "image": "cand/12-15-stopped-wells-a.jpg",
+   "image": "12-15-stopped-wells.jpg",
    "shows": "Men with shovels throwing earth down into the mouth of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, dirt falling, a dusty field around, seen from behind",
    "prompt": "Men with shovels throwing earth down into the mouth of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, dirt falling, a dusty field around, seen from behind, upper part of frame."
   },
   {
-   "verse": 15,
-   "section": "12-16",
-   "principle": "Now all the wells that his father's servants had dug in the days of Abraham his father, the Philistines stopped them up and filled them with earth.",
-   "image": "cand/12-15-stopped-wells-b.jpg",
-   "shows": "A plain round well ringed with rough fieldstones, its mouth filled to the top with dry earth and rubble, a shovel standing in the dirt, a wooden beam and rope hanging uselessly, no people",
-   "prompt": "A plain round well ringed with rough fieldstones, its mouth filled to the top with dry earth and rubble, a shovel standing in the dirt, a wooden beam and rope hanging uselessly, no people, upper part of frame."
-  },
-  {
    "verse": 18,
    "section": "17-25",
    "principle": "And Isaac dug again the wells of water that had been dug in the days of Abraham his father and that the Philistines had stopped up after the death of Abraham, and he gave them names like the names that his father had given them.",
-   "image": "cand/13-18-redigging-a.jpg",
+   "image": "13-18-redigging.jpg",
    "shows": "A man shoveling dirt out of an old plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, a pile of earth beside it, a servant hauling a bucket, seen from behind in morning light",
    "prompt": "A man shoveling dirt out of an old plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, a pile of earth beside it, a servant hauling a bucket, seen from behind in morning light, upper part of frame."
   },
   {
-   "verse": 18,
-   "section": "17-25",
-   "principle": "And Isaac dug again the wells of water that had been dug in the days of Abraham his father and that the Philistines had stopped up after the death of Abraham, and he gave them names like the names that his father had given them.",
-   "image": "cand/13-18-redigging-b.jpg",
-   "shows": "A man's hands pulling a rope as a servant digs deep inside an old well opening, a pile of cleared earth beside the plain round well ringed with rough fieldstones, seen from behind",
-   "prompt": "A man's hands pulling a rope as a servant digs deep inside an old well opening, a pile of cleared earth beside the plain round well ringed with rough fieldstones, seen from behind, upper part of frame."
-  },
-  {
    "verse": 19,
    "section": "17-25",
    "principle": "And Isaac's servants dug in the valley and found there a well of living water.",
-   "image": "cand/14-19-living-water-a.jpg",
+   "image": "14-19-living-water.jpg",
    "shows": "Clear cold spring water welling up and bubbling in the bottom of a freshly dug pit in a valley, a pair of cupped hands reaching down to it, sunlight glittering on the water",
    "prompt": "Clear cold spring water welling up and bubbling in the bottom of a freshly dug pit in a valley, a pair of cupped hands reaching down to it, sunlight glittering on the water, upper part of frame."
   },
   {
-   "verse": 19,
-   "section": "17-25",
-   "principle": "And Isaac's servants dug in the valley and found there a well of living water.",
-   "image": "cand/14-19-living-water-b.jpg",
-   "shows": "A deep freshly dug hole in the ground with clear water rising and shining in it, two men looking down in wonder, seen from behind, a valley behind them",
-   "prompt": "A deep freshly dug hole in the ground with clear water rising and shining in it, two men looking down in wonder, seen from behind, a valley behind them, upper part of frame."
-  },
-  {
    "verse": 20,
    "section": "17-25",
    "principle": "And the shepherds of Gerar quarreled with Isaac's shepherds, saying, \"The water is ours.\" And he named the well Esek, because they had disputed with him. [In Hebrew the name \"Esek\" sounds like the word for \"disputed.\"]",
-   "image": "cand/15-20-quarrel-a.jpg",
+   "image": "15-20-quarrel.jpg",
    "shows": "Two groups of shepherds shouting and pointing at each other across a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, flocks of sheep behind each group",
    "prompt": "Two groups of shepherds shouting and pointing at each other across a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, flocks of sheep behind each group, upper part of frame."
   },
   {
-   "verse": 20,
-   "section": "17-25",
-   "principle": "And the shepherds of Gerar quarreled with Isaac's shepherds, saying, \"The water is ours.\" And he named the well Esek, because they had disputed with him. [In Hebrew the name \"Esek\" sounds like the word for \"disputed.\"]",
-   "image": "cand/15-20-quarrel-b.jpg",
-   "shows": "Shepherds on either side of a plain round well ringed with rough fieldstones, one man pointing hard at the well while another blocks his way with his staff, sheep scattering",
-   "prompt": "Shepherds on either side of a plain round well ringed with rough fieldstones, one man pointing hard at the well while another blocks his way with his staff, sheep scattering, upper part of frame."
-  },
-  {
    "verse": 22,
    "section": "17-25",
    "principle": "And he moved on from there and dug another well, and they did not quarrel over it, and he named it Rehoboth, and he said, \"For now Yahweh has made room for us, and we will be fruitful in the land.\" [In Hebrew the name \"Rehoboth\" sounds like the word for \"made room.\"]",
-   "image": "cand/16-22-room-a.jpg",
+   "image": "16-22-room.jpg",
    "shows": "A single plain round well ringed with rough fieldstones with a wooden beam, rope and bucket in a wide open green valley, a calm flock of sheep drinking from a trough beside it, nobody nearby for miles, soft light",
    "prompt": "A single plain round well ringed with rough fieldstones with a wooden beam, rope and bucket in a wide open green valley, a calm flock of sheep drinking from a trough beside it, nobody nearby for miles, soft light, upper part of frame."
   },
   {
-   "verse": 22,
-   "section": "17-25",
-   "principle": "And he moved on from there and dug another well, and they did not quarrel over it, and he named it Rehoboth, and he said, \"For now Yahweh has made room for us, and we will be fruitful in the land.\" [In Hebrew the name \"Rehoboth\" sounds like the word for \"made room.\"]",
-   "image": "cand/16-22-room-b.jpg",
-   "shows": "A wide empty green valley with a distant flock grazing peacefully and a plain round well in the middle, open sky, a man standing at its edge looking out over the open land, seen from behind",
-   "prompt": "A wide empty green valley with a distant flock grazing peacefully and a plain round well in the middle, open sky, a man standing at its edge looking out over the open land, seen from behind, upper part of frame."
-  },
-  {
    "verse": 25,
    "section": "17-25",
    "principle": "And he built an altar there and called on the name of Yahweh, and he pitched his tent there, and there Isaac's servants dug out a well.",
-   "image": "cand/17-25-beersheba-a.jpg",
+   "image": "17-25-beersheba.jpg",
    "shows": "A plain waist-high stack of rough fieldstones with a small fire burning on it at dusk beside a small plain weathered tan canvas tent on a simple wooden pole frame, servants digging a well in the background, a man kneeling at the altar seen from behind",
    "prompt": "A plain waist-high stack of rough fieldstones with a small fire burning on it at dusk beside a small plain weathered tan canvas tent on a simple wooden pole frame, servants digging a well in the background, a man kneeling at the altar seen from behind, upper part of frame."
   },
   {
-   "verse": 25,
-   "section": "17-25",
-   "principle": "And he built an altar there and called on the name of Yahweh, and he pitched his tent there, and there Isaac's servants dug out a well.",
-   "image": "cand/17-25-beersheba-b.jpg",
-   "shows": "A man's hands resting on a plain waist-high stack of rough fieldstones with a small flame on top, a small tent glowing beside it at night, servants digging in the distance",
-   "prompt": "A man's hands resting on a plain waist-high stack of rough fieldstones with a small flame on top, a small tent glowing beside it at night, servants digging in the distance, upper part of frame."
-  },
-  {
    "verse": 26,
    "section": "26-33",
    "principle": "Now Abimelech went to him from Gerar, and Ahuzzath his friend, and Phicol the commander of his army.",
-   "image": "cand/18-26-visitors-a.jpg",
+   "image": "18-26-visitors.jpg",
    "shows": "Three men in plain clothes walking up a dusty path toward a small plain weathered tan canvas tent on a simple wooden pole frame where a man stands with folded arms at the door, seen from the side in afternoon light",
    "prompt": "Three men in plain clothes walking up a dusty path toward a small plain weathered tan canvas tent on a simple wooden pole frame where a man stands with folded arms at the door, seen from the side in afternoon light, upper part of frame."
   },
   {
-   "verse": 26,
-   "section": "26-33",
-   "principle": "Now Abimelech went to him from Gerar, and Ahuzzath his friend, and Phicol the commander of his army.",
-   "image": "cand/18-26-visitors-b.jpg",
-   "shows": "A man standing in front of his small plain tent with folded arms watching three visitors approaching along the path, seen from behind",
-   "prompt": "A man standing in front of his small plain tent with folded arms watching three visitors approaching along the path, seen from behind, upper part of frame."
-  },
-  {
    "verse": 28,
    "section": "26-33",
    "principle": "And they said, \"We have certainly seen that Yahweh has been with you, and we said, 'Please let there be an oath under a curse between us, between us and you, and let us make a covenant with you,",
-   "image": "cand/19-28-peace-oath-a.jpg",
+   "image": "19-28-peace-oath.jpg",
    "shows": "Two men facing each other in morning light on a quiet path, one holding out an open palm in a gesture of peace, the other with his hand over his heart, seen from the side",
    "prompt": "Two men facing each other in morning light on a quiet path, one holding out an open palm in a gesture of peace, the other with his hand over his heart, seen from the side, upper part of frame."
   },
   {
-   "verse": 28,
-   "section": "26-33",
-   "principle": "And they said, \"We have certainly seen that Yahweh has been with you, and we said, 'Please let there be an oath under a curse between us, between us and you, and let us make a covenant with you,",
-   "image": "cand/19-28-peace-oath-b.jpg",
-   "shows": "Two men's open palms held out to each other across a few inches of air above a dusty path, soft morning light, wide valley behind",
-   "prompt": "Two men's open palms held out to each other across a few inches of air above a dusty path, soft morning light, wide valley behind, upper part of frame."
-  },
-  {
    "verse": 30,
    "section": "26-33",
    "principle": "And he held a feast for them, and they ate and drank.",
-   "image": "cand/20-30-feast-a.jpg",
+   "image": "20-30-feast.jpg",
    "shows": "A long outdoor table spread with bread, roasted meat and cups, men sitting around it eating and drinking together in the shade of a plain old tree, a small plain weathered tan canvas tent behind, seen from behind in warm light",
    "prompt": "A long outdoor table spread with bread, roasted meat and cups, men sitting around it eating and drinking together in the shade of a plain old tree, a small plain weathered tan canvas tent behind, seen from behind in warm light, upper part of frame."
   },
   {
-   "verse": 30,
-   "section": "26-33",
-   "principle": "And he held a feast for them, and they ate and drank.",
-   "image": "cand/20-30-feast-b.jpg",
-   "shows": "A man's hand passing a round loaf of bread across a long outdoor table to another man's open hands, cups and dishes on the table, warm light",
-   "prompt": "A man's hand passing a round loaf of bread across a long outdoor table to another man's open hands, cups and dishes on the table, warm light, upper part of frame."
-  },
-  {
    "verse": 31,
    "section": "26-33",
    "principle": "And they rose early in the morning and swore to one another, and Isaac sent them on their way, and they went from him in peace.",
-   "image": "cand/21-31-sent-peace-a.jpg",
+   "image": "21-31-sent-peace.jpg",
    "shows": "Three men walking away together down a dusty road in the early morning light, seen from behind, a man by the tent watching them go with a raised hand",
    "prompt": "Three men walking away together down a dusty road in the early morning light, seen from behind, a man by the tent watching them go with a raised hand, upper part of frame."
   },
   {
-   "verse": 31,
-   "section": "26-33",
-   "principle": "And they rose early in the morning and swore to one another, and Isaac sent them on their way, and they went from him in peace.",
-   "image": "cand/21-31-sent-peace-b.jpg",
-   "shows": "A dusty road at sunrise with three small figures walking away into the distance, a quiet tent and a well behind them, calm mood",
-   "prompt": "A dusty road at sunrise with three small figures walking away into the distance, a quiet tent and a well behind them, calm mood, upper part of frame."
-  },
-  {
    "verse": 32,
    "section": "26-33",
    "principle": "And on that day Isaac's servants came and told him about the well that they had dug, and they said to him, \"We have found water.\"",
-   "image": "cand/22-32-found-water-a.jpg",
+   "image": "22-32-found-water.jpg",
    "shows": "A bucket on a wooden rope rising out of a plain round well ringed with rough fieldstones, full of clear water shining in the sun, a servant's hands pulling the rope and another servant pointing in excitement, seen from behind",
    "prompt": "A bucket on a wooden rope rising out of a plain round well ringed with rough fieldstones, full of clear water shining in the sun, a servant's hands pulling the rope and another servant pointing in excitement, seen from behind, upper part of frame."
   },
   {
-   "verse": 32,
-   "section": "26-33",
-   "principle": "And on that day Isaac's servants came and told him about the well that they had dug, and they said to him, \"We have found water.\"",
-   "image": "cand/22-32-found-water-b.jpg",
-   "shows": "Two hands holding a bucket brimming with clear water over the opening of a plain round well ringed with rough fieldstones, water spilling and glittering in sunlight",
-   "prompt": "Two hands holding a bucket brimming with clear water over the opening of a plain round well ringed with rough fieldstones, water spilling and glittering in sunlight, upper part of frame."
-  },
-  {
    "verse": 34,
    "section": "34-35",
    "principle": "And when Esau was forty years old, he took as a wife Judith the daughter of Beeri the Hittite, and Basemath the daughter of Elon the Hittite.",
-   "image": "cand/23-34-bitterness-a.jpg",
+   "image": "23-34-bitterness.jpg",
    "shows": "An elderly man and an elderly woman sitting apart at the ends of a plain wooden table in a plain room, both with heads bowed and hands tightly folded, heavy silence, seen from behind",
    "prompt": "An elderly man and an elderly woman sitting apart at the ends of a plain wooden table in a plain room, both with heads bowed and hands tightly folded, heavy silence, seen from behind, upper part of frame."
-  },
-  {
-   "verse": 34,
-   "section": "34-35",
-   "principle": "And when Esau was forty years old, he took as a wife Judith the daughter of Beeri the Hittite, and Basemath the daughter of Elon the Hittite.",
-   "image": "cand/23-34-bitterness-b.jpg",
-   "shows": "An elderly couple sitting in front of a small plain weathered tan canvas tent in the evening, he gazing at the ground and she with her hand pressed to her chest, seen from behind",
-   "prompt": "An elderly couple sitting in front of a small plain weathered tan canvas tent in the evening, he gazing at the ground and she with her hand pressed to her chest, seen from behind, upper part of frame."
   }
- ]
+ ],
+ "candidates": []
 }
