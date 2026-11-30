@@ -1,5 +1,5 @@
 {
- "note": "Made by the steps in TV_PICTURES.md (2026-11-30). Wide pictures only (1920x1088). Each scene starts at the first word of its verse. The important part of every picture sits in the upper 60% of the frame. God and the angel are not pictured; Abraham, Isaac, Sarah, Rebekah and the others are only ordinary people of today, seen from behind, small, or as hands. Fixed recurring objects: Abraham's tent is a small plain weathered tan canvas tent on a simple wooden pole frame; the oak is one huge old oak with a broad gnarled trunk and a wide dark-green crown; the well is a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket; the town is a small walled town of plain flat-roofed pale stone houses with a heavy timber gate; the cave is a low natural cave opening in a pale limestone outcrop at the edge of a wheat field with old terebinth trees.",
+ "note": "Made by the steps in TV_PICTURES.md (2026-11-30). 26 pictures chosen from 52 trial pictures. Wide pictures only (1920x1088). Each scene starts at the first word of its verse. The important part of every picture sits in the upper 60% of the frame. God and the angel are not pictured; Abraham, Isaac, Sarah, Rebekah and the others are only ordinary people of today, seen from behind, small, or as hands. Fixed recurring objects: Abraham's tent is a small plain weathered tan canvas tent on a simple wooden pole frame; the oak is one huge old oak with a broad gnarled trunk and a wide dark-green crown; the well is a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket; the town is a small walled town of plain flat-roofed pale stone houses with a heavy timber gate; the cave is a low natural cave opening in a pale limestone outcrop at the edge of a wheat field with old terebinth trees.",
  "method": "Second method, asked for by Obay on 2026-11-21: (1) split the chapter into sections that each carry one deep meaning; (2) write picture ideas for each; (3) judge them; (4) make the top two for each slot as real pictures and choose by eye.",
  "sections": [
   {
@@ -37,548 +37,208 @@
    "section": "1-9",
    "principle": "Now Abraham was old, advanced in years, and Yahweh had blessed Abraham in everything.",
    "image": "01-01-blessed.jpg",
-   "shows": "(to be chosen)"
+   "shows": "An old man sitting contentedly in the shade of one huge old oak with a broad gnarled trunk and a wide dark-green crown near a small plain weathered tan canvas tent on a simple wooden pole frame, a wide valley below filled with grazing flocks and cattle in golden light, seen from behind",
+   "prompt": "An old man sitting contentedly in the shade of one huge old oak with a broad gnarled trunk and a wide dark-green crown near a small plain weathered tan canvas tent on a simple wooden pole frame, a wide valley below filled with grazing flocks and cattle in golden light, seen from behind, upper part of frame."
   },
   {
    "verse": 2,
    "section": "1-9",
    "principle": "And Abraham said to his servant, the elder of his household, who governed all that he had, \"Please put your hand under my thigh,",
    "image": "02-02-oath.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A younger man kneeling before a seated old man, the younger man's hand resting on the old man's knee, their faces serious, in front of a small plain weathered tan canvas tent on a simple wooden pole frame",
+   "prompt": "A younger man kneeling before a seated old man, the younger man's hand resting on the old man's knee, their faces serious, in front of a small plain weathered tan canvas tent on a simple wooden pole frame, upper part of frame."
   },
   {
    "verse": 7,
    "section": "1-9",
    "principle": "Yahweh, the God of the heavens, who took me from my father's house and from the land of my birth, and who spoke to me, and who swore to me, saying, 'To your offspring I will give this land,' he will send his angel before you, and you will take a wife for my son from there.",
    "image": "03-07-light-ahead.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A road leading away from a camp at dawn, a man walking beside a camel, far ahead a gleam of golden light on the road, seen from behind",
+   "prompt": "A road leading away from a camp at dawn, a man walking beside a camel, far ahead a gleam of golden light on the road, seen from behind, upper part of frame."
   },
   {
    "verse": 10,
    "section": "10-14",
    "principle": "And the servant took ten camels from his master's camels and went, with all the good things of his master in his hand. And he rose and went to Aram-Naharaim, to the city of Nahor.",
    "image": "04-10-caravan.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A long caravan of ten camels with loaded packs walking across a desert plain at dawn led by one man on foot, wide view",
+   "prompt": "A long caravan of ten camels with loaded packs walking across a desert plain at dawn led by one man on foot, wide view, upper part of frame."
   },
   {
    "verse": 11,
    "section": "10-14",
    "principle": "And he made the camels kneel outside the city by the well of water at evening time, at the time when the women who draw water come out.",
    "image": "05-11-kneeling.jpg",
-   "shows": "(to be chosen)"
+   "shows": "Ten camels kneeling in the dust beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket outside a pale stone town at evening, a lone man standing beside them, golden light",
+   "prompt": "Ten camels kneeling in the dust beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket outside a pale stone town at evening, a lone man standing beside them, golden light, upper part of frame."
   },
   {
    "verse": 12,
    "section": "10-14",
    "principle": "And he said, \"Yahweh, God of my master Abraham, please make it happen before me today, and show faithful love to my master Abraham.",
    "image": "06-12-prayer.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A man standing alone at a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket at dusk, his head bowed and hands open in prayer, seen from behind, camels kneeling behind him",
+   "prompt": "A man standing alone at a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket at dusk, his head bowed and hands open in prayer, seen from behind, camels kneeling behind him, upper part of frame."
   },
   {
    "verse": 14,
    "section": "10-14",
    "principle": "And may it be that the young woman to whom I say, 'Please tilt your jar, so that I may drink,' and who says, 'Drink, and I will water your camels too'—she is the one you have decided on for your servant, for Isaac. And by her I will know that you have shown faithful love to my master.\"",
    "image": "07-14-waiting.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A man sitting on the rim of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket at dusk, watching the road to the town for young women coming out with jars, seen from behind",
+   "prompt": "A man sitting on the rim of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket at dusk, watching the road to the town for young women coming out with jars, seen from behind, upper part of frame."
   },
   {
    "verse": 15,
    "section": "15-27",
    "principle": "And before he had finished speaking, look, Rebekah was coming out, who had been born to Bethuel the son of Milcah, the wife of Nahor, Abraham's brother, and her jar was on her shoulder.",
    "image": "08-15-jar-shoulder.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A young woman in plain everyday clothes carrying a clay water jar on her shoulder walking down a path toward a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket in the evening, seen from the side",
+   "prompt": "A young woman in plain everyday clothes carrying a clay water jar on her shoulder walking down a path toward a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket in the evening, seen from the side, upper part of frame."
   },
   {
    "verse": 18,
    "section": "15-27",
    "principle": "And she said, \"Drink, my lord,\" and she hurried and let down her jar onto her hand and gave him a drink.",
    "image": "09-18-drink.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A young woman lowering a clay jar onto her hand and offering a drink to a tired man who cups his hands, close view at a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket",
+   "prompt": "A young woman lowering a clay jar onto her hand and offering a drink to a tired man who cups his hands, close view at a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, upper part of frame."
   },
   {
    "verse": 20,
    "section": "15-27",
    "principle": "And she hurried and emptied her jar into the trough and ran again to the well to draw, and she drew for all his camels.",
    "image": "10-20-trough.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A young woman pouring a jar of water into a long stone trough while camels drink eagerly, evening light",
+   "prompt": "A young woman pouring a jar of water into a long stone trough while camels drink eagerly, evening light, upper part of frame."
   },
   {
    "verse": 21,
    "section": "15-27",
    "principle": "And the man was gazing at her, keeping silent, to know whether Yahweh had made his way succeed or not.",
    "image": "11-21-gazing.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A man standing quietly at a distance with folded arms gazing intently at a young woman busy drawing water, camels around, evening light",
+   "prompt": "A man standing quietly at a distance with folded arms gazing intently at a young woman busy drawing water, camels around, evening light, upper part of frame."
   },
   {
    "verse": 22,
    "section": "15-27",
    "principle": "And when the camels had finished drinking, the man took a gold ring, a beka in weight, and two bracelets for her arms, ten shekels of gold in weight.",
    "image": "12-22-ring.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A gold ring and two gold bracelets lying on an open palm, soft golden light, close view",
+   "prompt": "A gold ring and two gold bracelets lying on an open palm, soft golden light, close view, upper part of frame."
   },
   {
    "verse": 28,
    "section": "28-33",
    "principle": "And the young woman ran and told her mother's household about these things.",
    "image": "13-28-runs-home.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A young woman running along a dirt path toward a pale stone house, her skirt flying, a gold bracelet flashing on her wrist, seen from the side",
+   "prompt": "A young woman running along a dirt path toward a pale stone house, her skirt flying, a gold bracelet flashing on her wrist, seen from the side, upper part of frame."
   },
   {
    "verse": 33,
    "section": "28-33",
    "principle": "And food was set before him to eat, but he said, \"I will not eat until I have spoken my words.\" And he said, \"Speak.\"",
    "image": "14-33-untouched.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A laid table with bread, bowls and fruit in a stone house by lamplight, one man sitting upright before it with his hands clasped and the food untouched, others waiting",
+   "prompt": "A laid table with bread, bowls and fruit in a stone house by lamplight, one man sitting upright before it with his hands clasped and the food untouched, others waiting, upper part of frame."
   },
   {
    "verse": 34,
    "section": "34-49",
    "principle": "And he said, \"I am Abraham's servant.",
    "image": "15-34-speaking.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A man speaking earnestly at a table in lamplight, his hands open, a family listening intently around him",
+   "prompt": "A man speaking earnestly at a table in lamplight, his hands open, a family listening intently around him, upper part of frame."
   },
   {
    "verse": 35,
    "section": "34-49",
    "principle": "And Yahweh has blessed my master greatly, and he has become great. And he has given him flocks and cattle and silver and gold and male slaves and female slaves and camels and donkeys.",
    "image": "16-35-wealth.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A wide green valley with huge flocks of sheep and herds of cattle and a line of camels under a bright sky, wide view, no people",
+   "prompt": "A wide green valley with huge flocks of sheep and herds of cattle and a line of camels under a bright sky, wide view, no people, upper part of frame."
   },
   {
    "verse": 49,
    "section": "34-49",
    "principle": "And now, if you are going to show loyalty and truth to my master, tell me; and if not, tell me, so that I may turn to the right or to the left.\"",
    "image": "17-49-fork.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A man standing at a fork in a dusty road on a plain at dusk, one path turning right and one left, seen from behind, small",
+   "prompt": "A man standing at a fork in a dusty road on a plain at dusk, one path turning right and one left, seen from behind, small, upper part of frame."
   },
   {
    "verse": 50,
    "section": "50-60",
    "principle": "And Laban and Bethuel answered and said, \"From Yahweh the matter has come; we cannot speak to you bad or good.",
    "image": "18-50-agree.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A father and son sitting at a table, both palms open and turned up in agreement, calm, lamplight",
+   "prompt": "A father and son sitting at a table, both palms open and turned up in agreement, calm, lamplight, upper part of frame."
   },
   {
    "verse": 54,
    "section": "50-60",
    "principle": "And they ate and drank, he and the men who were with him, and they spent the night. And they rose in the morning, and he said, \"Send me on my way to my master.\"",
    "image": "19-54-morning.jpg",
-   "shows": "(to be chosen)"
+   "shows": "Camels standing loaded in the early morning light outside a pale stone house, a man waiting beside them with his hand raised",
+   "prompt": "Camels standing loaded in the early morning light outside a pale stone house, a man waiting beside them with his hand raised, upper part of frame."
   },
   {
    "verse": 55,
    "section": "50-60",
    "principle": "And her brother and her mother said, \"Let the young woman stay with us a few days, or ten; afterward she may go.\"",
    "image": "20-55-stay.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A young woman standing in a doorway between her mother and brother, both holding her sleeve, soft light",
+   "prompt": "A young woman standing in a doorway between her mother and brother, both holding her sleeve, soft light, upper part of frame."
   },
   {
    "verse": 58,
    "section": "50-60",
    "principle": "And they called Rebekah and said to her, \"Will you go with this man?\" And she said, \"I will go.\"",
    "image": "21-58-i-will-go.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A young woman with a bundle over her shoulder standing at a doorway, her face resolute, looking toward the open road, dawn light, seen from the side",
+   "prompt": "A young woman with a bundle over her shoulder standing at a doorway, her face resolute, looking toward the open road, dawn light, seen from the side, upper part of frame."
   },
   {
    "verse": 60,
    "section": "50-60",
    "principle": "And they blessed Rebekah and said to her, \"Our sister, may you become thousands of ten thousands, and may your offspring take possession of the gate of those who hate them.\"",
    "image": "22-60-blessing.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A family standing at their gate in morning light waving as a line of camels with a woman riding goes away along the road, seen from behind the family",
+   "prompt": "A family standing at their gate in morning light waving as a line of camels with a woman riding goes away along the road, seen from behind the family, upper part of frame."
   },
   {
    "verse": 62,
    "section": "61-67",
    "principle": "Now Isaac had come from going to Beer-Lahai-Roi, and he was living in the land of the Negev.",
    "image": "23-62-field-walk.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A young man walking alone through a field of tall dry grass at dusk with his hands behind his back, seen from behind, head slightly bowed, sunset sky",
+   "prompt": "A young man walking alone through a field of tall dry grass at dusk with his hands behind his back, seen from behind, head slightly bowed, sunset sky, upper part of frame."
   },
   {
    "verse": 63,
    "section": "61-67",
    "principle": "And Isaac went out to meditate in the field toward evening, and he lifted his eyes and saw, and look, camels were coming.",
    "image": "24-63-camels-far.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A small caravan of camels on the horizon silhouetted against a glowing sunset sky, a young man in the foreground field lifting his eyes toward them, seen from behind",
+   "prompt": "A small caravan of camels on the horizon silhouetted against a glowing sunset sky, a young man in the foreground field lifting his eyes toward them, seen from behind, upper part of frame."
   },
   {
    "verse": 65,
    "section": "61-67",
    "principle": "And she said to the servant, \"Who is that man walking in the field to meet us?\" And the servant said, \"He is my master.\" And she took her veil and covered herself.",
    "image": "25-65-veil.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A young woman's hands drawing a light veil across her face, close view, soft evening light",
+   "prompt": "A young woman's hands drawing a light veil across her face, close view, soft evening light, upper part of frame."
   },
   {
    "verse": 67,
    "section": "61-67",
    "principle": "And Isaac brought her into the tent of Sarah his mother, and he took Rebekah, and she became his wife, and he loved her. And Isaac was comforted after his mother.",
    "image": "26-67-tent.jpg",
-   "shows": "(to be chosen)"
-  }
- ],
- "candidates": [
-  {
-   "verse": 1,
-   "section": "1-9",
-   "shows": "An old man sitting contentedly in the shade of one huge old oak with a broad gnarled trunk and a wide dark-green crown near a small plain weathered tan canvas tent on a simple wooden pole frame, a wide valley below filled with grazing flocks and cattle in golden light, seen from behind",
-   "prompt": "An old man sitting contentedly in the shade of one huge old oak with a broad gnarled trunk and a wide dark-green crown near a small plain weathered tan canvas tent on a simple wooden pole frame, a wide valley below filled with grazing flocks and cattle in golden light, seen from behind, upper part of frame.",
-   "image": "cand/01-01-blessed-a.jpg"
-  },
-  {
-   "verse": 1,
-   "section": "1-9",
-   "shows": "The hand of an old man resting on a wooden staff, a wide valley of flocks and herds glowing at sunset behind",
-   "prompt": "The hand of an old man resting on a wooden staff, a wide valley of flocks and herds glowing at sunset behind, upper part of frame.",
-   "image": "cand/01-01-blessed-b.jpg"
-  },
-  {
-   "verse": 2,
-   "section": "1-9",
-   "shows": "A younger man kneeling before a seated old man, the younger man's hand resting on the old man's knee, their faces serious, in front of a small plain weathered tan canvas tent on a simple wooden pole frame",
-   "prompt": "A younger man kneeling before a seated old man, the younger man's hand resting on the old man's knee, their faces serious, in front of a small plain weathered tan canvas tent on a simple wooden pole frame, upper part of frame.",
-   "image": "cand/02-02-oath-a.jpg"
-  },
-  {
-   "verse": 2,
-   "section": "1-9",
-   "shows": "Two hands clasped firmly, one old and weathered, one young, close view, soft light",
-   "prompt": "Two hands clasped firmly, one old and weathered, one young, close view, soft light, upper part of frame.",
-   "image": "cand/02-02-oath-b.jpg"
-  },
-  {
-   "verse": 7,
-   "section": "1-9",
-   "shows": "A shaft of warm golden light running ahead down an empty road across a plain at dawn, no people",
-   "prompt": "A shaft of warm golden light running ahead down an empty road across a plain at dawn, no people, upper part of frame.",
-   "image": "cand/03-07-light-ahead-a.jpg"
-  },
-  {
-   "verse": 7,
-   "section": "1-9",
-   "shows": "A road leading away from a camp at dawn, a man walking beside a camel, far ahead a gleam of golden light on the road, seen from behind",
-   "prompt": "A road leading away from a camp at dawn, a man walking beside a camel, far ahead a gleam of golden light on the road, seen from behind, upper part of frame.",
-   "image": "cand/03-07-light-ahead-b.jpg"
-  },
-  {
-   "verse": 10,
-   "section": "10-14",
-   "shows": "A long caravan of ten camels with loaded packs walking across a desert plain at dawn led by one man on foot, wide view",
-   "prompt": "A long caravan of ten camels with loaded packs walking across a desert plain at dawn led by one man on foot, wide view, upper part of frame.",
-   "image": "cand/04-10-caravan-a.jpg"
-  },
-  {
-   "verse": 10,
-   "section": "10-14",
-   "shows": "Ten camels loaded with sacks and bundles walking in a line along a dusty road toward a river valley at sunrise",
-   "prompt": "Ten camels loaded with sacks and bundles walking in a line along a dusty road toward a river valley at sunrise, upper part of frame.",
-   "image": "cand/04-10-caravan-b.jpg"
-  },
-  {
-   "verse": 11,
-   "section": "10-14",
-   "shows": "Ten camels kneeling in the dust beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket outside a pale stone town at evening, a lone man standing beside them, golden light",
-   "prompt": "Ten camels kneeling in the dust beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket outside a pale stone town at evening, a lone man standing beside them, golden light, upper part of frame.",
-   "image": "cand/05-11-kneeling-a.jpg"
-  },
-  {
-   "verse": 11,
-   "section": "10-14",
-   "shows": "Ten camels resting kneeling in a line outside the walls of a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) at evening, women with jars far off coming out of the gate",
-   "prompt": "Ten camels resting kneeling in a line outside the walls of a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) at evening, women with jars far off coming out of the gate, upper part of frame.",
-   "image": "cand/05-11-kneeling-b.jpg"
-  },
-  {
-   "verse": 12,
-   "section": "10-14",
-   "shows": "A man standing alone at a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket at dusk, his head bowed and hands open in prayer, seen from behind, camels kneeling behind him",
-   "prompt": "A man standing alone at a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket at dusk, his head bowed and hands open in prayer, seen from behind, camels kneeling behind him, upper part of frame.",
-   "image": "cand/06-12-prayer-a.jpg"
-  },
-  {
-   "verse": 12,
-   "section": "10-14",
-   "shows": "A man's open hands and bowed head at the edge of a stone well at dusk, close side view",
-   "prompt": "A man's open hands and bowed head at the edge of a stone well at dusk, close side view, upper part of frame.",
-   "image": "cand/06-12-prayer-b.jpg"
-  },
-  {
-   "verse": 14,
-   "section": "10-14",
-   "shows": "A man sitting on the rim of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket at dusk, watching the road to the town for young women coming out with jars, seen from behind",
-   "prompt": "A man sitting on the rim of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket at dusk, watching the road to the town for young women coming out with jars, seen from behind, upper part of frame.",
-   "image": "cand/07-14-waiting-a.jpg"
-  },
-  {
-   "verse": 14,
-   "section": "10-14",
-   "shows": "A plain stone well rim at dusk with a clay jar and a rope on it and a man's hand resting on the stones, waiting",
-   "prompt": "A plain stone well rim at dusk with a clay jar and a rope on it and a man's hand resting on the stones, waiting, upper part of frame.",
-   "image": "cand/07-14-waiting-b.jpg"
-  },
-  {
-   "verse": 15,
-   "section": "15-27",
-   "shows": "A young woman in plain everyday clothes carrying a clay water jar on her shoulder walking down a path toward a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket in the evening, seen from the side",
-   "prompt": "A young woman in plain everyday clothes carrying a clay water jar on her shoulder walking down a path toward a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket in the evening, seen from the side, upper part of frame.",
-   "image": "cand/08-15-jar-shoulder-a.jpg"
-  },
-  {
-   "verse": 15,
-   "section": "15-27",
-   "shows": "A line of young women with clay jars on their shoulders coming out of a pale stone town gate at evening, one in front, wide view",
-   "prompt": "A line of young women with clay jars on their shoulders coming out of a pale stone town gate at evening, one in front, wide view, upper part of frame.",
-   "image": "cand/08-15-jar-shoulder-b.jpg"
-  },
-  {
-   "verse": 18,
-   "section": "15-27",
-   "shows": "A young woman lowering a clay jar onto her hand and offering a drink to a tired man who cups his hands, close view at a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket",
-   "prompt": "A young woman lowering a clay jar onto her hand and offering a drink to a tired man who cups his hands, close view at a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, upper part of frame.",
-   "image": "cand/09-18-drink-a.jpg"
-  },
-  {
-   "verse": 18,
-   "section": "15-27",
-   "shows": "A tired traveler drinking from a clay jar a young woman holds for him, her face smiling, at a stone well, evening light",
-   "prompt": "A tired traveler drinking from a clay jar a young woman holds for him, her face smiling, at a stone well, evening light, upper part of frame.",
-   "image": "cand/09-18-drink-b.jpg"
-  },
-  {
-   "verse": 20,
-   "section": "15-27",
-   "shows": "A young woman pouring a jar of water into a long stone trough while camels drink eagerly, evening light",
-   "prompt": "A young woman pouring a jar of water into a long stone trough while camels drink eagerly, evening light, upper part of frame.",
-   "image": "cand/10-20-trough-a.jpg"
-  },
-  {
-   "verse": 20,
-   "section": "15-27",
-   "shows": "Ten camels crowded at a long stone trough drinking, a young woman hurrying with another jar from a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, wide view",
-   "prompt": "Ten camels crowded at a long stone trough drinking, a young woman hurrying with another jar from a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, wide view, upper part of frame.",
-   "image": "cand/10-20-trough-b.jpg"
-  },
-  {
-   "verse": 21,
-   "section": "15-27",
-   "shows": "A man standing quietly at a distance with folded arms gazing intently at a young woman busy drawing water, camels around, evening light",
-   "prompt": "A man standing quietly at a distance with folded arms gazing intently at a young woman busy drawing water, camels around, evening light, upper part of frame.",
-   "image": "cand/11-21-gazing-a.jpg"
-  },
-  {
-   "verse": 21,
-   "section": "15-27",
-   "shows": "Close view of a man's face watching intently and silently, eyes fixed, evening light",
-   "prompt": "Close view of a man's face watching intently and silently, eyes fixed, evening light, upper part of frame.",
-   "image": "cand/11-21-gazing-b.jpg"
-  },
-  {
-   "verse": 22,
-   "section": "15-27",
-   "shows": "A gold ring and two gold bracelets lying on an open palm, soft golden light, close view",
-   "prompt": "A gold ring and two gold bracelets lying on an open palm, soft golden light, close view, upper part of frame.",
-   "image": "cand/12-22-ring-a.jpg"
-  },
-  {
-   "verse": 22,
-   "section": "15-27",
-   "shows": "Hands fastening a gold bracelet on a young woman's wrist at a stone well, close view",
-   "prompt": "Hands fastening a gold bracelet on a young woman's wrist at a stone well, close view, upper part of frame.",
-   "image": "cand/12-22-ring-b.jpg"
-  },
-  {
-   "verse": 28,
-   "section": "28-33",
-   "shows": "A young woman running along a dirt path toward a pale stone house, her skirt flying, a gold bracelet flashing on her wrist, seen from the side",
-   "prompt": "A young woman running along a dirt path toward a pale stone house, her skirt flying, a gold bracelet flashing on her wrist, seen from the side, upper part of frame.",
-   "image": "cand/13-28-runs-home-a.jpg"
-  },
-  {
-   "verse": 28,
-   "section": "28-33",
-   "shows": "A young woman running up to the open door of a pale stone house, calling inside, seen from behind",
-   "prompt": "A young woman running up to the open door of a pale stone house, calling inside, seen from behind, upper part of frame.",
-   "image": "cand/13-28-runs-home-b.jpg"
-  },
-  {
-   "verse": 33,
-   "section": "28-33",
-   "shows": "A laid table with bread, bowls and fruit in a stone house by lamplight, one man sitting upright before it with his hands clasped and the food untouched, others waiting",
-   "prompt": "A laid table with bread, bowls and fruit in a stone house by lamplight, one man sitting upright before it with his hands clasped and the food untouched, others waiting, upper part of frame.",
-   "image": "cand/14-33-untouched-a.jpg"
-  },
-  {
-   "verse": 33,
-   "section": "28-33",
-   "shows": "Bread and a bowl of food on a table and a man's hand held up, politely refusing, a host seated opposite",
-   "prompt": "Bread and a bowl of food on a table and a man's hand held up, politely refusing, a host seated opposite, upper part of frame.",
-   "image": "cand/14-33-untouched-b.jpg"
-  },
-  {
-   "verse": 34,
-   "section": "34-49",
-   "shows": "A man speaking earnestly at a table in lamplight, his hands open, a family listening intently around him",
-   "prompt": "A man speaking earnestly at a table in lamplight, his hands open, a family listening intently around him, upper part of frame.",
-   "image": "cand/15-34-speaking-a.jpg"
-  },
-  {
-   "verse": 34,
-   "section": "34-49",
-   "shows": "A circle of attentive faces lit by a lamp at a table, leaning in",
-   "prompt": "A circle of attentive faces lit by a lamp at a table, leaning in, upper part of frame.",
-   "image": "cand/15-34-speaking-b.jpg"
-  },
-  {
-   "verse": 35,
-   "section": "34-49",
-   "shows": "A wide green valley with huge flocks of sheep and herds of cattle and a line of camels under a bright sky, wide view, no people",
-   "prompt": "A wide green valley with huge flocks of sheep and herds of cattle and a line of camels under a bright sky, wide view, no people, upper part of frame.",
-   "image": "cand/16-35-wealth-a.jpg"
-  },
-  {
-   "verse": 35,
-   "section": "34-49",
-   "shows": "A heap of silver and gold coins and ornaments beside a sack of grain, close view, bright light",
-   "prompt": "A heap of silver and gold coins and ornaments beside a sack of grain, close view, bright light, upper part of frame.",
-   "image": "cand/16-35-wealth-b.jpg"
-  },
-  {
-   "verse": 49,
-   "section": "34-49",
-   "shows": "A man standing at a fork in a dusty road on a plain at dusk, one path turning right and one left, seen from behind, small",
-   "prompt": "A man standing at a fork in a dusty road on a plain at dusk, one path turning right and one left, seen from behind, small, upper part of frame.",
-   "image": "cand/17-49-fork-a.jpg"
-  },
-  {
-   "verse": 49,
-   "section": "34-49",
-   "shows": "A crossroads of two paths in tall dry grass at dusk, wide view, no people",
-   "prompt": "A crossroads of two paths in tall dry grass at dusk, wide view, no people, upper part of frame.",
-   "image": "cand/17-49-fork-b.jpg"
-  },
-  {
-   "verse": 50,
-   "section": "50-60",
-   "shows": "A father and son sitting at a table, both palms open and turned up in agreement, calm, lamplight",
-   "prompt": "A father and son sitting at a table, both palms open and turned up in agreement, calm, lamplight, upper part of frame.",
-   "image": "cand/18-50-agree-a.jpg"
-  },
-  {
-   "verse": 50,
-   "section": "50-60",
-   "shows": "A man bowing his head slightly with one hand over his heart, a family standing behind him in a doorway, soft lamplight",
-   "prompt": "A man bowing his head slightly with one hand over his heart, a family standing behind him in a doorway, soft lamplight, upper part of frame.",
-   "image": "cand/18-50-agree-b.jpg"
-  },
-  {
-   "verse": 54,
-   "section": "50-60",
-   "shows": "Camels standing loaded in the early morning light outside a pale stone house, a man waiting beside them with his hand raised",
-   "prompt": "Camels standing loaded in the early morning light outside a pale stone house, a man waiting beside them with his hand raised, upper part of frame.",
-   "image": "cand/19-54-morning-a.jpg"
-  },
-  {
-   "verse": 54,
-   "section": "50-60",
-   "shows": "Dawn light over a stone doorway, a man with a pack at the door and a family seen from behind",
-   "prompt": "Dawn light over a stone doorway, a man with a pack at the door and a family seen from behind, upper part of frame.",
-   "image": "cand/19-54-morning-b.jpg"
-  },
-  {
-   "verse": 55,
-   "section": "50-60",
-   "shows": "A mother's hand holding her daughter's hand tightly at the doorway of a stone house, a brother standing beside them, the daughter looking out toward the road",
-   "prompt": "A mother's hand holding her daughter's hand tightly at the doorway of a stone house, a brother standing beside them, the daughter looking out toward the road, upper part of frame.",
-   "image": "cand/20-55-stay-a.jpg"
-  },
-  {
-   "verse": 55,
-   "section": "50-60",
-   "shows": "A young woman standing in a doorway between her mother and brother, both holding her sleeve, soft light",
-   "prompt": "A young woman standing in a doorway between her mother and brother, both holding her sleeve, soft light, upper part of frame.",
-   "image": "cand/20-55-stay-b.jpg"
-  },
-  {
-   "verse": 58,
-   "section": "50-60",
-   "shows": "A young woman with a bundle over her shoulder standing at a doorway, her face resolute, looking toward the open road, dawn light, seen from the side",
-   "prompt": "A young woman with a bundle over her shoulder standing at a doorway, her face resolute, looking toward the open road, dawn light, seen from the side, upper part of frame.",
-   "image": "cand/21-58-i-will-go-a.jpg"
-  },
-  {
-   "verse": 58,
-   "section": "50-60",
-   "shows": "A young woman's feet and hand stepping out of a doorway onto a dusty road at sunrise, a bundle in her hand, close view",
-   "prompt": "A young woman's feet and hand stepping out of a doorway onto a dusty road at sunrise, a bundle in her hand, close view, upper part of frame.",
-   "image": "cand/21-58-i-will-go-b.jpg"
-  },
-  {
-   "verse": 60,
-   "section": "50-60",
-   "shows": "A family standing at their gate in morning light waving as a line of camels with a woman riding goes away along the road, seen from behind the family",
-   "prompt": "A family standing at their gate in morning light waving as a line of camels with a woman riding goes away along the road, seen from behind the family, upper part of frame.",
-   "image": "cand/22-60-blessing-a.jpg"
-  },
-  {
-   "verse": 60,
-   "section": "50-60",
-   "shows": "An old woman and old man at a gate with raised hands blessing, a camel caravan disappearing in the distance",
-   "prompt": "An old woman and old man at a gate with raised hands blessing, a camel caravan disappearing in the distance, upper part of frame.",
-   "image": "cand/22-60-blessing-b.jpg"
-  },
-  {
-   "verse": 62,
-   "section": "61-67",
-   "shows": "A young man walking alone through a field of tall dry grass at dusk with his hands behind his back, seen from behind, head slightly bowed, sunset sky",
-   "prompt": "A young man walking alone through a field of tall dry grass at dusk with his hands behind his back, seen from behind, head slightly bowed, sunset sky, upper part of frame.",
-   "image": "cand/23-62-field-walk-a.jpg"
-  },
-  {
-   "verse": 62,
-   "section": "61-67",
-   "shows": "A young man sitting on a rock in a field at evening, chin on his hand, looking at the horizon, side view",
-   "prompt": "A young man sitting on a rock in a field at evening, chin on his hand, looking at the horizon, side view, upper part of frame.",
-   "image": "cand/23-62-field-walk-b.jpg"
-  },
-  {
-   "verse": 63,
-   "section": "61-67",
-   "shows": "A small caravan of camels on the horizon silhouetted against a glowing sunset sky, a young man in the foreground field lifting his eyes toward them, seen from behind",
-   "prompt": "A small caravan of camels on the horizon silhouetted against a glowing sunset sky, a young man in the foreground field lifting his eyes toward them, seen from behind, upper part of frame.",
-   "image": "cand/24-63-camels-far-a.jpg"
-  },
-  {
-   "verse": 63,
-   "section": "61-67",
-   "shows": "A tiny caravan of camels approaching along a ridge at sunset, wide view, no foreground people",
-   "prompt": "A tiny caravan of camels approaching along a ridge at sunset, wide view, no foreground people, upper part of frame.",
-   "image": "cand/24-63-camels-far-b.jpg"
-  },
-  {
-   "verse": 65,
-   "section": "61-67",
-   "shows": "A young woman's hands drawing a light veil across her face, close view, soft evening light",
-   "prompt": "A young woman's hands drawing a light veil across her face, close view, soft evening light, upper part of frame.",
-   "image": "cand/25-65-veil-a.jpg"
-  },
-  {
-   "verse": 65,
-   "section": "61-67",
-   "shows": "A young woman pulling a pale veil over her hair and face on a camel's back, side view, evening",
-   "prompt": "A young woman pulling a pale veil over her hair and face on a camel's back, side view, evening, upper part of frame.",
-   "image": "cand/25-65-veil-b.jpg"
-  },
-  {
-   "verse": 67,
-   "section": "61-67",
    "shows": "A young man and young woman standing hand in hand at the open flap of a small plain weathered tan canvas tent on a simple wooden pole frame, lamplight glowing inside, seen from behind, evening",
-   "prompt": "A young man and young woman standing hand in hand at the open flap of a small plain weathered tan canvas tent on a simple wooden pole frame, lamplight glowing inside, seen from behind, evening, upper part of frame.",
-   "image": "cand/26-67-tent-a.jpg"
-  },
-  {
-   "verse": 67,
-   "section": "61-67",
-   "shows": "a small plain weathered tan canvas tent on a simple wooden pole frame glowing warmly from inside in the blue dusk beside one huge old oak with a broad gnarled trunk and a wide dark-green crown, no people",
-   "prompt": "a small plain weathered tan canvas tent on a simple wooden pole frame glowing warmly from inside in the blue dusk beside one huge old oak with a broad gnarled trunk and a wide dark-green crown, no people, upper part of frame.",
-   "image": "cand/26-67-tent-b.jpg"
+   "prompt": "A young man and young woman standing hand in hand at the open flap of a small plain weathered tan canvas tent on a simple wooden pole frame, lamplight glowing inside, seen from behind, evening, upper part of frame."
   }
  ]
 }

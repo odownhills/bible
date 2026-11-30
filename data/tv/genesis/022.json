@@ -1,5 +1,5 @@
 {
- "note": "Made by the steps in TV_PICTURES.md (2026-11-30). Wide pictures only (1920x1088). Each scene starts at the first word of its verse. The important part of every picture sits in the upper 60% of the frame. God and the angel are not pictured; Abraham, Isaac, Sarah, Rebekah and the others are only ordinary people of today, seen from behind, small, or as hands. Fixed recurring objects: Abraham's tent is a small plain weathered tan canvas tent on a simple wooden pole frame; the oak is one huge old oak with a broad gnarled trunk and a wide dark-green crown; the well is a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket; the town is a small walled town of plain flat-roofed pale stone houses with a heavy timber gate; the cave is a low natural cave opening in a pale limestone outcrop at the edge of a wheat field with old terebinth trees. Verses 21-24 (the sons of Nahor) are a family list and are skipped by Story only.",
+ "note": "Made by the steps in TV_PICTURES.md (2026-11-30). 15 pictures chosen from 30 trial pictures. Wide pictures only (1920x1088). Each scene starts at the first word of its verse. The important part of every picture sits in the upper 60% of the frame. God and the angel are not pictured; Abraham, Isaac, Sarah, Rebekah and the others are only ordinary people of today, seen from behind, small, or as hands. Fixed recurring objects: Abraham's tent is a small plain weathered tan canvas tent on a simple wooden pole frame; the oak is one huge old oak with a broad gnarled trunk and a wide dark-green crown; the well is a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket; the town is a small walled town of plain flat-roofed pale stone houses with a heavy timber gate; the cave is a low natural cave opening in a pale limestone outcrop at the edge of a wheat field with old terebinth trees. Verses 21-24 (the sons of Nahor) are a family list and are skipped by Story only.",
  "method": "Second method, asked for by Obay on 2026-11-21: (1) split the chapter into sections that each carry one deep meaning; (2) write picture ideas for each; (3) judge them; (4) make the top two for each slot as real pictures and choose by eye.",
  "sections": [
   {
@@ -21,317 +21,120 @@
    "section": "1-8",
    "principle": "And after these things God tested Abraham, and he said to him, \"Abraham!\" And he said, \"Here I am.\"",
    "image": "01-01-called.jpg",
-   "shows": "(to be chosen)"
+   "shows": "An ordinary old man standing alone at the open flap of a small plain weathered tan canvas tent on a simple wooden pole frame at night under a sky full of stars, head tilted as if listening, seen from behind, small in the frame",
+   "prompt": "An ordinary old man standing alone at the open flap of a small plain weathered tan canvas tent on a simple wooden pole frame at night under a sky full of stars, head tilted as if listening, seen from behind, small in the frame, upper part of frame."
   },
   {
    "verse": 2,
    "section": "1-8",
    "principle": "And he said, \"Take your son now, your only one, whom you love, Isaac, and go to the land of Moriah, and offer him up there as a burnt offering on one of the mountains that I will tell you of.\"",
    "image": "02-02-only-son.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A father's weathered hand resting gently on the dark hair of a sleeping young boy in a plain bed, soft lamplight, close view",
+   "prompt": "A father's weathered hand resting gently on the dark hair of a sleeping young boy in a plain bed, soft lamplight, close view, upper part of frame."
   },
   {
    "verse": 3,
    "section": "1-8",
    "principle": "And Abraham rose early in the morning and saddled his donkey and took his two young men with him, and Isaac his son, and he split wood for a burnt offering and rose and went to the place that God had told him of.",
    "image": "03-03-dawn-wood.jpg",
-   "shows": "(to be chosen)"
+   "shows": "At first grey dawn a donkey stands loaded with a bundle of split firewood beside a small plain weathered tan canvas tent on a simple wooden pole frame, an old man tightening the rope, two young men and a boy waiting behind him",
+   "prompt": "At first grey dawn a donkey stands loaded with a bundle of split firewood beside a small plain weathered tan canvas tent on a simple wooden pole frame, an old man tightening the rope, two young men and a boy waiting behind him, upper part of frame."
   },
   {
    "verse": 4,
    "section": "1-8",
    "principle": "On the third day Abraham lifted his eyes and saw the place from far off.",
    "image": "04-04-far-hill.jpg",
-   "shows": "(to be chosen)"
+   "shows": "An old man seen from behind standing on a dusty road lifting his eyes toward a distant bare mountain on the horizon at midday, small figure",
+   "prompt": "An old man seen from behind standing on a dusty road lifting his eyes toward a distant bare mountain on the horizon at midday, small figure, upper part of frame."
   },
   {
    "verse": 6,
    "section": "1-8",
    "principle": "And Abraham took the wood of the burnt offering and put it on Isaac his son, and he took in his hand the fire and the knife, and the two of them went together.",
    "image": "05-06-wood-fire.jpg",
-   "shows": "(to be chosen)"
+   "shows": "From behind, an old man and a boy walking side by side up a rocky slope, the boy carrying a bundle of wood on his shoulders, the man holding a small clay firepot with a thin curl of smoke",
+   "prompt": "From behind, an old man and a boy walking side by side up a rocky slope, the boy carrying a bundle of wood on his shoulders, the man holding a small clay firepot with a thin curl of smoke, upper part of frame."
   },
   {
    "verse": 7,
    "section": "1-8",
    "principle": "And Isaac said to Abraham his father, and he said, \"My father!\" And he said, \"Here I am, my son.\" And he said, \"Look, here are the fire and the wood, but where is the sheep for a burnt offering?\"",
    "image": "06-07-where-sheep.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A young boy looking up at his father with a questioning face while they walk uphill, the boy carrying firewood, the father looking ahead, side view",
+   "prompt": "A young boy looking up at his father with a questioning face while they walk uphill, the boy carrying firewood, the father looking ahead, side view, upper part of frame."
   },
   {
    "verse": 8,
    "section": "1-8",
    "principle": "And Abraham said, \"God will see to the sheep for a burnt offering for himself, my son.\" And the two of them went together.",
    "image": "07-08-together.jpg",
-   "shows": "(to be chosen)"
+   "shows": "Two sets of footprints, one large and one small, side by side along a dusty mountain path climbing to a bare summit in morning light",
+   "prompt": "Two sets of footprints, one large and one small, side by side along a dusty mountain path climbing to a bare summit in morning light, upper part of frame."
   },
   {
    "verse": 9,
    "section": "9-14",
    "principle": "And they came to the place that God had told him of, and Abraham built the altar there and arranged the wood, and he bound Isaac his son and put him on the altar, on top of the wood.",
    "image": "08-09-altar.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A plain altar of rough unworked fieldstones stacked waist-high on a bare rocky mountaintop, dry firewood arranged neatly on top of it with a coil of rope lying on the wood, empty hilltop around, wide sky",
+   "prompt": "A plain altar of rough unworked fieldstones stacked waist-high on a bare rocky mountaintop, dry firewood arranged neatly on top of it with a coil of rope lying on the wood, empty hilltop around, wide sky, upper part of frame."
   },
   {
    "verse": 10,
    "section": "9-14",
    "principle": "And Abraham reached out his hand and took the knife to slaughter his son.",
    "image": "09-10-gripping.jpg",
-   "shows": "(to be chosen)"
+   "shows": "An old man's trembling hands gripping the top edge of a stone altar, knuckles pale, his head bowed over them, seen from behind and above, on a bare summit",
+   "prompt": "An old man's trembling hands gripping the top edge of a stone altar, knuckles pale, his head bowed over them, seen from behind and above, on a bare summit, upper part of frame."
   },
   {
    "verse": 11,
    "section": "9-14",
    "principle": "And the angel of Yahweh called to him from the heavens and said, \"Abraham, Abraham!\" And he said, \"Here I am.\"",
    "image": "10-11-light.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A shaft of bright golden light breaking through heavy dark clouds above a bare mountaintop and falling on a stone altar, an old man standing frozen beside it, his empty hand open, seen from behind",
+   "prompt": "A shaft of bright golden light breaking through heavy dark clouds above a bare mountaintop and falling on a stone altar, an old man standing frozen beside it, his empty hand open, seen from behind, upper part of frame."
   },
   {
    "verse": 13,
    "section": "9-14",
    "principle": "And Abraham lifted his eyes and saw, and look, a ram behind him, caught in the thicket by its horns. And Abraham went and took the ram and offered it up as a burnt offering in place of his son.",
    "image": "11-13-ram.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A ram with curved horns caught by its horns in a thorny thicket on a rocky hillside, morning light",
+   "prompt": "A ram with curved horns caught by its horns in a thorny thicket on a rocky hillside, morning light, upper part of frame."
   },
   {
    "verse": 14,
    "section": "9-14",
    "principle": "And Abraham named that place \"Yahweh Will See to It,\" as it is said today, \"On the mountain of Yahweh it will be seen to.\"",
    "image": "12-14-will-see.jpg",
-   "shows": "(to be chosen)"
+   "shows": "An old man and a boy standing side by side on a mountaintop seen from behind, a thin column of smoke rising from a stone altar beside them, looking out at a wide valley glowing at sunrise",
+   "prompt": "An old man and a boy standing side by side on a mountaintop seen from behind, a thin column of smoke rising from a stone altar beside them, looking out at a wide valley glowing at sunrise, upper part of frame."
   },
   {
    "verse": 17,
    "section": "15-19",
    "principle": "I will certainly bless you, and I will greatly multiply your offspring like the stars of the sky and like the sand that is on the shore of the sea, and your offspring will take possession of the gate of their enemies.",
    "image": "13-17-stars-sand.jpg",
-   "shows": "(to be chosen)"
+   "shows": "A handful of sand running through an open hand, close view, with a sky full of stars behind",
+   "prompt": "A handful of sand running through an open hand, close view, with a sky full of stars behind, upper part of frame."
   },
   {
    "verse": 18,
    "section": "15-19",
    "principle": "And all the nations of the earth will be blessed in your offspring, because you have listened to my voice.\"",
    "image": "14-18-nations.jpg",
-   "shows": "(to be chosen)"
+   "shows": "Many different people of every kind of skin and dress standing together on a hillside in morning light, small figures seen from a distance",
+   "prompt": "Many different people of every kind of skin and dress standing together on a hillside in morning light, small figures seen from a distance, upper part of frame."
   },
   {
    "verse": 19,
    "section": "15-19",
    "principle": "And Abraham returned to his young men, and they rose and went together to Beersheba, and Abraham lived at Beersheba.",
    "image": "15-19-home.jpg",
-   "shows": "(to be chosen)"
-  }
- ],
- "candidates": [
-  {
-   "verse": 1,
-   "section": "1-8",
-   "shows": "An ordinary old man standing alone at the open flap of a small plain weathered tan canvas tent on a simple wooden pole frame at night under a sky full of stars, head tilted as if listening, seen from behind, small in the frame",
-   "prompt": "An ordinary old man standing alone at the open flap of a small plain weathered tan canvas tent on a simple wooden pole frame at night under a sky full of stars, head tilted as if listening, seen from behind, small in the frame, upper part of frame.",
-   "image": "cand/01-01-called-a.jpg"
-  },
-  {
-   "verse": 1,
-   "section": "1-8",
-   "shows": "A man lying awake in the dark of a plain tent, eyes open, the starry night sky showing through the open door, face faintly lit by starlight",
-   "prompt": "A man lying awake in the dark of a plain tent, eyes open, the starry night sky showing through the open door, face faintly lit by starlight, upper part of frame.",
-   "image": "cand/01-01-called-b.jpg"
-  },
-  {
-   "verse": 2,
-   "section": "1-8",
-   "shows": "A father's weathered hand resting gently on the dark hair of a sleeping young boy in a plain bed, soft lamplight, close view",
-   "prompt": "A father's weathered hand resting gently on the dark hair of a sleeping young boy in a plain bed, soft lamplight, close view, upper part of frame.",
-   "image": "cand/02-02-only-son-a.jpg"
-  },
-  {
-   "verse": 2,
-   "section": "1-8",
-   "shows": "A father and a boy of about eight sitting side by side on a doorstep at sunset, the father's arm around the boy's shoulders, seen from behind",
-   "prompt": "A father and a boy of about eight sitting side by side on a doorstep at sunset, the father's arm around the boy's shoulders, seen from behind, upper part of frame.",
-   "image": "cand/02-02-only-son-b.jpg"
-  },
-  {
-   "verse": 3,
-   "section": "1-8",
-   "shows": "At first grey dawn a donkey stands loaded with a bundle of split firewood beside a small plain weathered tan canvas tent on a simple wooden pole frame, an old man tightening the rope, two young men and a boy waiting behind him",
-   "prompt": "At first grey dawn a donkey stands loaded with a bundle of split firewood beside a small plain weathered tan canvas tent on a simple wooden pole frame, an old man tightening the rope, two young men and a boy waiting behind him, upper part of frame.",
-   "image": "cand/03-03-dawn-wood-a.jpg"
-  },
-  {
-   "verse": 3,
-   "section": "1-8",
-   "shows": "Close view of an old man's hands splitting firewood with an axe in the cold dawn, split logs stacked beside him",
-   "prompt": "Close view of an old man's hands splitting firewood with an axe in the cold dawn, split logs stacked beside him, upper part of frame.",
-   "image": "cand/03-03-dawn-wood-b.jpg"
-  },
-  {
-   "verse": 4,
-   "section": "1-8",
-   "shows": "An old man seen from behind standing on a dusty road lifting his eyes toward a distant bare mountain on the horizon at midday, small figure",
-   "prompt": "An old man seen from behind standing on a dusty road lifting his eyes toward a distant bare mountain on the horizon at midday, small figure, upper part of frame.",
-   "image": "cand/04-04-far-hill-a.jpg"
-  },
-  {
-   "verse": 4,
-   "section": "1-8",
-   "shows": "A long straight dusty road crossing a wide dry plain toward a single far bare hill, a lone small walking figure far along it",
-   "prompt": "A long straight dusty road crossing a wide dry plain toward a single far bare hill, a lone small walking figure far along it, upper part of frame.",
-   "image": "cand/04-04-far-hill-b.jpg"
-  },
-  {
-   "verse": 6,
-   "section": "1-8",
-   "shows": "A young boy walking up a stony path with a bundle of firewood on his back, beside him his father carrying a small clay pot of glowing embers, both seen from behind",
-   "prompt": "A young boy walking up a stony path with a bundle of firewood on his back, beside him his father carrying a small clay pot of glowing embers, both seen from behind, upper part of frame.",
-   "image": "cand/05-06-wood-fire-a.jpg"
-  },
-  {
-   "verse": 6,
-   "section": "1-8",
-   "shows": "From behind, an old man and a boy walking side by side up a rocky slope, the boy carrying a bundle of wood on his shoulders, the man holding a small clay firepot with a thin curl of smoke",
-   "prompt": "From behind, an old man and a boy walking side by side up a rocky slope, the boy carrying a bundle of wood on his shoulders, the man holding a small clay firepot with a thin curl of smoke, upper part of frame.",
-   "image": "cand/05-06-wood-fire-b.jpg"
-  },
-  {
-   "verse": 7,
-   "section": "1-8",
-   "shows": "A young boy looking up at his father with a questioning face while they walk uphill, the boy carrying firewood, the father looking ahead, side view",
-   "prompt": "A young boy looking up at his father with a questioning face while they walk uphill, the boy carrying firewood, the father looking ahead, side view, upper part of frame.",
-   "image": "cand/06-07-where-sheep-a.jpg"
-  },
-  {
-   "verse": 7,
-   "section": "1-8",
-   "shows": "A boy's trusting upturned face looking up at his father's weathered chin and hand, close view, soft light",
-   "prompt": "A boy's trusting upturned face looking up at his father's weathered chin and hand, close view, soft light, upper part of frame.",
-   "image": "cand/06-07-where-sheep-b.jpg"
-  },
-  {
-   "verse": 8,
-   "section": "1-8",
-   "shows": "A father and his young son walking hand in hand up a rocky mountain path toward a bare summit, seen from behind, small figures",
-   "prompt": "A father and his young son walking hand in hand up a rocky mountain path toward a bare summit, seen from behind, small figures, upper part of frame.",
-   "image": "cand/07-08-together-a.jpg"
-  },
-  {
-   "verse": 8,
-   "section": "1-8",
-   "shows": "Two sets of footprints, one large and one small, side by side along a dusty mountain path climbing to a bare summit in morning light",
-   "prompt": "Two sets of footprints, one large and one small, side by side along a dusty mountain path climbing to a bare summit in morning light, upper part of frame.",
-   "image": "cand/07-08-together-b.jpg"
-  },
-  {
-   "verse": 9,
-   "section": "9-14",
-   "shows": "A plain altar of rough unworked fieldstones stacked waist-high on a bare rocky mountaintop, dry firewood arranged neatly on top of it with a coil of rope lying on the wood, empty hilltop around, wide sky",
-   "prompt": "A plain altar of rough unworked fieldstones stacked waist-high on a bare rocky mountaintop, dry firewood arranged neatly on top of it with a coil of rope lying on the wood, empty hilltop around, wide sky, upper part of frame.",
-   "image": "cand/08-09-altar-a.jpg"
-  },
-  {
-   "verse": 9,
-   "section": "9-14",
-   "shows": "An old man kneeling at a stack of rough stones on a bare summit arranging firewood on it, seen from behind, wide valley far below",
-   "prompt": "An old man kneeling at a stack of rough stones on a bare summit arranging firewood on it, seen from behind, wide valley far below, upper part of frame.",
-   "image": "cand/08-09-altar-b.jpg"
-  },
-  {
-   "verse": 10,
-   "section": "9-14",
-   "shows": "An old man's trembling hands gripping the top edge of a stone altar, knuckles pale, his head bowed over them, seen from behind and above, on a bare summit",
-   "prompt": "An old man's trembling hands gripping the top edge of a stone altar, knuckles pale, his head bowed over them, seen from behind and above, on a bare summit, upper part of frame.",
-   "image": "cand/09-10-gripping-a.jpg"
-  },
-  {
-   "verse": 10,
-   "section": "9-14",
-   "shows": "An old man alone on a bare summit with his head in his hands beside a stack of stones and wood, seen from behind, dark storm clouds above",
-   "prompt": "An old man alone on a bare summit with his head in his hands beside a stack of stones and wood, seen from behind, dark storm clouds above, upper part of frame.",
-   "image": "cand/09-10-gripping-b.jpg"
-  },
-  {
-   "verse": 11,
-   "section": "9-14",
-   "shows": "A shaft of bright golden light breaking through heavy dark clouds above a bare mountaintop and falling on a stone altar, an old man standing frozen beside it, his empty hand open, seen from behind",
-   "prompt": "A shaft of bright golden light breaking through heavy dark clouds above a bare mountaintop and falling on a stone altar, an old man standing frozen beside it, his empty hand open, seen from behind, upper part of frame.",
-   "image": "cand/10-11-light-a.jpg"
-  },
-  {
-   "verse": 11,
-   "section": "9-14",
-   "shows": "An old man looking up with his face lit by sudden light, his mouth open, standing on a bare summit, close side view",
-   "prompt": "An old man looking up with his face lit by sudden light, his mouth open, standing on a bare summit, close side view, upper part of frame.",
-   "image": "cand/10-11-light-b.jpg"
-  },
-  {
-   "verse": 13,
-   "section": "9-14",
-   "shows": "A ram with curved horns caught by its horns in a thorny thicket on a rocky hillside, morning light",
-   "prompt": "A ram with curved horns caught by its horns in a thorny thicket on a rocky hillside, morning light, upper part of frame.",
-   "image": "cand/11-13-ram-a.jpg"
-  },
-  {
-   "verse": 13,
-   "section": "9-14",
-   "shows": "An old man gently freeing a ram by its horns from a thorny thicket on a bare hillside, seen from behind, morning light",
-   "prompt": "An old man gently freeing a ram by its horns from a thorny thicket on a bare hillside, seen from behind, morning light, upper part of frame.",
-   "image": "cand/11-13-ram-b.jpg"
-  },
-  {
-   "verse": 14,
-   "section": "9-14",
-   "shows": "An old man and a boy standing side by side on a mountaintop seen from behind, a thin column of smoke rising from a stone altar beside them, looking out at a wide valley glowing at sunrise",
-   "prompt": "An old man and a boy standing side by side on a mountaintop seen from behind, a thin column of smoke rising from a stone altar beside them, looking out at a wide valley glowing at sunrise, upper part of frame.",
-   "image": "cand/12-14-will-see-a.jpg"
-  },
-  {
-   "verse": 14,
-   "section": "9-14",
-   "shows": "Sunrise breaking over a wide misty valley seen from a mountaintop, a small plain stone altar with a thin thread of smoke in the foreground at one side",
-   "prompt": "Sunrise breaking over a wide misty valley seen from a mountaintop, a small plain stone altar with a thin thread of smoke in the foreground at one side, upper part of frame.",
-   "image": "cand/12-14-will-see-b.jpg"
-  },
-  {
-   "verse": 17,
-   "section": "15-19",
-   "shows": "A vast night sky crowded with countless stars above a long sandy seashore, the sand glinting in starlight, wide view, no people",
-   "prompt": "A vast night sky crowded with countless stars above a long sandy seashore, the sand glinting in starlight, wide view, no people, upper part of frame.",
-   "image": "cand/13-17-stars-sand-a.jpg"
-  },
-  {
-   "verse": 17,
-   "section": "15-19",
-   "shows": "A handful of sand running through an open hand, close view, with a sky full of stars behind",
-   "prompt": "A handful of sand running through an open hand, close view, with a sky full of stars behind, upper part of frame.",
-   "image": "cand/13-17-stars-sand-b.jpg"
-  },
-  {
-   "verse": 18,
-   "section": "15-19",
-   "shows": "Many different people of every kind of skin and dress standing together on a hillside in morning light, small figures seen from a distance",
-   "prompt": "Many different people of every kind of skin and dress standing together on a hillside in morning light, small figures seen from a distance, upper part of frame.",
-   "image": "cand/14-18-nations-a.jpg"
-  },
-  {
-   "verse": 18,
-   "section": "15-19",
-   "shows": "Many hands of different skin tones reaching toward a shared basket of bread and fruit, close view",
-   "prompt": "Many hands of different skin tones reaching toward a shared basket of bread and fruit, close view, upper part of frame.",
-   "image": "cand/14-18-nations-b.jpg"
-  },
-  {
-   "verse": 19,
-   "section": "15-19",
    "shows": "An old man and a boy walking down a mountain path toward two waiting young men standing with a donkey at the bottom, morning light",
-   "prompt": "An old man and a boy walking down a mountain path toward two waiting young men standing with a donkey at the bottom, morning light, upper part of frame.",
-   "image": "cand/15-19-home-a.jpg"
-  },
-  {
-   "verse": 19,
-   "section": "15-19",
-   "shows": "A father and his son walking home side by side across a wide plain toward a distant small tan tent beside a tree, evening light, seen from behind",
-   "prompt": "A father and his son walking home side by side across a wide plain toward a distant small tan tent beside a tree, evening light, seen from behind, upper part of frame.",
-   "image": "cand/15-19-home-b.jpg"
+   "prompt": "An old man and a boy walking down a mountain path toward two waiting young men standing with a donkey at the bottom, morning light, upper part of frame."
   }
  ]
 }
