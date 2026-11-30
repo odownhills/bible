@@ -2407,3 +2407,8 @@ closed. Close calls go in the chapter's decision log instead.
 - choref (29:4) "autumn", with a note that it is the harvest season [alt: my prime] (decision log, call: close). sod Eloah (29:4) "God's close friendship" [alt: counsel] (decision log, call: close).
 - ne'aray of Job's household (29:5) "my children" [alt: my servant boys] (decision log, call: close).
 - chol (29:18) "the sand" [alt: the phoenix] (decision log, call: clear).
+
+## Settled in Job 30
+- kelach (30:2) "vigor" [alt: ripe old age], as at 5:26. galmud of people (30:3) "gaunt" [alt: barren]; 3:7 and 15:34 stay "barren".
+- yeter (30:11) "cord", Ketiv "his cord" [alt: my cord] (decision log, call: clear). teshu'ah, the Ketiv at 30:22, "storm" [alt: success, the Qere] (decision log, call: clear).
+- qoder (30:28) "darkened" [alt: in mourning] (decision log, call: close). benot ya'anah (30:29) "ostriches" [alt: owls]; tannim "jackals".
