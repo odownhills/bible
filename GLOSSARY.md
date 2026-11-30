@@ -2424,3 +2424,54 @@ closed. Close calls go in the chapter's decision log instead.
 ## Settled in Job 33
 - melits (33:23) "spokesman"; kofer (33:24) "ransom"; padah (33:24, 28) "release", "ransom". shachat (33:18-30) "the pit".
 - beshelach avar (33:18; 36:12) "pass away by the spear" [alt: crossing the water channel] (decision log, call: close). riv, the Ketiv at 33:19, "strife" [alt: the Qere, multitude] (decision log, call: clear).
+
+## Settled in Job 34
+- anshe levav (34:10, 34) "men of sense": the idiom ("men of heart") is translated by its meaning; "understanding" stays for binah (34:16).
+- po'ale awen (34:8, 22) "those who do harm", as at 31:3; anshe awen (34:36) "men of harm", like mete awen (22:15); anshe resha (34:8) "wicked men". arach lechevrah im (34:8) "travel in company with": its echo with orach "path" (34:11) is not shown.
+- la'ag (34:7) "mockery". ratsah im (34:9) "be pleased with", as planned.
+- pa'al "do" (34:32); po'al adam (34:11) "what a human being does". himtsi (34:11; 37:13) "make find".
+- hirshia with no object (34:12) "act wickedly"; with an object or of a verdict (34:17, 29) "condemn".
+- paqad al with a thing as its object (34:13) "put in someone's charge", beside hifqid al "put in charge of"; sam, with "on him" carried over, "laid ... on him".
+- chavash of one who rules (34:17) "govern" [alt: bind up wounds] (decision log, call: close); "bind up" stays at 5:18.
+- shoa (34:19) "the wealthy", kept distinct from ashir "rich"; dal "the poor"; aniyyim "the afflicted", beside oni "affliction". sarim "princes".
+- sim al with "heart" left unsaid (34:23) "set his heart on" [alt: lay more on] (decision log, call: close); halakh el-El bammishpat "go to God in judgment", as at 14:3 and 22:4.
+- ra'a (34:24) "shatter"; lo-cheqer "with no searching out", cheqer staying beside chaqar. ma'bad (34:25; only here) "deeds".
+- safaq with a person as its object (34:26) "strike"; with no object (34:37) "clap one's hands", as at 27:23. tachat resha'im (34:26) "as wicked men".
+- hishqit of God (34:29) "give quiet" [alt: keep quiet] (decision log, call: ask); at 37:17, with an object, "quiet".
+- chaval of doing wrong (34:31; Neh 1:7) "offend"; "take pledges from" stays for 22:6 and 24:3, 9.
+- avi (34:36) "My father" [alt: I wish that] (decision log, call: ask). ad-netsach (34:36) "to the end"; lanetsach stays "forever".
+
+## Settled in Job 35
+- shechaqim (35:5; 36:28; 37:18, 21; 38:37) "the skies", kept distinct from av and anan "cloud"; shamayim beside it "the heavens", as at 11:8 and 22:12, since the point is height.
+- shur (35:5, 13, 14) "gaze at" of the skies, "look at" of what God does not regard, "catch sight of" of God, as at 34:29; the echo of 35:13 and 35:14 is not shown.
+- tsidqi me'el (35:2) "My righteousness is more than God's" [alt: I am righteous before God] (decision log, call: close), as at 32:2.
+- ho'il min (35:3) "gain more than": mechattati "than if I had sinned". mah yiskon lakh (35:3) "what use it is to you", Job's words put in the second person, as at 35:14 [alt: said to God] (decision log, call: clear).
+- heshiv millin with a person (35:4) "reply to ... with words".
+- pa'al be- (35:6) "do against", beside asah le- "do to". le- of the one whom a deed touches (35:8) "concern". ben-adam "a human being", as at 16:21.
+- ashuqim (35:9; Amos 3:9; Eccl 4:1) "oppressions"; hiz'iq "cry out", the same English as tsa'aq (35:12); zeroa rabbim "the arm of the great".
+- osay (35:10) "my maker", lowercase, as osehu (4:17); zemirot "songs" (Ps 95:2; 119:54; Isa 24:16). chikkem min (35:11; Ps 119:98) "make wiser than".
+- ga'on (35:12) "pride"; ra'im "evil men". shaw (35:13) stays "emptiness" (7:3).
+- af ki after a "not" (35:14; 9:14; 15:16; 25:6) "how much less". cholel le- (35:14; compare Ps 37:7) "wait for".
+- paqad of anger (35:15) "punish", as at Deut 5:9. yada be- of God (35:15) "take notice of". pash (35:15; only here) "transgression" [alt: arrogance] (decision log, call: close), leaving "rebellion" for pesha.
+- patsah peh (35:16) "open one's mouth"; hikhbir (35:16; 36:31) "multiply", the same English as hirbah (34:37).
+
+## Settled in Job 36
+- kattar le- (36:2) "wait for": it shares its English with cholel le- (35:14).
+- po'ali (36:3) "my maker", the same English as osay (35:10); po'al of people (36:9) "what they have done", of God (36:24) "his work".
+- temim de'ot (36:4; 37:16 temim de'im) "complete in knowledge": "blameless" does not fit knowledge.
+- ma'as with no object (36:5) "reject"; chiyyah (36:6) "keep alive"; gara enayim min (36:7) "withdraw one's eyes from"; gavah (36:7) "stand high".
+- ziqqim (36:8) "chains"; chavle oni "the ropes of affliction"; musar (36:10) "discipline"; galah ozen (36:10, 15) "uncover the ear".
+- killah yamim (36:11) "finish one's days" (21:13 Qere); ne'imim "pleasantness"; kivli da'at (36:12) "as those without knowledge".
+- sim af (36:13) "lay up anger", left as open as the Hebrew (their own anger, or God's stored against them).
+- qedeshim (36:14) "male shrine prostitutes"; chayyah beside nefesh "life".
+- chillets (36:15) "deliver", kept distinct from hitstsil "rescue"; lachats "oppression" (it shares its English with ashuqim).
+- hesit (36:16, 18) "lure" (with be- and a person, 2:3, it is "incite against"); rachav (36:16) "a broad place"; mutsaq (36:16; 37:10) "constraint"; nachat shulchan "what is set on the table"; deshen "rich food".
+- tamakh (36:17) "take hold"; din (verb; 36:31) "judge", beside din "judgment".
+- sefeq spelled with samekh (36:18) "clapping one's hands", as safaq at 34:37 [alt: plenty] (decision log, call: ask); the Job 20 line had planned "plenty" here. rov kofer "the greatness of the ransom"; hittah "turn aside".
+- shua (36:19) "cry for help" [alt: wealth] (decision log, call: ask); arakh with no object "set things in order"; ma'amatstsim (only here) "exertions".
+- hisgiv (36:22) "be raised high"; moreh "teacher"; paqad al with "his way" (36:23) "assign", beside 34:13.
+- hisgi (36:24) "magnify" and saggi (36:26; 37:23) "great"; shorer (36:24) "sing of" [alt: gaze at] (decision log, call: close); enosh (36:25) "man".
+- gara (piel; 36:27) "draw up"; netef "drop"; zaqaq of rain "distill"; ed "mist"; nazal (36:28) "pour down"; ra'af "drip".
+- mifrese av (36:29) "the spreading of the clouds"; teshu'ot "crashing"; sukkah of God "shelter"; or of lightning (36:30, 32; 37:3, 11, 15) "light"; shorshe hayyam "the roots of the sea".
+- lemakhbir (36:31) "in abundance": the echo with hikhbir "multiply" (35:16) is not shown. mafgia (36:32) "the mark".
+- rea (36:33) "shout" [alt: his friend] (decision log, call: close), kept distinct from ra'am "thunder"; oleh "what is coming up".
