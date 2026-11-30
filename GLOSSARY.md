@@ -2475,3 +2475,59 @@ closed. Close calls go in the chapter's decision log instead.
 - mifrese av (36:29) "the spreading of the clouds"; teshu'ot "crashing"; sukkah of God "shelter"; or of lightning (36:30, 32; 37:3, 11, 15) "light"; shorshe hayyam "the roots of the sea".
 - lemakhbir (36:31) "in abundance": the echo with hikhbir "multiply" (35:16) is not shown. mafgia (36:32) "the mark".
 - rea (36:33) "shout" [alt: his friend] (decision log, call: close), kept distinct from ra'am "thunder"; oleh "what is coming up".
+
+## Settled in Job 37
+- natar (37:1) "leap"; hegeh (37:2) "rumbling", beside hagah "utter"; sharah (37:3; only here) "let loose".
+- kanfot ha'arets (37:3; 38:13) "the edges of the earth": the idiom is translated by its meaning; kanaf stays "wing".
+- sha'ag (37:4) "roar"; hir'im (37:4, 5; 40:9) "thunder", beside ra'am; ga'on of God (37:4; 40:10) "majesty"; iqqev (37:4; only here) "hold back".
+- welo neda (37:5) "and they are beyond our knowing", the English of 36:26.
+- hewe (37:6) "Be": the verb "be" of Gen 27:29; "Fall" says the same thing. geshem beside matar (37:6) "downpour"; mitrot uzzo "his mighty rains".
+- chatam beyad (37:7) "seal up the hand of", chatam as at 9:7; anshe ma'asehu "the men he has made".
+- erev (37:8; 38:40) "lair"; me'onah (37:8; 38:40) "den"; shakan of an animal in its den "settle".
+- mezarim (37:9; only here) "the scattering winds", "winds" supplied: the word is "scatterers".
+- ri (37:11; only here) "moisture"; hitriach "load"; av beside anan (37:11) "thick cloud", as the Job 20 line allowed; hefits "scatter".
+- tachbulot (37:12) "guidance"; tevel artsah (37:12; compare Prov 8:31) "the inhabited earth": artsah is "the earth", as at 34:13.
+- himtsi (37:13) "make come" ("make find" at 34:11 has an object; here there is none); shevet "rod", as at 9:34; chesed of God "faithful love", as planned.
+- sim al with no object (37:15) "lay his command on", "his command" supplied (Exod 5:8).
+- miflas (37:16; only here) "balancing"; mifla'ot (37:16) "wonders", the same English as nifla'ot (37:14).
+- hirqia (37:18) "beat out"; re'i "mirror"; mutsaq of metal "cast" (11:15 "solid"); mutsaq of water (37:10) "constraint" [alt: cast solid] (decision log, call: close).
+- arakh with no object, of speech (37:19) "set out our case", "our case" supplied (13:18).
+- bahir (37:21; only here) "bright"; tiher "clean" (verb), beside tahor.
+- hod (37:22; 39:20; 40:10) "splendor", kept distinct from ga'on "majesty"; nora "fearsome", so that it is heard with yare "fear" (37:24).
+- innah with justice as its object (37:23) "violate".
+
+## Settled in Job 38
+- azar chalatsayim (38:3; 40:7) "fasten one's belt around one's loins": the picture of getting ready is kept in plain words; chalatsayim "loins", as listed (Gen 35:11), kept distinct from motnayim "waist" (12:18). 40:7 repeats 38:3 word for word.
+- yada binah (38:4) "know understanding"; hagged im yada'ta (38:4, 18) "Tell me, if you know", the same English both times.
+- memaddim (38:5; only here) "measurements"; qaw "line".
+- eden (38:6; often in Exodus 26-40) "base"; hotba "be sunk"; yarah even pinnah "lay a cornerstone".
+- ranan (38:7) "sing for joy"; heria (38:7) "shout aloud".
+- wayyasekh (38:8) "hedged in", the English of 3:23, with "who" carried over from 38:6; giach "burst out".
+- chatullah (38:9; only here) "swaddling cloth"; levush (38:9, 14) "clothing"; beriach (38:10) "bar".
+- ga'on of waves (38:11) "pride"; of God it stays "majesty".
+- yidda (the piel; 38:12) "make know", beside hodia "let know" (38:3).
+- nivke-yam (38:16; only here) "the sources of the sea", leaving "springs" for ma'yan; cheqer tehom (38:16) "the recesses of the deep": the place that would have to be searched out, its echo with chaqar not shown.
+- otsar (38:22) "storehouse"; barad "hail"; chasakh of what is kept for later (38:23) "reserve"; qerav "battle" beside milchamah "war".
+- pillag te'alah (38:25) "cut a channel"; shetef "rush of water", leaving "flood" for mabbul and "torrent" for nachal; derekh lachaziz qolot (38:25) "a path for the thunderbolt", the English of 28:26, which it repeats word for word; derekh elsewhere in the chapter stays "way" (38:19, 24).
+- sho'ah umesho'ah (38:27) "waste and ruin", as at 30:3, with the note on the sound given there and not repeated; hisbia "give (its) fill"; motsa deshe "the shoots of grass".
+- holid (38:28) "father" (verb); egle-tal "drops of dew"; kefor (38:29) "frost".
+- hitlakked (38:30; 41:17) "lock together"; hitchabbe "hide oneself".
+- ma'adannot (38:31) "bonds" [alt: delights] (decision log, call: close); moshkhot (only here) "cords"; qishsher "tie".
+- Mazzarot (38:32; only here) "the constellations", with be'itto "each in its season"; Ayish (38:32) "the Bear", as Ash (9:9); al-baneha "with her children".
+- chuqqot shamayim (38:33) "the statutes of the heavens"; mishtar (only here) "rule".
+- battuchot ... lassekhwi (38:36) "in the inner parts ... to the mind" [alt: in the cloud cover ... to what is seen in the sky] (decision log, call: ask); tuchot as at Ps 51:6.
+- nevel (38:37) "jar"; hishkiv of a jar "tip over"; sipper (38:37) "count".
+- chayyah of hunger (38:39) "appetite"; sukkah of lions (38:40) "thicket"; tsayid of a raven's food (38:41) "catch", beside tsud "hunt"; ta'ah (38:41) "wander".
+
+## Settled in Job 39
+- ya'el (39:1) "wild goat"; sela (39:1, 28) "crag", leaving "rock" for tsur (the two stand together in Ps 18:2); shen-sela "the tooth of the crag", the picture kept; metsudah (39:28) "stronghold".
+- cholel of an animal (39:1; Ps 29:9) "be in labor"; pillach of young (39:3) "force out" ("split open" at 16:13); chevel of birth (39:3) "pangs"; chalam (39:4; not the verb "dream") "grow strong"; ravah of young "grow up"; bar (39:4) "the open".
+- arod (39:5) "wild ass", beside pere "wild donkey"; shillach chofshi "let go free"; moserot "bonds"; melechah (39:6; Jer 17:6; Ps 107:34) "salt land"; qiryah "town", leaving "city" for ir; teshu'ot of a man (39:7) "shouts" ("crashing" at 36:29); tur (39:8) "explore".
+- rem (39:9, 10) "wild ox"; avah "be willing", the same English as ho'il; evus (39:9; Isa 1:3) "feeding trough"; avot (39:10) "rope": it shares its English with chevel; telem "furrow"; sidded "harrow".
+- azav with el or le- of a thing left to another (39:11, 14) "leave to", the same English both times ("abandon" does not fit 39:11); yegia (39:11, 16) "toil"; leriq (39:16; Isa 49:4; 65:23) "come to nothing", leaving "for nothing" for chinnam and "in vain" for hevel.
+- renanim (39:13; only here) "the ostrich": a plural name with singular verbs; ne'elas "enjoy itself", alas as listed; evrah "pinion" (Deut 32:11; Ps 91:4), kept distinct from kanaf "wing"; notsah "plumage"; chasidah (39:13) "loyal" [alt: of the stork] (decision log, call: ask); elsewhere it is "stork".
+- zur of eggs (39:15; Isa 59:5) "crush"; dush "trample"; hiqshiach (39:16; Isa 63:17) "treat harshly"; hishshah with a person as its object (39:17) "let forget", as listed for 11:6; chalaq le- be- "give a portion in"; himri (39:18; only here) "lift oneself".
+- gevurah "might", beside gibbor; ra'mah (39:19; only here) "mane" [alt: thunder] (decision log, call: close); hir'ish (39:20) "make quake" and ra'ash (39:24; 41:29) "quaking", one English root for both; nachar "snort"; arbeh "locust".
+- chafar of a horse (39:21) "paw"; emeq "valley"; yechat (the niphal of chatat; 39:22) "be frightened", beside chittat "frighten"; ashpah "quiver"; ranah (only here) "rattle"; lahav of a weapon (39:23) "flashing blade"; chanit "spear"; kidon "javelin" (41:26, 29).
+- gimme (39:24; the verb of Gen 24:17) "drink up", leaving "swallow" for bala; he'emin ki (39:24) "believe that" [alt: stand still when] (decision log, call: close); shofar "ram's horn", leaving "horn" for qeren; bede "whenever"; heriach "smell"; sar of an army (39:25) "commander"; teru'ah "shouting", beside heria "shout aloud".
+- nets "hawk"; he'evir (39:26; only here) "soar"; al-pi (39:27) "at the command of"; herim qen "set a nest on high"; hitlonen (39:28) "spend the night", as lin; lemerachoq (39:29) "far off"; efroach (39:30) "nestling", kept distinct from yeladim "young" and banim "children"; ye'al'u (only here) "gulp down".
