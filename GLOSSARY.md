@@ -2420,3 +2420,7 @@ closed. Close calls go in the chapter's decision log instead.
 ## Settled in Job 32
 - Elihu ben Barakh'el ha-Buzi mimmishpachat Ram (32:2, 6) "Elihu son of Barachel the Buzite, of the family of Ram". tsaddeq nafsho me-Elohim (32:2) "counted himself righteous rather than God" [alt: before God] (decision log, call: close).
 - rabbim set against zeqenim (32:9) "the great" [alt: those of many years] (decision log, call: close). nasa fene ish (32:21) "show favoritism to", as the rules' example; kinnah "flatter".
+
+## Settled in Job 33
+- melits (33:23) "spokesman"; kofer (33:24) "ransom"; padah (33:24, 28) "release", "ransom". shachat (33:18-30) "the pit".
+- beshelach avar (33:18; 36:12) "pass away by the spear" [alt: crossing the water channel] (decision log, call: close). riv, the Ketiv at 33:19, "strife" [alt: the Qere, multitude] (decision log, call: clear).
