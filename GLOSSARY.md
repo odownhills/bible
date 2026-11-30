@@ -2396,3 +2396,31 @@ closed. Close calls go in the chapter's decision log instead.
 - se'er (27:21; the verb of se'arah "storm", 9:17) "sweep": it shares its English with chalaf (9:11).
 - hishlikh al with no object (27:22) "let fly at". baroach yivrach "flee headlong".
 - safaq kappayim al (27:23; Lam 2:15) "clap one's hands at"; sharaq al "hiss at".
+
+## Settled in Job 28
+- motsa (28:1) "mine", a place silver comes out of. tsalmavet of the dark under the ground (28:3) "deep darkness" [alt: the shadow of death] (decision log, call: close); elsewhere it stays "the shadow of death".
+- sappir (28:6, 16) "sapphire" [alt: lapis lazuli] (decision log, call: clear). peninim (28:18) "pearls" [alt: rubies] (decision log, call: close). meshekh (28:18) "price" [alt: pouch] (decision log, call: close).
+- Avaddon beside mawet as speakers (28:22) "Destruction" [alt: Abaddon] (decision log, call: close); 26:6 and 31:12 have "Abaddon".
+- sipper with wisdom as its object (28:27) "declare" [alt: count] (decision log, call: close).
+
+## Settled in Job 29
+- choref (29:4) "autumn", with a note that it is the harvest season [alt: my prime] (decision log, call: close). sod Eloah (29:4) "God's close friendship" [alt: counsel] (decision log, call: close).
+- ne'aray of Job's household (29:5) "my children" [alt: my servant boys] (decision log, call: close).
+- chol (29:18) "the sand" [alt: the phoenix] (decision log, call: clear).
+
+## Settled in Job 30
+- kelach (30:2) "vigor" [alt: ripe old age], as at 5:26. galmud of people (30:3) "gaunt" [alt: barren]; 3:7 and 15:34 stay "barren".
+- yeter (30:11) "cord", Ketiv "his cord" [alt: my cord] (decision log, call: clear). teshu'ah, the Ketiv at 30:22, "storm" [alt: success, the Qere] (decision log, call: clear).
+- qoder (30:28) "darkened" [alt: in mourning] (decision log, call: close). benot ya'anah (30:29) "ostriches" [alt: owls]; tannim "jackals".
+
+## Settled in Job 31
+- tse'etsa'im after sowing (31:8) "crops" [alt: offspring] (decision log, call: ask); elsewhere in Job it stays "descendants" (5:25; 21:8; 27:14).
+- ke'adam (31:33) "as a human being does" [alt: like Adam] (decision log, call: close). tammu divre Iyyov (31:40) "The words of Job are ended."
+
+## Settled in Job 32
+- Elihu ben Barakh'el ha-Buzi mimmishpachat Ram (32:2, 6) "Elihu son of Barachel the Buzite, of the family of Ram". tsaddeq nafsho me-Elohim (32:2) "counted himself righteous rather than God" [alt: before God] (decision log, call: close).
+- rabbim set against zeqenim (32:9) "the great" [alt: those of many years] (decision log, call: close). nasa fene ish (32:21) "show favoritism to", as the rules' example; kinnah "flatter".
+
+## Settled in Job 33
+- melits (33:23) "spokesman"; kofer (33:24) "ransom"; padah (33:24, 28) "release", "ransom". shachat (33:18-30) "the pit".
+- beshelach avar (33:18; 36:12) "pass away by the spear" [alt: crossing the water channel] (decision log, call: close). riv, the Ketiv at 33:19, "strife" [alt: the Qere, multitude] (decision log, call: clear).
