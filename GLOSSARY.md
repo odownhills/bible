@@ -2396,3 +2396,9 @@ closed. Close calls go in the chapter's decision log instead.
 - se'er (27:21; the verb of se'arah "storm", 9:17) "sweep": it shares its English with chalaf (9:11).
 - hishlikh al with no object (27:22) "let fly at". baroach yivrach "flee headlong".
 - safaq kappayim al (27:23; Lam 2:15) "clap one's hands at"; sharaq al "hiss at".
+
+## Settled in Job 28
+- motsa (28:1) "mine", a place silver comes out of. tsalmavet of the dark under the ground (28:3) "deep darkness" [alt: the shadow of death] (decision log, call: close); elsewhere it stays "the shadow of death".
+- sappir (28:6, 16) "sapphire" [alt: lapis lazuli] (decision log, call: clear). peninim (28:18) "pearls" [alt: rubies] (decision log, call: close). meshekh (28:18) "price" [alt: pouch] (decision log, call: close).
+- Avaddon beside mawet as speakers (28:22) "Destruction" [alt: Abaddon] (decision log, call: close); 26:6 and 31:12 have "Abaddon".
+- sipper with wisdom as its object (28:27) "declare" [alt: count] (decision log, call: close).
