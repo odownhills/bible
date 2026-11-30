@@ -1,0 +1,461 @@
+{
+ "note": "Made by the steps in TV_PICTURES.md (2026-11-30). Wide pictures only (1920x1088). Each scene starts at the first word of its verse. The important part of every picture sits in the upper 60% of the frame. God is not pictured; Isaac, Rebekah, Jacob, Esau and the others are only ordinary people of today, seen from behind, small, or as hands. Fixed recurring objects: Abraham's and Isaac's tent is a small plain weathered tan canvas tent on a simple wooden pole frame; the oak is one huge old oak with a broad gnarled trunk and a wide dark-green crown; the well is a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket; the town is a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower); the altar is a plain waist-high stack of rough fieldstones; the cave is a low natural cave opening in a pale limestone outcrop at the edge of a wheat field with old terebinth trees.",
+ "method": "Second method, asked for by Obay on 2026-11-21: (1) split the chapter into sections that each carry one deep meaning; (2) write picture ideas for each; (3) judge them; (4) make the top two for each slot as real pictures and choose by eye.",
+ "sections": [
+  {
+   "verses": "1-4",
+   "meaning": "Old and nearly blind, Isaac asks Esau to hunt and make food so that he may bless him."
+  },
+  {
+   "verses": "5-17",
+   "meaning": "Rebekah overhears and arranges for Jacob to take the blessing, dressing him in Esau's garments and goatskins."
+  },
+  {
+   "verses": "18-29",
+   "meaning": "Jacob goes in to his father, deceives him, and receives the blessing."
+  },
+  {
+   "verses": "30-40",
+   "meaning": "Esau comes in; Isaac trembles, and Esau weeps and receives a lesser word."
+  },
+  {
+   "verses": "41-46",
+   "meaning": "Esau plans to kill Jacob, and Rebekah sends Jacob away to Laban."
+  }
+ ],
+ "scenes": [],
+ "candidates": [
+  {
+   "verse": 1,
+   "section": "1-4",
+   "principle": "And when Isaac was old and his eyes had grown too dim to see, he called Esau his older son and said to him, \"My son!\" And he said to him, \"Here I am.\"",
+   "image": "cand/01-01-dim-eyes-a.jpg",
+   "shows": "An old man seated in a chair in front of a small plain weathered tan canvas tent on a simple wooden pole frame, his eyes pale and clouded, his hand held out toward a young man who stands near him, seen from the side in soft light",
+   "prompt": "An old man seated in a chair in front of a small plain weathered tan canvas tent on a simple wooden pole frame, his eyes pale and clouded, his hand held out toward a young man who stands near him, seen from the side in soft light, upper part of frame."
+  },
+  {
+   "verse": 1,
+   "section": "1-4",
+   "principle": "And when Isaac was old and his eyes had grown too dim to see, he called Esau his older son and said to him, \"My son!\" And he said to him, \"Here I am.\"",
+   "image": "cand/01-01-dim-eyes-b.jpg",
+   "shows": "Close view of an old man's pale clouded eyes staring blankly past the camera, weathered face, soft window light",
+   "prompt": "Close view of an old man's pale clouded eyes staring blankly past the camera, weathered face, soft window light, upper part of frame."
+  },
+  {
+   "verse": 3,
+   "section": "1-4",
+   "principle": "And now, please take up your gear, your quiver and your bow, and go out to the field and hunt game for me.",
+   "image": "cand/02-03-gear-a.jpg",
+   "shows": "A hunting bow and a leather quiver of arrows lying on a rough wooden bench, a young man's hand lifting the quiver, a wide field behind in morning light",
+   "prompt": "A hunting bow and a leather quiver of arrows lying on a rough wooden bench, a young man's hand lifting the quiver, a wide field behind in morning light, upper part of frame."
+  },
+  {
+   "verse": 3,
+   "section": "1-4",
+   "principle": "And now, please take up your gear, your quiver and your bow, and go out to the field and hunt game for me.",
+   "image": "cand/02-03-gear-b.jpg",
+   "shows": "A young man lifting a hunting bow and quiver from the bench in front of a small plain weathered tan canvas tent, setting out toward a wide field, seen from behind",
+   "prompt": "A young man lifting a hunting bow and quiver from the bench in front of a small plain weathered tan canvas tent, setting out toward a wide field, seen from behind, upper part of frame."
+  },
+  {
+   "verse": 5,
+   "section": "5-17",
+   "principle": "Now Rebekah was listening when Isaac spoke to Esau his son. And Esau went to the field to hunt game and bring it.",
+   "image": "cand/03-05-overhearing-a.jpg",
+   "shows": "A woman standing still beside the cloth wall of a small plain weathered tan canvas tent on a simple wooden pole frame with her ear close to the cloth, listening, her hand lifting the edge, men's low voices inside, seen from behind",
+   "prompt": "A woman standing still beside the cloth wall of a small plain weathered tan canvas tent on a simple wooden pole frame with her ear close to the cloth, listening, her hand lifting the edge, men's low voices inside, seen from behind, upper part of frame."
+  },
+  {
+   "verse": 5,
+   "section": "5-17",
+   "principle": "Now Rebekah was listening when Isaac spoke to Esau his son. And Esau went to the field to hunt game and bring it.",
+   "image": "cand/03-05-overhearing-b.jpg",
+   "shows": "A woman's hand holding the edge of a tent flap just open a crack, the shapes of two men talking inside the dim tent, seen from outside",
+   "prompt": "A woman's hand holding the edge of a tent flap just open a crack, the shapes of two men talking inside the dim tent, seen from outside, upper part of frame."
+  },
+  {
+   "verse": 8,
+   "section": "5-17",
+   "principle": "And now, my son, listen to my voice, to what I am commanding you.",
+   "image": "cand/04-08-listen-a.jpg",
+   "shows": "A mother leaning close to her grown son and whispering in his ear in a plain kitchen, seen from behind, her hand gripping his sleeve, soft window light",
+   "prompt": "A mother leaning close to her grown son and whispering in his ear in a plain kitchen, seen from behind, her hand gripping his sleeve, soft window light, upper part of frame."
+  },
+  {
+   "verse": 8,
+   "section": "5-17",
+   "principle": "And now, my son, listen to my voice, to what I am commanding you.",
+   "image": "cand/04-08-listen-b.jpg",
+   "shows": "Two people in a plain room in whispered conversation, a woman's finger raised to her lips, a young man leaning in to hear, seen from the side",
+   "prompt": "Two people in a plain room in whispered conversation, a woman's finger raised to her lips, a young man leaning in to hear, seen from the side, upper part of frame."
+  },
+  {
+   "verse": 9,
+   "section": "5-17",
+   "principle": "Please go to the flock and get me from there two good goat kids, and I will make them into tasty food for your father, the kind he loves.",
+   "image": "cand/05-09-kids-a.jpg",
+   "shows": "Two young goat kids in a small wooden pen, a woman's hand reaching to pick one up, a plain tent behind, morning light",
+   "prompt": "Two young goat kids in a small wooden pen, a woman's hand reaching to pick one up, a plain tent behind, morning light, upper part of frame."
+  },
+  {
+   "verse": 9,
+   "section": "5-17",
+   "principle": "Please go to the flock and get me from there two good goat kids, and I will make them into tasty food for your father, the kind he loves.",
+   "image": "cand/05-09-kids-b.jpg",
+   "shows": "Two small young goats in a wooden pen at a farm, close view, a hand on the gate latch, morning light",
+   "prompt": "Two small young goats in a wooden pen at a farm, close view, a hand on the gate latch, morning light, upper part of frame."
+  },
+  {
+   "verse": 11,
+   "section": "5-17",
+   "principle": "And Jacob said to Rebekah his mother, \"Look, Esau my brother is a hairy man, and I am a smooth man.",
+   "image": "cand/06-11-hairy-smooth-a.jpg",
+   "shows": "Two forearms and hands side by side on a wooden table, the left dark and thickly covered with hair, the right clean and smooth, close view, soft light",
+   "prompt": "Two forearms and hands side by side on a wooden table, the left dark and thickly covered with hair, the right clean and smooth, close view, soft light, upper part of frame."
+  },
+  {
+   "verse": 11,
+   "section": "5-17",
+   "principle": "And Jacob said to Rebekah his mother, \"Look, Esau my brother is a hairy man, and I am a smooth man.",
+   "image": "cand/06-11-hairy-smooth-b.jpg",
+   "shows": "A man holding out his smooth forearm beside another man's thickly hairy forearm, close view, soft light",
+   "prompt": "A man holding out his smooth forearm beside another man's thickly hairy forearm, close view, soft light, upper part of frame."
+  },
+  {
+   "verse": 13,
+   "section": "5-17",
+   "principle": "And his mother said to him, \"On me be your curse, my son. Only listen to my voice, and go, get them for me.\"",
+   "image": "cand/07-13-on-me-a.jpg",
+   "shows": "A mother's hand laid firmly on her anxious son's shoulder as they stand close in a plain kitchen, seen from behind, soft light",
+   "prompt": "A mother's hand laid firmly on her anxious son's shoulder as they stand close in a plain kitchen, seen from behind, soft light, upper part of frame."
+  },
+  {
+   "verse": 13,
+   "section": "5-17",
+   "principle": "And his mother said to him, \"On me be your curse, my son. Only listen to my voice, and go, get them for me.\"",
+   "image": "cand/07-13-on-me-b.jpg",
+   "shows": "A woman's hand holding a young man's face gently by the chin to reassure him, close side view, window light",
+   "prompt": "A woman's hand holding a young man's face gently by the chin to reassure him, close side view, window light, upper part of frame."
+  },
+  {
+   "verse": 14,
+   "section": "5-17",
+   "principle": "And he went and got them and brought them to his mother, and his mother made tasty food, the kind his father loved.",
+   "image": "cand/08-14-cooking-a.jpg",
+   "shows": "A woman stirring a pot of savory stew over a fire in a plain kitchen, herbs hanging nearby, steam rising, a young man waiting behind her, seen from behind",
+   "prompt": "A woman stirring a pot of savory stew over a fire in a plain kitchen, herbs hanging nearby, steam rising, a young man waiting behind her, seen from behind, upper part of frame."
+  },
+  {
+   "verse": 14,
+   "section": "5-17",
+   "principle": "And he went and got them and brought them to his mother, and his mother made tasty food, the kind his father loved.",
+   "image": "cand/08-14-cooking-b.jpg",
+   "shows": "A cooking pot of steaming stew on a hearth, a woman's hands adding herbs, steam rising in warm kitchen light",
+   "prompt": "A cooking pot of steaming stew on a hearth, a woman's hands adding herbs, steam rising in warm kitchen light, upper part of frame."
+  },
+  {
+   "verse": 15,
+   "section": "5-17",
+   "principle": "And Rebekah took the best garments of Esau her older son, which were with her in the house, and she put them on Jacob her younger son.",
+   "image": "cand/09-15-garments-a.jpg",
+   "shows": "A thick heavy dark leather coat laid on a bed, a woman's hands smoothing it out, a younger man standing by waiting, plain room, window light",
+   "prompt": "A thick heavy dark leather coat laid on a bed, a woman's hands smoothing it out, a younger man standing by waiting, plain room, window light, upper part of frame."
+  },
+  {
+   "verse": 15,
+   "section": "5-17",
+   "principle": "And Rebekah took the best garments of Esau her older son, which were with her in the house, and she put them on Jacob her younger son.",
+   "image": "cand/09-15-garments-b.jpg",
+   "shows": "A woman's hands lifting a heavy dark coat onto the shoulders of a smooth-faced young man standing with his back to us in a plain room, window light",
+   "prompt": "A woman's hands lifting a heavy dark coat onto the shoulders of a smooth-faced young man standing with his back to us in a plain room, window light, upper part of frame."
+  },
+  {
+   "verse": 16,
+   "section": "5-17",
+   "principle": "And the skins of the goat kids she put on his hands and on the smooth part of his neck.",
+   "image": "cand/10-16-goatskins-a.jpg",
+   "shows": "A woman's hands wrapping strips of rough goat fur onto a young man's smooth forearm and wrist, close view, windowlight",
+   "prompt": "A woman's hands wrapping strips of rough goat fur onto a young man's smooth forearm and wrist, close view, windowlight, upper part of frame."
+  },
+  {
+   "verse": 16,
+   "section": "5-17",
+   "principle": "And the skins of the goat kids she put on his hands and on the smooth part of his neck.",
+   "image": "cand/10-16-goatskins-b.jpg",
+   "shows": "A smooth young man's arm and hand with strips of dark goat hide being tied on with cord by a woman, close view, plain table",
+   "prompt": "A smooth young man's arm and hand with strips of dark goat hide being tied on with cord by a woman, close view, plain table, upper part of frame."
+  },
+  {
+   "verse": 17,
+   "section": "5-17",
+   "principle": "And she gave the tasty food and the bread that she had made into the hand of Jacob her son.",
+   "image": "cand/11-17-tray-a.jpg",
+   "shows": "A tray holding bread and a steaming bowl of stew passed from a woman's hands into a young man's hairy-covered hands at a doorway, close view, morning light",
+   "prompt": "A tray holding bread and a steaming bowl of stew passed from a woman's hands into a young man's hairy-covered hands at a doorway, close view, morning light, upper part of frame."
+  },
+  {
+   "verse": 17,
+   "section": "5-17",
+   "principle": "And she gave the tasty food and the bread that she had made into the hand of Jacob her son.",
+   "image": "cand/11-17-tray-b.jpg",
+   "shows": "A young man standing at a plain doorway holding a tray of bread and steaming stew with both hands covered in dark goat fur, seen from behind",
+   "prompt": "A young man standing at a plain doorway holding a tray of bread and steaming stew with both hands covered in dark goat fur, seen from behind, upper part of frame."
+  },
+  {
+   "verse": 18,
+   "section": "18-29",
+   "principle": "And he went in to his father and said, \"My father!\" And he said, \"Here I am. Who are you, my son?\"",
+   "image": "cand/12-18-father-a.jpg",
+   "shows": "A young man standing at the open door of a dim tent holding a tray, an old man seated inside with his face turned toward the door and his hand raised, seen from behind the young man",
+   "prompt": "A young man standing at the open door of a dim tent holding a tray, an old man seated inside with his face turned toward the door and his hand raised, seen from behind the young man, upper part of frame."
+  },
+  {
+   "verse": 18,
+   "section": "18-29",
+   "principle": "And he went in to his father and said, \"My father!\" And he said, \"Here I am. Who are you, my son?\"",
+   "image": "cand/12-18-father-b.jpg",
+   "shows": "An old man seated in a dim tent turning his head toward the sound of footsteps, his hand lifted to the air, a young man in the doorway holding a tray",
+   "prompt": "An old man seated in a dim tent turning his head toward the sound of footsteps, his hand lifted to the air, a young man in the doorway holding a tray, upper part of frame."
+  },
+  {
+   "verse": 22,
+   "section": "18-29",
+   "principle": "And Jacob came close to Isaac his father, and he felt him and said, \"The voice is the voice of Jacob, but the hands are the hands of Esau.\"",
+   "image": "cand/13-22-feeling-a.jpg",
+   "shows": "An old man's hands feeling the hairy forearm of a young man who stands before him, close view of the old hands and the arm, soft light",
+   "prompt": "An old man's hands feeling the hairy forearm of a young man who stands before him, close view of the old hands and the arm, soft light, upper part of frame."
+  },
+  {
+   "verse": 22,
+   "section": "18-29",
+   "principle": "And Jacob came close to Isaac his father, and he felt him and said, \"The voice is the voice of Jacob, but the hands are the hands of Esau.\"",
+   "image": "cand/13-22-feeling-b.jpg",
+   "shows": "A blind old man's fingertips resting on a younger man's hairy wrist, the young man's other hand holding a tray, close view, soft light",
+   "prompt": "A blind old man's fingertips resting on a younger man's hairy wrist, the young man's other hand holding a tray, close view, soft light, upper part of frame."
+  },
+  {
+   "verse": 25,
+   "section": "18-29",
+   "principle": "And he said, \"Bring it close to me, and let me eat some of my son's game, so that my soul may bless you.\" And he brought it close to him, and he ate, and he brought him wine, and he drank.",
+   "image": "cand/14-25-eat-wine-a.jpg",
+   "shows": "A plate of roasted meat and a cup of wine on a plain table before an old man, a young man's hands setting down the tray, soft lamplight",
+   "prompt": "A plate of roasted meat and a cup of wine on a plain table before an old man, a young man's hands setting down the tray, soft lamplight, upper part of frame."
+  },
+  {
+   "verse": 25,
+   "section": "18-29",
+   "principle": "And he said, \"Bring it close to me, and let me eat some of my son's game, so that my soul may bless you.\" And he brought it close to him, and he ate, and he brought him wine, and he drank.",
+   "image": "cand/14-25-eat-wine-b.jpg",
+   "shows": "An old man's hands taking a cup of wine from a young man's hands over a plain table with bread and meat, close view, lamplight",
+   "prompt": "An old man's hands taking a cup of wine from a young man's hands over a plain table with bread and meat, close view, lamplight, upper part of frame."
+  },
+  {
+   "verse": 27,
+   "section": "18-29",
+   "principle": "And he came close and kissed him, and he smelled the scent of his garments and blessed him and said, \"See, the scent of my son is like the scent of a field that Yahweh has blessed.",
+   "image": "cand/15-27-scent-a.jpg",
+   "shows": "An old man with his eyes closed leaning in to breathe the scent of a young man's sleeve, a wide sunlit field of wild flowers visible through the tent opening behind them",
+   "prompt": "An old man with his eyes closed leaning in to breathe the scent of a young man's sleeve, a wide sunlit field of wild flowers visible through the tent opening behind them, upper part of frame."
+  },
+  {
+   "verse": 27,
+   "section": "18-29",
+   "principle": "And he came close and kissed him, and he smelled the scent of his garments and blessed him and said, \"See, the scent of my son is like the scent of a field that Yahweh has blessed.",
+   "image": "cand/15-27-scent-b.jpg",
+   "shows": "A field of grass and wild flowers glistening with morning dew under a rising sun, a breeze moving through, no people",
+   "prompt": "A field of grass and wild flowers glistening with morning dew under a rising sun, a breeze moving through, no people, upper part of frame."
+  },
+  {
+   "verse": 28,
+   "section": "18-29",
+   "principle": "And may God give you of the dew of the sky and of the richness of the earth, and plenty of grain and new wine.",
+   "image": "cand/16-28-dew-grain-a.jpg",
+   "shows": "A golden field of ripe grain with drops of dew on the stalks, a basket of grapes beside it, rising sun, no people",
+   "prompt": "A golden field of ripe grain with drops of dew on the stalks, a basket of grapes beside it, rising sun, no people, upper part of frame."
+  },
+  {
+   "verse": 28,
+   "section": "18-29",
+   "principle": "And may God give you of the dew of the sky and of the richness of the earth, and plenty of grain and new wine.",
+   "image": "cand/16-28-dew-grain-b.jpg",
+   "shows": "Close view of heavy ripe wheat ears with morning dew drops and clusters of purple grapes on a vine beside, golden light",
+   "prompt": "Close view of heavy ripe wheat ears with morning dew drops and clusters of purple grapes on a vine beside, golden light, upper part of frame."
+  },
+  {
+   "verse": 29,
+   "section": "18-29",
+   "principle": "May peoples serve you, and peoples bow down to you. Be master over your brothers, and may your mother's sons bow down to you. Cursed are those who curse you, and blessed are those who bless you.\"",
+   "image": "cand/17-29-hand-on-head-a.jpg",
+   "shows": "An old man's hand laid on the bowed head of a kneeling young man, close view, side window light",
+   "prompt": "An old man's hand laid on the bowed head of a kneeling young man, close view, side window light, upper part of frame."
+  },
+  {
+   "verse": 29,
+   "section": "18-29",
+   "principle": "May peoples serve you, and peoples bow down to you. Be master over your brothers, and may your mother's sons bow down to you. Cursed are those who curse you, and blessed are those who bless you.\"",
+   "image": "cand/17-29-hand-on-head-b.jpg",
+   "shows": "Seen from behind, a kneeling young man with head bowed and an old man's weathered hand resting on his head, warm light",
+   "prompt": "Seen from behind, a kneeling young man with head bowed and an old man's weathered hand resting on his head, warm light, upper part of frame."
+  },
+  {
+   "verse": 30,
+   "section": "30-40",
+   "principle": "And when Isaac had finished blessing Jacob, and Jacob had only just gone out from the presence of Isaac his father, Esau his brother came in from his hunting.",
+   "image": "cand/18-30-esau-arrives-a.jpg",
+   "shows": "A hunter with a bow over his shoulder arriving at the door of a tent carrying a plate of cooked meat, with the old man inside facing him, seen from behind the hunter, late afternoon light",
+   "prompt": "A hunter with a bow over his shoulder arriving at the door of a tent carrying a plate of cooked meat, with the old man inside facing him, seen from behind the hunter, late afternoon light, upper part of frame."
+  },
+  {
+   "verse": 30,
+   "section": "30-40",
+   "principle": "And when Isaac had finished blessing Jacob, and Jacob had only just gone out from the presence of Isaac his father, Esau his brother came in from his hunting.",
+   "image": "cand/18-30-esau-arrives-b.jpg",
+   "shows": "A man's hands holding a plate of freshly cooked game meat, steam rising, a hunting bow slung across his back, standing at a tent door at dusk, seen from behind",
+   "prompt": "A man's hands holding a plate of freshly cooked game meat, steam rising, a hunting bow slung across his back, standing at a tent door at dusk, seen from behind, upper part of frame."
+  },
+  {
+   "verse": 33,
+   "section": "30-40",
+   "principle": "And Isaac trembled with an exceedingly great trembling, and he said, \"Who then was it who hunted game and brought it to me, and I ate of it all before you came, and I blessed him? Yes, and blessed he will be.\"",
+   "image": "cand/19-33-trembling-a.jpg",
+   "shows": "An old man's trembling hands gripping the arms of his chair, a spilled cup of wine and an empty plate on the table before him, close view, dim light",
+   "prompt": "An old man's trembling hands gripping the arms of his chair, a spilled cup of wine and an empty plate on the table before him, close view, dim light, upper part of frame."
+  },
+  {
+   "verse": 33,
+   "section": "30-40",
+   "principle": "And Isaac trembled with an exceedingly great trembling, and he said, \"Who then was it who hunted game and brought it to me, and I ate of it all before you came, and I blessed him? Yes, and blessed he will be.\"",
+   "image": "cand/19-33-trembling-b.jpg",
+   "shows": "An old man seated alone with his head bowed and both hands shaking, a tipped cup and an empty plate on the table, side view, dim light",
+   "prompt": "An old man seated alone with his head bowed and both hands shaking, a tipped cup and an empty plate on the table, side view, dim light, upper part of frame."
+  },
+  {
+   "verse": 34,
+   "section": "30-40",
+   "principle": "When Esau heard the words of his father, he cried out with an exceedingly great and bitter cry, and he said to his father, \"Bless me, me too, my father!\"",
+   "image": "cand/20-34-cry-a.jpg",
+   "shows": "A man standing in an open field with his head thrown back and both fists clenched, crying out in anguish, a hunting bow dropped in the grass at his feet, seen from behind in grey evening light",
+   "prompt": "A man standing in an open field with his head thrown back and both fists clenched, crying out in anguish, a hunting bow dropped in the grass at his feet, seen from behind in grey evening light, upper part of frame."
+  },
+  {
+   "verse": 34,
+   "section": "30-40",
+   "principle": "When Esau heard the words of his father, he cried out with an exceedingly great and bitter cry, and he said to his father, \"Bless me, me too, my father!\"",
+   "image": "cand/20-34-cry-b.jpg",
+   "shows": "A man outdoors with both hands pressed to his face as he cries out, a bow fallen at his feet, seen from behind, grey dusk",
+   "prompt": "A man outdoors with both hands pressed to his face as he cries out, a bow fallen at his feet, seen from behind, grey dusk, upper part of frame."
+  },
+  {
+   "verse": 38,
+   "section": "30-40",
+   "principle": "And Esau said to his father, \"Do you have only one blessing, my father? Bless me, me too, my father!\" And Esau lifted his voice and wept.",
+   "image": "cand/21-38-weeps-a.jpg",
+   "shows": "A man kneeling on the ground in a field, his head in his hands, weeping, a hunting bow lying beside him in the grass, seen from behind in soft evening light",
+   "prompt": "A man kneeling on the ground in a field, his head in his hands, weeping, a hunting bow lying beside him in the grass, seen from behind in soft evening light, upper part of frame."
+  },
+  {
+   "verse": 38,
+   "section": "30-40",
+   "principle": "And Esau said to his father, \"Do you have only one blessing, my father? Bless me, me too, my father!\" And Esau lifted his voice and wept.",
+   "image": "cand/21-38-weeps-b.jpg",
+   "shows": "A man seated on the ground in the tall grass of a field with his face buried in his hands, a quiver of arrows beside him, seen from behind, evening light",
+   "prompt": "A man seated on the ground in the tall grass of a field with his face buried in his hands, a quiver of arrows beside him, seen from behind, evening light, upper part of frame."
+  },
+  {
+   "verse": 39,
+   "section": "30-40",
+   "principle": "And Isaac his father answered and said to him, \"Look, away from the richness of the earth will be the place where you live, and away from the dew of the sky above. [alt: Look, of the richness of the earth will be the place where you live, and of the dew of the sky above.]",
+   "image": "cand/22-39-dry-land-a.jpg",
+   "shows": "A dry rocky hillside with parched yellow grass and no dew, a single stunted bush, a harsh pale sky, no people",
+   "prompt": "A dry rocky hillside with parched yellow grass and no dew, a single stunted bush, a harsh pale sky, no people, upper part of frame."
+  },
+  {
+   "verse": 39,
+   "section": "30-40",
+   "principle": "And Isaac his father answered and said to him, \"Look, away from the richness of the earth will be the place where you live, and away from the dew of the sky above. [alt: Look, of the richness of the earth will be the place where you live, and of the dew of the sky above.]",
+   "image": "cand/22-39-dry-land-b.jpg",
+   "shows": "A barren, rocky hilltop with cracked dry ground under a hard blue sky, a thin dust blowing, no people",
+   "prompt": "A barren, rocky hilltop with cracked dry ground under a hard blue sky, a thin dust blowing, no people, upper part of frame."
+  },
+  {
+   "verse": 40,
+   "section": "30-40",
+   "principle": "And by your sword you will live, and you will serve your brother. And when you grow restless [alt: when you roam free], you will break his yoke off your neck.\"",
+   "image": "cand/23-40-yoke-a.jpg",
+   "shows": "A broken wooden ox yoke lying in two pieces on a dirt farm path, a farm field behind, no people",
+   "prompt": "A broken wooden ox yoke lying in two pieces on a dirt farm path, a farm field behind, no people, upper part of frame."
+  },
+  {
+   "verse": 40,
+   "section": "30-40",
+   "principle": "And by your sword you will live, and you will serve your brother. And when you grow restless [alt: when you roam free], you will break his yoke off your neck.\"",
+   "image": "cand/23-40-yoke-b.jpg",
+   "shows": "Two pieces of a broken wooden yoke lying on the ground, a man's heavy boot stepping away from it, farm path, seen from behind",
+   "prompt": "Two pieces of a broken wooden yoke lying on the ground, a man's heavy boot stepping away from it, farm path, seen from behind, upper part of frame."
+  },
+  {
+   "verse": 41,
+   "section": "41-46",
+   "principle": "And Esau bore a grudge against Jacob over the blessing with which his father had blessed him, and Esau said in his heart, \"The days of mourning for my father are coming near, and I will kill Jacob my brother.\"",
+   "image": "cand/24-41-grudge-a.jpg",
+   "shows": "A man seated alone on a stone beside a small plain tent at dusk, his fists tightly clenched on his knees, a storm gathering in a dark sky, seen from behind",
+   "prompt": "A man seated alone on a stone beside a small plain tent at dusk, his fists tightly clenched on his knees, a storm gathering in a dark sky, seen from behind, upper part of frame."
+  },
+  {
+   "verse": 41,
+   "section": "41-46",
+   "principle": "And Esau bore a grudge against Jacob over the blessing with which his father had blessed him, and Esau said in his heart, \"The days of mourning for my father are coming near, and I will kill Jacob my brother.\"",
+   "image": "cand/24-41-grudge-b.jpg",
+   "shows": "A man's clenched fists resting hard on a rough wooden table, a lamp low in the dim room, window dark with storm clouds, close view",
+   "prompt": "A man's clenched fists resting hard on a rough wooden table, a lamp low in the dim room, window dark with storm clouds, close view, upper part of frame."
+  },
+  {
+   "verse": 42,
+   "section": "41-46",
+   "principle": "And the words of Esau her older son were told to Rebekah, and she sent and called Jacob her younger son and said to him, \"Look, Esau your brother is comforting himself about you by planning to kill you.",
+   "image": "cand/25-42-warned-a.jpg",
+   "shows": "A mother whispering urgently to her grown son by lamplight in a dim plain room, her hand clutching his arm, seen from behind the son",
+   "prompt": "A mother whispering urgently to her grown son by lamplight in a dim plain room, her hand clutching his arm, seen from behind the son, upper part of frame."
+  },
+  {
+   "verse": 42,
+   "section": "41-46",
+   "principle": "And the words of Esau her older son were told to Rebekah, and she sent and called Jacob her younger son and said to him, \"Look, Esau your brother is comforting himself about you by planning to kill you.",
+   "image": "cand/25-42-warned-b.jpg",
+   "shows": "A woman's lamp-lit face turned toward a window as she whispers to her son in the dark, her hand grasping his, seen from behind",
+   "prompt": "A woman's lamp-lit face turned toward a window as she whispers to her son in the dark, her hand grasping his, seen from behind, upper part of frame."
+  },
+  {
+   "verse": 43,
+   "section": "41-46",
+   "principle": "And now, my son, listen to my voice: get up, flee to Laban my brother, to Haran,",
+   "image": "cand/26-43-flee-a.jpg",
+   "shows": "A packed travel bag and a walking staff leaning by a plain door that stands open to a long road leading to distant hills in pale dawn light, no people",
+   "prompt": "A packed travel bag and a walking staff leaning by a plain door that stands open to a long road leading to distant hills in pale dawn light, no people, upper part of frame."
+  },
+  {
+   "verse": 43,
+   "section": "41-46",
+   "principle": "And now, my son, listen to my voice: get up, flee to Laban my brother, to Haran,",
+   "image": "cand/26-43-flee-b.jpg",
+   "shows": "A young man walking alone down a long dusty road toward distant hills at dawn, a small pack on his back, seen from behind",
+   "prompt": "A young man walking alone down a long dusty road toward distant hills at dawn, a small pack on his back, seen from behind, upper part of frame."
+  },
+  {
+   "verse": 46,
+   "section": "41-46",
+   "principle": "And Rebekah said to Isaac, \"I am sick of my life because of the daughters of Heth. If Jacob takes a wife from the daughters of Heth like these, from the daughters of the land, why do I have life?\"",
+   "image": "cand/27-46-weary-a.jpg",
+   "shows": "A woman sitting wearily at a plain window with her head resting on her hand, looking out at a pale evening sky, seen from behind",
+   "prompt": "A woman sitting wearily at a plain window with her head resting on her hand, looking out at a pale evening sky, seen from behind, upper part of frame."
+  },
+  {
+   "verse": 46,
+   "section": "41-46",
+   "principle": "And Rebekah said to Isaac, \"I am sick of my life because of the daughters of Heth. If Jacob takes a wife from the daughters of Heth like these, from the daughters of the land, why do I have life?\"",
+   "image": "cand/27-46-weary-b.jpg",
+   "shows": "A woman sitting on a bench outside a small plain tent with her hand pressed to her forehead, an old man beside her not looking at her, seen from behind, evening light",
+   "prompt": "A woman sitting on a bench outside a small plain tent with her hand pressed to her forehead, an old man beside her not looking at her, seen from behind, evening light, upper part of frame."
+  }
+ ]
+}
