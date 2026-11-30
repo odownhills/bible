@@ -2402,3 +2402,8 @@ closed. Close calls go in the chapter's decision log instead.
 - sappir (28:6, 16) "sapphire" [alt: lapis lazuli] (decision log, call: clear). peninim (28:18) "pearls" [alt: rubies] (decision log, call: close). meshekh (28:18) "price" [alt: pouch] (decision log, call: close).
 - Avaddon beside mawet as speakers (28:22) "Destruction" [alt: Abaddon] (decision log, call: close); 26:6 and 31:12 have "Abaddon".
 - sipper with wisdom as its object (28:27) "declare" [alt: count] (decision log, call: close).
+
+## Settled in Job 29
+- choref (29:4) "autumn", with a note that it is the harvest season [alt: my prime] (decision log, call: close). sod Eloah (29:4) "God's close friendship" [alt: counsel] (decision log, call: close).
+- ne'aray of Job's household (29:5) "my children" [alt: my servant boys] (decision log, call: close).
+- chol (29:18) "the sand" [alt: the phoenix] (decision log, call: clear).
