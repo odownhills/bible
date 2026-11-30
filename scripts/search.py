@@ -372,6 +372,16 @@ def nav_link(up):
     return '<a class="find" href="%ssearch/" aria-label="Search" title="Search">%s</a>' % (up, ICON)
 
 
+HISTORY_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"/>'
+                '<path d="M3.5 3.5V7H7"/><path d="M12 7.6V12l3 2"/></svg>')
+
+
+def history_link(up):
+    """The History button beside search in the Bible and Quran sites' top bar: what was heard, and when
+    (scripts/history.js). The study site has none."""
+    return '<a class="find" href="%shistory/" aria-label="History" title="History">%s</a>' % (up, HISTORY_ICON)
+
+
 def page_body(work, js_name):
     # The Bible site is the translation alone (Obay, 2026-11-25: "pure Bible and plain. No analysis"): its search
     # leaves out the study notes. The Quran and study sites still search all three.

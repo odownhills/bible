@@ -58,9 +58,9 @@ function build(){
   audio=d.createElement('audio'); audio.preload='auto'; d.body.appendChild(audio);
   $('lr-rate').value=String(get('readRate','1.25')); if(!$('lr-rate').value) $('lr-rate').value='1.25';
 
-  audio.addEventListener('timeupdate',function(){ if(!active)return; paint(); mark(); savePos(false); });
+  audio.addEventListener('timeupdate',function(){ if(!active)return; paint(); mark(); savePos(false); heard(); });
   audio.addEventListener('play',function(){ want=true; icon(); loop(); awake(true); posState(); });
-  audio.addEventListener('pause',function(){ if(busy||audio.ended||audio.seeking)return; want=false; icon(); savePos(true); awake(false); });
+  audio.addEventListener('pause',function(){ heard(); if(busy||audio.ended||audio.seeking)return; want=false; icon(); savePos(true); awake(false); });
   audio.addEventListener('ended',ended);
   audio.addEventListener('seeked',function(){ mark(); });
   audio.addEventListener('ratechange',posState);
@@ -259,8 +259,10 @@ function close(){
   if(!active)return; savePos(true); serial++; pendingV=0; audio.pause(); active=false; want=false; ready=false; awake(false);
   d.body.classList.remove('lr'); bar.hidden=true; clearWords();
 }
+function heard(){ if(window.PlayLog&&ready&&ch) PlayLog.tick(ch.dataset.id,audio.currentTime,!audio.paused); }   // the listening log (scripts/history.js)
 function ended(){
   if(!active||!ch)return;
+  if(window.PlayLog) PlayLog.done({id:ch.dataset.id,label:ch.dataset.title,url:ch.dataset.url,how:'lr',dur:audio.duration});
   var done=get('listenDone',{}),pos=get('listenPos',{}); done[ch.dataset.id]=1; delete pos[ch.dataset.id]; put('listenDone',done); put('listenPos',pos);
   if(ch.dataset.next&&ch.dataset.nextAudio){ go(ch.dataset.next,true); return; }
   want=false; icon(); awake(false);

@@ -118,9 +118,19 @@ body.lr .toast{bottom:calc(10.5rem + env(safe-area-inset-bottom,0px))}
 .top span{display:flex;gap:1.4rem}
 .btn.tv{background:var(--shade);color:var(--heading);border-color:var(--accent)}
 .btn.tv svg{width:1.15em;height:1.15em;vertical-align:-.2em;margin-right:.4em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.heard-line{font-family:var(--sans);font-size:.8rem;color:var(--text-soft);margin:-1.1rem 0 1.6rem}
+.heard-line a{color:var(--accent)}
+.grid a.was-heard{position:relative;border-color:var(--accent)}
+.grid a span.heard{display:inline;padding:0;border:0;border-radius:0;background:none;color:var(--accent);font-family:var(--sans)}
+.grid.ch a.was-heard{background:var(--shade)}
+.grid.ch a span.heard{position:absolute;top:3px;right:6px;font-size:.6rem;line-height:1}
+.grid:not(.ch) a span.heard{display:block;margin-top:.25rem;font-size:.72rem}
+.tvh a .heard{font-size:.72rem;color:var(--accent);font-family:var(--sans)}
+.tvh a .heard{position:absolute;top:.4rem;left:.4rem;margin:0;padding:.1rem .45rem;border-radius:999px;background:rgba(23,18,35,.85);border:1px solid var(--accent);z-index:1}
+.tvh a.was-heard{position:relative}
 </style></head>
 <body><div class="wrap">
-<nav class="top"><a href="../?home">Books</a><span><a href="../watch/">Watch</a><a href="../listen/">Listen</a><a class="find" href="../search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a></span></nav>
+<nav class="top"><a href="../?home">Books</a><span><a href="../watch/">Watch</a><a href="../listen/">Listen</a><a class="find" href="../search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a><a class="find" href="../history/" aria-label="History" title="History"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"/><path d="M3.5 3.5V7H7"/><path d="M12 7.6V12l3 2"/></svg></a></span></nav>
 <style>
 .player{background:var(--panel);border:1px solid var(--rule);border-radius:18px;padding:1.25rem 1.1rem 1.1rem;font-family:var(--sans);margin-top:.5rem}
 .np-label{color:var(--text-soft);font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;text-align:center}
@@ -140,6 +150,7 @@ body.lr .toast{bottom:calc(10.5rem + env(safe-area-inset-bottom,0px))}
 .rows button:active{background:var(--panel)}
 .rows .ix{width:1.6rem;color:var(--num);font-size:.85rem;text-align:right;font-variant-numeric:tabular-nums;flex:none}
 .rows .nm{flex:1;min-width:0}
+.rows .hd{color:var(--accent);font-size:.8rem;flex:none}
 .rows .du{color:var(--text-soft);font-size:.82rem;font-variant-numeric:tabular-nums;flex:none}
 .rows .cur .nm{color:var(--accent);font-weight:600}
 .rows .cur .ix{color:var(--accent)}
@@ -285,11 +296,12 @@ function posState(){
   try{navigator.mediaSession.setPositionState({duration:audio.duration,playbackRate:audio.playbackRate,position:Math.min(audio.currentTime,audio.duration)});}catch(e){}
 }
 function rows(){
-  var c=list[i],slug=$('book').value,h='';
+  var c=list[i],slug=$('book').value,h='',heard={};
+  get('playLog',[]).forEach(function(e){ heard[e.id]=(heard[e.id]||0)+1; });   // the listening log (scripts/history.js)
   list.forEach(function(x,k){ if(x.slug!==slug)return;
     var p=pos[x.id]&&x.duration?Math.min(100,pos[x.id]/x.duration*100):0;
     h+='<li><button data-k="'+k+'" class="'+(k===i?'cur':(done[x.id]?'done':''))+'"><span class="ix">'+x.chapter+'</span><span class="nm">'+name(x)+
-       (p&&k!==i?'<span class="bar"><i style="width:'+p+'%"></i></span>':'')+'</span><span class="du">'+(x.audio?(x.duration?fmt(x.duration):''):'phone voice')+'</span></button></li>';
+       (p&&k!==i?'<span class="bar"><i style="width:'+p+'%"></i></span>':'')+'</span>'+(heard[x.id]?'<span class="hd" title="Heard '+heard[x.id]+(heard[x.id]>1?' times':' time')+'">✓'+(heard[x.id]>1?heard[x.id]:'')+'</span>':'')+'<span class="du">'+(x.audio?(x.duration?fmt(x.duration):''):'phone voice')+'</span></button></li>';
   });
   $('rows').innerHTML=h;
 }
@@ -355,8 +367,16 @@ function whole(c){
     (function(q){ if(q) q.then(function(u){ if(u.indexOf('blob:')===0) URL.revokeObjectURL(u); }); })(blobs[old]); delete blobs[old]; }
   return pr;
 }
+function heard(){ var c=list[i]; if(window.PlayLog&&c&&!busy) PlayLog.tick(c.id,audio.currentTime,!audio.paused); }   // the listening log (scripts/history.js)
+function logged(c){
+  // a chapter played to its end goes in the listening log; what Story only skipped is not asked to be heard
+  if(!window.PlayLog||!c)return;
+  var dur=mode==='audio'&&isFinite(audio.duration)?audio.duration:0,f=famOf(c),skipped=0;
+  if(f&&dur) f.forEach(function(r){ if(r.t) skipped+=Math.max(0,(r.t[1]==null?dur:r.t[1])-r.t[0]); });
+  PlayLog.done({id:c.id,label:name(c),url:c.url,how:'listen',dur:dur,skipped:skipped});
+}
 function ended(){
-  var c=list[i]; done[c.id]=1; put('listenDone',done); delete pos[c.id]; put('listenPos',pos);
+  var c=list[i]; logged(c); done[c.id]=1; put('listenDone',done); delete pos[c.id]; put('listenPos',pos);
   if(stopAtEnd){ stopAtEnd=false; $('sleep').value='0'; want=false; setIcon(); rows(); return; }
   if(i+1<list.length) load(i+1,true); else { want=false; setIcon(); rows(); $('sub').textContent='You are all caught up'; }
 }
@@ -380,12 +400,12 @@ function prev(){
   var k=i-1; while(k>0&&wholeSkip(list[k])) k--;   // back past a chapter that is only a family list
   if(k>=0){ delete pos[list[k].id]; load(k,want||N.busy); }
 }
-audio.addEventListener('timeupdate',function(){ if(mode!=='audio')return; paint(audio.currentTime,audio.duration); savePos(false); famCheck(); });
+audio.addEventListener('timeupdate',function(){ if(mode!=='audio')return; paint(audio.currentTime,audio.duration); savePos(false); famCheck(); heard(); });
 audio.addEventListener('seeked',famCheck); audio.addEventListener('ratechange',famCheck);
 audio.addEventListener('durationchange',function(){ if(mode==='audio'){ paint(audio.currentTime,audio.duration); posState(); } });
 audio.addEventListener('ended',function(){ if(mode==='audio') ended(); });
 audio.addEventListener('play',function(){ if(N.busy){ audio.pause(); return; } want=true; setIcon(); posState(); famCheck(); });
-audio.addEventListener('pause',function(){ if(N.busy)return; if(!busy&&mode==='audio'&&!audio.ended&&audio.readyState>0&&!audio.seeking){ want=false; setIcon(); savePos(true); rows(); } });
+audio.addEventListener('pause',function(){ heard(); if(N.busy)return; if(!busy&&mode==='audio'&&!audio.ended&&audio.readyState>0&&!audio.seeking){ want=false; setIcon(); savePos(true); rows(); } });
 audio.addEventListener('ratechange',posState);
 audio.addEventListener('error',function(){ if(mode==='audio'&&audio.getAttribute('src')){ want=false; setIcon(); $('note').hidden=false; $('note').textContent='This recording could not be loaded. Check your connection and press play again.'; } });
 seek.addEventListener('input',function(){ dragging=true; paint(mode==='audio'?audio.currentTime:si,mode==='audio'?audio.duration:sents.length); });
@@ -433,4 +453,4 @@ fetch('../manifest.json').then(function(r){return r.json()}).then(function(m){
 </script>
 
 <footer>An original translation from the Hebrew and Greek.</footer>
-</div><script src="../offline.js?v=db99b678" defer></script></body></html>
+</div><script src="../offline.js?v=db99b678" defer></script><script src="../history.js?v=5552b4f2" defer></script></body></html>
