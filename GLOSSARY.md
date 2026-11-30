@@ -2412,3 +2412,7 @@ closed. Close calls go in the chapter's decision log instead.
 - kelach (30:2) "vigor" [alt: ripe old age], as at 5:26. galmud of people (30:3) "gaunt" [alt: barren]; 3:7 and 15:34 stay "barren".
 - yeter (30:11) "cord", Ketiv "his cord" [alt: my cord] (decision log, call: clear). teshu'ah, the Ketiv at 30:22, "storm" [alt: success, the Qere] (decision log, call: clear).
 - qoder (30:28) "darkened" [alt: in mourning] (decision log, call: close). benot ya'anah (30:29) "ostriches" [alt: owls]; tannim "jackals".
+
+## Settled in Job 31
+- tse'etsa'im after sowing (31:8) "crops" [alt: offspring] (decision log, call: ask); elsewhere in Job it stays "descendants" (5:25; 21:8; 27:14).
+- ke'adam (31:33) "as a human being does" [alt: like Adam] (decision log, call: close). tammu divre Iyyov (31:40) "The words of Job are ended."
