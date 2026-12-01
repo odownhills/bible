@@ -876,7 +876,7 @@ def build_theme_search(d, page=None):
 THEME_BOX = """<h3 class="group">Search by theme</h3>
 <form class="tsearch" id="tform" role="search"><input id="tq" type="search" autocomplete="off" placeholder="A theme, person or event: forgiveness, Elijah, a prophet who lies"
  aria-label="Search the themes of every chapter"><button type="submit">Search</button></form>
-%s<div id="tsug" class="tsug"></div><p class="sub" style="margin:.1rem 0 .4rem"><a href="all-themes.html">Browse all themes, A to Z &rarr;</a></p>
+%s<div id="tsug" class="tsug"></div><p class="sub" style="margin:.1rem 0 .4rem"><a href="all-themes.html">Browse all themes, A to Z &rarr;</a> &nbsp; <a href="words/">Search by the original word &rarr;</a></p>
 <p class="sub" id="tnote">%s a short record of what each part is about. Type a theme to list
 every passage where it comes up, even where the words differ. The one-line descriptions only help you find a passage; read the passage itself.</p>
 <div id="tres"></div>
@@ -985,6 +985,8 @@ def build(out, page):
         open(target, "w", encoding="utf-8").write(page(meta["title"], body, 1 if kind == "bible" else 2, CSS))
 
     n_themes = build_theme_search(d, page)
+    import words_site   # search by the original word: topics/words/ (scripts/words_site.py)
+    words_site.build(d, page, CSS + THEME_CSS)
     nq = build_theme_search.surahs
     switch = ('<div class="tswitch" role="tablist"><button type="button" data-in="bible" class="on">Bible</button>'
               '<button type="button" data-in="quran">Quran (%s)</button></div>' % (
