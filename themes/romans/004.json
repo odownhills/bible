@@ -1,0 +1,27 @@
+{
+  "book": "Romans",
+  "chapter": 4,
+  "summary": "Paul shows from Scripture that Abraham's faith was counted as righteousness before circumcision and apart from the law, making him father of all who believe, as it is counted to us.",
+  "sections": [
+    {"verses": "1-8", "about": "Abraham believed God and it was counted to him as righteousness; a worker's wage is owed, not grace; David calls blessed the one whose sins are not counted.",
+     "themes": ["faith of Abraham", "faith counted as righteousness", "Genesis quoted", "wages and grace", "God justifies the ungodly", "blessed is the one", "forgiveness", "Psalms quoted", "no boasting before God"],
+     "people": ["Abraham", "God", "David", "the Lord"],
+     "events": []},
+    {"verses": "9-12", "about": "Righteousness was counted to Abraham while uncircumcised; circumcision was a sign and seal, so he is father of uncircumcised believers and of the circumcised who walk in his faith.",
+     "themes": ["circumcision", "a sign and seal", "father of all who believe", "circumcised and uncircumcised", "walking in Abraham's steps"],
+     "people": ["Abraham"],
+     "events": []},
+    {"verses": "13-17", "about": "The promise that Abraham would inherit the world came through faith's righteousness, not law, which brings anger; so it rests on grace for all his offspring, father of many nations.",
+     "themes": ["promise to Abraham", "inheritance", "the law brings anger", "no law, no transgression", "grace", "father of many nations", "God gives life to the dead", "God calls into being"],
+     "people": ["Abraham", "God"],
+     "events": []},
+    {"verses": "18-22", "about": "Against hope Abraham believed, not weakening though his body and Sarah's womb were as dead; strong in faith, he gave glory to God, sure God could do what he promised.",
+     "themes": ["hope against hope", "faith of Abraham", "barrenness", "old age", "not doubting God's promise", "giving glory to God", "God keeps his word"],
+     "people": ["Abraham", "Sarah", "God"],
+     "events": []},
+    {"verses": "23-25", "about": "It was written also for us who believe in him who raised Jesus our Lord, handed over for our trespasses and raised for our justification.",
+     "themes": ["Scripture written for us", "faith counted as righteousness", "God raised Jesus", "handed over for our trespasses", "justification"],
+     "people": ["God", "Jesus"],
+     "events": []}
+  ]
+}

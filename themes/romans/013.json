@@ -1,0 +1,62 @@
+{
+  "book": "Romans",
+  "chapter": 13,
+  "summary": "Paul tells believers to submit to governing authorities appointed by God and pay what they owe, to owe nothing but love, which fulfills the law, and to wake up because the day is near.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Every person should submit to governing authorities, for authority is from God; rulers are God's servants who punish wrongdoing, so pay taxes, revenue, respect and honor.",
+      "themes": [
+        "submission to authorities",
+        "authority from God",
+        "rulers as God's servants",
+        "the sword",
+        "punishment of wrongdoing",
+        "conscience",
+        "paying taxes",
+        "honor to whom it is owed",
+        "fear"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "8-10",
+      "about": "Owe no one anything except to love one another; the commandments are summed up in loving your neighbor as yourself, and love is the fulfilling of the law.",
+      "themes": [
+        "love one another",
+        "love your neighbor",
+        "fulfilling the law",
+        "the commandments",
+        "adultery",
+        "murder",
+        "stealing",
+        "coveting"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "11-14",
+      "about": "It is time to wake from sleep, for salvation is nearer; the night is far gone, so put off works of darkness and put on the Lord Jesus Christ.",
+      "themes": [
+        "waking from sleep",
+        "salvation is near",
+        "the day is near",
+        "works of darkness",
+        "armor of light",
+        "drunkenness",
+        "sexual immorality",
+        "quarreling and jealousy",
+        "putting on Christ",
+        "desires of the flesh"
+      ],
+      "people": [
+        "the Lord Jesus Christ"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "book": "Acts",
+  "chapter": 25,
+  "summary": "Festus refuses to send Paul to Jerusalem, where an ambush awaits; Paul appeals to Caesar, and Festus lays the case before King Agrippa and Bernice.",
+  "sections": [
+    {"verses": "1-5", "about": "In Jerusalem the chief priests ask Festus to bring Paul there, planning an ambush to kill him; Festus says the accusers should come to Caesarea.",
+     "themes": ["plot to kill", "an ambush", "a new governor", "asking a favor against someone", "a just procedure"],
+     "people": ["Festus", "the chief priests", "the leaders of the Jews", "Paul"],
+     "events": ["Festus goes up to Jerusalem"]},
+    {"verses": "6-12", "about": "At Caesarea the Jews bring heavy charges they cannot prove; Paul says he wronged neither law, temple nor Caesar, refuses Jerusalem, and appeals to Caesar.",
+     "themes": ["trial of Paul", "charges that cannot be proved", "claiming innocence", "a ruler seeking favor", "not refusing to die", "appeal to Caesar", "Roman citizenship"],
+     "people": ["Festus", "Paul", "the Jews from Jerusalem", "the council"],
+     "events": ["Paul's trial before Festus", "Paul appeals to Caesar"]},
+    {"verses": "13-22", "about": "Festus tells King Agrippa the case: Romans give the accused a defense; the dispute was about their religion and a dead Jesus whom Paul says lives.",
+     "themes": ["a ruler confused by the case", "the accused faces his accusers", "a dispute about religion", "Jesus is alive", "resurrection", "wanting to hear Paul"],
+     "people": ["Festus", "Agrippa", "Bernice", "Felix", "the chief priests", "the elders", "Paul", "Jesus"],
+     "events": ["Agrippa and Bernice visit Festus"]},
+    {"verses": "23-27", "about": "With great pomp Agrippa and Bernice enter; Festus presents Paul, says he found nothing deserving death, and needs something to write to his lord.",
+     "themes": ["pomp of rulers", "nothing deserving death", "innocence", "a crowd demanding death", "charges unclear"],
+     "people": ["Agrippa", "Bernice", "Festus", "Paul", "the commanders", "the leading men of the city"],
+     "events": ["Paul is brought before Agrippa"]}
+  ]
+}

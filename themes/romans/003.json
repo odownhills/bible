@@ -1,0 +1,84 @@
+{
+  "book": "Romans",
+  "chapter": 3,
+  "summary": "Paul answers objections about God's faithfulness, shows from Scripture that Jews and Greeks are all under sin, and says God's righteousness is now shown apart from law through faith of Jesus Christ.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "The Jews were entrusted with God's oracles; their unbelief cannot cancel God's faithfulness; God is true though every man a liar, and is not unjust to bring anger.",
+      "themes": [
+        "advantage of the Jew",
+        "the oracles of God",
+        "unbelief",
+        "faithfulness of God",
+        "God is true",
+        "God seems unjust",
+        "may it never be",
+        "slander",
+        "doing evil so good may come"
+      ],
+      "people": [
+        "God",
+        "Paul"
+      ],
+      "events": []
+    },
+    {
+      "verses": "9-20",
+      "about": "Jews and Greeks are all under sin, as written: none is righteous, none seeks God; the law silences every mouth, and no flesh is justified by works of law.",
+      "themes": [
+        "all under sin",
+        "no one is righteous",
+        "Psalms quoted",
+        "the tongue",
+        "violence",
+        "no fear of God",
+        "every mouth silenced",
+        "works of the law",
+        "the law reveals sin"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "21-26",
+      "about": "Now God's righteousness is shown apart from law through faith of Jesus Christ for all who believe; all sinned and are justified freely by grace through redemption in Christ's blood.",
+      "themes": [
+        "righteousness of God",
+        "apart from the law",
+        "faith",
+        "all have sinned",
+        "justified by grace",
+        "redemption",
+        "atonement",
+        "the blood of Christ",
+        "patience of God",
+        "God is just"
+      ],
+      "people": [
+        "God",
+        "Jesus Christ"
+      ],
+      "events": []
+    },
+    {
+      "verses": "27-31",
+      "about": "Boasting is excluded; a person is justified by faith apart from works of law; God is God of the nations too; faith does not cancel the law but establishes it.",
+      "themes": [
+        "boasting excluded",
+        "justified by faith",
+        "works of the law",
+        "one God",
+        "God of the nations",
+        "circumcised and uncircumcised",
+        "faith establishes the law"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}

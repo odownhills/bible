@@ -1,0 +1,23 @@
+{
+  "book": "Romans",
+  "chapter": 16,
+  "summary": "Paul commends Phoebe, greets many fellow workers in Rome, warns against those who cause divisions, and passes on greetings from Timothy, Tertius, Gaius and others.",
+  "sections": [
+    {"verses": "1-2", "about": "Paul commends Phoebe, a sister and servant of the church at Cenchreae, a helper of many; welcome her in the Lord and help her.",
+     "themes": ["a letter of commendation", "women serving the church", "a servant of the church", "hospitality", "helping a sister"],
+     "people": ["Paul", "Phoebe"],
+     "events": []},
+    {"verses": "3-16", "about": "Greet Prisca and Aquila, who risked their necks for Paul, the church in their house, and many others who labored in the Lord; greet one another with a holy kiss.",
+     "themes": ["greetings", "fellow workers", "risking one's life for another", "a church in a house", "hard work in the Lord", "women in the work", "fellow prisoners", "a holy kiss", "kinsmen"],
+     "people": ["Prisca", "Aquila", "Epaenetus", "Mary", "Andronicus", "Junia", "Ampliatus", "Urbanus", "Stachys", "Apelles", "Aristobulus", "Herodion", "Narcissus", "Tryphaena", "Tryphosa", "Persis", "Rufus", "the mother of Rufus", "Asyncritus", "Phlegon", "Hermes", "Patrobas", "Hermas", "Philologus", "Julia", "Nereus", "the sister of Nereus", "Olympas"],
+     "events": []},
+    {"verses": "17-20", "about": "Watch out for those who cause divisions and stumbling against the teaching; they serve their own belly and deceive the innocent; the God of peace will soon crush Satan.",
+     "themes": ["warning against divisions", "false teachers", "smooth talk", "deception", "serving one's appetite", "wise in good, innocent in evil", "Satan crushed", "the God of peace", "obedience"],
+     "people": ["Paul", "the Lord Christ", "God", "Satan", "the Lord Jesus Christ"],
+     "events": []},
+    {"verses": "21-24", "about": "Timothy, Lucius, Jason and Sosipater greet them; Tertius, who wrote the letter, greets; Gaius, Erastus and Quartus greet; the grace of the Lord Jesus Christ be with all.",
+     "themes": ["greetings", "fellow workers", "the one who wrote the letter", "hospitality", "grace"],
+     "people": ["Timothy", "Lucius", "Jason", "Sosipater", "Tertius", "Gaius", "Erastus", "Quartus", "the Lord Jesus Christ"],
+     "events": []}
+  ]
+}

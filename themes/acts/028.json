@@ -1,0 +1,126 @@
+{
+  "book": "Acts",
+  "chapter": 28,
+  "summary": "On Malta Paul survives a viper and heals the sick; he reaches Rome, speaks to the Jewish leaders, quotes Isaiah when some refuse, and preaches openly for two years.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "On Malta the islanders show kindness; a viper fastens on Paul's hand, they call him a murderer pursued by Justice, but he is unharmed and they call him a god.",
+      "themes": [
+        "hospitality",
+        "kindness of strangers",
+        "a snake bite",
+        "protection from harm",
+        "misjudging a person",
+        "a man called a god"
+      ],
+      "people": [
+        "Paul",
+        "the islanders"
+      ],
+      "events": [
+        "Paul is bitten by a viper"
+      ]
+    },
+    {
+      "verses": "7-10",
+      "about": "Publius welcomes them; Paul prays, lays hands on his father, sick with fever and dysentery, and heals him, and the island's other sick are cured.",
+      "themes": [
+        "healing",
+        "prayer",
+        "laying on of hands",
+        "hospitality",
+        "honor and provision"
+      ],
+      "people": [
+        "Publius",
+        "the father of Publius",
+        "Paul",
+        "the islanders"
+      ],
+      "events": [
+        "Paul heals the father of Publius"
+      ]
+    },
+    {
+      "verses": "11-16",
+      "about": "After three months they sail by Syracuse and Rhegium to Puteoli and Rome; brothers come to meet Paul, who thanks God and takes courage, and he lives under guard.",
+      "themes": [
+        "sea voyage",
+        "arrival in Rome",
+        "fellowship of believers",
+        "thanksgiving",
+        "courage",
+        "house arrest"
+      ],
+      "people": [
+        "Paul",
+        "the brothers",
+        "God",
+        "the soldier guarding Paul"
+      ],
+      "events": [
+        "Paul arrives in Rome"
+      ]
+    },
+    {
+      "verses": "17-22",
+      "about": "Paul tells the Jewish leaders he did nothing against the people, was forced to appeal to Caesar, and wears this chain for Israel's hope; they ask to hear him.",
+      "themes": [
+        "claiming innocence",
+        "appeal to Caesar",
+        "the hope of Israel",
+        "chains for the gospel",
+        "a sect spoken against"
+      ],
+      "people": [
+        "Paul",
+        "the leaders of the Jews",
+        "the Romans",
+        "Caesar"
+      ],
+      "events": [
+        "Paul meets the Jewish leaders in Rome"
+      ]
+    },
+    {
+      "verses": "23-28",
+      "about": "From morning to evening Paul testifies to God's kingdom and Jesus from the law and prophets; some believe, some refuse, and he quotes Isaiah: salvation is sent to the nations.",
+      "themes": [
+        "the kingdom of God",
+        "persuading from Scripture",
+        "the law and the prophets",
+        "belief and unbelief",
+        "Isaiah quoted",
+        "hearing but not understanding",
+        "hardening of the heart",
+        "salvation to the nations"
+      ],
+      "people": [
+        "Paul",
+        "the Jews in Rome",
+        "Jesus",
+        "the holy spirit",
+        "Isaiah"
+      ],
+      "events": []
+    },
+    {
+      "verses": "30-31",
+      "about": "Paul stays two whole years in his rented place, welcoming all, preaching God's kingdom and teaching about the Lord Jesus Christ boldly and unhindered.",
+      "themes": [
+        "preaching the kingdom",
+        "speaking boldly",
+        "the gospel unhindered",
+        "welcoming all"
+      ],
+      "people": [
+        "Paul",
+        "the Lord Jesus Christ"
+      ],
+      "events": [
+        "Paul preaches in Rome for two years"
+      ]
+    }
+  ]
+}
