@@ -828,7 +828,8 @@ def build_theme_search(d, page=None):
         if ph:
             groups.append([g["name"], g.get("also", []), ph])
     slugs = [BY_NAME[n]["slug"] for n in books]
-    data = {"books": books, "slugs": slugs, "bible": BIBLE_URL, "s": rows, "c": groups}
+    he = [i for i, n in enumerate(books) if BY_NAME[n]["testament"] == "OT"]   # shown right to left
+    data = {"books": books, "slugs": slugs, "bible": BIBLE_URL, "s": rows, "c": groups, "he": he}
     with open(os.path.join(d, "themes.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
     # the Quran's index, a file of its own: its results are never mixed with the Bible's
@@ -878,7 +879,7 @@ THEME_BOX = """<h3 class="group">Search by theme</h3>
  aria-label="Search the themes of every chapter"><button type="submit">Search</button></form>
 %s<div id="tsug" class="tsug"></div><p class="sub" style="margin:.1rem 0 .4rem"><a href="all-themes.html">Browse all themes, A to Z &rarr;</a> &nbsp; <a href="words/">Search by the original word &rarr;</a></p>
 <p class="sub" id="tnote">%s a short record of what each part is about. Type a theme to list
-every passage where it comes up, even where the words differ. The one-line descriptions only help you find a passage; read the passage itself.</p>
+every passage where it comes up, even where the words differ. The one-line descriptions only help you find a passage: tap one to read the passage itself, with all its themes.</p>
 <div id="tres"></div>
 <script>
 (function(){var M='bible',DS={},FS={},D=null,F=null,q=document.getElementById('tq'),res=document.getElementById('tres'),sug=document.getElementById('tsug'),shown=0,hits=[];
@@ -905,7 +906,21 @@ res.appendChild(head);if(EL.length){var ex=el('p','texp');ex.textContent='Also f
 function more(){var end=Math.min(hits.length,shown+60);for(;shown<end;shown++){var h=hits[shown],r=D.s[h[1]],b=D.books[r[0]],ref=b+' '+r[1]+':'+r[2],
 box=el('div','thit'),top=el('p','ref');if(r[7]){var a=el('a',null,ref);a.href=D.quran?D.quran+'/quran-'+r[1]+'/#v'+parseInt(r[2],10):D.bible+'/'+D.slugs[r[0]]+'/'+r[1]+'.html#v'+parseInt(r[2],10);top.appendChild(a)}else top.appendChild(el('span',null,ref));
 box.appendChild(top);box.appendChild(el('p','one',r[3]));if(h[2].length){var tg=el('div','legend');h[2].slice(0,4).forEach(function(t){tg.appendChild(el('span','tag',t))});box.appendChild(tg)}
+box.className='thit tx';box.title='Tap to read the passage';box.onclick=function(e){if(e.target.closest('a,button'))return;det(this)};box._r=r;
 res.appendChild(box)}var old=document.getElementById('tmore');if(old)old.remove();if(shown<hits.length){var bt=el('button','tmore','Show more ('+(hits.length-shown)+' left)');bt.id='tmore';bt.onclick=more;res.appendChild(bt)}}
+var TX={};function txt(u){if(!TX[u])TX[u]=fetch(u).then(function(x){if(!x.ok)throw 0;return u.slice(-4)==='json'?x.json():x.text()}).catch(function(e){delete TX[u];throw e});return TX[u]}
+function det(box){var old=box.querySelector('.tdet');if(old){old.remove();return}var r=box._r,qn=!!D.quran,dv=el('div','tdet');box.appendChild(dv);
+var ab=String(r[2]).split('-'),a=parseInt(ab[0],10),z=parseInt(ab[1]||ab[0],10),slug=qn?'quran':D.slugs[r[0]],link=qn?D.quran+'/quran-'+r[1]+'/#v'+a:D.bible+'/'+slug+'/'+r[1]+'.html#v'+a;
+var body=el('div','tpass');body.textContent='Loading the passage…';dv.appendChild(body);
+function tags(name,list,go){if(!list)return;var t=list.split('|').filter(Boolean);if(!t.length)return;dv.appendChild(el('p','tlab',name));var row=el('div','tsug');t.forEach(function(x){var b=el('button',null,x);b.type='button';b.onclick=function(){if(go){q.value=x;go_();window.scrollTo(0,0)}};if(!go)b.disabled=true;row.appendChild(b)});dv.appendChild(row)}
+tags('Themes (tap one to search it)',r[4],1);tags('People',r[5],1);tags('Events',r[6],1);
+if(r[7]){var op=el('a','topen','Open '+(qn?'the surah':'the chapter')+' at this passage →');op.href=link;dv.appendChild(op)}
+function show(rows,orig){body.innerHTML='';if(orig){body.appendChild(el('p','tnt','Not translated yet. The original text:'))}
+rows.forEach(function(x){if(x[0]<a||x[0]>z)return;var p=el('p',orig?'torig':'ten');if(orig){p.lang=qn?'ar':(D.he&&D.he.indexOf(r[0])>=0?'he':'el');if(p.lang!=='el')p.dir='rtl'}
+var n=el('sup','n',String(x[0]));p.appendChild(n);p.appendChild(document.createTextNode(' '+x[1]));body.appendChild(p)})}
+function original(){return txt('words/t/'+slug+'/'+r[1]+'.txt').then(function(t){var rows=[];t.split('\\n').forEach(function(l){if(!l)return;var i=l.indexOf('\\t');rows.push([+l.slice(0,i),l.slice(i+1).split(' ').map(function(w){return w.split('|')[0]}).join(' ')])});show(rows,1)})}
+(r[7]?txt(qn?D.quran+'/search/t/'+r[1]+'.json':D.bible+'/search/t/'+slug+'/'+r[1]+'.json').then(function(rows){show(rows.map(function(x){return[x[0],x[x.length-1]]}),0)}).catch(original):original()).catch(function(){body.textContent='The passage could not be loaded just now.'})}
+function go_(){go()}
 function suggest(){var p=norm(q.value);sug.innerHTML='';if(!D||p.length<3)return;var out=[];for(var t in F){if((' '+norm(t)).indexOf(' '+p)>=0)out.push(t)}
 out.sort(function(a,b){return F[b]-F[a]});out.slice(0,8).forEach(function(t){var b=el('button',null,t);b.type='button';b.onclick=function(){q.value=t;go()};sug.appendChild(b)})}
 function go(){var v=q.value.trim();if(!v)return;try{history.replaceState(null,'','#q='+encodeURIComponent(v)+(M==='quran'?'&in=quran':''))}catch(e){}load(function(){search(v)})}
@@ -930,6 +945,14 @@ THEME_CSS = """
 .thit .ref{font-family:var(--sans);font-size:.8rem;letter-spacing:.04em;color:var(--accent);margin:0 0 .2rem}
 .thit .one{margin:0;line-height:1.55;font-size:.95em}
 .thit .legend{margin-top:.4rem}
+.thit.tx{cursor:pointer}
+.tdet{cursor:auto;border-top:1px solid var(--rule);margin-top:.6rem;padding-top:.5rem}
+.tpass p{margin:.2rem 0;line-height:1.6}
+.tpass .n{font-family:var(--sans);font-size:.65em;color:var(--num);user-select:none}
+.tpass .torig{font-size:1.1em;line-height:1.9}
+.tpass .tnt,.tdet .tlab{font-family:var(--sans);font-size:.75rem;letter-spacing:.04em;color:var(--num);margin:.5rem 0 .2rem}
+.tdet .tsug button:disabled{color:var(--text-soft);cursor:default}
+.topen{display:inline-block;font-family:var(--sans);font-size:.85rem;margin:.3rem 0 .1rem}
 .alist{display:flex;flex-wrap:wrap;gap:.35rem .5rem;margin:0 0 1rem}
 .alist a{font-family:var(--sans);font-size:.85rem;text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:.2rem .65rem;color:var(--text)}
 .alist a small{color:var(--num);margin-left:.2rem}
