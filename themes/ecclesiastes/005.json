@@ -1,0 +1,35 @@
+{
+  "book": "Ecclesiastes",
+  "chapter": 5,
+  "summary": "Guard your steps and words before God and pay your vows; oppression rises through layers of officials; lovers of money are never satisfied; wealth can be lost, but enjoying one's portion is God's gift.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Guard your steps at God's house; listening is better than fools' sacrifice; let your words be few, for God is in heaven; pay your vows; fear God.",
+      "themes": ["the house of God", "listening over sacrifice", "few words before God", "God in heaven", "rash vows", "paying vows", "dreams and many words", "fear of God", "the fool"],
+      "people": ["God"],
+      "events": []
+    },
+    {
+      "verses": "8-9",
+      "about": "Do not be surprised at oppression of the poor and denied justice, for officials watch over officials; a king who serves the cultivated land benefits it.",
+      "themes": ["oppression of the poor", "injustice", "layers of officials", "corrupt government", "the king and the land"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "10-17",
+      "about": "Whoever loves money is never satisfied; the worker sleeps sweetly but the rich cannot; riches are lost in bad ventures; naked a man comes and naked goes.",
+      "themes": ["love of money", "never satisfied", "more goods, more consumers", "the worker's sweet sleep", "wealth hoarded to harm", "wealth lost", "naked we come and go", "toiling for the wind", "everything is fleeting"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "18-20",
+      "about": "It is good to eat, drink and enjoy one's toil in the days God gives; wealth with power to enjoy it is God's gift, keeping one occupied with gladness.",
+      "themes": ["eat and drink and enjoy", "enjoyment as God's gift", "one's portion in life", "wealth from God", "joy of heart", "the shortness of life"],
+      "people": ["God"],
+      "events": []
+    }
+  ]
+}

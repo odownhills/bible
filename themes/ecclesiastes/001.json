@@ -1,0 +1,21 @@
+{
+  "book": "Ecclesiastes",
+  "chapter": 1,
+  "summary": "Qoheleth, son of David, declares everything fleeting: generations pass, nature repeats endlessly, nothing is new or remembered, and his search by wisdom only brings more grief.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "Everything is fleeting; what gain is there in toil under the sun? Generations come and go, sun, wind and streams circle, and nothing is new or remembered.",
+      "themes": ["everything is fleeting", "what gain from toil", "under the sun", "generations pass", "the cycles of nature", "never satisfied", "nothing new under the sun", "no one is remembered", "the son of David"],
+      "people": ["Qoheleth"],
+      "events": []
+    },
+    {
+      "verses": "12-18",
+      "about": "Qoheleth, king in Jerusalem, set his heart to search out everything by wisdom; it is an evil task God gave, chasing wind; more wisdom brings more grief.",
+      "themes": ["the search for wisdom", "chasing the wind", "a burden from God", "what is crooked cannot be straightened", "wisdom and folly", "wisdom brings sorrow", "the limits of human knowledge"],
+      "people": ["Qoheleth", "God"],
+      "events": []
+    }
+  ]
+}

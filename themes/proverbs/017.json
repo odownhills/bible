@@ -1,0 +1,35 @@
+{
+  "book": "Proverbs",
+  "chapter": 17,
+  "summary": "Sayings on peace over feasting with strife, Yahweh testing hearts, mocking the poor, bribes, covering offenses, foolish sons, loyal friends, quarrels, and the value of restrained words.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Better a dry crust with quiet than a feasting house full of strife; Yahweh tests hearts; whoever mocks the poor insults his Maker; grandchildren crown the old.",
+      "themes": ["peace over plenty", "a wise servant", "God tests the heart", "listening to lies", "mocking the poor", "rejoicing at disaster", "grandchildren", "honor of parents"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "7-13",
+      "about": "Lying lips do not suit a noble; a bribe seems a charm to its giver; covering an offense seeks love; a rebuke reaches the discerning more than blows a fool.",
+      "themes": ["lying lips", "bribery", "covering an offense", "love", "repeating a matter", "rebuke", "rebellion", "meeting a fool", "repaying evil for good"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "14-20",
+      "about": "Starting strife is like releasing water; justifying the wicked and condemning the righteous both offend Yahweh; a friend loves at all times; avoid becoming surety.",
+      "themes": ["strife", "quarrels", "perverting justice", "abomination to Yahweh", "a fool cannot buy wisdom", "a friend loves at all times", "a brother for adversity", "pledging surety", "a crooked tongue"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "21-28",
+      "about": "A foolish son grieves his parents; a glad heart is good medicine; the wicked take bribes; even a silent fool is thought wise.",
+      "themes": ["a foolish son", "grief of parents", "a glad heart", "a crushed spirit", "bribery", "perverting justice", "punishing the righteous", "restraining words", "silence"],
+      "people": [],
+      "events": []
+    }
+  ]
+}

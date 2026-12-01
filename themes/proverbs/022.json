@@ -1,0 +1,35 @@
+{
+  "book": "Proverbs",
+  "chapter": 22,
+  "summary": "Sayings on a good name, rich and poor made by Yahweh, training a child, and generosity, then the words of the wise begin: do not rob the poor, befriend the angry, or pledge surety.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "A good name is better than riches; Yahweh made rich and poor alike; humility and fear of Yahweh bring riches and life; train a child in his way.",
+      "themes": ["a good name", "rich and poor alike", "God made all people", "prudence sees danger", "humility", "fear of God", "training a child", "the borrower as servant", "sowing and reaping", "generosity"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "10-16",
+      "about": "Drive out the mocker and strife ends; the king befriends the pure in heart; the sluggard imagines a lion outside; folly is bound in a child's heart.",
+      "themes": ["the mocker", "strife", "a pure heart", "gracious speech", "God guards knowledge", "laziness", "excuses", "the forbidden woman", "disciplining a child", "oppression of the poor"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "17-21",
+      "about": "Incline your ear to the words of the wise, written so that your trust may be in Yahweh and you may answer truly.",
+      "themes": ["the words of the wise", "listening to instruction", "trust in God", "words written down", "true words"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "22-29",
+      "about": "Do not rob the poor, for Yahweh pleads their cause; do not befriend the hot-tempered; do not pledge surety; do not move ancient boundaries; the skilled serve kings.",
+      "themes": ["oppression of the poor", "God defends the poor", "the hot-tempered", "learning bad ways", "pledging surety", "boundary stones", "skill in work", "serving before kings"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

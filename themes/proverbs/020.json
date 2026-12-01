@@ -1,0 +1,35 @@
+{
+  "book": "Proverbs",
+  "chapter": 20,
+  "summary": "Sayings on wine as a mocker, the king's wrath and justice, laziness, who can claim a pure heart, dishonest weights, revenge left to Yahweh, and Yahweh directing a person's steps.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Wine is a mocker; the king's terror is like a lion's roar; avoiding strife is honor; the sluggard does not plow; who can find a faithful man?",
+      "themes": ["wine and strong drink", "drunkenness", "the king's anger", "avoiding strife", "laziness", "deep counsel", "a faithful person is rare"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "7-13",
+      "about": "The righteous walk in integrity; a king winnows evil; who can say his heart is pure? Unequal weights offend Yahweh; do not love sleep.",
+      "themes": ["integrity", "blessed children", "a just king", "no one is pure", "honest weights and measures", "abomination to Yahweh", "God made the ear and eye", "love of sleep", "laziness"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "14-21",
+      "about": "The buyer haggles then boasts; knowing lips are precious; take a pledge from a surety; stolen bread turns to gravel; a gossip reveals secrets; cursing parents brings darkness.",
+      "themes": ["bargaining", "knowledge worth more than gold", "pledging surety", "bread gained by deceit", "plans and counsel", "war", "gossip", "cursing father and mother", "an inheritance gained hastily"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "22-30",
+      "about": "Do not repay evil but wait for Yahweh; false scales are hated; a man's steps are from Yahweh; rash vows snare; the human breath is Yahweh's lamp; blows cleanse evil.",
+      "themes": ["revenge", "waiting for God", "honest weights and measures", "God directs a person's steps", "rash vows", "the human spirit", "a just king", "steadfast love", "old age", "punishment that cleanses"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

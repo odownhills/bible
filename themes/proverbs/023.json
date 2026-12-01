@@ -1,0 +1,42 @@
+{
+  "book": "Proverbs",
+  "chapter": 23,
+  "summary": "The words of the wise warn against a ruler's table, toiling for wealth, the stingy host, moving boundaries, envying sinners, gluttony, the prostitute, and lingering over wine; and urge discipline and gladdening parents.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "Restrain yourself at a ruler's table; do not wear yourself out for riches, which fly away like an eagle; do not eat the stingy man's food.",
+      "themes": ["self-control", "eating with a ruler", "deceptive food", "toiling for wealth", "riches fly away", "a stingy host", "hidden motives"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "9-14",
+      "about": "Do not speak to a fool; do not move ancient boundaries or enter the fields of orphans, for their Redeemer is strong; do not withhold discipline from a child.",
+      "themes": ["speaking to a fool", "boundary stones", "orphans", "God as redeemer", "God defends the poor", "disciplining a child", "rescue from Sheol"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "15-25",
+      "about": "My son, if your heart is wise my heart rejoices; do not envy sinners but fear Yahweh; avoid drunkards and gluttons; listen to your father and mother.",
+      "themes": ["a wise son", "joy of parents", "envying sinners", "fear of God", "hope for the future", "drunkenness", "gluttony", "honor of parents", "buying truth"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "26-28",
+      "about": "My son, give me your heart; a prostitute is a deep pit and a foreign woman lies in wait like a robber.",
+      "themes": ["give me your heart", "the prostitute", "the forbidden woman", "sexual temptation", "unfaithfulness"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "29-35",
+      "about": "Who has woe, strife and bloodshot eyes? Those who linger over wine; it bites like a serpent, and the drunkard, beaten, seeks another drink.",
+      "themes": ["drunkenness", "wine and strong drink", "woe", "the bite of wine", "confusion of mind", "addiction"],
+      "people": [],
+      "events": []
+    }
+  ]
+}

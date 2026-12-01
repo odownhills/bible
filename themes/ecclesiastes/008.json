@@ -1,0 +1,28 @@
+{
+  "book": "Ecclesiastes",
+  "chapter": 8,
+  "summary": "Obey the king, for no one controls the day of death; delayed judgment emboldens evil, and the righteous and wicked get what the other deserves; so Qoheleth commends joy, and no one can grasp God's work.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "Wisdom brightens a face; keep the king's command because of God's oath; there is a time and judgment for everything, yet no one knows the future or controls death.",
+      "themes": ["wisdom brightens the face", "obeying the king", "the king's power", "a time for everything", "the future unknown", "no power over death", "no discharge in war", "power used to harm"],
+      "people": ["Qoheleth"],
+      "events": []
+    },
+    {
+      "verses": "10-13",
+      "about": "The wicked are buried with praise and forgotten; delayed sentence emboldens evil; yet Qoheleth knows it will be well with those who fear God, and not with the wicked.",
+      "themes": ["the wicked honored in death", "delayed justice", "sinners live long", "it will go well for God-fearers", "fear of God", "the wicked's days like a shadow", "everything is fleeting"],
+      "people": ["Qoheleth", "God"],
+      "events": []
+    },
+    {
+      "verses": "14-17",
+      "about": "The righteous get what the wicked deserve and the reverse; so Qoheleth commends joy; no one, however wise, can find out the work God does under the sun.",
+      "themes": ["the righteous suffer", "the wicked prosper", "God seems unjust", "eat and drink and enjoy", "joy in one's toil", "God's work cannot be found out", "the limits of human knowledge", "sleepless searching"],
+      "people": ["Qoheleth", "God"],
+      "events": []
+    }
+  ]
+}
