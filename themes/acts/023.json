@@ -1,0 +1,114 @@
+{
+  "book": "Acts",
+  "chapter": 23,
+  "summary": "Paul divides the council over the resurrection, the Lord tells him he will testify in Rome, and when forty men plot to kill him he is sent under guard to Felix.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Paul claims a good conscience; the high priest Ananias has him struck; Paul calls him a whitewashed wall, then cites the law against speaking evil of a ruler.",
+      "themes": [
+        "a good conscience",
+        "striking a prisoner",
+        "a whitewashed wall",
+        "breaking the law to judge",
+        "respect for rulers",
+        "Exodus quoted",
+        "trial before the council"
+      ],
+      "people": [
+        "Paul",
+        "Ananias the high priest",
+        "the bystanders"
+      ],
+      "events": [
+        "Ananias has Paul struck"
+      ]
+    },
+    {
+      "verses": "6-10",
+      "about": "Paul cries that he is a Pharisee on trial for the hope of resurrection; Pharisees and Sadducees divide, scribes find no wrong in him, and the commander rescues him.",
+      "themes": [
+        "resurrection of the dead",
+        "the Pharisees",
+        "the Sadducees",
+        "denying the resurrection",
+        "angels and spirits",
+        "a divided council",
+        "no fault found",
+        "violence"
+      ],
+      "people": [
+        "Paul",
+        "the Pharisees",
+        "the Sadducees",
+        "the scribes",
+        "the commander"
+      ],
+      "events": [
+        "the council divides over the resurrection"
+      ]
+    },
+    {
+      "verses": "11",
+      "about": "The next night the Lord stands by Paul and tells him to take courage: as he testified in Jerusalem, he must testify in Rome.",
+      "themes": [
+        "take courage",
+        "God is with a person",
+        "testimony in Rome",
+        "a night vision"
+      ],
+      "people": [
+        "the Lord",
+        "Paul"
+      ],
+      "events": [
+        "the Lord encourages Paul at night"
+      ]
+    },
+    {
+      "verses": "12-22",
+      "about": "More than forty Jews swear not to eat until they kill Paul and ask the council to help ambush him; Paul's nephew hears of it and tells the commander.",
+      "themes": [
+        "a plot to kill",
+        "an oath under a curse",
+        "conspiracy",
+        "an ambush",
+        "a young man warns",
+        "complicity of leaders"
+      ],
+      "people": [
+        "the forty conspirators",
+        "the chief priests and elders",
+        "Paul's nephew",
+        "Paul",
+        "a centurion",
+        "the commander"
+      ],
+      "events": [
+        "the plot of the forty",
+        "Paul's nephew reveals the plot"
+      ]
+    },
+    {
+      "verses": "23-35",
+      "about": "The commander sends Paul by night under guard to Governor Felix, writing that he found no charge worthy of death, only questions of their law.",
+      "themes": [
+        "protection by Roman soldiers",
+        "a letter to the governor",
+        "no charge worthy of death",
+        "questions of their law",
+        "Roman justice",
+        "imprisonment"
+      ],
+      "people": [
+        "Claudius Lysias",
+        "Felix",
+        "Paul",
+        "the soldiers"
+      ],
+      "events": [
+        "Paul is sent to Felix in Caesarea"
+      ]
+    }
+  ]
+}

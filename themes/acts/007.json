@@ -1,0 +1,193 @@
+{
+  "book": "Acts",
+  "chapter": 7,
+  "summary": "Stephen tells Israel's history from Abraham to Solomon, showing the fathers rejected Joseph, Moses and the prophets, accuses the council of resisting the holy spirit, sees Jesus at God's right hand, and is stoned.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "Asked by the high priest, Stephen recounts God appearing to Abraham, calling him from his land, promising it to his offspring, foretelling 400 years of slavery, and giving circumcision.",
+      "themes": [
+        "retelling Israel's history",
+        "call of Abraham",
+        "promise of the land",
+        "slavery foretold",
+        "covenant of circumcision",
+        "the twelve patriarchs",
+        "God appears to a person"
+      ],
+      "people": [
+        "the high priest",
+        "Stephen",
+        "God",
+        "Abraham",
+        "Isaac",
+        "Jacob"
+      ],
+      "events": [
+        "Stephen's speech to the council"
+      ]
+    },
+    {
+      "verses": "9-16",
+      "about": "The jealous patriarchs sold Joseph into Egypt, but God was with him and made him ruler; in famine Jacob's family came down to Egypt and were buried at Shechem.",
+      "themes": [
+        "jealousy between brothers",
+        "God is with a person",
+        "God delivers",
+        "famine",
+        "a brother made known",
+        "burial",
+        "rejected deliverer"
+      ],
+      "people": [
+        "Joseph",
+        "the patriarchs",
+        "Pharaoh",
+        "Jacob",
+        "Abraham",
+        "the sons of Hamor"
+      ],
+      "events": [
+        "Joseph is sold into Egypt",
+        "Jacob's family goes down to Egypt"
+      ]
+    },
+    {
+      "verses": "17-29",
+      "about": "A new king oppressed Israel and exposed their infants; Moses, raised by Pharaoh's daughter, struck an Egyptian, but his brothers did not understand, and he fled.",
+      "themes": [
+        "oppression",
+        "infants exposed",
+        "birth of Moses",
+        "wisdom of Egypt",
+        "rejected deliverer",
+        "who made you ruler",
+        "flight from danger"
+      ],
+      "people": [
+        "the king of Egypt",
+        "Moses",
+        "Pharaoh's daughter",
+        "the Egyptian",
+        "the Israelites"
+      ],
+      "events": [
+        "Moses kills an Egyptian",
+        "Moses flees to Midian"
+      ]
+    },
+    {
+      "verses": "30-38",
+      "about": "At Sinai an angel appeared in a burning bush and God sent Moses, whom Israel rejected, as ruler and redeemer; he did signs and foretold a prophet like himself.",
+      "themes": [
+        "the burning bush",
+        "holy ground",
+        "God sees affliction",
+        "God sends a deliverer",
+        "rejected deliverer",
+        "signs and wonders",
+        "a prophet like Moses",
+        "living words",
+        "the angel at Sinai",
+        "Deuteronomy quoted"
+      ],
+      "people": [
+        "Moses",
+        "an angel",
+        "the Lord"
+      ],
+      "events": [
+        "God speaks from the burning bush"
+      ]
+    },
+    {
+      "verses": "39-43",
+      "about": "The fathers refused Moses, turned their hearts to Egypt and made the calf; God gave them over to worship the host of heaven, foretelling exile beyond Babylon.",
+      "themes": [
+        "refusing to listen",
+        "the golden calf",
+        "idols",
+        "God gives them over",
+        "worship of the stars",
+        "Amos quoted",
+        "exile"
+      ],
+      "people": [
+        "the fathers",
+        "Aaron",
+        "God",
+        "Moloch",
+        "Rephan"
+      ],
+      "events": [
+        "Israel makes the calf"
+      ]
+    },
+    {
+      "verses": "44-50",
+      "about": "The tent of witness went with them into the land until David; Solomon built a house, yet the Most High does not dwell in handmade houses, as the prophet says.",
+      "themes": [
+        "the tabernacle",
+        "conquest",
+        "building the temple",
+        "God does not dwell in temples",
+        "heaven is God's throne",
+        "Isaiah quoted",
+        "God as creator"
+      ],
+      "people": [
+        "Moses",
+        "Joshua",
+        "David",
+        "Solomon",
+        "the Most High"
+      ],
+      "events": []
+    },
+    {
+      "verses": "51-53",
+      "about": "Stephen calls them stiff-necked and uncircumcised in heart, always resisting the holy spirit like their fathers, who killed the prophets; now they betrayed and murdered the Righteous One.",
+      "themes": [
+        "stiff-necked people",
+        "uncircumcised in heart",
+        "resisting the holy spirit",
+        "killing the prophets",
+        "the Righteous One",
+        "guilt for the crucifixion",
+        "law given through angels",
+        "not keeping the law"
+      ],
+      "people": [
+        "Stephen",
+        "the holy spirit"
+      ],
+      "events": []
+    },
+    {
+      "verses": "54-60",
+      "about": "Enraged, they gnash their teeth; Stephen, full of the spirit, sees Jesus standing at God's right hand; they stone him while Saul watches, and he prays for their forgiveness.",
+      "themes": [
+        "rage of the hearers",
+        "a vision of heaven",
+        "the Son of Man",
+        "at God's right hand",
+        "stoning",
+        "martyrdom",
+        "praying for enemies",
+        "receive my spirit",
+        "death as sleep"
+      ],
+      "people": [
+        "Stephen",
+        "Jesus",
+        "God",
+        "Saul",
+        "the witnesses"
+      ],
+      "events": [
+        "Stephen sees heaven opened",
+        "Stephen is stoned"
+      ]
+    }
+  ]
+}

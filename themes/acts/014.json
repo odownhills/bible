@@ -1,0 +1,100 @@
+{
+  "book": "Acts",
+  "chapter": 14,
+  "summary": "Paul and Barnabas preach in Iconium, flee to Lystra, where after a healing the crowd takes them for gods, Paul is stoned, and they strengthen the churches, appoint elders and report to Antioch.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "In Iconium many Jews and Greeks believe; unbelieving Jews stir up Gentiles, the Lord confirms the word with signs, and they flee a plot to stone them.",
+      "themes": [
+        "many believe",
+        "opposition to the message",
+        "a divided city",
+        "signs and wonders",
+        "boldness",
+        "the word of his grace",
+        "flight from danger",
+        "a plot to stone"
+      ],
+      "people": [
+        "Paul",
+        "Barnabas",
+        "the unbelieving Jews",
+        "the Lord"
+      ],
+      "events": [
+        "Paul and Barnabas flee Iconium"
+      ]
+    },
+    {
+      "verses": "8-18",
+      "about": "Paul heals a man lame from birth; the crowd calls Barnabas Zeus and Paul Hermes and would sacrifice; they cry out to turn from vain things to the living God.",
+      "themes": [
+        "healing the lame",
+        "faith to be healed",
+        "men taken for gods",
+        "refusing worship",
+        "tearing clothes",
+        "turn from idols",
+        "the living God",
+        "God as creator",
+        "God's witness in rain and harvest"
+      ],
+      "people": [
+        "Paul",
+        "Barnabas",
+        "the lame man",
+        "the priest of Zeus",
+        "the crowds of Lystra"
+      ],
+      "events": [
+        "Paul heals a lame man at Lystra",
+        "the crowd tries to sacrifice to them"
+      ]
+    },
+    {
+      "verses": "19-20",
+      "about": "Jews from Antioch and Iconium win over the crowds, stone Paul and drag him out thinking him dead; when the disciples surround him he gets up and goes to Derbe.",
+      "themes": [
+        "stoning",
+        "fickle crowds",
+        "persecution",
+        "survival",
+        "endurance"
+      ],
+      "people": [
+        "Paul",
+        "Barnabas",
+        "Jews from Antioch and Iconium",
+        "the disciples"
+      ],
+      "events": [
+        "Paul is stoned at Lystra"
+      ]
+    },
+    {
+      "verses": "21-28",
+      "about": "They strengthen the disciples, saying through many afflictions we must enter the kingdom of God, appoint elders, and tell Antioch God opened a door of faith to Gentiles.",
+      "themes": [
+        "strengthening disciples",
+        "suffering before the kingdom",
+        "the kingdom of God",
+        "appointing elders",
+        "fasting",
+        "prayer",
+        "a door of faith for Gentiles",
+        "work completed"
+      ],
+      "people": [
+        "Paul",
+        "Barnabas",
+        "the elders",
+        "the church at Antioch"
+      ],
+      "events": [
+        "Paul and Barnabas appoint elders",
+        "they report to the church at Antioch"
+      ]
+    }
+  ]
+}

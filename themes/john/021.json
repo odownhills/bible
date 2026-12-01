@@ -1,0 +1,92 @@
+{
+  "book": "John",
+  "chapter": 21,
+  "summary": "Jesus shows himself to seven disciples at the Sea of Tiberias, fills their net and feeds them, asks Peter three times whether he loves him, foretells Peter's death, and the disciple who wrote these things is named as witness.",
+  "sections": [
+    {
+      "verses": "1-14",
+      "about": "Seven disciples fish all night and catch nothing; at dawn Jesus on the shore tells them where to cast, the net fills with 153 fish, and he feeds them.",
+      "themes": [
+        "appearance of the risen Jesus",
+        "a miraculous catch of fish",
+        "not recognizing Jesus",
+        "the disciple whom Jesus loved",
+        "a shared meal",
+        "Jesus provides",
+        "raised from the dead",
+        "fishing"
+      ],
+      "people": [
+        "Jesus",
+        "Simon Peter",
+        "Thomas",
+        "Nathanael",
+        "the sons of Zebedee",
+        "the disciple whom Jesus loved"
+      ],
+      "events": [
+        "Jesus appears at the Sea of Tiberias",
+        "the net filled with 153 fish",
+        "breakfast on the shore"
+      ]
+    },
+    {
+      "verses": "15-19",
+      "about": "Jesus asks Simon son of John three times whether he loves him, tells him to feed his sheep, and foretells the death by which Peter will glorify God.",
+      "themes": [
+        "love for Jesus",
+        "feed my sheep",
+        "restoration of Peter",
+        "asked three times",
+        "grief",
+        "death foretold",
+        "glorifying God by death",
+        "follow me"
+      ],
+      "people": [
+        "Jesus",
+        "Simon Peter"
+      ],
+      "events": [
+        "Jesus questions Peter three times",
+        "Jesus foretells Peter's death"
+      ]
+    },
+    {
+      "verses": "20-23",
+      "about": "Peter asks about the disciple whom Jesus loved; Jesus says if he wants him to remain until he comes, that is not Peter's concern; a false rumor spreads.",
+      "themes": [
+        "the disciple whom Jesus loved",
+        "comparing oneself to others",
+        "follow me",
+        "the coming of Jesus",
+        "a misunderstood saying",
+        "a rumor corrected"
+      ],
+      "people": [
+        "Jesus",
+        "Peter",
+        "the disciple whom Jesus loved"
+      ],
+      "events": [
+        "the saying that the disciple would not die"
+      ]
+    },
+    {
+      "verses": "24-25",
+      "about": "This disciple testifies to these things and wrote them, and his testimony is true; Jesus did many other things that the world could not hold in books.",
+      "themes": [
+        "true testimony",
+        "eyewitness",
+        "writing in a book",
+        "the many works of Jesus",
+        "the purpose of the book"
+      ],
+      "people": [
+        "the disciple whom Jesus loved",
+        "Jesus"
+      ],
+      "events": []
+    }
+  ]
+}

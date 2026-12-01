@@ -1,0 +1,110 @@
+{
+  "book": "Acts",
+  "chapter": 12,
+  "summary": "King Herod kills James and jails Peter, whom an angel leads out of prison while the church prays; Herod accepts praise as a god and is struck down by an angel, and the word grows.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Herod the king kills James the brother of John with the sword, and seeing it pleases the Jews, arrests Peter during Unleavened Bread; the church prays earnestly for him.",
+      "themes": [
+        "martyrdom",
+        "persecution",
+        "a king pleases the crowd",
+        "imprisonment",
+        "unleavened bread",
+        "intercession",
+        "the church prays"
+      ],
+      "people": [
+        "Herod",
+        "James the brother of John",
+        "Peter",
+        "the church"
+      ],
+      "events": [
+        "Herod kills James",
+        "Peter is imprisoned"
+      ]
+    },
+    {
+      "verses": "6-11",
+      "about": "An angel of the Lord wakes Peter between soldiers, his chains fall off, and he is led past the guards through the iron gate, thinking it a vision.",
+      "themes": [
+        "God sets prisoners free",
+        "the angel of the Lord",
+        "chains fall off",
+        "thinking it a vision",
+        "God delivers",
+        "a gate opens by itself"
+      ],
+      "people": [
+        "Peter",
+        "an angel of the Lord",
+        "the soldiers"
+      ],
+      "events": [
+        "an angel frees Peter from prison"
+      ]
+    },
+    {
+      "verses": "12-17",
+      "about": "Peter knocks at the house of Mary mother of John Mark; Rhoda, in her joy, leaves him outside; the praying believers say she is mad until they see him.",
+      "themes": [
+        "answered prayer",
+        "unbelief",
+        "joy",
+        "disbelieving good news",
+        "faithful women",
+        "his angel"
+      ],
+      "people": [
+        "Peter",
+        "Mary the mother of John Mark",
+        "Rhoda",
+        "James",
+        "the brothers"
+      ],
+      "events": [
+        "Rhoda leaves Peter at the gate"
+      ]
+    },
+    {
+      "verses": "18-23",
+      "about": "Herod executes the guards; at Caesarea the people hail him as a god, and an angel strikes him for not giving God the glory; worms eat him.",
+      "themes": [
+        "death of guards",
+        "a ruler praised as a god",
+        "pride brought low",
+        "not giving God the glory",
+        "God strikes down a king",
+        "death of a king",
+        "the angel of the Lord"
+      ],
+      "people": [
+        "Herod",
+        "the guards",
+        "Blastus",
+        "the people of Tyre and Sidon",
+        "an angel of the Lord"
+      ],
+      "events": [
+        "Herod is struck down"
+      ]
+    },
+    {
+      "verses": "24-25",
+      "about": "The word of God grows and multiplies; Barnabas and Saul return having finished their service, bringing John called Mark.",
+      "themes": [
+        "the word of God grows",
+        "service completed",
+        "the church grows"
+      ],
+      "people": [
+        "Barnabas",
+        "Saul",
+        "John Mark"
+      ],
+      "events": []
+    }
+  ]
+}
