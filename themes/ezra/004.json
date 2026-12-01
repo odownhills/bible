@@ -1,0 +1,81 @@
+{
+  "book": "Ezra",
+  "chapter": 4,
+  "summary": "The returned exiles refuse help from the people of the land, who then frighten them and write accusations to Persian kings; Artaxerxes orders the work stopped, and the temple work halts until Darius.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Judah's adversaries ask to build too, claiming to seek their God; Zerubbabel refuses, so the people of the land weaken and frighten the builders and hire counselors against them.",
+      "themes": [
+        "adversaries",
+        "refusing help",
+        "separation from the nations",
+        "mixed worship",
+        "opposition to God's work",
+        "fear",
+        "discouragement",
+        "hired counselors"
+      ],
+      "people": [
+        "the adversaries of Judah and Benjamin",
+        "Zerubbabel",
+        "Jeshua",
+        "the heads of the fathers' houses",
+        "the people of the land",
+        "Esarhaddon",
+        "Cyrus",
+        "Darius"
+      ],
+      "events": [
+        "the offer to help build is refused"
+      ]
+    },
+    {
+      "verses": "6-16",
+      "about": "Accusations are written under Ahasuerus and Artaxerxes; in Aramaic Rehum and Shimshai warn the king that Jerusalem is a rebellious city that will stop paying tribute if rebuilt.",
+      "themes": [
+        "accusation",
+        "false accusation",
+        "letters to a king",
+        "a rebellious city",
+        "tribute",
+        "opposition to God's work",
+        "written records"
+      ],
+      "people": [
+        "Ahasuerus",
+        "Artaxerxes",
+        "Bishlam",
+        "Mithredath",
+        "Tabeel",
+        "Rehum",
+        "Shimshai",
+        "Osnappar"
+      ],
+      "events": [
+        "Rehum's letter to Artaxerxes"
+      ]
+    },
+    {
+      "verses": "17-24",
+      "about": "Artaxerxes finds the records show revolt in Jerusalem and orders the rebuilding stopped; Rehum and Shimshai stop them by force, and work on God's house ceases until Darius's second year.",
+      "themes": [
+        "a decree to stop the work",
+        "searching the records",
+        "force",
+        "God's work halted",
+        "opposition to God's work",
+        "waiting"
+      ],
+      "people": [
+        "Artaxerxes",
+        "Rehum",
+        "Shimshai",
+        "Darius"
+      ],
+      "events": [
+        "the work is stopped by force"
+      ]
+    }
+  ]
+}

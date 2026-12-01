@@ -1,0 +1,88 @@
+{
+  "book": "Ezra",
+  "chapter": 2,
+  "summary": "A list of those who returned from exile with Zerubbabel, by family, town and office; some cannot prove their descent, and the family heads give freely for God's house.",
+  "sections": [
+    {
+      "verses": "1-35",
+      "about": "The people of the province who came back from Babylon with Zerubbabel and Jeshua, counted by family and by town.",
+      "themes": [
+        "family list",
+        "return from exile",
+        "counting the people",
+        "return to the land",
+        "each to his own town"
+      ],
+      "people": [
+        "Nebuchadnezzar",
+        "Zerubbabel",
+        "Jeshua",
+        "Nehemiah",
+        "Seraiah",
+        "Reelaiah",
+        "Mordecai",
+        "Bilshan",
+        "Mispar",
+        "Bigvai",
+        "Rehum",
+        "Baanah"
+      ],
+      "events": [
+        "the first return from exile"
+      ]
+    },
+    {
+      "verses": "36-58",
+      "about": "The priests, Levites, singers, gatekeepers, temple servants and descendants of Solomon's servants who returned, by family.",
+      "themes": [
+        "family list",
+        "priests",
+        "the Levites",
+        "singers",
+        "gatekeepers",
+        "temple servants"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "59-63",
+      "about": "Some cannot show their fathers' house; priests whose genealogy is not found are barred from the priesthood and the most holy food until a priest stands with Urim and Thummim.",
+      "themes": [
+        "genealogy",
+        "proving descent",
+        "barred from the priesthood",
+        "Urim and Thummim",
+        "most holy things",
+        "waiting for God's answer"
+      ],
+      "people": [
+        "the governor"
+      ],
+      "events": [
+        "priests without records are excluded"
+      ]
+    },
+    {
+      "verses": "64-70",
+      "about": "The whole assembly numbers 42,360 with servants, singers and animals; the family heads give freely to rebuild God's house, and all settle in their towns.",
+      "themes": [
+        "counting the people",
+        "freewill offering",
+        "generosity",
+        "giving to God",
+        "rebuilding the temple",
+        "singers",
+        "settling the land"
+      ],
+      "people": [
+        "the heads of the fathers' houses",
+        "the priests",
+        "the Levites"
+      ],
+      "events": [
+        "gifts for the house of God"
+      ]
+    }
+  ]
+}

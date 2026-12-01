@@ -1,0 +1,90 @@
+{
+  "book": "Nehemiah",
+  "chapter": 2,
+  "summary": "Nehemiah, sad before Artaxerxes, prays and asks to rebuild Jerusalem; the king sends him with letters, he inspects the walls by night, rallies the people, and answers Sanballat's mockery.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "The king asks why Nehemiah is sad; afraid, he prays to the God of heaven, asks to rebuild his fathers' city, and by God's hand receives letters and timber.",
+      "themes": [
+        "sorrow of heart",
+        "fear",
+        "a quick prayer",
+        "courage before a king",
+        "rebuilding Jerusalem",
+        "favor before a king",
+        "the hand of God",
+        "God turns a king's heart"
+      ],
+      "people": [
+        "Artaxerxes",
+        "Nehemiah",
+        "the queen",
+        "Asaph keeper of the forest",
+        "God"
+      ],
+      "events": [
+        "Nehemiah's request to Artaxerxes"
+      ]
+    },
+    {
+      "verses": "9-10",
+      "about": "Nehemiah gives the king's letters to the governors, escorted by soldiers; Sanballat and Tobiah are greatly displeased that someone seeks Israel's good.",
+      "themes": [
+        "a foreign king's help",
+        "adversaries",
+        "envy",
+        "opposition to God's work"
+      ],
+      "people": [
+        "Nehemiah",
+        "Sanballat",
+        "Tobiah"
+      ],
+      "events": []
+    },
+    {
+      "verses": "11-16",
+      "about": "In Jerusalem Nehemiah goes out by night with a few men to inspect the broken walls and burned gates, telling no one what God put in his heart.",
+      "themes": [
+        "ruined walls",
+        "inspecting in secret",
+        "what God puts in the heart",
+        "night",
+        "careful planning"
+      ],
+      "people": [
+        "Nehemiah"
+      ],
+      "events": [
+        "Nehemiah inspects the walls by night"
+      ]
+    },
+    {
+      "verses": "17-20",
+      "about": "Nehemiah urges the people to rebuild, telling of God's hand; they begin, and when Sanballat, Tobiah and Geshem mock, he says the God of heaven will prosper them.",
+      "themes": [
+        "rebuilding Jerusalem",
+        "disgrace removed",
+        "the hand of God",
+        "encouragement",
+        "mockery",
+        "accused of rebellion",
+        "God gives success",
+        "no share in Jerusalem"
+      ],
+      "people": [
+        "Nehemiah",
+        "the Jews",
+        "the priests",
+        "the officials",
+        "Sanballat",
+        "Tobiah",
+        "Geshem"
+      ],
+      "events": [
+        "the people resolve to rebuild the wall"
+      ]
+    }
+  ]
+}
