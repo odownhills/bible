@@ -2596,3 +2596,52 @@ closed. Close calls go in the chapter's decision log instead.
 - shiv'anah (42:13; only here) "seven" [alt: fourteen] (decision log, call: close).
 - qara shem with a name (42:14) "name" (verb). Names: Yemimah "Jemimah"; Qetsi'ah "Keziah"; Qeren Happukh "Keren-Happuch", with one bracketed note on the two names whose words stand elsewhere in Scripture (Ps 45:8; 2 Kgs 9:30).
 - banav we'et bene vanav (42:16) "his sons and his sons' sons"; arba'ah dorot "four generations"; zaqen usva yamim (42:17) "old and full of days", as at Gen 35:29.
+
+## Settled in Exodus 1
+- atsam (1:7, 20) "become powerful", atsum (1:9) "powerful", as at Gen 18:18; bim'od me'od with it (1:7) "very, very" ("very greatly" stays with "multiply", Gen 17:2).
+- am bene Yisra'el (1:9) "the people of the sons of Israel". The people is singular in the Hebrew through 1:10-12 ("it"); the English has "they", "them".
+- rav we'atsum min (1:9; Deut 7:1; 9:14) "more numerous and more powerful than" [alt at 1:9: too numerous and too powerful for us] (decision log, call: close).
+- hitchakkem le- (1:10) "deal shrewdly with": the root is "wise" (chikkem "make wiser than"). sone "one who hates": sone'enu "those who hate us", leaving "enemy" for oyev. alah min ha'arets (1:10) "go up from the land", the wording of Gen 50:24.
+- sare missim (1:11) "chiefs of forced labor": sar "chief" (Gen 40:2), mas as at Gen 49:15. sevalot (1:11; 2:11; 5:4, 5; 6:6, 7) "burdens", as saval at Gen 49:15. are miskenot (1:11; 1 Kgs 9:19; 2 Chr 8:4, 6) "storage cities".
+- Names: Pithom; Ra'amses (1:11) "Raamses", as the Hebrew spells it here ("Rameses" where it is spelled as at Gen 47:11: Exod 12:37; Num 33:3, 5); Shiphrah, Puah.
+- quts mippene (1:12; Num 22:3; Isa 7:16) "come to dread", "be in dread of"; quts be- (Gen 27:46; Lev 20:23; Num 21:5) is the loathing.
+- he'evid (1:13; 6:5) and avad be- (1:14; Lev 25:39, 46; Jer 22:13) both "make serve"; avodah qashah (1:14; 6:9; Deut 26:6) "hard service"; perekh, beferekh (1:13, 14; Lev 25:43, 46, 53; Ezek 34:4) "ruthlessly", kept distinct from qashah "hard", "harsh". merar et-chayyim (1:14) "make lives bitter".
+- hammeyalledot ha'ivriyyot (1:15) "the Hebrew midwives" [alt: the midwives of the Hebrew women] (decision log, call: close). ha'ivriyyot (1:16, 19) "the Hebrew women"; hammitsriyyot "the Egyptian women".
+- yilled (the piel of yalad; 1:16) "help give birth". ovnayim (1:16) "birth stool" (the same word is the potter's wheel at Jer 18:3). hemit (1:16) "put to death".
+- chiyyah (the piel; 1:17, 18, 22) "keep alive", the same English as hecheyah (Gen 6:19; 50:20). chayot (1:19; only here) "full of life", so that "live" is heard in it. hayeladim (1:17, 18) "the boys".
+- hetiv le- (1:20) "deal well with". asah batim le- (1:21) "make households for": bayit of a family "household", as at 1:1 and Gen 50:8.
+- hishlikh (1:22) "throw": haye'orah "into the Nile", ye'or as at Gen 41:1.
+
+## Settled in Exodus 2
+- bet Levi (2:1) "the house of Levi": bayit of a tribe or a line "house"; "household" stays for a man's own family (1:1, 21). laqach of a man and a woman, with no "as wife" (2:1) "marry", as at Gen 19:14.
+- tevat gome (2:3) "an ark of papyrus": tevah "ark", as the Genesis 6 line planned, and gome "papyrus" (Job 8:11). chamar (2:3; the verb made from chemar "tar", only here) "coat". zefet (2:3; Isa 34:9) "pitch": it shares its English with kofer (Gen 6:14).
+- suf (2:3, 5; Isa 19:6) "rushes", leaving "reed" for qaneh and "reed grass" for achu; what yam suf is to be called (10:19; 13:18) is for those chapters, or for Obay. sefat haye'or (2:3; 7:15) "the bank of the Nile", as at Gen 41:3, 17.
+- hityatstsev (2:4; 8:20; 14:13) "take one's stand". rachats of the whole body (2:5) "bathe". amah (2:5) "female servant", as at Gen 21:10, kept distinct from shifchah "female slave".
+- chamal al (2:6) "spare", as listed: the word of Gen 19:16, said here of a child under the command of 1:22. yeled (2:3-10) "child", with na'ar of an infant (2:6) "boy"; miyyalde ha'ivrim "one of the Hebrews' children".
+- ishah meneqet (2:7) "a nursing woman"; heniq (2:7, 9) "nurse". helikh (2:9) "take away". sakhar (2:9) "wages".
+- mashah (2:10; 2 Sam 22:17; Ps 18:16) "pull out", leaving "draw" for dalah (2:16, 19) and sha'av (Gen 24:11), which share it. One bracketed note at 2:10 says that the name "Moses" sounds like it.
+- hikkah (2:11, 12, 13) "strike", and "strike down" where the blow kills (2:12), so that the three are heard together. nitstsah (2:13; 21:22; Lev 24:10) "fight": it shares its English with nilcham (1:10). rasha of the one at fault in a dispute (2:13; 9:27) "the one in the wrong" ("wicked" stays elsewhere). rea (2:13) "neighbor", as at Deut 5:20.
+- sim le- ... al (2:14) "set as ... over", sim al as at 1:11; le'ish sar weshofet "as a man who is chief and judge": ish before a title is kept, as in ish mitsri "an Egyptian man" and ish ivri "a Hebrew man" (2:11). amar with an infinitive (2:14; 2 Sam 21:16) "mean to". biqqesh laharog (2:15) "try to kill". yashav be'erets of one who has just come (2:15) "settle in" (toshav is "settler"); yashav al (2:15) "sit down by"; yashav et (2:21) "live with".
+- hoshia (2:17) "save"; hitstsil miyyad (2:19; 3:8) "rescue from the hand of". Keep the two distinct. gam with its infinitive absolute (2:19) "actually ... as well". ho'il with an infinitive (2:21; Judg 17:11) "agree to".
+- ne'enach (2:23) "groan" and na'aqah (2:24; 6:5) "groaning": two roots that share their English. za'aq (2:23) "cry out"; shaw'ah "cry for help". min-ha'avodah, twice (2:23) "because of the service", avodah as at 1:14. wayyeda Elohim (2:25) "and God knew", with no object, as the Hebrew has it.
+- Names: Midyan "Midian", as at Gen 25:2; Re'u'el (2:18) "Reuel", spelled as at Gen 36:4; Tsipporah "Zipporah"; Gershom "Gershom", with one bracketed note at 2:22 (the same words return at 18:3).
+
+## Settled in Exodus 3
+- Yitro (3:1) "Jethro"; choten (3:1; 4:18; 18:1) "father-in-law", beside chatan "son-in-law".
+- achar hammidbar (3:1) "beyond the wilderness". har ha'elohim (3:1; 4:27; 18:5; 24:13) "the mountain of God"; Chorevah "to Horeb".
+- seneh (3:2-4; Deut 33:16) "bush"; labbat-esh (3:2) "a flame of fire"; mittokh "from the midst of". ba'ar (3:2, 3) "burn", and "burn up" where the thing is destroyed (3:3); ukkal (3:2) "consumed".
+- sur (3:3, 4) "turn aside". mar'eh of a thing seen (3:3) "sight" ("appearance" stays for how a thing looks). shal (3:5; Josh 5:15) "take off"; admat-qodesh (3:5) "holy ground", adamah as listed.
+- histir panim (3:6) "hide one's face"; yare min with an infinitive "be afraid to".
+- An infinitive absolute with its verb (3:7, 16) "certainly", as at Gen 50:24. oni (3:7, 17) "affliction", as at Gen 16:11; tse'aqah (3:7, 9) "cry", the noun of tsa'aq "cry out", beside shaw'ah "cry for help" (2:23); makh'ov (3:7) "pain" (plural "pains"), the same English as ke'ev.
+- Mitsrayim of the people, also with a plural verb (3:8, 9, 20, 21, 22) "Egypt", with "its midst" (3:20).
+- erets zavat chalav udevash (3:8, 17; 13:5; 33:3 and often) "a land flowing with milk and honey"; erets tovah urechavah (3:8) "a good and broad land". he'elah min (3:8, 17) "bring up from", as at Gen 50:24.
+- lachats (3:9) "oppression", as at Job 36:15; lachats, the verb (3:9; 22:21; 23:9) "oppress".
+- ehyeh asher ehyeh (3:14) "I will be who I will be" [alt: I am who I am] (decision log, call: ask); Ehyeh as a name (3:14) "I Will Be"; ehyeh immakh (3:12) "I will be with you". One bracketed note at 3:15 says that the name "Yahweh" sounds like a form of the same word.
+- koh tomar (3:14, 15) "This is what you are to say". zekher (3:15) "how I am to be remembered", beside zakar "remember"; ledor dor (3:15; 17:16) "generation after generation"; le'olam "forever".
+- paqod paqadti etkhem (3:16; 4:31; 13:19) "I have certainly attended to you": the words of Gen 50:24-25.
+- niqrah al (3:18; 5:3) "meet with". derekh sheloshet yamim (3:18; 5:3; 8:27) "a three days' journey". zavach le- (3:18) "sacrifice to".
+- natan with lahalokh (3:19) "let go"; shillach of Pharaoh and Israel (3:20; 4:21, 23; 5:1 onward) "send out", kept distinct from it, so that it is heard with shalach "send" (3:10-15), shalach yad "reach out one's hand" (3:20) and garash "drive out" (6:1; 11:1).
+- beyad chazaqah (3:19; 6:1; 13:9) "by a strong hand". nifla'ot (3:20) "wonders", as at Job 5:9.
+- wehayah ki (3:21) "and it will happen that when". reqam (3:21) "empty-handed", as at Gen 31:42.
+- sha'al min with an object (3:22; 11:2; 12:35) "ask ... for" (not "borrow"). shekhenah (3:22) "neighbor": it shares its English with rea. garat bayit (3:22) "the woman staying in her house", gur as listed. kele-kesef ukhle zahav (3:22; 11:2; 12:35) "articles of silver and articles of gold"; semalot "cloaks", as at Gen 9:23.
+- nitstsel (the piel of the verb of "rescue"; 3:22; 12:36) "strip", leaving "plunder" for bazaz and "spoil" for shalal.
