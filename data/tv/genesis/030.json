@@ -1,0 +1,257 @@
+{
+ "note": "Made by the steps in TV_PICTURES.md (2026-12-01). Wide pictures only (1920x1088). Each scene starts at the first word of its verse. The important part of every picture sits in the upper 60% of the frame. God is not pictured, and nothing stands in for him: his word is shown only as light; Jacob and the others are only ordinary people of today, seen from behind, small, or as hands. Births and marriages are shown with restraint (a door, a lamp, a mother with a newborn). Fixed recurring objects: the tent is a small plain weathered tan canvas tent on a simple wooden pole frame; the well is a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone; the town is a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower); the Bethel pillar is one rough upright pillar of grey fieldstone, waist high, standing alone on a bare hilltop; the stairway is a wide stairway of plain pale stone steps rising out of the dark ground into bright glowing cloud, with small plain figures in light everyday clothes going up and down (no wings, no halos); Jacob is a lean young man with short dark hair and a short dark beard in a plain pale linen shirt and dark trousers with a small canvas pack; the peeled rods are fresh green poplar rods with long white stripes peeled bare.",
+ "method": "Second method, asked for by Obay on 2026-11-21: (1) split the chapter into sections that each carry one deep meaning; (2) write picture ideas for each; (3) judge them; (4) make the top two for each slot as real pictures and choose by eye.",
+ "sections": [
+  {
+   "verses": "1-8",
+   "meaning": "Rachel, childless, gives Bilhah to Jacob, and Bilhah bears Dan and Naphtali."
+  },
+  {
+   "verses": "9-13",
+   "meaning": "Leah gives Zilpah to Jacob, and Zilpah bears Gad and Asher."
+  },
+  {
+   "verses": "14-21",
+   "meaning": "Reuben finds mandrakes; Rachel and Leah bargain, and Leah bears Issachar, Zebulun and Dinah."
+  },
+  {
+   "verses": "22-24",
+   "meaning": "God remembers Rachel and she bears Joseph."
+  },
+  {
+   "verses": "25-36",
+   "meaning": "Jacob asks to go; Laban asks his pay and Jacob proposes the speckled and spotted animals."
+  },
+  {
+   "verses": "37-43",
+   "meaning": "Jacob peels sticks, the flock bears striped young, and Jacob grows very rich."
+  }
+ ],
+ "scenes": [
+  {
+   "verse": 1,
+   "section": "1-8",
+   "principle": "And Rachel saw that she had borne Jacob no children, and Rachel envied her sister, and she said to Jacob, \"Give me sons, and if not, I am dead.\"",
+   "image": "01-01-rachel-envies.jpg",
+   "shows": "A woman standing at the edge of a small plain weathered tan canvas tent on a simple wooden pole frame with her arms wrapped around herself, watching her sister play with children in the yard in the distance, grief and envy on her face, seen from the side",
+   "prompt": "A woman standing at the edge of a small plain weathered tan canvas tent on a simple wooden pole frame with her arms wrapped around herself, watching her sister play with children in the yard in the distance, grief and envy on her face, seen from the side, upper part of frame."
+  },
+  {
+   "verse": 2,
+   "section": "1-8",
+   "principle": "And Jacob's anger burned against Rachel, and he said, \"Am I in the place of God, who has kept back from you the fruit of the womb?\"",
+   "image": "02-02-anger.jpg",
+   "shows": "A man with both hands raised in frustration facing a young woman who sits with her head bowed on a bench, a plain yard, evening light",
+   "prompt": "A man with both hands raised in frustration facing a young woman who sits with her head bowed on a bench, a plain yard, evening light, upper part of frame."
+  },
+  {
+   "verse": 3,
+   "section": "1-8",
+   "principle": "And she said, \"Look, here is my female servant Bilhah. Sleep with her, so that she may give birth on my knees, and I too may be built up from her.\"",
+   "image": "03-03-on-my-knees.jpg",
+   "shows": "Two women facing each other at the door of a small plain weathered tan canvas tent on a simple wooden pole frame, one placing a folded blanket in the other's hands, serious and quiet, evening light",
+   "prompt": "Two women facing each other at the door of a small plain weathered tan canvas tent on a simple wooden pole frame, one placing a folded blanket in the other's hands, serious and quiet, evening light, upper part of frame."
+  },
+  {
+   "verse": 6,
+   "section": "1-8",
+   "principle": "And Rachel said, \"God has judged in my favor, and he has also listened to my voice and given me a son.\" That is why she named him Dan.",
+   "image": "04-06-dan-judged.jpg",
+   "shows": "A woman cradling her infant and looking up at the open sky with tears of relief, soft light",
+   "prompt": "A woman cradling her infant and looking up at the open sky with tears of relief, soft light, upper part of frame."
+  },
+  {
+   "verse": 8,
+   "section": "1-8",
+   "principle": "And Rachel said, \"With wrestlings of God I have wrestled with my sister, and I have prevailed too.\" And she named him Naphtali.",
+   "image": "05-08-naphtali-wrestled.jpg",
+   "shows": "Two women's arms locked in an arm-wrestle across a wooden table, both gripping hard and laughing, a baby's cradle beside them, upper part of frame, window light",
+   "prompt": "Two women's arms locked in an arm-wrestle across a wooden table, both gripping hard and laughing, a baby's cradle beside them, upper part of frame, window light, upper part of frame."
+  },
+  {
+   "verse": 9,
+   "section": "9-13",
+   "principle": "And Leah saw that she had stopped bearing children, and she took Zilpah her female slave and gave her to Jacob as his wife.",
+   "image": "06-09-leah-stopped.jpg",
+   "shows": "Four pairs of small sandals lined up at the door of a small plain weathered tan canvas tent on a simple wooden pole frame, a woman's feet standing among them, her hands folded, late light",
+   "prompt": "Four pairs of small sandals lined up at the door of a small plain weathered tan canvas tent on a simple wooden pole frame, a woman's feet standing among them, her hands folded, late light, upper part of frame."
+  },
+  {
+   "verse": 11,
+   "section": "9-13",
+   "principle": "And Leah said, \"What good fortune!\" And she named him Gad.",
+   "image": "07-11-gad-fortune.jpg",
+   "shows": "A woman beaming as she is handed a newborn by a younger servant woman, hands open, morning light, seen from the side",
+   "prompt": "A woman beaming as she is handed a newborn by a younger servant woman, hands open, morning light, seen from the side, upper part of frame."
+  },
+  {
+   "verse": 13,
+   "section": "9-13",
+   "principle": "And Leah said, \"How happy I am! For women have called me happy.\" And she named him Asher.",
+   "image": "08-13-asher-happy.jpg",
+   "shows": "A group of women in the yard in front of a small plain weathered tan canvas tent on a simple wooden pole frame clapping their hands and smiling around a mother with a baby in her arms, joyful, daylight",
+   "prompt": "A group of women in the yard in front of a small plain weathered tan canvas tent on a simple wooden pole frame clapping their hands and smiling around a mother with a baby in her arms, joyful, daylight, upper part of frame."
+  },
+  {
+   "verse": 14,
+   "section": "14-21",
+   "principle": "And Reuben went in the days of the wheat harvest and found mandrakes in the field, and he brought them to Leah his mother. And Rachel said to Leah, \"Please give me some of your son's mandrakes.\"",
+   "image": "09-14-mandrakes.jpg",
+   "shows": "A young boy kneeling in a wheat field at harvest time with reapers working in the distance, digging up a low leafy plant with small purple flowers and a thick forked brown root, golden afternoon light",
+   "prompt": "A young boy kneeling in a wheat field at harvest time with reapers working in the distance, digging up a low leafy plant with small purple flowers and a thick forked brown root, golden afternoon light, upper part of frame."
+  },
+  {
+   "verse": 15,
+   "section": "14-21",
+   "principle": "And she said to her, \"Is your taking my husband a small thing, that you would take my son's mandrakes too?\" And Rachel said, \"Therefore he will lie with you tonight in exchange for your son's mandrakes.\"",
+   "image": "10-15-small-thing.jpg",
+   "shows": "Two women facing each other beside a small plain weathered tan canvas tent on a simple wooden pole frame, one holding a bunch of leafy plants with thick forked brown roots against her chest, the other reaching toward them, strained",
+   "prompt": "Two women facing each other beside a small plain weathered tan canvas tent on a simple wooden pole frame, one holding a bunch of leafy plants with thick forked brown roots against her chest, the other reaching toward them, strained, upper part of frame."
+  },
+  {
+   "verse": 16,
+   "section": "14-21",
+   "principle": "And Jacob came in from the field in the evening, and Leah went out to meet him and said, \"It is with me you are to sleep, for I have certainly hired you with my son's mandrakes.\" And he lay with her that night.",
+   "image": "11-16-hired.jpg",
+   "shows": "A woman stepping out onto a field path in the evening to meet a man coming home from work with a tool on his shoulder, her hand lifted, last golden light, wide field",
+   "prompt": "A woman stepping out onto a field path in the evening to meet a man coming home from work with a tool on his shoulder, her hand lifted, last golden light, wide field, upper part of frame."
+  },
+  {
+   "verse": 18,
+   "section": "14-21",
+   "principle": "And Leah said, \"God has given my pay, because I gave my female slave to my husband.\" And she named him Issachar.",
+   "image": "12-18-issachar-pay.jpg",
+   "shows": "A laborer's open palm receiving a small pile of silver coins at the end of a long day, a wheat field behind, evening light",
+   "prompt": "A laborer's open palm receiving a small pile of silver coins at the end of a long day, a wheat field behind, evening light, upper part of frame."
+  },
+  {
+   "verse": 20,
+   "section": "14-21",
+   "principle": "And Leah said, \"God has endowed me with a good gift. This time my husband will make his home with me, because I have borne him six sons.\" And she named him Zebulun.",
+   "image": "13-20-zebulun-gift.jpg",
+   "shows": "Two hands holding out a small cloth bundle tied with cord, like a gift, in front of the door of a small plain weathered tan canvas tent on a simple wooden pole frame, warm window light, upper part of frame",
+   "prompt": "Two hands holding out a small cloth bundle tied with cord, like a gift, in front of the door of a small plain weathered tan canvas tent on a simple wooden pole frame, warm window light, upper part of frame, upper part of frame."
+  },
+  {
+   "verse": 21,
+   "section": "14-21",
+   "principle": "And afterward she gave birth to a daughter, and she named her Dinah.",
+   "image": "14-21-dinah.jpg",
+   "shows": "Six boys of different ages peering down with curiosity at a baby girl wrapped in white cloth in their mother's arms, morning light",
+   "prompt": "Six boys of different ages peering down with curiosity at a baby girl wrapped in white cloth in their mother's arms, morning light, upper part of frame."
+  },
+  {
+   "verse": 23,
+   "section": "22-24",
+   "principle": "And she conceived and gave birth to a son, and she said, \"God has taken away my disgrace.\"",
+   "image": "15-23-disgrace-removed.jpg",
+   "shows": "A woman lifting a dark shawl off her head and smiling with joy and tears while holding a baby, seen close, soft light",
+   "prompt": "A woman lifting a dark shawl off her head and smiling with joy and tears while holding a baby, seen close, soft light, upper part of frame."
+  },
+  {
+   "verse": 24,
+   "section": "22-24",
+   "principle": "And she named him Joseph, saying, \"May Yahweh add another son to me.\"",
+   "image": "16-24-joseph-add.jpg",
+   "shows": "A mother lifting one finger toward the sky in a prayer for one more, holding her baby on her lap, seen from the side, morning light",
+   "prompt": "A mother lifting one finger toward the sky in a prayer for one more, holding her baby on her lap, seen from the side, morning light, upper part of frame."
+  },
+  {
+   "verse": 26,
+   "section": "25-36",
+   "principle": "Give me my wives and my children, for whom I have served you, and let me go, for you yourself know my service that I have done for you.\"",
+   "image": "17-26-let-me-go.jpg",
+   "shows": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack with two women and many children standing behind him and a loaded donkey, all looking toward a road leading west to far hills, evening light, seen from behind",
+   "prompt": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack with two women and many children standing behind him and a loaded donkey, all looking toward a road leading west to far hills, evening light, seen from behind, upper part of frame."
+  },
+  {
+   "verse": 27,
+   "section": "25-36",
+   "principle": "And Laban said to him, \"Please, if I have found favor in your eyes—I have learned by divination that Yahweh has blessed me on account of you.\"",
+   "image": "18-27-laban-blessed.jpg",
+   "shows": "An older man standing on a hilltop with a hand on a younger man's shoulder, looking out over a valley full of grazing flocks, barns and fields, abundant, golden light",
+   "prompt": "An older man standing on a hilltop with a hand on a younger man's shoulder, looking out over a valley full of grazing flocks, barns and fields, abundant, golden light, upper part of frame."
+  },
+  {
+   "verse": 28,
+   "section": "25-36",
+   "principle": "And he said, \"Name your pay to me, and I will give it.\"",
+   "image": "19-28-name-your-pay.jpg",
+   "shows": "An older man at a table with one wide open hand held out toward a younger man, saying name it, a small bag of silver in front of him, daylight",
+   "prompt": "An older man at a table with one wide open hand held out toward a younger man, saying name it, a small bag of silver in front of him, daylight, upper part of frame."
+  },
+  {
+   "verse": 30,
+   "section": "25-36",
+   "principle": "For it was little that you had before I came, and it has spread out into a multitude, and Yahweh has blessed you wherever I set foot. And now, when will I too do something for my household?\"",
+   "image": "20-30-my-household.jpg",
+   "shows": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack standing at the door of a small plain weathered tan canvas tent on a simple wooden pole frame with his wife and small children close around him, a big grand farmhouse and barns in the background, looking toward it, evening light",
+   "prompt": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack standing at the door of a small plain weathered tan canvas tent on a simple wooden pole frame with his wife and small children close around him, a big grand farmhouse and barns in the background, looking toward it, evening light, upper part of frame."
+  },
+  {
+   "verse": 32,
+   "section": "25-36",
+   "principle": "I will pass through all your flock today. Let every speckled and spotted animal be removed from there, and every dark animal among the sheep, and the spotted and speckled among the goats, and that will be my pay.",
+   "image": "21-32-set-apart.jpg",
+   "shows": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack walking through a flock of white woolly sheep and goats with bold patches of white and brown, speckled and spotted, setting a few speckled goats apart through a gap in a rope fence, pasture, daylight",
+   "prompt": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack walking through a flock of white woolly sheep and goats with bold patches of white and brown, speckled and spotted, setting a few speckled goats apart through a gap in a rope fence, pasture, daylight, upper part of frame."
+  },
+  {
+   "verse": 33,
+   "section": "25-36",
+   "principle": "And my righteousness will testify for me on a day to come, when it comes before you concerning my pay. Any that is not speckled or spotted among the goats, or dark among the sheep, is stolen if it is with me.\"",
+   "image": "22-33-honest-pay.jpg",
+   "shows": "A single goat with bold patches of white and brown, speckled and spotted, standing out in a flock of plain white sheep, a man with a shepherd's crook standing quietly beside the flock, daylight",
+   "prompt": "A single goat with bold patches of white and brown, speckled and spotted, standing out in a flock of plain white sheep, a man with a shepherd's crook standing quietly beside the flock, daylight, upper part of frame."
+  },
+  {
+   "verse": 35,
+   "section": "25-36",
+   "principle": "And on that day he removed the male goats that were striped and spotted, and all the female goats that were speckled and spotted, every one that had white on it, and every dark one among the sheep, and he gave them into the hand of his sons.",
+   "image": "23-35-three-days.jpg",
+   "shows": "A group of men driving a flock of speckled and spotted goats away over a ridge, dust, the sheep left behind in the valley, seen from far away",
+   "prompt": "A group of men driving a flock of speckled and spotted goats away over a ridge, dust, the sheep left behind in the valley, seen from far away, upper part of frame."
+  },
+  {
+   "verse": 37,
+   "section": "37-43",
+   "principle": "And Jacob took for himself sticks of fresh poplar and of almond and plane tree, and he peeled white strips in them, laying bare the white that was on the sticks.",
+   "image": "24-37-peeling.jpg",
+   "shows": "A man's hands peeling long white strips of bark from a fresh green poplar branch, white stripes showing along it, a pile of fresh green poplar rods with long white stripes peeled bare along them at his feet, daylight",
+   "prompt": "A man's hands peeling long white strips of bark from a fresh green poplar branch, white stripes showing along it, a pile of fresh green poplar rods with long white stripes peeled bare along them at his feet, daylight, upper part of frame."
+  },
+  {
+   "verse": 38,
+   "section": "37-43",
+   "principle": "And he set the sticks that he had peeled in the channels, in the water troughs where the flock came to drink, in front of the flock, and they bred when they came to drink.",
+   "image": "25-38-water-troughs.jpg",
+   "shows": "Close view of fresh green poplar rods with long white stripes peeled bare along them lying in clear water in a trough, sheep and goats with their heads bent to drink",
+   "prompt": "Close view of fresh green poplar rods with long white stripes peeled bare along them lying in clear water in a trough, sheep and goats with their heads bent to drink, upper part of frame."
+  },
+  {
+   "verse": 39,
+   "section": "37-43",
+   "principle": "And the flock bred at the sticks, and the flock gave birth to young that were striped, speckled, and spotted.",
+   "image": "26-39-striped-young.jpg",
+   "shows": "Newborn lambs and kids with bold stripes and speckles and spots lying beside their mothers in a green pasture, soft morning light",
+   "prompt": "Newborn lambs and kids with bold stripes and speckles and spots lying beside their mothers in a green pasture, soft morning light, upper part of frame.",
+   "people": false
+  },
+  {
+   "verse": 42,
+   "section": "37-43",
+   "principle": "But when the flock was feeble, he would not put them there, and the feeble ones became Laban's and the sturdy ones Jacob's.",
+   "image": "27-42-sturdy-and-feeble.jpg",
+   "shows": "A strong thick-coated ewe standing beside a thin feeble lamb, the strong one drinking at a trough, the feeble one standing apart, daylight",
+   "prompt": "A strong thick-coated ewe standing beside a thin feeble lamb, the strong one drinking at a trough, the feeble one standing apart, daylight, upper part of frame."
+  },
+  {
+   "verse": 43,
+   "section": "37-43",
+   "principle": "And the man spread out very greatly, and he came to have many flocks and female slaves and male slaves and camels and donkeys.",
+   "image": "28-43-grew-great.jpg",
+   "shows": "A vast valley covered with flocks, camels, donkeys and many tents, a man standing alone on a hillside looking over it, golden light, no church, wide view",
+   "prompt": "A vast valley covered with flocks, camels, donkeys and many tents, a man standing alone on a hillside looking over it, golden light, no church, wide view, upper part of frame."
+  }
+ ]
+}
