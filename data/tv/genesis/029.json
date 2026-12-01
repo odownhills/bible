@@ -19,70 +19,36 @@
    "meaning": "Yahweh sees that Leah is unloved and she bears four sons, each named for her hope."
   }
  ],
- "scenes": [],
- "candidates": [
+ "scenes": [
   {
    "verse": 1,
    "section": "1-14",
    "principle": "And Jacob lifted his feet and went to the land of the people of the east.",
-   "image": "cand/01-01-lifted-feet-a.jpg",
+   "image": "01-01-lifted-feet.jpg",
    "shows": "Close view of worn dusty boots lifting in mid-step on a long dirt road, a vast plateau stretching eastward ahead under a low early sun, upper part of frame",
    "prompt": "Close view of worn dusty boots lifting in mid-step on a long dirt road, a vast plateau stretching eastward ahead under a low early sun, upper part of frame, upper part of frame."
   },
   {
-   "verse": 1,
-   "section": "1-14",
-   "principle": "And Jacob lifted his feet and went to the land of the people of the east.",
-   "image": "cand/01-01-lifted-feet-b.jpg",
-   "shows": "A small figure of a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack walking along a road across a wide high plain toward the sunrise, long shadow behind him, seen from behind, the road filling the lower half",
-   "prompt": "A small figure of a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack walking along a road across a wide high plain toward the sunrise, long shadow behind him, seen from behind, the road filling the lower half, upper part of frame."
-  },
-  {
    "verse": 2,
    "section": "1-14",
    "principle": "And he saw, and look, a well in the field, and look, three flocks of sheep were lying there beside it, for from that well the flocks were watered, and the stone on the mouth of the well was large.",
-   "image": "cand/02-02-the-well-a.jpg",
+   "image": "02-02-the-well.jpg",
    "shows": "A wide pasture with a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone in the middle and three flocks of white woolly sheep lying resting around it, a lone traveler in the far distance approaching, midday light",
    "prompt": "A wide pasture with a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone in the middle and three flocks of white woolly sheep lying resting around it, a lone traveler in the far distance approaching, midday light, upper part of frame."
   },
   {
-   "verse": 2,
-   "section": "1-14",
-   "principle": "And he saw, and look, a well in the field, and look, three flocks of sheep were lying there beside it, for from that well the flocks were watered, and the stone on the mouth of the well was large.",
-   "image": "cand/02-02-the-well-b.jpg",
-   "shows": "Close view of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone with the great flat round stone over its mouth and sheep lying in the dust all around it, no people, midday light",
-   "prompt": "Close view of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone with the great flat round stone over its mouth and sheep lying in the dust all around it, no people, midday light, upper part of frame.",
-   "people": false
-  },
-  {
    "verse": 4,
    "section": "1-14",
    "principle": "And Jacob said to them, \"My brothers, where are you from?\" And they said, \"We are from Haran.\"",
-   "image": "cand/03-04-where-from-a.jpg",
+   "image": "03-04-where-from.jpg",
    "shows": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack talking with a group of three shepherds who lean on their crooks beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone, seen from the side, flocks resting around them, daylight",
    "prompt": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack talking with a group of three shepherds who lean on their crooks beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone, seen from the side, flocks resting around them, daylight, upper part of frame."
   },
   {
-   "verse": 4,
-   "section": "1-14",
-   "principle": "And Jacob said to them, \"My brothers, where are you from?\" And they said, \"We are from Haran.\"",
-   "image": "cand/03-04-where-from-b.jpg",
-   "shows": "A shepherd's arm and hand pointing toward a distant hill where a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) stands in a haze, seen over the shepherd's shoulder, flocks of sheep resting in the foreground, morning light",
-   "prompt": "A shepherd's arm and hand pointing toward a distant hill where a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) stands in a haze, seen over the shepherd's shoulder, flocks of sheep resting in the foreground, morning light, upper part of frame."
-  },
-  {
    "verse": 6,
    "section": "1-14",
    "principle": "And he said to them, \"Is it well with him?\" And they said, \"It is well, and look, Rachel his daughter is coming with the sheep.\"",
-   "image": "cand/04-06-rachel-coming-a.jpg",
-   "shows": "A young woman in plain clothes with a shepherd's crook walking down a green hillside path leading a flock of white woolly sheep, small in the frame, heading toward a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone in the valley below, midday sun",
-   "prompt": "A young woman in plain clothes with a shepherd's crook walking down a green hillside path leading a flock of white woolly sheep, small in the frame, heading toward a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone in the valley below, midday sun, upper part of frame."
-  },
-  {
-   "verse": 6,
-   "section": "1-14",
-   "principle": "And he said to them, \"Is it well with him?\" And they said, \"It is well, and look, Rachel his daughter is coming with the sheep.\"",
-   "image": "cand/04-06-rachel-coming-b.jpg",
+   "image": "04-06-rachel-coming.jpg",
    "shows": "A flock of white woolly sheep pouring down a hillside path toward a distant well with a young woman shepherd walking among them with her crook, seen from behind, afternoon light",
    "prompt": "A flock of white woolly sheep pouring down a hillside path toward a distant well with a young woman shepherd walking among them with her crook, seen from behind, afternoon light, upper part of frame."
   },
@@ -90,32 +56,15 @@
    "verse": 8,
    "section": "1-14",
    "principle": "And they said, \"We cannot, until all the flocks are gathered and they roll the stone off the mouth of the well; then we water the sheep.\"",
-   "image": "cand/05-08-stone-waits-a.jpg",
+   "image": "05-08-stone-waits.jpg",
    "shows": "Three shepherds sitting on the ground in the sun beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone while their flocks lie in the dust, all of them waiting, one looking up at the high sun",
    "prompt": "Three shepherds sitting on the ground in the sun beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone while their flocks lie in the dust, all of them waiting, one looking up at the high sun, upper part of frame."
   },
   {
-   "verse": 8,
-   "section": "1-14",
-   "principle": "And they said, \"We cannot, until all the flocks are gathered and they roll the stone off the mouth of the well; then we water the sheep.\"",
-   "image": "cand/05-08-stone-waits-b.jpg",
-   "shows": "Close view of one large flat round grey stone covering the mouth of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, a shepherd's staff leaning on it, sheep lying beside it, no people, afternoon light",
-   "prompt": "Close view of one large flat round grey stone covering the mouth of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, a shepherd's staff leaning on it, sheep lying beside it, no people, afternoon light, upper part of frame.",
-   "people": false
-  },
-  {
    "verse": 10,
    "section": "1-14",
    "principle": "And when Jacob saw Rachel the daughter of Laban, his mother's brother, and the sheep of Laban, his mother's brother, Jacob came close and rolled the stone off the mouth of the well and watered the sheep of Laban, his mother's brother.",
-   "image": "cand/06-10-rolls-the-stone-a.jpg",
-   "shows": "A lone young man with his shoulder against the great flat round grey stone of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, heaving it over with all his strength, shepherds watching in amazement behind him, flocks around",
-   "prompt": "A lone young man with his shoulder against the great flat round grey stone of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, heaving it over with all his strength, shepherds watching in amazement behind him, flocks around, upper part of frame."
-  },
-  {
-   "verse": 10,
-   "section": "1-14",
-   "principle": "And when Jacob saw Rachel the daughter of Laban, his mother's brother, and the sheep of Laban, his mother's brother, Jacob came close and rolled the stone off the mouth of the well and watered the sheep of Laban, his mother's brother.",
-   "image": "cand/06-10-rolls-the-stone-b.jpg",
+   "image": "06-10-rolls-the-stone.jpg",
    "shows": "Close side view of a young man's arms and shoulder straining against a huge flat round grey stone as it rolls off the mouth of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, the dark water opening below, flocks behind",
    "prompt": "Close side view of a young man's arms and shoulder straining against a huge flat round grey stone as it rolls off the mouth of a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, the dark water opening below, flocks behind, upper part of frame."
   },
@@ -123,31 +72,15 @@
    "verse": 11,
    "section": "1-14",
    "principle": "And Jacob kissed Rachel, and he lifted his voice and wept.",
-   "image": "cand/07-11-weeps-a.jpg",
+   "image": "07-11-weeps.jpg",
    "shows": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack standing beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket with both hands over his face weeping, tears on his fingers, a young woman with a shepherd's crook standing close in front of him, her hand lifted in surprise, flocks of white woolly sheep around them",
    "prompt": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack standing beside a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket with both hands over his face weeping, tears on his fingers, a young woman with a shepherd's crook standing close in front of him, her hand lifted in surprise, flocks of white woolly sheep around them, upper part of frame."
   },
   {
-   "verse": 11,
-   "section": "1-14",
-   "principle": "And Jacob kissed Rachel, and he lifted his voice and wept.",
-   "image": "cand/07-11-weeps-b.jpg",
-   "shows": "Close view of a young man's face, tearful and smiling at once, head tipped back a little, golden afternoon light",
-   "prompt": "Close view of a young man's face, tearful and smiling at once, head tipped back a little, golden afternoon light, upper part of frame."
-  },
-  {
    "verse": 12,
    "section": "1-14",
    "principle": "And Jacob told Rachel that he was her father's brother and that he was Rebekah's son, and she ran and told her father.",
-   "image": "cand/08-12-ran-home-a.jpg",
-   "shows": "A young woman running along a path across a green field toward a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), her hair and shawl flying, small figure, afternoon light",
-   "prompt": "A young woman running along a path across a green field toward a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), her hair and shawl flying, small figure, afternoon light, upper part of frame."
-  },
-  {
-   "verse": 12,
-   "section": "1-14",
-   "principle": "And Jacob told Rachel that he was her father's brother and that he was Rebekah's son, and she ran and told her father.",
-   "image": "cand/08-12-ran-home-b.jpg",
+   "image": "08-12-ran-home.jpg",
    "shows": "A young woman running up to an older man who stands at the heavy timber gate of a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), telling him the news with both hands out, seen from the side, no church or steeple",
    "prompt": "A young woman running up to an older man who stands at the heavy timber gate of a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), telling him the news with both hands out, seen from the side, no church or steeple, upper part of frame."
   },
@@ -155,15 +88,7 @@
    "verse": 13,
    "section": "1-14",
    "principle": "And when Laban heard the news of Jacob, his sister's son, he ran to meet him and embraced him and kissed him and brought him into his house. And he recounted all these things to Laban.",
-   "image": "cand/09-13-laban-embrace-a.jpg",
-   "shows": "An older man running down a country road with both arms flung open to meet a young traveler, a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) on a hill behind him, afternoon light",
-   "prompt": "An older man running down a country road with both arms flung open to meet a young traveler, a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) on a hill behind him, afternoon light, upper part of frame."
-  },
-  {
-   "verse": 13,
-   "section": "1-14",
-   "principle": "And when Laban heard the news of Jacob, his sister's son, he ran to meet him and embraced him and kissed him and brought him into his house. And he recounted all these things to Laban.",
-   "image": "cand/09-13-laban-embrace-b.jpg",
+   "image": "09-13-laban-embrace.jpg",
    "shows": "Two men embracing in the middle of a country road, the older man's hands on the younger man's shoulders, seen from the side, tearful joy, afternoon light",
    "prompt": "Two men embracing in the middle of a country road, the older man's hands on the younger man's shoulders, seen from the side, tearful joy, afternoon light, upper part of frame."
   },
@@ -171,32 +96,16 @@
    "verse": 14,
    "section": "1-14",
    "principle": "And Laban said to him, \"Surely you are my bone and my flesh.\" And he stayed with him a full month.",
-   "image": "cand/10-14-full-month-a.jpg",
+   "image": "10-14-full-month.jpg",
    "shows": "A huge full moon rising over a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) with a lit window glowing in one house, a long quiet evening, no people",
    "prompt": "A huge full moon rising over a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) with a lit window glowing in one house, a long quiet evening, no people, upper part of frame.",
    "people": false
   },
   {
-   "verse": 14,
-   "section": "1-14",
-   "principle": "And Laban said to him, \"Surely you are my bone and my flesh.\" And he stayed with him a full month.",
-   "image": "cand/10-14-full-month-b.jpg",
-   "shows": "Two men working side by side in a green field in the morning, an older man and a younger man, with a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) behind them, bonded, easy together",
-   "prompt": "Two men working side by side in a green field in the morning, an older man and a younger man, with a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) behind them, bonded, easy together, upper part of frame."
-  },
-  {
    "verse": 15,
    "section": "15-20",
    "principle": "And Laban said to Jacob, \"Is it because you are my brother that you should serve me for nothing? Tell me what your wages will be.\"",
-   "image": "cand/11-15-wages-a.jpg",
-   "shows": "An older man across a plain wooden table pushing his open hand toward a younger man and asking, a few silver coins on the table between them, plain room, window light",
-   "prompt": "An older man across a plain wooden table pushing his open hand toward a younger man and asking, a few silver coins on the table between them, plain room, window light, upper part of frame."
-  },
-  {
-   "verse": 15,
-   "section": "15-20",
-   "principle": "And Laban said to Jacob, \"Is it because you are my brother that you should serve me for nothing? Tell me what your wages will be.\"",
-   "image": "cand/11-15-wages-b.jpg",
+   "image": "11-15-wages.jpg",
    "shows": "A young man and an older man sitting across a table in the yard of a farm, the older man gesturing with one open hand to name a price, a flock of sheep behind them",
    "prompt": "A young man and an older man sitting across a table in the yard of a farm, the older man gesturing with one open hand to name a price, a flock of sheep behind them, upper part of frame."
   },
@@ -204,15 +113,7 @@
    "verse": 17,
    "section": "15-20",
    "principle": "And Leah's eyes were tender, but Rachel was beautiful in form and beautiful in appearance.",
-   "image": "cand/12-17-two-sisters-a.jpg",
-   "shows": "Two young women walking side by side down a country lane, seen from behind, one slightly taller and with a bright confident step, the other with a gentler, slower gait, morning light",
-   "prompt": "Two young women walking side by side down a country lane, seen from behind, one slightly taller and with a bright confident step, the other with a gentler, slower gait, morning light, upper part of frame."
-  },
-  {
-   "verse": 17,
-   "section": "15-20",
-   "principle": "And Leah's eyes were tender, but Rachel was beautiful in form and beautiful in appearance.",
-   "image": "cand/12-17-two-sisters-b.jpg",
+   "image": "12-17-two-sisters.jpg",
    "shows": "Close view of a young woman's gentle tender eyes, soft and a little weary, looking quietly down, soft window light, upper part of frame",
    "prompt": "Close view of a young woman's gentle tender eyes, soft and a little weary, looking quietly down, soft window light, upper part of frame, upper part of frame."
   },
@@ -220,97 +121,48 @@
    "verse": 18,
    "section": "15-20",
    "principle": "And Jacob loved Rachel, and he said, \"I will serve you seven years for Rachel, your younger daughter.\"",
-   "image": "cand/13-18-seven-years-love-a.jpg",
+   "image": "13-18-seven-years-love.jpg",
    "shows": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack leaning on a shepherd's staff in a green pasture, gazing across the field at a young woman with a flock in the far distance, longing in his face, seen from the side, afternoon light",
    "prompt": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack leaning on a shepherd's staff in a green pasture, gazing across the field at a young woman with a flock in the far distance, longing in his face, seen from the side, afternoon light, upper part of frame."
-  },
-  {
-   "verse": 18,
-   "section": "15-20",
-   "principle": "And Jacob loved Rachel, and he said, \"I will serve you seven years for Rachel, your younger daughter.\"",
-   "image": "cand/13-18-seven-years-love-b.jpg",
-   "shows": "A young man whistling as he works with a shepherd's crook on a hillside, glancing up and smiling as a young woman waves to him from far across the valley, bright morning light",
-   "prompt": "A young man whistling as he works with a shepherd's crook on a hillside, glancing up and smiling as a young woman waves to him from far across the valley, bright morning light, upper part of frame."
   },
   {
    "verse": 20,
    "section": "15-20",
    "principle": "And Jacob served seven years for Rachel, and they were in his eyes like a few days, because of his love for her.",
-   "image": "cand/14-20-seven-years-pass-a.jpg",
+   "image": "14-20-seven-years-pass.jpg",
    "shows": "A wide field with the path of the sun shown as seven bright overlapping arcs across the sky above, one small man tending sheep far below, a very wide sky",
    "prompt": "A wide field with the path of the sun shown as seven bright overlapping arcs across the sky above, one small man tending sheep far below, a very wide sky, upper part of frame.",
    "people": false
   },
   {
-   "verse": 20,
-   "section": "15-20",
-   "principle": "And Jacob served seven years for Rachel, and they were in his eyes like a few days, because of his love for her.",
-   "image": "cand/14-20-seven-years-pass-b.jpg",
-   "shows": "The same single tree on a hill in a wide landscape shown with spring blossom on one half and bare winter branches on the other half, a young man with a crook walking past below, seen small",
-   "prompt": "The same single tree on a hill in a wide landscape shown with spring blossom on one half and bare winter branches on the other half, a young man with a crook walking past below, seen small, upper part of frame."
-  },
-  {
    "verse": 22,
    "section": "21-30",
    "principle": "And Laban gathered all the men of the place and held a feast.",
-   "image": "cand/15-22-the-feast-a.jpg",
+   "image": "15-22-the-feast.jpg",
    "shows": "A long outdoor feast table at dusk crowded with men sitting and laughing, strings of lanterns overhead, in the yard of a farm beside a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower)",
    "prompt": "A long outdoor feast table at dusk crowded with men sitting and laughing, strings of lanterns overhead, in the yard of a farm beside a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower), upper part of frame."
   },
   {
-   "verse": 22,
-   "section": "21-30",
-   "principle": "And Laban gathered all the men of the place and held a feast.",
-   "image": "cand/15-22-the-feast-b.jpg",
-   "shows": "Many men's raised hands holding cups together in a toast over a long table, lantern light, upper part of frame",
-   "prompt": "Many men's raised hands holding cups together in a toast over a long table, lantern light, upper part of frame, upper part of frame."
-  },
-  {
    "verse": 23,
    "section": "21-30",
    "principle": "And in the evening he took Leah his daughter and brought her to him, and he slept with her.",
-   "image": "cand/16-23-veiled-bride-a.jpg",
+   "image": "16-23-veiled-bride.jpg",
    "shows": "A veiled bride led by the arm by an older man across a dark yard toward a lit tent door at night, seen from behind, lantern glow, hushed and quiet",
    "prompt": "A veiled bride led by the arm by an older man across a dark yard toward a lit tent door at night, seen from behind, lantern glow, hushed and quiet, upper part of frame."
   },
   {
-   "verse": 23,
-   "section": "21-30",
-   "principle": "And in the evening he took Leah his daughter and brought her to him, and he slept with her.",
-   "image": "cand/16-23-veiled-bride-b.jpg",
-   "shows": "A tent door flap held closed from within, warm lamp glow along its edge, a small plain weathered tan canvas tent on a simple wooden pole frame dark around it, night, a pair of sandals outside the door, no people",
-   "prompt": "A tent door flap held closed from within, warm lamp glow along its edge, a small plain weathered tan canvas tent on a simple wooden pole frame dark around it, night, a pair of sandals outside the door, no people, upper part of frame.",
-   "people": false
-  },
-  {
    "verse": 25,
    "section": "21-30",
    "principle": "And in the morning, look, it was Leah. And he said to Laban, \"What is this you have done to me? Was it not for Rachel that I served with you? And why have you deceived me?\"",
-   "image": "cand/17-25-it-was-leah-a.jpg",
+   "image": "17-25-it-was-leah.jpg",
    "shows": "A young man standing at the door of a small plain weathered tan canvas tent on a simple wooden pole frame in morning light, stunned, one hand gripping the door post, looking back over his shoulder into the dim tent, seen from the side",
    "prompt": "A young man standing at the door of a small plain weathered tan canvas tent on a simple wooden pole frame in morning light, stunned, one hand gripping the door post, looking back over his shoulder into the dim tent, seen from the side, upper part of frame."
   },
   {
-   "verse": 25,
-   "section": "21-30",
-   "principle": "And in the morning, look, it was Leah. And he said to Laban, \"What is this you have done to me? Was it not for Rachel that I served with you? And why have you deceived me?\"",
-   "image": "cand/17-25-it-was-leah-b.jpg",
-   "shows": "A man's hand holding a bridal veil, folded back, in morning light, a woman's shape sitting in the shadows behind, upper part of frame",
-   "prompt": "A man's hand holding a bridal veil, folded back, in morning light, a woman's shape sitting in the shadows behind, upper part of frame, upper part of frame."
-  },
-  {
    "verse": 26,
    "section": "21-30",
    "principle": "And Laban said, \"It is not done so in our place, to give the younger before the firstborn.",
-   "image": "cand/18-26-firstborn-first-a.jpg",
-   "shows": "Two loaves on a plain table, one large and one small, an older man's hand pressing the large loaf forward to go first, a younger man staring at it with a frown, morning light",
-   "prompt": "Two loaves on a plain table, one large and one small, an older man's hand pressing the large loaf forward to go first, a younger man staring at it with a frown, morning light, upper part of frame."
-  },
-  {
-   "verse": 26,
-   "section": "21-30",
-   "principle": "And Laban said, \"It is not done so in our place, to give the younger before the firstborn.",
-   "image": "cand/18-26-firstborn-first-b.jpg",
+   "image": "18-26-laban-answers.jpg",
    "shows": "An older man standing calmly with open palms facing a furious younger man who grips the back of a chair, in the yard of a farm with a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) behind, daylight",
    "prompt": "An older man standing calmly with open palms facing a furious younger man who grips the back of a chair, in the yard of a farm with a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower) behind, daylight, upper part of frame."
   },
@@ -318,31 +170,15 @@
    "verse": 27,
    "section": "21-30",
    "principle": "Complete this one's week, and we will give you that one too, for the service that you will do with me for another seven years.\"",
-   "image": "cand/19-27-week-completed-a.jpg",
+   "image": "19-27-week-completed.jpg",
    "shows": "Seven oil lamps in a row on a long wooden shelf, all lit, flames steady, a young man's hand lighting the seventh, upper part of frame, quiet night",
    "prompt": "Seven oil lamps in a row on a long wooden shelf, all lit, flames steady, a young man's hand lighting the seventh, upper part of frame, quiet night, upper part of frame."
   },
   {
-   "verse": 27,
-   "section": "21-30",
-   "principle": "Complete this one's week, and we will give you that one too, for the service that you will do with me for another seven years.\"",
-   "image": "cand/19-27-week-completed-b.jpg",
-   "shows": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack working with a flock in a field at dusk, looking tired and patient, tending the sheep with another long road of work ahead",
-   "prompt": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack working with a flock in a field at dusk, looking tired and patient, tending the sheep with another long road of work ahead, upper part of frame."
-  },
-  {
    "verse": 30,
    "section": "21-30",
    "principle": "And he slept with Rachel too, and he loved Rachel too, more than Leah, and he served with him another seven years.",
-   "image": "cand/20-30-two-wives-two-tents-a.jpg",
-   "shows": "Two small plain weathered tan canvas tents on simple wooden pole frames side by side at dusk, one glowing warmly with a lamp and a young man at its door, the other dim and quiet beside it, wide view",
-   "prompt": "Two small plain weathered tan canvas tents on simple wooden pole frames side by side at dusk, one glowing warmly with a lamp and a young man at its door, the other dim and quiet beside it, wide view, upper part of frame."
-  },
-  {
-   "verse": 30,
-   "section": "21-30",
-   "principle": "And he slept with Rachel too, and he loved Rachel too, more than Leah, and he served with him another seven years.",
-   "image": "cand/20-30-two-wives-two-tents-b.jpg",
+   "image": "20-30-hand-in-hand.jpg",
    "shows": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack and a young woman walking hand in hand through a flock of white woolly sheep at sunset in a green pasture, seen from behind",
    "prompt": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack and a young woman walking hand in hand through a flock of white woolly sheep at sunset in a green pasture, seen from behind, upper part of frame."
   },
@@ -350,81 +186,41 @@
    "verse": 31,
    "section": "31-35",
    "principle": "And Yahweh saw that Leah was hated, and he opened her womb, but Rachel was barren.",
-   "image": "cand/21-31-leah-unloved-a.jpg",
+   "image": "21-31-leah-unloved.jpg",
    "shows": "A woman sitting alone on a stool at the edge of a yard, hands folded, looking toward a far-off couple laughing together beside a small plain weathered tan canvas tent on a simple wooden pole frame, seen from behind, evening light",
    "prompt": "A woman sitting alone on a stool at the edge of a yard, hands folded, looking toward a far-off couple laughing together beside a small plain weathered tan canvas tent on a simple wooden pole frame, seen from behind, evening light, upper part of frame."
   },
   {
-   "verse": 31,
-   "section": "31-35",
-   "principle": "And Yahweh saw that Leah was hated, and he opened her womb, but Rachel was barren.",
-   "image": "cand/21-31-leah-unloved-b.jpg",
-   "shows": "A woman's hand resting gently on her belly, soft light falling on her from above, plain room, close view",
-   "prompt": "A woman's hand resting gently on her belly, soft light falling on her from above, plain room, close view, upper part of frame."
-  },
-  {
    "verse": 32,
    "section": "31-35",
    "principle": "And Leah conceived and gave birth to a son, and she named him Reuben, for she said, \"Yahweh has seen my affliction, for my husband will now love me.\"",
-   "image": "cand/22-32-reuben-a.jpg",
+   "image": "22-32-reuben.jpg",
    "shows": "A young mother holding a newborn in her arms at a tent door, looking up at the sky with hope in her eyes, soft dawn light, seen from the side",
    "prompt": "A young mother holding a newborn in her arms at a tent door, looking up at the sky with hope in her eyes, soft dawn light, seen from the side, upper part of frame."
   },
   {
-   "verse": 32,
-   "section": "31-35",
-   "principle": "And Leah conceived and gave birth to a son, and she named him Reuben, for she said, \"Yahweh has seen my affliction, for my husband will now love me.\"",
-   "image": "cand/22-32-reuben-b.jpg",
-   "shows": "Close view of a mother's hands holding a newborn wrapped in plain cloth, her tired smile above, soft sunlight",
-   "prompt": "Close view of a mother's hands holding a newborn wrapped in plain cloth, her tired smile above, soft sunlight, upper part of frame."
-  },
-  {
    "verse": 33,
    "section": "31-35",
    "principle": "And she conceived again and gave birth to a son, and she said, \"Because Yahweh heard that I am hated, he has given me this one too.\" And she named him Simeon.",
-   "image": "cand/23-33-simeon-heard-a.jpg",
+   "image": "23-33-simeon-heard.jpg",
    "shows": "A woman holding a baby in one arm and a toddler at her skirts, one hand cupped behind her ear as if listening to the open sky, outside a small plain weathered tan canvas tent on a simple wooden pole frame in the evening",
    "prompt": "A woman holding a baby in one arm and a toddler at her skirts, one hand cupped behind her ear as if listening to the open sky, outside a small plain weathered tan canvas tent on a simple wooden pole frame in the evening, upper part of frame."
   },
   {
-   "verse": 33,
-   "section": "31-35",
-   "principle": "And she conceived again and gave birth to a son, and she said, \"Because Yahweh heard that I am hated, he has given me this one too.\" And she named him Simeon.",
-   "image": "cand/23-33-simeon-heard-b.jpg",
-   "shows": "A woman with a baby on her hip standing in a quiet yard with her head tilted toward the open sky listening, evening light, seen from behind",
-   "prompt": "A woman with a baby on her hip standing in a quiet yard with her head tilted toward the open sky listening, evening light, seen from behind, upper part of frame."
-  },
-  {
    "verse": 34,
    "section": "31-35",
    "principle": "And she conceived again and gave birth to a son, and she said, \"Now, this time, my husband will be joined to me, because I have borne him three sons.\" That is why he was named Levi.",
-   "image": "cand/24-34-levi-joined-a.jpg",
+   "image": "24-34-levi-joined.jpg",
    "shows": "A man and a woman side by side outside a small plain weathered tan canvas tent on a simple wooden pole frame, a small toddler between them holding a hand of each, the three joined by their hands, evening light, seen from behind",
    "prompt": "A man and a woman side by side outside a small plain weathered tan canvas tent on a simple wooden pole frame, a small toddler between them holding a hand of each, the three joined by their hands, evening light, seen from behind, upper part of frame."
   },
   {
-   "verse": 34,
-   "section": "31-35",
-   "principle": "And she conceived again and gave birth to a son, and she said, \"Now, this time, my husband will be joined to me, because I have borne him three sons.\" That is why he was named Levi.",
-   "image": "cand/24-34-levi-joined-b.jpg",
-   "shows": "A woman's hand and a man's hand clasped together over a baby's blanket, close view, soft light",
-   "prompt": "A woman's hand and a man's hand clasped together over a baby's blanket, close view, soft light, upper part of frame."
-  },
-  {
    "verse": 35,
    "section": "31-35",
    "principle": "And she conceived again and gave birth to a son, and she said, \"This time I will praise Yahweh.\" That is why she named him Judah. And she stopped bearing children.",
-   "image": "cand/25-35-judah-praise-a.jpg",
+   "image": "25-35-judah-praise.jpg",
    "shows": "A woman standing on a hilltop lifting her baby high toward the rising sun with both arms raised in joy, seen from below, a small plain weathered tan canvas tent on a simple wooden pole frame small behind her",
    "prompt": "A woman standing on a hilltop lifting her baby high toward the rising sun with both arms raised in joy, seen from below, a small plain weathered tan canvas tent on a simple wooden pole frame small behind her, upper part of frame."
-  },
-  {
-   "verse": 35,
-   "section": "31-35",
-   "principle": "And she conceived again and gave birth to a son, and she said, \"This time I will praise Yahweh.\" That is why she named him Judah. And she stopped bearing children.",
-   "image": "cand/25-35-judah-praise-b.jpg",
-   "shows": "A row of four small boys of different heights standing on the step of a small plain weathered tan canvas tent on a simple wooden pole frame, a mother kneeling and hugging them from behind, morning light",
-   "prompt": "A row of four small boys of different heights standing on the step of a small plain weathered tan canvas tent on a simple wooden pole frame, a mother kneeling and hugging them from behind, morning light, upper part of frame."
   }
  ]
 }
