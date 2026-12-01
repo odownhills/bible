@@ -1,0 +1,81 @@
+{
+  "book": "Isaiah",
+  "chapter": 21,
+  "summary": "A hard vision shakes the prophet: a watchman sees riders announce that Babylon has fallen; Edom asks the watchman about the night; Arabia's caravans flee, and Kedar's glory will end within a year.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "An oracle on the wilderness of the sea: a harsh vision of betrayal; Elam and Media go up; the prophet writhes like a woman in labor.",
+      "themes": [
+        "oracle against Babylon",
+        "a hard vision",
+        "the prophet in anguish",
+        "labor pains",
+        "Elam and Media",
+        "feasting before disaster",
+        "anoint the shield"
+      ],
+      "people": [
+        "the prophet",
+        "Elam",
+        "Media"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-10",
+      "about": "A watchman, posted at the Lord's command, stands day and night until riders come saying Babylon has fallen and its idols are shattered.",
+      "themes": [
+        "the watchman",
+        "fall of Babylon",
+        "idols shattered",
+        "waiting for news",
+        "a true message from God",
+        "threshing as judgment"
+      ],
+      "people": [
+        "the Lord",
+        "the watchman",
+        "Yahweh of hosts"
+      ],
+      "events": [
+        "Babylon has fallen"
+      ]
+    },
+    {
+      "verses": "11-12",
+      "about": "An oracle on Dumah: someone calls from Seir, Watchman, what of the night? He answers that morning comes and also night; ask again, come back.",
+      "themes": [
+        "oracle against Edom",
+        "the watchman",
+        "what of the night",
+        "waiting through darkness",
+        "asking again"
+      ],
+      "people": [
+        "the watchman"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-17",
+      "about": "An oracle on Arabia: Dedanite caravans hide in the thickets, Tema brings water and bread to fugitives fleeing the sword; within a year Kedar's glory will end.",
+      "themes": [
+        "oracle against Arabia",
+        "refugees",
+        "hospitality to fugitives",
+        "flight from the sword",
+        "a set time",
+        "glory brought low",
+        "the remnant"
+      ],
+      "people": [
+        "the Lord",
+        "Yahweh the God of Israel"
+      ],
+      "events": [
+        "Kedar's glory ends within a year"
+      ]
+    }
+  ]
+}
