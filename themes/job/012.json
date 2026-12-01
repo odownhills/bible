@@ -1,0 +1,59 @@
+{
+  "book": "Job",
+  "chapter": 12,
+  "summary": "Job mocks his friends' wisdom, says the righteous man is a laughingstock while robbers are secure, and describes God's unchallengeable power over creation, rulers and nations.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Job says his friends think wisdom will die with them; yet a righteous, blameless man is a laughingstock while those who provoke God live at ease.",
+      "themes": [
+        "sarcasm",
+        "the innocent suffer",
+        "the wicked prosper",
+        "mocked by friends",
+        "contempt for the afflicted",
+        "the righteous mocked"
+      ],
+      "people": [
+        "Job"
+      ],
+      "events": [
+        "Job answers Zophar"
+      ]
+    },
+    {
+      "verses": "7-12",
+      "about": "Job says the beasts, birds and fish know the hand of Yahweh has done this; in his hand is every life; wisdom is with the aged.",
+      "themes": [
+        "creation teaches",
+        "the hand of God",
+        "God holds all life",
+        "testing words",
+        "wisdom of the aged"
+      ],
+      "people": [
+        "Job",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-25",
+      "about": "Job says wisdom and might are God's: he sends drought and flood, strips counselors, judges, kings and priests, and raises and destroys nations.",
+      "themes": [
+        "God's power",
+        "wisdom belongs to God",
+        "God humbles rulers",
+        "God overthrows kings",
+        "God rules the nations",
+        "God reveals hidden things",
+        "God makes leaders foolish"
+      ],
+      "people": [
+        "Job",
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}
