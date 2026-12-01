@@ -1,0 +1,35 @@
+{
+  "book": "2 Kings",
+  "chapter": 11,
+  "summary": "Athaliah kills the royal offspring and reigns, but Joash is hidden six years in Yahweh's house; Jehoiada crowns him, Athaliah is killed, a covenant is made and Baal's house torn down.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "When Ahaziah dies, his mother Athaliah destroys all the royal offspring; his sister Jehosheba steals away the infant Joash and hides him in Yahweh's house six years.",
+      "themes": ["a usurping queen", "murder of a royal house", "a child hidden and saved", "courage of a woman", "a lamp for David", "preserving life"],
+      "people": ["Athaliah", "Jehosheba", "Joash"],
+      "events": ["Athaliah kills the royal family", "Joash is hidden in the temple"]
+    },
+    {
+      "verses": "4-12",
+      "about": "In the seventh year Jehoiada the priest binds the commanders by oath, arms the guards with King David's spears and shields, and crowns and anoints Joash with the testimony.",
+      "themes": ["anointing a king", "a priest leads", "covenant", "oath", "the testimony", "guarding the king", "long live the king", "the line of David"],
+      "people": ["Jehoiada", "the commanders of hundreds", "the guards", "Joash"],
+      "events": ["Joash is crowned king"]
+    },
+    {
+      "verses": "13-16",
+      "about": "Athaliah hears the noise, sees the king by the pillar and the people rejoicing, cries conspiracy, and is taken out and killed at the horses' entrance to the palace.",
+      "themes": ["death of a usurper", "rejoicing", "conspiracy", "trumpets", "holiness of God's house", "justice"],
+      "people": ["Athaliah", "Jehoiada", "the people of the land"],
+      "events": ["Athaliah is killed"]
+    },
+    {
+      "verses": "17-21",
+      "about": "Jehoiada makes a covenant between Yahweh, king and people; the people tear down Baal's house and kill Mattan its priest, the king takes the throne, and Joash is seven.",
+      "themes": ["covenant renewal", "a people belonging to Yahweh", "destroying idols", "Baal", "rejoicing", "the city at rest", "a child king"],
+      "people": ["Jehoiada", "the people of the land", "Mattan", "Joash"],
+      "events": ["Jehoiada's covenant", "the house of Baal is torn down", "Joash takes the throne"]
+    }
+  ]
+}
