@@ -1,0 +1,35 @@
+{
+  "book": "Jeremiah",
+  "chapter": 17,
+  "summary": "Judah's sin is engraved on their hearts; cursed is the one who trusts in man and blessed the one who trusts Yahweh; Jeremiah prays for healing against his mockers, and the people are told to keep the sabbath.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Judah's sin is engraved with an iron pen on their hearts and altars; their children remember the Asherah poles; their treasures go as plunder and they will serve enemies.",
+      "themes": ["sin engraved on the heart", "Asherah poles", "high places", "plunder", "losing the inheritance", "exile", "anger of God"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "5-11",
+      "about": "Cursed is the man who trusts in man, like a desert shrub; blessed is he who trusts Yahweh, a tree by water; the heart is deceitful; Yahweh tests it.",
+      "themes": ["trusting in man", "curse", "trust in God", "blessed is the one", "a tree by water", "the heart is deceitful", "God knows the heart", "God repays", "wealth gained unjustly"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "12-18",
+      "about": "Yahweh, hope of Israel, those who forsake you will be shamed; heal me and I will be healed; they mock, Where is Yahweh's word? Shame my persecutors, not me.",
+      "themes": ["the throne of glory", "the hope of Israel", "forsaking God", "spring of living water", "healing", "salvation", "mockery", "a prophet's complaint", "God is a refuge", "asking for vengeance"],
+      "people": ["Jeremiah", "Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "19-27",
+      "about": "Stand in the gates: do not carry burdens on the sabbath; keep it holy and kings will enter and the city stand forever; if not, fire will consume Jerusalem's gates.",
+      "themes": ["sabbath", "keeping the sabbath holy", "obedience", "stiff-necked people", "refusing to listen", "the line of David", "blessing for obedience", "offerings at the temple", "fire from God"],
+      "people": ["Yahweh", "Jeremiah", "the kings of Judah"],
+      "events": ["Jeremiah speaks at the city gates"]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "book": "Jeremiah",
+  "chapter": 10,
+  "summary": "Yahweh mocks idols made of wood and silver that cannot speak or walk, praises himself as the living God and maker of earth, foretells exile, and Jeremiah prays for correction with justice.",
+  "sections": [
+    {
+      "verses": "1-16",
+      "about": "Do not learn the nations' ways or fear heavenly signs; idols are scarecrows of wood and silver that cannot speak; Yahweh is the true, living God who made the earth.",
+      "themes": ["do not learn the nations' ways", "signs in the heavens", "idols", "idols cannot speak", "craftsmanship", "none like Yahweh", "God as king", "the living God", "God as creator", "gods that perish", "the portion of Jacob"],
+      "people": ["Yahweh", "Yahweh of hosts"],
+      "events": []
+    },
+    {
+      "verses": "17-22",
+      "about": "Gather your belongings, besieged one; Yahweh will sling out the land's inhabitants; woe for my wound, my tent destroyed; the shepherds are senseless; a tumult comes from the north.",
+      "themes": ["siege", "exile", "woe to me", "a wound that will not heal", "the tent destroyed", "foolish shepherds", "not seeking God", "disaster from the north"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "23-25",
+      "about": "I know, Yahweh, a man's way is not his own; correct me with justice, not in anger; pour out your wrath on nations that do not know you.",
+      "themes": ["human ignorance", "God directs one's steps", "discipline", "correct me with justice", "anger of God", "judgment on the nations", "prayer"],
+      "people": ["Jeremiah", "Yahweh"],
+      "events": []
+    }
+  ]
+}

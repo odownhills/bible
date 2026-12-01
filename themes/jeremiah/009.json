@@ -1,0 +1,35 @@
+{
+  "book": "Jeremiah",
+  "chapter": 9,
+  "summary": "Jeremiah weeps for his people, full of deceit and slander; Yahweh will make Jerusalem a ruin for forsaking his law, calls for mourning women, and says to boast only in knowing him.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "Jeremiah wishes his eyes were a fountain of tears and that he could leave his people; their tongues are bows of lies; no brother can be trusted.",
+      "themes": ["weeping", "anguish of a prophet", "wishing to flee", "adultery", "the tongue", "lies", "do not trust a brother", "slander", "deception", "refining", "God avenges"],
+      "people": ["Jeremiah", "Yahweh of hosts"],
+      "events": []
+    },
+    {
+      "verses": "10-16",
+      "about": "Jerusalem will become a heap and lair of jackals; why? They forsook my law and followed the Baals; I will feed them wormwood and scatter them among the nations.",
+      "themes": ["lament", "devastation", "Jerusalem a ruin", "why judgment came", "forsaking the law", "stubborn heart", "Baal", "sins of the fathers", "bitter water", "scattered among the nations"],
+      "people": ["Yahweh", "Yahweh of hosts"],
+      "events": []
+    },
+    {
+      "verses": "17-22",
+      "about": "Call the mourning women to wail; a cry is heard from Zion; teach your daughters lament, for death has climbed through our windows and corpses lie like dung.",
+      "themes": ["mourning women", "lament", "weeping", "shame", "exile", "death climbs through windows", "unburied dead"],
+      "people": ["Yahweh of hosts", "the mourning women"],
+      "events": []
+    },
+    {
+      "verses": "23-26",
+      "about": "Let not the wise boast in wisdom, nor the mighty in might, nor the rich in riches, but in knowing me, Yahweh who does steadfast love, justice and righteousness.",
+      "themes": ["boasting", "knowing God", "steadfast love", "justice", "righteousness", "pride", "circumcision of the heart", "uncircumcised in heart", "judgment on the nations"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

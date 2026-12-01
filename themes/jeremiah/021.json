@@ -1,0 +1,28 @@
+{
+  "book": "Jeremiah",
+  "chapter": 21,
+  "summary": "When Zedekiah asks Jeremiah to inquire of Yahweh about Nebuchadnezzar's attack, Yahweh says he himself will fight against Jerusalem, sets before the people the way of life and death, and calls the house of David to justice.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Zedekiah sends Pashhur and Zephaniah to ask Yahweh for a wonder against Nebuchadnezzar; Yahweh answers he will fight against the city himself and give Zedekiah to Babylon.",
+      "themes": ["a king seeks a prophet", "asking God", "Babylon", "siege", "God fights against his people", "anger of God", "a strong hand", "sword, famine and plague", "no pity"],
+      "people": ["Zedekiah", "Pashhur son of Malchiah", "Zephaniah son of Maaseiah", "Jeremiah", "Yahweh", "Nebuchadnezzar"],
+      "events": ["Zedekiah consults Jeremiah", "the siege of Jerusalem"]
+    },
+    {
+      "verses": "8-10",
+      "about": "I set before you the way of life and the way of death: whoever stays in the city dies; whoever surrenders to the Chaldeans lives, his life as plunder.",
+      "themes": ["the way of life and death", "surrender to Babylon", "life as a prize", "God sets his face against", "the city burned", "choosing life"],
+      "people": ["Yahweh", "the Chaldeans"],
+      "events": []
+    },
+    {
+      "verses": "11-14",
+      "about": "House of David, do justice every morning and rescue the robbed from the oppressor, or my wrath burns; I am against you who say, Who can come against us?",
+      "themes": ["the line of David", "justice", "rescue the oppressed", "anger of God", "false security", "God repays", "fire from God"],
+      "people": ["Yahweh", "the house of David"],
+      "events": []
+    }
+  ]
+}

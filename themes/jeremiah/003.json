@@ -1,0 +1,35 @@
+{
+  "book": "Jeremiah",
+  "chapter": 3,
+  "summary": "Yahweh compares faithless Israel and treacherous Judah to an unfaithful wife, calls his backsliding children to return, promises shepherds after his heart, and the people confess their shame.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Can a divorced wife who married another return? You played the prostitute with many lovers, so rain was withheld; yet you call me Father while doing evil.",
+      "themes": ["divorce", "spiritual prostitution", "defiling the land", "drought", "rain withheld", "shamelessness", "God as Father", "empty words"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "6-11",
+      "about": "In Josiah's days Yahweh says faithless Israel was sent away with a certificate of divorce, yet treacherous Judah saw it, did the same, and returned only in pretense.",
+      "themes": ["two sisters", "spiritual prostitution", "divorce", "high places", "pretended repentance", "a worse sinner than another", "adultery with stone and wood", "with all your heart"],
+      "people": ["Yahweh", "Jeremiah", "Josiah"],
+      "events": ["Israel is sent away"]
+    },
+    {
+      "verses": "12-18",
+      "about": "Return, faithless Israel, for I am merciful; acknowledge your guilt; I will bring you to Zion, give shepherds after my heart; the ark forgotten, Jerusalem called Yahweh's throne.",
+      "themes": ["repentance", "God's mercy", "confession of wrong", "God as husband", "shepherds after God's heart", "the ark forgotten", "Jerusalem the throne of Yahweh", "all nations gathered", "Israel and Judah reunited", "return from exile"],
+      "people": ["Yahweh", "Jeremiah"],
+      "events": []
+    },
+    {
+      "verses": "19-25",
+      "about": "I thought you would call me Father, but you betrayed me like a faithless wife; weeping is heard on the heights; the people return, confessing shame and sin since youth.",
+      "themes": ["God as Father", "betrayal", "unfaithfulness to God", "weeping", "forgetting God", "God heals backsliding", "repentance", "confession of wrong", "shame", "salvation"],
+      "people": ["Yahweh", "the children of Israel"],
+      "events": []
+    }
+  ]
+}
