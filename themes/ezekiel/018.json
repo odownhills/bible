@@ -1,0 +1,35 @@
+{
+  "book": "Ezekiel",
+  "chapter": 18,
+  "summary": "Yahweh rejects the proverb of sour grapes: each person dies for his own sin and lives by his own righteousness, and he takes no pleasure in anyone's death, so turn and live.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Yahweh forbids the proverb that fathers eat sour grapes and children's teeth are set on edge: all lives are his, and the soul that sins will die.",
+      "themes": ["a proverb rejected", "sins of fathers on children", "each dies for his own sin", "all souls belong to God", "personal responsibility"],
+      "people": ["Yahweh", "Ezekiel"],
+      "events": []
+    },
+    {
+      "verses": "5-20",
+      "about": "A righteous man who keeps from idols, adultery, robbery and interest, and feeds the hungry, lives; his violent son dies; a grandson who refuses his father's sins lives.",
+      "themes": ["righteousness and justice", "care for the poor", "lending without interest", "idols", "adultery", "robbery", "violence", "a son unlike his father", "each dies for his own sin"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "21-29",
+      "about": "A wicked man who turns will live and his sins are not remembered; a righteous man who turns to evil dies; Israel says the Lord's way is not fair.",
+      "themes": ["repentance", "turning from evil", "falling away from righteousness", "God's pleasure in life", "God seems unjust", "sins not remembered", "God is just"],
+      "people": ["Yahweh", "the house of Israel"],
+      "events": []
+    },
+    {
+      "verses": "30-32",
+      "about": "Yahweh will judge each by his ways: turn, cast away your transgressions, make yourselves a new heart and new spirit; why will you die? Turn and live.",
+      "themes": ["return to God", "a new heart", "a new spirit", "God takes no pleasure in death", "God as judge", "call to repentance"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

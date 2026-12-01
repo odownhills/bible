@@ -1,0 +1,28 @@
+{
+  "book": "Ezekiel",
+  "chapter": 31,
+  "summary": "Pharaoh is asked whom he resembles: Assyria was a towering cedar in Lebanon, envied by Eden's trees, cut down for its pride and sent to Sheol, and so will Pharaoh and his multitude be.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "In the eleventh year: Assyria was a cedar in Lebanon, fed by the deep, sheltering birds, beasts and nations, so beautiful that all the trees of Eden envied it.",
+      "themes": ["cedar", "Assyria", "a great tree", "the garden of God", "Eden", "birds find shelter", "envy", "beauty"],
+      "people": ["Yahweh", "Ezekiel", "Pharaoh king of Egypt"],
+      "events": []
+    },
+    {
+      "verses": "10-14",
+      "about": "Because it grew proud of its height, Yahweh gave it to a mighty one of the nations; foreigners cut it down, so that no tree would grow proud again.",
+      "themes": ["pride before a fall", "pride brought low", "God hands over to enemies", "a warning to others", "the pit"],
+      "people": ["Yahweh"],
+      "events": ["the fall of Assyria"]
+    },
+    {
+      "verses": "15-18",
+      "about": "When it went down to Sheol the deep mourned and nations shook; Eden's trees were comforted below; Pharaoh and his multitude will lie among the uncircumcised.",
+      "themes": ["Sheol", "the world of the dead", "mourning", "the uncircumcised", "judgment on Egypt", "death comes to all"],
+      "people": ["Yahweh", "Pharaoh"],
+      "events": []
+    }
+  ]
+}

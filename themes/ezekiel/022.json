@@ -1,0 +1,28 @@
+{
+  "book": "Ezekiel",
+  "chapter": 22,
+  "summary": "Yahweh lists the bloodshed, idolatry, oppression and sexual sins of Jerusalem, will melt Israel like dross in a furnace, and condemns its prophets, priests, princes and people, finding no one to stand in the breach.",
+  "sections": [
+    {
+      "verses": "1-16",
+      "about": "The city of blood: princes shed blood, parents are despised, the stranger, orphan and widow oppressed, sabbaths profaned, incest and bribery done; Yahweh will scatter her among the nations.",
+      "themes": ["city of blood", "innocent blood", "idols", "oppression of the poor", "the stranger", "widows and orphans", "honoring parents", "profaning the sabbath", "incest", "bribery", "lending at interest", "forgetting God", "scattered among the nations"],
+      "people": ["Yahweh", "Ezekiel"],
+      "events": []
+    },
+    {
+      "verses": "17-22",
+      "about": "Israel has become dross, bronze, tin, iron and lead in the furnace; Yahweh will gather them into Jerusalem and melt them in the fire of his wrath.",
+      "themes": ["dross", "refining fire", "a furnace", "wrath of God", "God gathers for judgment"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "23-31",
+      "about": "Her prophets conspire like roaring lions and whitewash with lying visions, saying Yahweh spoke when he had not; priests, princes and people do violence; no one stands in the breach.",
+      "themes": ["false prophets", "prophesying lies in God's name", "whitewash", "corrupt priests", "clean and unclean", "princes like wolves", "oppression of the poor", "the stranger", "standing in the breach", "no intercessor found"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}
