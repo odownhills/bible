@@ -1,0 +1,170 @@
+{
+ "note": "Made by the steps in TV_PICTURES.md (2026-12-01). Wide pictures only (1920x1088). Each scene starts at the first word of its verse. The important part of every picture sits in the upper 60% of the frame. God is not pictured, and nothing stands in for him: his word is shown only as light; Jacob and the others are only ordinary people of today, seen from behind, small, or as hands. Births and marriages are shown with restraint (a door, a lamp, a mother with a newborn). Fixed recurring objects: the tent is a small plain weathered tan canvas tent on a simple wooden pole frame; the well is a plain round well ringed with rough fieldstones with a wooden beam, rope and bucket, its mouth covered by one large flat round grey stone; the town is a small walled town of plain flat-roofed pale stone houses with a heavy timber gate (no church, dome, steeple or tower); the Bethel pillar is one rough upright pillar of grey fieldstone, waist high, standing alone on a bare hilltop; the stairway is a wide stairway of plain pale stone steps rising out of the dark ground into bright glowing cloud, with small plain figures in light everyday clothes going up and down (no wings, no halos); Jacob is a lean young man with short dark hair and a short dark beard in a plain pale linen shirt and dark trousers with a small canvas pack; the peeled rods are fresh green poplar rods with long white stripes peeled bare.",
+ "method": "Second method, asked for by Obay on 2026-11-21: (1) split the chapter into sections that each carry one deep meaning; (2) write picture ideas for each; (3) judge them; (4) make the top two for each slot as real pictures and choose by eye.",
+ "sections": [
+  {
+   "verses": "1-5",
+   "meaning": "Isaac blesses Jacob and sends him to Laban in Paddan-Aram to take a wife there."
+  },
+  {
+   "verses": "6-9",
+   "meaning": "Esau, seeing his father's displeasure with Canaanite wives, takes a wife from Ishmael's family."
+  },
+  {
+   "verses": "10-17",
+   "meaning": "On the road Jacob sleeps at a place, dreams of a stairway to the heavens, and hears Yahweh promise land, offspring and his presence."
+  },
+  {
+   "verses": "18-22",
+   "meaning": "Jacob wakes in fear, sets up the stone as a pillar, names the place Bethel, and vows."
+  }
+ ],
+ "scenes": [
+  {
+   "verse": 1,
+   "section": "1-5",
+   "principle": "And Isaac called Jacob and blessed him, and he commanded him and said to him, \"You must not take a wife from the daughters of Canaan.",
+   "image": "01-01-blessing-command.jpg",
+   "shows": "An old man standing in the doorway of a small plain weathered tan canvas tent on a simple wooden pole frame with both hands on the shoulders of a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack, speaking earnestly to him, seen from the side in soft morning light",
+   "prompt": "An old man standing in the doorway of a small plain weathered tan canvas tent on a simple wooden pole frame with both hands on the shoulders of a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack, speaking earnestly to him, seen from the side in soft morning light, upper part of frame."
+  },
+  {
+   "verse": 2,
+   "section": "1-5",
+   "principle": "Get up, go to Paddan-Aram, to the house of Bethuel, your mother's father, and take a wife for yourself from there, from the daughters of Laban, your mother's brother.",
+   "image": "02-02-go-to-paddan-aram.jpg",
+   "shows": "An old man's arm and pointing hand stretched out toward a far horizon over rolling hills, seen from behind him, a long road running away into the distance, a small plain weathered tan canvas tent on a simple wooden pole frame at one side",
+   "prompt": "An old man's arm and pointing hand stretched out toward a far horizon over rolling hills, seen from behind him, a long road running away into the distance, a small plain weathered tan canvas tent on a simple wooden pole frame at one side, upper part of frame."
+  },
+  {
+   "verse": 3,
+   "section": "1-5",
+   "principle": "And may God Almighty bless you and make you fruitful and multiply you, and you will become an assembly of peoples.",
+   "image": "03-03-fruitful-field.jpg",
+   "shows": "A handful of golden grain poured into a young man's two cupped hands until it overflows, a wide wheat field spreading behind in morning light",
+   "prompt": "A handful of golden grain poured into a young man's two cupped hands until it overflows, a wide wheat field spreading behind in morning light, upper part of frame."
+  },
+  {
+   "verse": 5,
+   "section": "1-5",
+   "principle": "And Isaac sent Jacob, and he went to Paddan-Aram, to Laban the son of Bethuel the Aramean, the brother of Rebekah, the mother of Jacob and Esau.",
+   "image": "04-05-sent-away.jpg",
+   "shows": "An old man and an old woman standing close together at the door of a small plain weathered tan canvas tent on a simple wooden pole frame, the old man's hand lifted in farewell, looking at a tiny figure far down the road at dawn",
+   "prompt": "An old man and an old woman standing close together at the door of a small plain weathered tan canvas tent on a simple wooden pole frame, the old man's hand lifted in farewell, looking at a tiny figure far down the road at dawn, upper part of frame."
+  },
+  {
+   "verse": 6,
+   "section": "6-9",
+   "principle": "And Esau saw that Isaac had blessed Jacob and sent him away to Paddan-Aram to take a wife for himself from there, and that when he blessed him he commanded him, saying, \"You must not take a wife from the daughters of Canaan,\"",
+   "image": "05-06-esau-watching.jpg",
+   "shows": "A young man standing alone beside a wooden fence, arms folded, watching a tiny figure walking far away down a road across a wide pasture, seen from the side, morning light",
+   "prompt": "A young man standing alone beside a wooden fence, arms folded, watching a tiny figure walking far away down a road across a wide pasture, seen from the side, morning light, upper part of frame."
+  },
+  {
+   "verse": 8,
+   "section": "6-9",
+   "principle": "And Esau saw that the daughters of Canaan were bad in the eyes of Isaac his father,",
+   "image": "06-08-esau-another-wife.jpg",
+   "shows": "An old man at the door of a small plain weathered tan canvas tent on a simple wooden pole frame with his face turned away in displeasure, while his grown son stands apart with his hands at his sides, looking down",
+   "prompt": "An old man at the door of a small plain weathered tan canvas tent on a simple wooden pole frame with his face turned away in displeasure, while his grown son stands apart with his hands at his sides, looking down, upper part of frame."
+  },
+  {
+   "verse": 10,
+   "section": "10-17",
+   "principle": "And Jacob went out from Beersheba and went toward Haran.",
+   "image": "07-10-leaving-beersheba.jpg",
+   "shows": "A small figure of a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack walking alone along a dusty road at midday toward hills in the far north, long empty land all around him, seen from behind, the road filling the lower half of the frame",
+   "prompt": "A small figure of a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack walking alone along a dusty road at midday toward hills in the far north, long empty land all around him, seen from behind, the road filling the lower half of the frame, upper part of frame."
+  },
+  {
+   "verse": 11,
+   "section": "10-17",
+   "principle": "And he came upon the place and spent the night there, because the sun had set. And he took one of the stones of the place and put it at his head, and he lay down in that place.",
+   "image": "08-11-stone-pillow.jpg",
+   "shows": "A young man's head resting on a rough flat grey stone for a pillow, close view, bare dusty ground, last orange light of sunset on his cheek",
+   "prompt": "A young man's head resting on a rough flat grey stone for a pillow, close view, bare dusty ground, last orange light of sunset on his cheek, upper part of frame."
+  },
+  {
+   "verse": 12,
+   "section": "10-17",
+   "principle": "And he dreamed, and look, a stairway was set up on the earth, and its top reached to the heavens, and look, angels of God were going up and coming down on it.",
+   "image": "09-12-stairway.jpg",
+   "shows": "Close view of a wide stairway of plain pale stone steps rising out of the dark ground into bright glowing cloud, small plain figures in light everyday clothes passing each other on the steps, some going up and some coming down (no wings, no halos), glowing cloud above",
+   "prompt": "Close view of a wide stairway of plain pale stone steps rising out of the dark ground into bright glowing cloud, small plain figures in light everyday clothes passing each other on the steps, some going up and some coming down (no wings, no halos), glowing cloud above, upper part of frame."
+  },
+  {
+   "verse": 13,
+   "section": "10-17",
+   "principle": "And look, Yahweh was standing beside him, and he said, \"I am Yahweh, the God of Abraham your father and the God of Isaac. The land on which you are lying, to you I will give it, and to your offspring.",
+   "image": "10-13-light-on-sleeper.jpg",
+   "shows": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack asleep on the ground on a dark hillside, warm golden light pouring down onto his face from above out of the glowing cloud, a flat grey stone under his head, nothing else visible in the light",
+   "prompt": "a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack asleep on the ground on a dark hillside, warm golden light pouring down onto his face from above out of the glowing cloud, a flat grey stone under his head, nothing else visible in the light, upper part of frame."
+  },
+  {
+   "verse": 14,
+   "section": "10-17",
+   "principle": "And your offspring will be like the dust of the earth, and you will spread out westward and eastward and northward and southward, and all the families of the ground will be blessed in you and in your offspring.",
+   "image": "11-14-four-directions.jpg",
+   "shows": "A high hilltop seen from above with four roads running out from it to the four horizons, tiny travelers on each road, wide landscape in morning light, no people close up",
+   "prompt": "A high hilltop seen from above with four roads running out from it to the four horizons, tiny travelers on each road, wide landscape in morning light, no people close up, upper part of frame."
+  },
+  {
+   "verse": 15,
+   "section": "10-17",
+   "principle": "And look, I am with you, and I will watch over you wherever you go, and I will bring you back to this ground, for I will not abandon you until I have done what I have spoken to you.\"",
+   "image": "12-15-watch-over.jpg",
+   "shows": "A glowing lantern on a flat rock burning steadily beside a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack asleep under a vast starry sky on a quiet hillside",
+   "prompt": "A glowing lantern on a flat rock burning steadily beside a lean young man with short dark hair and a short dark beard, in a plain pale linen shirt and dark trousers with a small canvas pack asleep under a vast starry sky on a quiet hillside, upper part of frame."
+  },
+  {
+   "verse": 16,
+   "section": "10-17",
+   "principle": "And Jacob awoke from his sleep and said, \"Surely Yahweh is in this place, and I did not know it.\"",
+   "image": "13-16-awake.jpg",
+   "shows": "Close view of a young man's face just waking, eyes wide open in awe, golden dawn light across his face, a bare hilltop behind",
+   "prompt": "Close view of a young man's face just waking, eyes wide open in awe, golden dawn light across his face, a bare hilltop behind, upper part of frame."
+  },
+  {
+   "verse": 17,
+   "section": "10-17",
+   "principle": "And he was afraid and said, \"How fearsome this place is! This is none other than the house of God, and this is the gate of the heavens.\"",
+   "image": "14-17-gate-of-heaven.jpg",
+   "shows": "Two huge upright rocks forming a gap like a gateway on a hilltop with brilliant light streaming through the gap into a dark sky, a small man standing before it, hands half raised, hushed",
+   "prompt": "Two huge upright rocks forming a gap like a gateway on a hilltop with brilliant light streaming through the gap into a dark sky, a small man standing before it, hands half raised, hushed, upper part of frame."
+  },
+  {
+   "verse": 18,
+   "section": "18-22",
+   "principle": "And Jacob rose early in the morning and took the stone that he had put at his head, and he set it up as a pillar and poured oil on its top.",
+   "image": "15-18-oil-on-pillar.jpg",
+   "shows": "A man's hands tipping a small flask of oil over the top of one rough upright pillar of grey fieldstone, waist high, standing alone on a bare hilltop, oil running down the grey stone, first light of dawn",
+   "prompt": "A man's hands tipping a small flask of oil over the top of one rough upright pillar of grey fieldstone, waist high, standing alone on a bare hilltop, oil running down the grey stone, first light of dawn, upper part of frame."
+  },
+  {
+   "verse": 19,
+   "section": "18-22",
+   "principle": "And he named that place Bethel, but Luz was the name of the city at the first.",
+   "image": "16-19-bethel.jpg",
+   "shows": "A view from a hilltop beside one rough upright pillar of grey fieldstone, waist high, standing alone on a bare hilltop, looking down on a distant small walled town in a misty valley in morning light, plain flat-roofed pale stone houses, no church, dome, steeple or tower",
+   "prompt": "A view from a hilltop beside one rough upright pillar of grey fieldstone, waist high, standing alone on a bare hilltop, looking down on a distant small walled town in a misty valley in morning light, plain flat-roofed pale stone houses, no church, dome, steeple or tower, upper part of frame."
+  },
+  {
+   "verse": 20,
+   "section": "18-22",
+   "principle": "And Jacob made a vow, saying, \"If God will be with me and watch over me on this way that I am going and give me bread to eat and clothing to wear,",
+   "image": "17-20-if-you-give-bread.jpg",
+   "shows": "A plain loaf of bread and a neatly folded set of clean clothes laid on a flat rock beside one rough upright pillar of grey fieldstone, waist high, standing alone on a bare hilltop, morning light, hills behind, no people",
+   "prompt": "A plain loaf of bread and a neatly folded set of clean clothes laid on a flat rock beside one rough upright pillar of grey fieldstone, waist high, standing alone on a bare hilltop, morning light, hills behind, no people, upper part of frame.",
+   "people": false
+  },
+  {
+   "verse": 22,
+   "section": "18-22",
+   "principle": "and this stone that I have set up as a pillar will be the house of God, and of all that you give me I will certainly give a tenth to you.\"",
+   "image": "18-22-a-tenth.jpg",
+   "shows": "Ten sheaves of grain stacked in a row on a hillside, with one sheaf set apart in front of one rough upright pillar of grey fieldstone, waist high, standing alone on a bare hilltop, golden light, no people",
+   "prompt": "Ten sheaves of grain stacked in a row on a hillside, with one sheaf set apart in front of one rough upright pillar of grey fieldstone, waist high, standing alone on a bare hilltop, golden light, no people, upper part of frame.",
+   "people": false
+  }
+ ]
+}

@@ -2531,3 +2531,68 @@ closed. Close calls go in the chapter's decision log instead.
 - chafar of a horse (39:21) "paw"; emeq "valley"; yechat (the niphal of chatat; 39:22) "be frightened", beside chittat "frighten"; ashpah "quiver"; ranah (only here) "rattle"; lahav of a weapon (39:23) "flashing blade"; chanit "spear"; kidon "javelin" (41:26, 29).
 - gimme (39:24; the verb of Gen 24:17) "drink up", leaving "swallow" for bala; he'emin ki (39:24) "believe that" [alt: stand still when] (decision log, call: close); shofar "ram's horn", leaving "horn" for qeren; bede "whenever"; heriach "smell"; sar of an army (39:25) "commander"; teru'ah "shouting", beside heria "shout aloud".
 - nets "hawk"; he'evir (39:26; only here) "soar"; al-pi (39:27) "at the command of"; herim qen "set a nest on high"; hitlonen (39:28) "spend the night", as lin; lemerachoq (39:29) "far off"; efroach (39:30) "nestling", kept distinct from yeladim "young" and banim "children"; ye'al'u (only here) "gulp down".
+
+## Settled in Job 40
+- Behemot (40:15) "Behemoth": a name, as English has it, like Leviathan; a plural word with singular verbs, "it", with one bracketed note on the name.
+- yissor (40:2; only here) "one who corrects" [alt: the verb, "correct him"] (decision log, call: close); mokhiach Eloah "the one who argues with God", as hokhiach (13:3).
+- heshiv with a person as its object (40:4) "reply to", kept distinct from anah "answer"; qalal of a person's worth (40:4) "be of little account" ("be swift" at 7:6; 9:25).
+- hosif with no object (40:5) "add no more".
+- hefer mishpat (40:8) "annul (someone's) justice", mishpat as at 27:2.
+- hadar (40:10) "grandeur", beside hod "splendor" and ga'on "majesty"; govah as a quality put on (40:10) "loftiness" ("height" elsewhere); adah "adorn oneself with".
+- ge'eh (40:11, 12) "proud"; hikhnia (40:12) "humble", beside hishpil "bring low"; hadakh (only here) "tread down"; tachtam "where they stand".
+- hodah with a person as its object and ki (40:14) "praise ..., for" (Ps 118:21; Isa 12:1); hoshia le- "save".
+- motnayim of an animal (40:16) "hips" ("waist" stays of a person, 12:18, and "loins" for chalatsayim); sharir (only here) "muscle".
+- pachad (40:17; only here in this sense) "thigh" [alt: testicles] (decision log, call: close); sarag (pual) "be intertwined".
+- afiq of bones (40:18) "tube" ("channel" of a streambed); nechushah "bronze"; gerem beside etsem (40:18) "limbs"; metil (only here) "bar".
+- reshit (40:19) "the first of": "first" leaves open first made (Prov 8:22) or first in rank (Amos 6:1).
+- bul (40:20) "produce", as yevul (20:28); sicheq of animals (40:20; 41:5) "play" (sachaq le- stays "laugh at").
+- tse'elim (40:21, 22; only here) "lotus trees"; seter (40:21) "cover"; arve-nachal (40:22; Lev 23:40) "the willows of the torrent".
+- ashaq of a river (40:23) "do violence" ("oppress" of persons); chafaz (40:23) "panic"; giach el "burst out at", as at 38:8.
+- moqesh (40:24) "snare": it shares its English with tsammim; naqav (40:24; 41:2) "pierce"; af of an animal "nose".
+
+## Settled in Job 41
+- chakkah (41:1) "fishhook"; choach (41:2) "hook", kept distinct; hishqia of the tongue "press down"; mashakh with an animal as its object "draw out".
+- agmon (41:2, 20) "rushes": at 41:2 "a cord of rushes", with "cord of" supplied.
+- tachanunim (41:3) "pleas"; rakkot "soft words"; hirbah stays "multiply".
+- eved olam (41:4) "a servant forever": eved stays "servant", the listed default.
+- chabbarim (41:6) "partners"; kena'anim of traders (41:6; Prov 31:24; Isa 23:8) "merchants", with nothing noted.
+- sukkot (41:7; only here) "barbs"; tsiltsal dagim (only here) "fishing spear".
+- tochelet (41:9) "hope": it shares its English with tiqwah; nikhzav "be proved false", beside kizzev "lie"; hutal "be thrown down".
+- akhzar (41:10) "fierce"; hityatsev lifne (41:10) "stand before": lefanay "before me" [alt: before it] (decision log, call: clear).
+- hiqdim (41:11) "give first" [alt: with other vowels for the next verb, "stand against ... and come out whole", as the old Greek has it] (decision log, call: close); tachat kol-hashamayim "under the whole sky", as at Gen 7:19.
+- baddav (41:12) "its limbs", as at 18:13 [alt: his idle talk, as at 11:3] (decision log, call: close); devar gevurot "the matter of its might"; erekh "frame"; chin (only here) "grace".
+- pene levusho (41:13) "its outer clothing"; kefel risno "its double bridle": kefel "double", resen "bridle".
+- ga'awah (41:15) "pride" [alt: its back] (decision log, call: close); afiqe maginnim "rows of shields" ("channel" and "tube" stay at 6:15 and 40:18); chotam tsar "a tight seal".
+- ish be'achihu of things (41:17) "to one another"; dubbaq "be joined fast"; hitpared of things locked together "come apart".
+- atishah (41:18; only here) "sneeze"; hehel with or "make light shine"; kidod (41:19; only here) "spark": it shares its English with bene reshef (5:7).
+- nechirayim (41:20) "nostrils"; dud "cauldron", leaving "pot" for sir (41:31); nafuach of a pot (41:20; Jer 1:13) "fanned to a boil".
+- nefesh of an animal's breath (41:21) "breath"; lihet "set ablaze"; gechalim "coals"; lahav of fire "flame" ("flashing blade" of a weapon, 39:23).
+- oz (41:22) "strength"; lin of strength "stay", as the Job 17 line planned; de'avah (only here) "dismay"; duts (only here) "leap".
+- yatsuq (41:23, 24) "cast solid", beside mutsaq "solid" (11:15); mappale vasar "the folds of its flesh"; bal-yimmot "not to be shaken"; pelach tachtit "a lower millstone".
+- elim (41:25) "the mighty" [alt: gods] (decision log, call: ask); hitchatte (41:25) "be beside oneself" [alt: purify oneself] (decision log, call: close); shevarim "the crashing".
+- hissig (41:26) "reach"; qum of a weapon "hold"; massa (only here) "dart"; shiryah (only here) "lance", leaving "javelin" for kidon.
+- ets riqqavon (41:27) "rotten wood"; ben-qeshet (41:28) "arrow": "son of" is translated by its meaning, as with bene reshef; hivriach "make flee"; avne-qela "slingstones"; totach (41:29; only here) "club".
+- charuts (41:30) "threshing sledge"; tit "mud"; chaddude chares "sharp pieces of broken pottery".
+- hirtiach (41:31) "make boil"; metsulah "the depths", leaving "the deep" for tehom (41:32); merqachah "a pot of ointment".
+- he'ir nativ (41:32) "make a pathway shine"; chashav le- of what a thing is taken for (41:32) "take for", as at Gen 38:15; sevah "gray hair".
+- moshlo (41:33) "like it" [alt: governs it] (decision log, call: close); he'asu livli-chat "one made to be without terror", chat as at Gen 9:2.
+- kol-gavoah (41:34) "everything that is high"; bene shachats "the proud beasts", as at 28:8.
+
+## Settled in Job 42
+- yada'ta, the Ketiv at 42:2, "You know" [alt: the Qere, I know] (decision log, call: close). The other three Qere of the chapter (42:10 shevit / shevut; 42:11 achyotav; 42:16 wayyar / wayyir'eh) change only the spelling.
+- mezimmah of God's own (42:2; Jer 23:20; 30:24; 51:11) "purpose": it shares its English with zimmah (17:11); "scheme" stays at 21:27. lo yibbatser mimmekha "is not out of your reach", as at Gen 11:6.
+- he'lim (42:3) "hide": ma'lim etsah "hides counsel", beside machshikh etsah "darkens counsel" (38:2). Yahweh's words said back to him (42:3a; 42:4) stand in single marks.
+- shema ozen (42:5; Ps 18:44) "the hearing of the ear"; shama with a person as its object, of what is known by report, "hear of".
+- al-ken (42:6) "That is why", as at 20:21; laken (42:3) "Therefore".
+- ma'as with no object (42:6) "reject what I said" [alt: I despise myself] (decision log, call: ask); elsewhere the object comes from the lines before (7:16; 34:33; 36:5).
+- nicham, the niphal, of a person sorry for his own words (42:6; Jer 8:6; 31:19) "repent" [alt at 42:6: am comforted] (decision log, call: ask); "regret" stays at Gen 6:6-7 and "be comforted" at Gen 24:67.
+- dibber el with nekhonah (42:7, 8) "speak to ... what is right" [alt at 42:7: about me] (decision log, call: ask); nekhonah "what is right", in the sense of what is so (Ps 5:9).
+- par (42:8) "bull" (it shares its English with shor at 21:10); ayil "ram"; he'elah olah be'ad "offer up a burnt offering for"; hitpallel al, hitpallel be'ad (42:8, 10) both "pray for".
+- nasa panim of God and the one who prays (42:8, 9) "accept", as at Gen 32:20; ki im panav essa "for him alone I will accept".
+- asah nevalah im, with God as its subject (42:8) "bring disgrace on": the verb of the same root is God's at Nah 3:6 and Jer 14:21. Of what people do (Gen 34:7; Josh 7:15) it is a disgraceful act.
+- shuv shevut / shevit (42:10; Deut 30:3) "restore the fortunes of", of a man who was never a captive; where a people has been carried off, "bring back the captives" may fit better.
+- hosif lemishneh (42:10) "increase to twice as much", mishneh as at Gen 43:12.
+- yode'av lefanim (42:11) "all who had known him before"; akal lechem "eat bread".
+- shiv'anah (42:13; only here) "seven" [alt: fourteen] (decision log, call: close).
+- qara shem with a name (42:14) "name" (verb). Names: Yemimah "Jemimah"; Qetsi'ah "Keziah"; Qeren Happukh "Keren-Happuch", with one bracketed note on the two names whose words stand elsewhere in Scripture (Ps 45:8; 2 Kgs 9:30).
+- banav we'et bene vanav (42:16) "his sons and his sons' sons"; arba'ah dorot "four generations"; zaqen usva yamim (42:17) "old and full of days", as at Gen 35:29.
