@@ -155,6 +155,19 @@ helpers at a time at most, and no new batch after 9 PM Pacific (the night is for
 searches the index with `python3 scripts/topic.py themes <words>` beside the word searches; until every
 chapter is tagged, it says how far the index reached.
 
+### The Quran's theme index
+The Quran has its own index, made the same way (Obay, 2026-12-01: "all Bible themes first and then Quran"), and its
+results are always kept apart from the Bible's. One file per surah, `themes/quran/<NNN>.json`:
+`{"surah": 2, "summary": "...", "sections": [...]}`, the sections exactly as for a Bible chapter (verses, about,
+themes, people, events), covering every verse in order, cut where the subject changes (a long surah has many).
+Read the surah in the Arabic (`python3 scripts/topic.py quran read <n>`). Names and recurring terms follow
+`QURAN_GLOSSARY.md` and the translation ("God", never "Allah"; Moses, Abraham, Jesus, Mary, Pharaoh). Tag what the
+text says, not what commentary or tradition says about it: no occasions of revelation, no names the text does not
+give. Where the text addresses "you" without a name, say "the one addressed" or "the messenger" as the text has it.
+Reuse theme phrases from the Bible's index when they mean the same thing (`python3 scripts/topic.py theme-vocab 3`),
+so the same idea is named the same way in both. `python3 scripts/topic.py theme-todo quran` shows what is left, and
+`theme-check themes/quran` validates.
+
 ### Concepts
 `data/theme_concepts.json` groups the theme phrases by idea, so that a search for one wording finds the others
 ("forgiveness" also finds "God forgives", "sins remembered no more", and the word "pardon"): a list of
