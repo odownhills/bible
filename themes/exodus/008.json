@@ -1,0 +1,88 @@
+{
+  "book": "Exodus",
+  "chapter": 8,
+  "summary": "Yahweh sends frogs, gnats and swarms on Egypt; Pharaoh asks for prayer and promises release but hardens his heart when relief comes; the magicians call the gnats the finger of God.",
+  "sections": [
+    {
+      "verses": "1-15",
+      "about": "Frogs cover Egypt; Pharaoh asks Moses to pray and promises release so he may know none is like Yahweh, but when relief comes he hardens his heart.",
+      "themes": [
+        "the plagues of Egypt",
+        "frogs",
+        "magicians",
+        "a promise broken",
+        "intercession",
+        "prayer for an enemy",
+        "none like Yahweh",
+        "relief that hardens",
+        "hardening of the heart",
+        "answered prayer"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses",
+        "Aaron",
+        "Pharaoh",
+        "the magicians"
+      ],
+      "events": [
+        "the plague of frogs",
+        "Moses prays for Pharaoh"
+      ]
+    },
+    {
+      "verses": "16-19",
+      "about": "Aaron strikes the dust and it becomes gnats; the magicians cannot do it and say this is the finger of God, but Pharaoh does not listen.",
+      "themes": [
+        "the plagues of Egypt",
+        "gnats",
+        "dust of the earth",
+        "the finger of God",
+        "limits of magic",
+        "a true word from an outsider",
+        "hardening of the heart",
+        "refusing to listen"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses",
+        "Aaron",
+        "the magicians",
+        "Pharaoh"
+      ],
+      "events": [
+        "the plague of gnats"
+      ]
+    },
+    {
+      "verses": "20-32",
+      "about": "Swarms fill Egypt but not Goshen; Pharaoh bargains over where they may sacrifice, Moses prays, the swarms leave, and Pharaoh hardens his heart again.",
+      "themes": [
+        "the plagues of Egypt",
+        "swarms",
+        "God makes a distinction",
+        "God protects his people",
+        "Goshen",
+        "bargaining with God",
+        "compromise",
+        "an abomination to Egypt",
+        "a three days' journey",
+        "a promise broken",
+        "deceit",
+        "intercession",
+        "hardening of the heart",
+        "God present in the land"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses",
+        "Aaron",
+        "Pharaoh"
+      ],
+      "events": [
+        "the plague of swarms",
+        "Pharaoh bargains with Moses"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "book": "Genesis",
+  "chapter": 29,
+  "summary": "Jacob meets Rachel at a well and works seven years for her, but Laban gives him Leah first, so he works seven more; Yahweh sees that Leah is unloved and she bears four sons.",
+  "sections": [
+    {
+      "verses": "1-14",
+      "about": "At a well in the east Jacob meets shepherds from Haran and Rachel; he rolls the stone away, waters her flock, weeps, and Laban welcomes him as his own flesh.",
+      "themes": ["meeting at a well", "wells and water", "strength in emotion", "weeping", "hospitality", "family welcome", "journey", "a providential meeting"],
+      "people": ["Jacob", "the shepherds", "Rachel", "Laban"],
+      "events": ["Jacob meets Rachel at the well", "Laban welcomes Jacob"]
+    },
+    {
+      "verses": "15-30",
+      "about": "Jacob loves Rachel and serves seven years for her; Laban gives him Leah on the wedding night, and Jacob serves seven more years for Rachel.",
+      "themes": ["love", "work for a wife", "deception", "the deceiver deceived", "the older before the younger", "wedding feast", "bride price", "favoritism between wives", "a beautiful woman", "unfair employer"],
+      "people": ["Laban", "Jacob", "Leah", "Rachel", "Zilpah", "Bilhah"],
+      "events": ["Jacob serves seven years for Rachel", "Laban gives Leah in Rachel's place", "Jacob marries Rachel"]
+    },
+    {
+      "verses": "31-35",
+      "about": "Yahweh sees that Leah is hated and opens her womb while Rachel is barren; she bears Reuben, Simeon, Levi and Judah, naming each for her hope or praise.",
+      "themes": ["God sees the unloved", "barrenness", "God opens the womb", "longing for a husband's love", "names that remember events", "praise to God", "rivalry between wives", "birth of sons"],
+      "people": ["Yahweh", "Leah", "Rachel", "Reuben", "Simeon", "Levi", "Judah"],
+      "events": ["Leah bears four sons"]
+    }
+  ]
+}

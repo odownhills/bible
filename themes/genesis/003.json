@@ -1,0 +1,97 @@
+{
+  "book": "Genesis",
+  "chapter": 3,
+  "summary": "The serpent persuades the woman to eat from the forbidden tree; the man eats too; God questions them, pronounces curses, clothes them and sends them out of Eden.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "The shrewd serpent questions God's word and denies the penalty; the woman eats and gives to her husband; their eyes open to their nakedness.",
+      "themes": [
+        "temptation",
+        "the serpent",
+        "questioning God's word",
+        "a lie about God",
+        "desire of the eyes",
+        "wanting to be like God",
+        "disobedience",
+        "first sin",
+        "shame",
+        "nakedness"
+      ],
+      "people": [
+        "the serpent",
+        "the woman",
+        "the man"
+      ],
+      "events": [
+        "the woman and the man eat the fruit"
+      ]
+    },
+    {
+      "verses": "8-13",
+      "about": "They hide from Yahweh God walking in the garden; he calls and questions them; the man blames the woman and the woman blames the serpent.",
+      "themes": [
+        "hiding from God",
+        "fear of God",
+        "God seeks the sinner",
+        "God's questions",
+        "shifting blame",
+        "confession",
+        "guilt"
+      ],
+      "people": [
+        "Yahweh God",
+        "the man",
+        "the woman"
+      ],
+      "events": [
+        "God calls the man in the garden"
+      ]
+    },
+    {
+      "verses": "14-19",
+      "about": "God curses the serpent with enmity against the woman's seed, gives the woman pain in childbearing and her husband's rule, and curses the ground so the man toils until dust.",
+      "themes": [
+        "curse",
+        "enmity",
+        "seed of the woman",
+        "pain in childbirth",
+        "husband ruling wife",
+        "cursed ground",
+        "hard labor",
+        "death",
+        "return to dust",
+        "judgment"
+      ],
+      "people": [
+        "Yahweh God"
+      ],
+      "events": [
+        "God curses the serpent and the ground"
+      ]
+    },
+    {
+      "verses": "20-24",
+      "about": "The man names his wife Eve; God clothes them in skins and sends them from Eden, away from the tree of life, guarded by cherubim and a flaming sword.",
+      "themes": [
+        "Eve mother of all living",
+        "God clothes people",
+        "mercy after judgment",
+        "exile",
+        "banished from God's presence",
+        "tree of life",
+        "cherubim",
+        "immortality denied",
+        "God speaking as us"
+      ],
+      "people": [
+        "the man",
+        "Yahweh God"
+      ],
+      "events": [
+        "God clothes Adam and Eve",
+        "Adam and Eve are sent out of Eden"
+      ]
+    }
+  ]
+}

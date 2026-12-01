@@ -1,0 +1,93 @@
+{
+  "book": "Exodus",
+  "chapter": 1,
+  "summary": "Israel multiplies in Egypt; a new king enslaves them and orders the boys killed, the midwives fear God and refuse, and Pharaoh commands every son thrown into the Nile.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "The names of Jacob's sons who came to Egypt, seventy in all; that generation dies, and Israel is fruitful and fills the land.",
+      "themes": [
+        "the twelve sons of Israel",
+        "family list",
+        "seventy persons",
+        "death of a generation",
+        "be fruitful and multiply",
+        "promise of many descendants",
+        "living in Egypt"
+      ],
+      "people": [
+        "Jacob",
+        "Joseph",
+        "the sons of Israel"
+      ],
+      "events": [
+        "Israel multiplies in Egypt"
+      ]
+    },
+    {
+      "verses": "8-14",
+      "about": "A new king who did not know Joseph fears Israel's numbers and enslaves them with hard labor, but the more they are afflicted the more they multiply.",
+      "themes": [
+        "slavery",
+        "oppression",
+        "forced labor",
+        "fear of a growing people",
+        "a king who forgets",
+        "shrewd plans against God's people",
+        "affliction",
+        "growth under oppression",
+        "bitterness of life",
+        "bricks and mortar"
+      ],
+      "people": [
+        "the king of Egypt",
+        "Pharaoh",
+        "the sons of Israel"
+      ],
+      "events": [
+        "Egypt enslaves Israel",
+        "Israel builds Pithom and Raamses"
+      ]
+    },
+    {
+      "verses": "15-21",
+      "about": "The king tells the Hebrew midwives to kill newborn sons; they fear God, let the boys live, and God deals well with them.",
+      "themes": [
+        "fear of God",
+        "civil disobedience",
+        "midwives",
+        "killing of children",
+        "preserving life",
+        "God rewards faithfulness",
+        "deceiving a king",
+        "women who save",
+        "obeying God rather than a king"
+      ],
+      "people": [
+        "the king of Egypt",
+        "Shiphrah",
+        "Puah",
+        "God"
+      ],
+      "events": [
+        "the midwives refuse to kill the boys"
+      ]
+    },
+    {
+      "verses": "22",
+      "about": "Pharaoh commands all his people to throw every son born into the Nile and let every daughter live.",
+      "themes": [
+        "killing of children",
+        "genocide",
+        "a tyrant's decree",
+        "the Nile"
+      ],
+      "people": [
+        "Pharaoh"
+      ],
+      "events": [
+        "Pharaoh orders the boys thrown into the Nile"
+      ]
+    }
+  ]
+}

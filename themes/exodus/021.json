@@ -1,0 +1,91 @@
+{
+  "book": "Exodus",
+  "chapter": 21,
+  "summary": "The judgments begin: laws on Hebrew slaves and a sold daughter, on killing and striking, on injuries and the law of eye for eye, and on a goring ox and an open pit.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "A Hebrew slave goes free in the seventh year unless he chooses to stay and his ear is pierced; a daughter sold as a servant has rights.",
+      "themes": [
+        "slavery",
+        "release of slaves",
+        "seventh year",
+        "a slave who loves his master",
+        "piercing the ear",
+        "a daughter sold as a servant",
+        "rights of a wife",
+        "marriage",
+        "redemption",
+        "justice for the weak"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": [
+        "laws on Hebrew slaves"
+      ]
+    },
+    {
+      "verses": "12-17",
+      "about": "Whoever strikes a man dead must die, but one who did not lie in wait may flee to a place God appoints; death for kidnapping and striking or cursing parents.",
+      "themes": [
+        "murder",
+        "death penalty",
+        "accidental killing",
+        "place of refuge",
+        "intent",
+        "no refuge at the altar",
+        "honoring parents",
+        "cursing parents",
+        "kidnapping",
+        "selling a person"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": [
+        "laws on killing"
+      ]
+    },
+    {
+      "verses": "18-27",
+      "about": "Laws on injury: payment for lost time and healing, punishment for a master who kills his slave, a pregnant woman struck, eye for eye, maimed slaves freed.",
+      "themes": [
+        "injury and compensation",
+        "quarrel",
+        "violence",
+        "master and slave",
+        "punishment fits the crime",
+        "eye for eye",
+        "life for life",
+        "pregnant woman",
+        "unborn child",
+        "release of slaves",
+        "value of a slave's life"
+      ],
+      "people": [],
+      "events": [
+        "the law of eye for eye"
+      ]
+    },
+    {
+      "verses": "28-36",
+      "about": "A goring ox is stoned, and its warned owner dies too unless a ransom is set; laws for an open pit and an ox that kills another ox.",
+      "themes": [
+        "negligence",
+        "responsibility for animals",
+        "goring ox",
+        "ransom for a life",
+        "death penalty",
+        "restitution",
+        "price of a slave",
+        "property damage",
+        "warning ignored"
+      ],
+      "people": [],
+      "events": [
+        "laws on a goring ox"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "book": "Exodus",
+  "chapter": 26,
+  "summary": "Yahweh gives the pattern for the tabernacle: its linen curtains with cherubim, its coverings, its frames and bases, the veil before the most holy place, and the entrance screen.",
+  "sections": [
+    {
+      "verses": "1-14",
+      "about": "Make the tabernacle of ten linen curtains with cherubim, joined by gold clasps so it is one; over it goat-hair curtains and coverings of skins.",
+      "themes": [
+        "the tabernacle",
+        "curtains",
+        "cherubim",
+        "unity",
+        "craftsmanship",
+        "coverings",
+        "measurements"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "15-30",
+      "about": "Make upright frames of acacia wood overlaid with gold, set in silver bases, held by bars, and raise the tabernacle as shown on the mountain.",
+      "themes": [
+        "the tabernacle",
+        "frames and bases",
+        "silver",
+        "gold",
+        "measurements",
+        "pattern shown by God"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "31-37",
+      "about": "Make a veil woven with cherubim to divide the holy place from the most holy, where the ark stands; the table and lampstand go outside it.",
+      "themes": [
+        "the veil",
+        "the most holy place",
+        "separation",
+        "holiness",
+        "the ark",
+        "the atonement cover",
+        "access to God",
+        "the table",
+        "the lampstand",
+        "entrance to the tent"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

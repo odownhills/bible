@@ -1,0 +1,64 @@
+{
+  "book": "Genesis",
+  "chapter": 23,
+  "summary": "Sarah dies at Hebron; Abraham, a sojourner, buys the cave of Machpelah from Ephron the Hittite for full price and buries her there.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "Sarah dies at 127 in Kiriath-arba, which is Hebron, and Abraham mourns and weeps for her.",
+      "themes": [
+        "death of a wife",
+        "mourning",
+        "grief",
+        "old age"
+      ],
+      "people": [
+        "Sarah",
+        "Abraham"
+      ],
+      "events": [
+        "Sarah dies"
+      ]
+    },
+    {
+      "verses": "3-16",
+      "about": "Abraham, a sojourner, asks the Hittites for a burial site; they offer freely; he insists on paying Ephron the full four hundred shekels before witnesses.",
+      "themes": [
+        "sojourner and resident",
+        "burial place",
+        "buying land",
+        "courtesy",
+        "negotiation",
+        "paying full price",
+        "witnesses at the gate",
+        "respect from outsiders",
+        "owning nothing in the land"
+      ],
+      "people": [
+        "Abraham",
+        "the Hittites",
+        "Ephron"
+      ],
+      "events": [
+        "Abraham buys the cave of Machpelah"
+      ]
+    },
+    {
+      "verses": "17-20",
+      "about": "The field and cave of Machpelah become Abraham's possession, and he buries Sarah there in the land of Canaan.",
+      "themes": [
+        "burial",
+        "first possession in the land",
+        "promise of the land",
+        "faithfulness to the dead",
+        "legal possession"
+      ],
+      "people": [
+        "Abraham"
+      ],
+      "events": [
+        "Abraham buries Sarah"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "book": "Genesis",
+  "chapter": 11,
+  "summary": "People build a city and tower to make a name, and Yahweh confuses their language and scatters them; then the line of Shem to Terah, who takes Abram and Lot toward Canaan.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "With one language, people build a city and tower reaching the heavens to make a name; Yahweh comes down, confuses their language and scatters them; the city is Babel.",
+      "themes": [
+        "one language",
+        "tower of Babel",
+        "human pride",
+        "making a name for ourselves",
+        "God comes down to see",
+        "confusion of languages",
+        "scattering of nations",
+        "God opposes human ambition",
+        "God speaking as us",
+        "building a city"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": [
+        "people build the tower",
+        "Yahweh confuses the languages"
+      ]
+    },
+    {
+      "verses": "10-26",
+      "about": "The descendants of Shem from Arpachshad to Terah, with shortening lifespans, ending with Abram, Nahor and Haran.",
+      "themes": [
+        "family list",
+        "genealogy",
+        "descendants",
+        "shortening lives",
+        "preparing for a later story"
+      ],
+      "people": [
+        "Shem",
+        "Eber",
+        "Peleg",
+        "Terah"
+      ],
+      "events": []
+    },
+    {
+      "verses": "27-32",
+      "about": "Terah's family: Haran dies in Ur; Abram marries Sarai, who is barren; Terah sets out with Abram, Sarai and Lot for Canaan but settles and dies in Haran.",
+      "themes": [
+        "family list",
+        "barrenness",
+        "childlessness",
+        "death of a son",
+        "journey",
+        "leaving home",
+        "unfinished journey",
+        "preparing for a later story"
+      ],
+      "people": [
+        "Terah",
+        "Abram",
+        "Sarai",
+        "Lot",
+        "Nahor",
+        "Milcah"
+      ],
+      "events": [
+        "Terah moves to Haran"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "book": "Genesis",
+  "chapter": 7,
+  "summary": "Noah, his family and the animals enter the ark, Yahweh shuts them in, and the flood covers the earth and wipes out every living thing outside.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "Yahweh tells righteous Noah to enter with his household and seven pairs of clean animals and two of unclean; Noah obeys and the flood comes after seven days.",
+      "themes": [
+        "righteousness",
+        "clean and unclean animals",
+        "obedience",
+        "household saved",
+        "forty days and nights",
+        "warning before judgment",
+        "preserving seed"
+      ],
+      "people": [
+        "Yahweh",
+        "Noah"
+      ],
+      "events": [
+        "Noah enters the ark"
+      ]
+    },
+    {
+      "verses": "11-16",
+      "about": "The springs of the deep burst and the windows of heaven open; Noah's family and the animals enter, and Yahweh shuts him in.",
+      "themes": [
+        "flood",
+        "fountains of the deep",
+        "windows of heaven",
+        "God shuts the door",
+        "safety in God",
+        "obedience",
+        "undoing of creation"
+      ],
+      "people": [
+        "Noah",
+        "Yahweh"
+      ],
+      "events": [
+        "the flood begins",
+        "Yahweh shuts Noah in"
+      ]
+    },
+    {
+      "verses": "17-24",
+      "about": "The waters rise over the highest mountains and every living thing on land dies; only Noah and those with him in the ark remain.",
+      "themes": [
+        "flood",
+        "judgment on all flesh",
+        "death",
+        "destruction",
+        "remnant",
+        "only Noah left",
+        "undoing of creation"
+      ],
+      "people": [
+        "Noah"
+      ],
+      "events": [
+        "the flood covers the mountains"
+      ]
+    }
+  ]
+}

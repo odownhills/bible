@@ -1,0 +1,108 @@
+{
+  "book": "Exodus",
+  "chapter": 22,
+  "summary": "Laws on theft and restitution, damage to fields, goods left in trust, borrowing, seduction of a virgin, sorcery and other capital crimes, and care for the stranger, widow, orphan and poor; firstborn and firstfruits belong to God.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "A thief repays fivefold for an ox and fourfold for a sheep; a burglar killed at night brings no blood guilt; a thief who cannot pay is sold.",
+      "themes": [
+        "theft",
+        "restitution",
+        "self-defense",
+        "blood guilt",
+        "killing a thief",
+        "a thief sold for his theft",
+        "double repayment"
+      ],
+      "people": [],
+      "events": [
+        "laws on theft"
+      ]
+    },
+    {
+      "verses": "5-15",
+      "about": "Restitution for grazing or fire in another's field; goods or animals left in trust are judged before God or settled by an oath of Yahweh.",
+      "themes": [
+        "property damage",
+        "restitution",
+        "fire",
+        "entrusted goods",
+        "oath of Yahweh",
+        "judgment before God",
+        "responsibility",
+        "borrowing",
+        "honesty"
+      ],
+      "people": [
+        "God",
+        "Yahweh"
+      ],
+      "events": [
+        "laws on entrusted goods"
+      ]
+    },
+    {
+      "verses": "16-20",
+      "about": "A man who seduces an unbetrothed virgin pays the bride price and marries her; death for a sorceress, for lying with an animal, and for sacrificing to other gods.",
+      "themes": [
+        "seduction",
+        "bride price",
+        "virginity",
+        "marriage",
+        "sorcery",
+        "bestiality",
+        "sexual sin",
+        "death penalty",
+        "sacrifice to other gods",
+        "devoted to destruction",
+        "Yahweh alone"
+      ],
+      "people": [],
+      "events": [
+        "laws on seduction"
+      ]
+    },
+    {
+      "verses": "21-27",
+      "about": "Do not wrong the stranger, widow or orphan, for God hears their cry and will kill with the sword; lend to the poor without interest; return a pledged cloak.",
+      "themes": [
+        "the stranger",
+        "you were strangers in Egypt",
+        "oppression",
+        "widows and orphans",
+        "God hears the cry",
+        "God's anger",
+        "care for the poor",
+        "lending without interest",
+        "pledge",
+        "God is gracious",
+        "justice for the weak"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": [
+        "laws protecting the weak"
+      ]
+    },
+    {
+      "verses": "28-31",
+      "about": "Do not curse God or a ruler; do not delay offerings; give God the firstborn of sons and herds; be holy and do not eat flesh torn in the field.",
+      "themes": [
+        "respect for rulers",
+        "cursing God",
+        "firstfruits",
+        "firstborn belongs to God",
+        "eighth day",
+        "holiness",
+        "holy people",
+        "clean and unclean food"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}

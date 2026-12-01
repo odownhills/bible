@@ -1,0 +1,42 @@
+{
+  "book": "Genesis",
+  "chapter": 36,
+  "summary": "The descendants of Esau, who is Edom: his wives and sons, his move to Seir away from Jacob, the chiefs of Edom, the Horite chiefs of Seir, and the kings of Edom before Israel had a king.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "Esau's wives and sons born in Canaan; because their possessions were too great to live together, Esau moves to the hill country of Seir.",
+      "themes": ["family list", "descendants", "separation of brothers", "too much wealth to share land", "marriage to foreign women", "Edom"],
+      "people": ["Esau", "Adah", "Oholibamah", "Basemath", "Eliphaz", "Reuel", "Jeush", "Jalam", "Korah"],
+      "events": ["Esau moves to Seir"]
+    },
+    {
+      "verses": "9-19",
+      "about": "The sons and grandsons of Esau in Seir, including Amalek, and the chiefs descended from them.",
+      "themes": ["family list", "descendants", "chiefs of Edom", "origin of a people", "Amalek"],
+      "people": ["Esau", "Eliphaz", "Timna", "Amalek", "Reuel"],
+      "events": []
+    },
+    {
+      "verses": "20-30",
+      "about": "The sons of Seir the Horite, earlier inhabitants of the land, and their chiefs; Anah finds springs in the wilderness while herding donkeys.",
+      "themes": ["family list", "earlier inhabitants of a land", "chiefs", "springs in the wilderness"],
+      "people": ["Seir", "Lotan", "Shobal", "Zibeon", "Anah", "Dishon", "Ezer", "Dishan"],
+      "events": ["Anah finds springs in the wilderness"]
+    },
+    {
+      "verses": "31-39",
+      "about": "The kings who reigned in Edom before any king reigned over the Israelites, each succeeding the one who died.",
+      "themes": ["kings of Edom", "succession of kings", "kingship before Israel had a king", "death of kings", "list of rulers"],
+      "people": ["Bela", "Jobab", "Husham", "Hadad son of Bedad", "Samlah", "Shaul", "Baal-hanan", "Hadar"],
+      "events": ["Hadad defeats Midian in the field of Moab"]
+    },
+    {
+      "verses": "40-43",
+      "about": "The chiefs of Esau by their clans and places; Esau is the father of Edom.",
+      "themes": ["chiefs of Edom", "list of rulers", "clans and territories", "origin of a people"],
+      "people": ["Esau"],
+      "events": []
+    }
+  ]
+}

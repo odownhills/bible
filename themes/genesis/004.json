@@ -1,0 +1,104 @@
+{
+  "book": "Genesis",
+  "chapter": 4,
+  "summary": "Cain kills his brother Abel and is driven out under God's protection; Cain's line builds a city and crafts while Lamech boasts of vengeance; Seth is born and people begin to call on Yahweh's name.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Eve bears Cain and Abel; Yahweh regards Abel's offering, not Cain's; angry Cain is warned that sin crouches at the door and he must rule it.",
+      "themes": [
+        "birth",
+        "offerings",
+        "God's favor",
+        "rejected offering",
+        "anger",
+        "sin crouching at the door",
+        "warning from God",
+        "doing well",
+        "self-mastery",
+        "jealousy between brothers"
+      ],
+      "people": [
+        "Eve",
+        "Cain",
+        "Abel",
+        "Yahweh"
+      ],
+      "events": [
+        "Cain and Abel bring offerings"
+      ]
+    },
+    {
+      "verses": "8-16",
+      "about": "Cain kills Abel; Abel's blood cries from the ground; Cain is cursed to wander, but Yahweh puts a sign on him so no one kills him.",
+      "themes": [
+        "murder",
+        "fratricide",
+        "am I my brother's keeper",
+        "blood crying out",
+        "curse",
+        "wanderer",
+        "exile",
+        "punishment too heavy",
+        "God's protection of a guilty man",
+        "vengeance",
+        "lying to God"
+      ],
+      "people": [
+        "Cain",
+        "Abel",
+        "Yahweh"
+      ],
+      "events": [
+        "Cain kills Abel",
+        "God marks Cain"
+      ]
+    },
+    {
+      "verses": "17-24",
+      "about": "Cain's descendants: Enoch's city, Lamech's two wives, the fathers of herders, musicians and metalworkers, and Lamech's song boasting of killing and seventy-sevenfold vengeance.",
+      "themes": [
+        "family list",
+        "descendants",
+        "building a city",
+        "polygamy",
+        "music",
+        "metalwork",
+        "arts and crafts",
+        "boasting of violence",
+        "vengeance",
+        "spread of violence"
+      ],
+      "people": [
+        "Cain",
+        "Lamech",
+        "Adah",
+        "Zillah"
+      ],
+      "events": [
+        "Cain builds a city",
+        "Lamech boasts to his wives"
+      ]
+    },
+    {
+      "verses": "25-26",
+      "about": "Eve bears Seth in place of Abel; Seth fathers Enosh, and people begin to call on the name of Yahweh.",
+      "themes": [
+        "birth",
+        "seed in place of the dead",
+        "calling on the name of Yahweh",
+        "worship",
+        "God gives a child",
+        "hope after loss"
+      ],
+      "people": [
+        "Eve",
+        "Seth"
+      ],
+      "events": [
+        "Seth is born",
+        "people begin to call on Yahweh"
+      ]
+    }
+  ]
+}

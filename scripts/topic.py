@@ -13,6 +13,11 @@ Finding (no network and no model; reads sources/words/, written by scripts/topic
     python3 scripts/topic.py quran find كذب نبأ             the same in the Quran, by Arabic root or lemma
     python3 scripts/topic.py quran read 6
     python3 scripts/topic.py english "false prophet"       the published English of both translations
+    python3 scripts/topic.py themes prophet deceive        the theme index: sections of chapters about these ideas,
+                                                           best first (themes/, see TOPIC_RULES.md)
+    python3 scripts/topic.py theme-todo [N]                the next chapters with no themes yet
+    python3 scripts/topic.py theme-vocab [MIN]             the themes used so far, most used first
+    python3 scripts/topic.py theme-check themes/genesis    must print OK
 
 A term is a Strong's number (H5030, G5578), a lemma (ψευδοπροφήτης), or re:<regex> on the words as written;
 terms joined by commas are one term that any of them matches (H5030,H5012 = "prophet" or "prophesy").
@@ -541,6 +546,128 @@ def check(path):
     return 0
 
 
+# ---------------------------------------------------------------- the theme index (TOPIC_RULES.md, "The theme index")
+
+THEMES = os.path.join(ROOT, "themes")
+THEME_KEYS = {"book", "chapter", "summary", "sections"}
+SECTION_KEYS = {"verses", "about", "themes", "people", "events"}
+
+
+def theme_path(b, c):
+    return os.path.join(THEMES, b["slug"], "%03d.json" % c)
+
+
+def all_chapters():
+    return [(b, c) for b in BOOKS for c in range(1, b["chapters"] + 1)]
+
+
+def theme_entries():
+    """[(book, chapter, data)] for every tagged chapter, in canonical order."""
+    out = []
+    for b, c in all_chapters():
+        p = theme_path(b, c)
+        if os.path.exists(p):
+            out.append((b, c, json.load(open(p, encoding="utf-8"))))
+    return out
+
+
+def span(v):
+    m = re.match(r"^(\d+)(?:-(\d+))?$", str(v))
+    return (int(m.group(1)), int(m.group(2) or m.group(1))) if m else None
+
+
+def theme_check(path):
+    rel = os.path.relpath(os.path.abspath(path), ROOT).replace(os.sep, "/")
+    m = re.match(r"^themes/([a-z0-9-]+)/(\d{3})\.json$", rel)
+    if not m or m.group(1) not in BY_SLUG:
+        return ["%s: a chapter's themes are themes/<book-slug>/<NNN>.json" % rel]
+    b, c = BY_SLUG[m.group(1)], int(m.group(2))
+    errs = []
+    try:
+        d = json.load(open(path, encoding="utf-8"))
+    except ValueError as e:
+        return ["%s: not valid JSON (%s)" % (rel, e)]
+    if set(d) != THEME_KEYS:
+        errs.append("keys should be exactly %s" % sorted(THEME_KEYS))
+    if d.get("book") != b["name"] or d.get("chapter") != c:
+        errs.append('"book" should be "%s" and "chapter" %d' % (b["name"], c))
+    if not isinstance(d.get("summary"), str) or not 5 <= len(d.get("summary", "").split()) <= 40:
+        errs.append('"summary" is one sentence of 5 to 40 words')
+    last, want = 0, b["verses"][c - 1]
+    for k, sec in enumerate(d.get("sections") or []):
+        where = "section %d" % (k + 1)
+        if set(sec) != SECTION_KEYS:
+            errs.append("%s: keys should be exactly %s" % (where, sorted(SECTION_KEYS)))
+            continue
+        sp = span(sec["verses"])
+        if not sp:
+            errs.append('%s: "verses" is like "1-12" or "7"' % where)
+            continue
+        if sp[0] != last + 1 or sp[1] < sp[0]:
+            errs.append("%s: verses %s should start at %d (sections cover the chapter in order, with no gaps)" % (where, sec["verses"], last + 1))
+        last = sp[1]
+        if not isinstance(sec["about"], str) or not 3 <= len(sec["about"].split()) <= 30:
+            errs.append('%s: "about" is one line of 3 to 30 words' % where)
+        for key, lo, hi in (("themes", 3, 15), ("people", 0, 30), ("events", 0, 8)):
+            v = sec[key]
+            if not isinstance(v, list) or not all(isinstance(x, str) and x.strip() for x in v):
+                errs.append('%s: "%s" is a list of short phrases' % (where, key))
+            elif not lo <= len(v) <= hi:
+                errs.append('%s: %d %s; give %d to %d' % (where, len(v), key, lo, hi))
+            elif key == "themes" and any(len(x.split()) > 6 for x in v):
+                errs.append('%s: a theme is a short phrase of at most 6 words' % where)
+    if not d.get("sections"):
+        errs.append('no "sections"')
+    elif last != want:
+        errs.append("the sections end at verse %d; %s %d has %d verses" % (last, b["name"], c, want))
+    if re.search(SCRIPT, open(path, encoding="utf-8").read()):
+        errs.append("contains Hebrew, Greek or Arabic script")
+    return ["%s: %s" % (rel, e) for e in errs]
+
+
+def cmd_themes(args):
+    """Rank sections of tagged chapters by how many of the words their themes, events and lines contain."""
+    words = [a.lower() for a in args if not a.startswith("--")]
+    if not words:
+        raise SystemExit("Give words to look for, like: themes prophet lie")
+    books = {b["slug"] for b in where(args)}
+    hits = []
+    for b, c, d in theme_entries():
+        if b["slug"] not in books:
+            continue
+        for sec in d["sections"]:
+            tags = [t.lower() for t in sec["themes"] + sec["events"]]
+            text = " ".join(tags + [sec["about"].lower(), " ".join(sec["people"]).lower()])
+            found = [w for w in words if re.search(r"\b" + re.escape(w), text)]
+            if found:
+                strong = sum(1 for w in found if any(re.search(r"\b" + re.escape(w), t) for t in tags))
+                hits.append((len(found), strong, b, c, sec))
+    hits.sort(key=lambda h: (-h[0], -h[1]))
+    tagged = len(theme_entries())
+    print("%d sections (theme index: %d of 1,189 chapters tagged)" % (len(hits), tagged))
+    for k, strong, b, c, sec in hits:
+        print("%s %d:%s  %s  [%s]" % (b["name"], c, sec["verses"], sec["about"], "; ".join(sec["themes"])))
+
+
+def cmd_theme_todo(args):
+    n = int(args[0]) if args and args[0].isdigit() else 25
+    todo = [(b, c) for b, c in all_chapters() if not os.path.exists(theme_path(b, c))]
+    print("%d of 1,189 chapters still to tag" % len(todo))
+    for b, c in todo[:n]:
+        print(b["slug"], c, b["name"])
+
+
+def cmd_theme_vocab(args):
+    count = {}
+    for _, _, d in theme_entries():
+        for sec in d["sections"]:
+            for t in sec["themes"]:
+                count[t] = count.get(t, 0) + 1
+    for t, k in sorted(count.items(), key=lambda x: (-x[1], x[0])):
+        if k >= int(args[0] if args else 1):
+            print("%4d  %s" % (k, t))
+
+
 # ---------------------------------------------------------------- the pages
 
 CSS = """
@@ -697,6 +824,19 @@ def main(argv):
         cmd_read(["quran"] + args[1:])
     elif cmd == "check":
         return max(check(p) for p in args)
+    elif cmd == "themes":
+        cmd_themes(args)
+    elif cmd == "theme-todo":
+        cmd_theme_todo(args)
+    elif cmd == "theme-vocab":
+        cmd_theme_vocab(args)
+    elif cmd == "theme-check":
+        paths = []
+        for a in args:
+            paths += [os.path.join(a, f) for f in sorted(os.listdir(a)) if f.endswith(".json")] if os.path.isdir(a) else [a]
+        errs = [e for p in paths for e in theme_check(p)]
+        print("\n".join(errs) if errs else "OK  %d chapter%s" % (len(paths), "" if len(paths) == 1 else "s"))
+        return 1 if errs else 0
     elif cmd == "build":
         os.environ["WORK"] = "bible"
         sys.path.insert(0, os.path.join(ROOT, "scripts"))

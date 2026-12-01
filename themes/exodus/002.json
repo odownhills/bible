@@ -1,0 +1,111 @@
+{
+  "book": "Exodus",
+  "chapter": 2,
+  "summary": "Moses is hidden in a basket on the Nile and raised by Pharaoh's daughter; grown, he kills an Egyptian, flees to Midian and marries Zipporah; God hears Israel's groaning.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "A Levite mother hides her son, then sets him in a basket among the reeds; Pharaoh's daughter finds him, has his mother nurse him, and names him Moses.",
+      "themes": [
+        "birth",
+        "a mother protects her child",
+        "hiding a child",
+        "an ark on the water",
+        "a sister watches",
+        "compassion from an outsider",
+        "adoption",
+        "God's hidden providence",
+        "names that remember events",
+        "drawn out of the water",
+        "women who save"
+      ],
+      "people": [
+        "a man of the house of Levi",
+        "a daughter of Levi",
+        "Moses' sister",
+        "Pharaoh's daughter",
+        "Moses"
+      ],
+      "events": [
+        "Moses is placed in the Nile",
+        "Pharaoh's daughter adopts Moses"
+      ]
+    },
+    {
+      "verses": "11-15",
+      "about": "Moses kills an Egyptian who is beating a Hebrew; the next day a Hebrew asks who made him ruler; Pharaoh seeks to kill him and he flees to Midian.",
+      "themes": [
+        "solidarity with the oppressed",
+        "killing",
+        "violence",
+        "taking justice into one's own hands",
+        "rejected by his own people",
+        "who made you ruler",
+        "fear",
+        "fleeing for one's life",
+        "a murder found out"
+      ],
+      "people": [
+        "Moses",
+        "an Egyptian",
+        "a Hebrew",
+        "two Hebrew men",
+        "Pharaoh"
+      ],
+      "events": [
+        "Moses kills an Egyptian",
+        "Moses flees to Midian"
+      ]
+    },
+    {
+      "verses": "16-22",
+      "about": "At a well in Midian Moses rescues the priest's daughters from shepherds; Reuel takes him in and gives him Zipporah, who bears Gershom.",
+      "themes": [
+        "wells and water",
+        "defending the weak",
+        "hospitality",
+        "meeting a wife at a well",
+        "marriage to foreign women",
+        "a sojourner in a foreign land",
+        "names that remember events",
+        "a priest of another people"
+      ],
+      "people": [
+        "Moses",
+        "the daughters of the priest of Midian",
+        "shepherds",
+        "Reuel",
+        "Zipporah",
+        "Gershom"
+      ],
+      "events": [
+        "Moses waters the flock at the well",
+        "Moses marries Zipporah",
+        "Gershom is born"
+      ]
+    },
+    {
+      "verses": "23-25",
+      "about": "The king of Egypt dies; Israel groans and cries out under slavery, and God hears, remembers his covenant with the fathers, sees, and knows.",
+      "themes": [
+        "crying out to God",
+        "God hears",
+        "God remembers",
+        "God sees",
+        "covenant",
+        "slavery",
+        "God knows suffering",
+        "covenant with the fathers"
+      ],
+      "people": [
+        "the king of Egypt",
+        "the sons of Israel",
+        "God"
+      ],
+      "events": [
+        "Israel cries out to God",
+        "God remembers his covenant"
+      ]
+    }
+  ]
+}

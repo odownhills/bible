@@ -1,0 +1,107 @@
+{
+  "book": "Genesis",
+  "chapter": 1,
+  "summary": "God creates the heavens and the earth in six days by speaking, separating and naming, and makes humankind in his image to rule and multiply.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "In the beginning God creates the heavens and the earth; the earth is desolate and empty, dark, with the spirit of God hovering over the waters.",
+      "themes": [
+        "creation",
+        "beginning",
+        "darkness",
+        "the deep",
+        "spirit of God",
+        "chaos before order",
+        "waters"
+      ],
+      "people": [
+        "God",
+        "the spirit of God"
+      ],
+      "events": [
+        "God creates the heavens and the earth"
+      ]
+    },
+    {
+      "verses": "3-13",
+      "about": "God speaks light into being, divides light from darkness and water from water, gathers the seas, makes the land sprout plants, and sees it is good.",
+      "themes": [
+        "creation by God's word",
+        "light and darkness",
+        "separation and order",
+        "God names things",
+        "goodness of creation",
+        "plants and seed",
+        "days of creation",
+        "evening and morning"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": [
+        "God creates light",
+        "God makes the sky",
+        "dry land appears"
+      ]
+    },
+    {
+      "verses": "14-19",
+      "about": "God sets lights in the sky to rule day and night and to serve as signs and for set times.",
+      "themes": [
+        "sun moon and stars",
+        "signs in the sky",
+        "set times and seasons",
+        "rule over day and night",
+        "creation",
+        "goodness of creation"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": [
+        "God makes the sun, moon and stars"
+      ]
+    },
+    {
+      "verses": "20-25",
+      "about": "God makes sea creatures, great sea monsters, birds and land animals according to their kinds, and blesses them to multiply.",
+      "themes": [
+        "animals",
+        "sea monsters",
+        "according to their kinds",
+        "blessing",
+        "be fruitful and multiply",
+        "goodness of creation"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": [
+        "God makes the animals"
+      ]
+    },
+    {
+      "verses": "26-31",
+      "about": "God makes humankind, male and female, in his image, blesses them to fill and rule the earth, gives plants as food, and sees all is very good.",
+      "themes": [
+        "image of God",
+        "humankind",
+        "male and female",
+        "rule over creation",
+        "be fruitful and multiply",
+        "food given by God",
+        "God speaking as us",
+        "very good",
+        "blessing"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": [
+        "God creates humankind",
+        "God gives food to people and animals"
+      ]
+    }
+  ]
+}

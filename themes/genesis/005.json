@@ -1,0 +1,83 @@
+{
+  "book": "Genesis",
+  "chapter": 5,
+  "summary": "The record of Adam's descendants from Adam to Noah, each living long and dying, except Enoch who walked with God and was taken.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "God created humankind in his likeness, male and female, blessed them and named them.",
+      "themes": [
+        "image of God",
+        "male and female",
+        "blessing",
+        "creation of humankind",
+        "record of generations"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "3-20",
+      "about": "From Adam through Seth, Enosh, Kenan, Mahalalel and Jared, each lives, fathers sons and daughters, and dies.",
+      "themes": [
+        "family list",
+        "genealogy",
+        "long lives",
+        "death comes to all",
+        "likeness passed to children",
+        "descendants"
+      ],
+      "people": [
+        "Adam",
+        "Seth",
+        "Enosh",
+        "Kenan",
+        "Mahalalel",
+        "Jared"
+      ],
+      "events": []
+    },
+    {
+      "verses": "21-24",
+      "about": "Enoch walks with God for three hundred years and then is no more, for God takes him.",
+      "themes": [
+        "walking with God",
+        "taken by God",
+        "escaping death",
+        "faithful life",
+        "relationship with God"
+      ],
+      "people": [
+        "Enoch",
+        "God"
+      ],
+      "events": [
+        "God takes Enoch"
+      ]
+    },
+    {
+      "verses": "25-32",
+      "about": "Methuselah lives longest; Lamech names Noah, hoping he will bring relief from the cursed ground; Noah fathers Shem, Ham and Japheth.",
+      "themes": [
+        "family list",
+        "genealogy",
+        "long lives",
+        "hope of relief",
+        "cursed ground",
+        "toil",
+        "naming a child",
+        "death comes to all"
+      ],
+      "people": [
+        "Methuselah",
+        "Lamech",
+        "Noah"
+      ],
+      "events": [
+        "Noah is born"
+      ]
+    }
+  ]
+}
