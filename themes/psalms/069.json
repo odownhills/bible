@@ -1,0 +1,49 @@
+{
+  "book": "Psalms",
+  "chapter": 69,
+  "summary": "David, sinking in deep waters and hated without cause for zeal for God's house, cries for rescue, calls down judgment on his enemies, and ends in praise.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "A psalm of David: save me, God, for waters have come up to my neck; I am worn out crying; those who hate me without cause are many.",
+      "themes": ["lament", "crying out to God", "rescue from deep waters", "exhaustion", "waiting for God", "hated without cause", "false accusation", "enemies"],
+      "people": ["David", "God"],
+      "events": []
+    },
+    {
+      "verses": "5-12",
+      "about": "God knows his folly and guilt; he bears reproach for God's sake, is a stranger to his brothers; zeal for God's house consumes him and drunkards mock him.",
+      "themes": ["confession of wrong", "God knows", "suffering for God's sake", "shame", "rejected by family", "zeal for God", "the house of God", "fasting", "sackcloth", "mocked by others"],
+      "people": ["God", "Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "13-18",
+      "about": "He prays at an acceptable time: answer in your steadfast love, draw me from the mire, do not hide your face from your servant; redeem me.",
+      "themes": ["prayer", "steadfast love", "God's mercy", "rescue from deep waters", "God hides his face", "redemption", "God's timing", "servant of Yahweh"],
+      "people": ["Yahweh", "God"],
+      "events": []
+    },
+    {
+      "verses": "19-21",
+      "about": "God knows his reproach; it broke his heart; he looked for pity and comforters and found none; they gave him poison for food and vinegar to drink.",
+      "themes": ["shame", "a broken heart", "no comforter", "loneliness", "cruelty", "vinegar to drink", "God sees"],
+      "people": ["God"],
+      "events": []
+    },
+    {
+      "verses": "22-28",
+      "about": "Let their table be a snare, their eyes darkened, their dwelling desolate; pour out your wrath, add guilt to guilt, blot them out of the book of the living.",
+      "themes": ["a curse on enemies", "anger of God", "a snare", "blindness", "a desolate home", "persecuting the afflicted", "the book of life", "the wicked punished", "God repays"],
+      "people": ["God"],
+      "events": []
+    },
+    {
+      "verses": "29-36",
+      "about": "Afflicted and in pain, he will praise God's name, which pleases Yahweh more than a bull; Yahweh hears the needy; God will save Zion and rebuild Judah's cities.",
+      "themes": ["the afflicted", "praise", "thanksgiving", "praise better than sacrifice", "God hears the needy", "the humble rejoice", "creation praises God", "Zion", "rebuilding the cities", "inheritance"],
+      "people": ["God", "Yahweh"],
+      "events": []
+    }
+  ]
+}

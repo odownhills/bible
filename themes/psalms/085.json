@@ -1,0 +1,28 @@
+{
+  "book": "Psalms",
+  "chapter": 85,
+  "summary": "The sons of Korah recall that Yahweh forgave and restored his people, ask him to restore them again, and hear his promise of peace, steadfast love and righteousness.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "A psalm of the sons of Korah: Yahweh, you favored your land, restored Jacob, forgave your people's guilt and turned from your anger.",
+      "themes": ["restoration", "God's favor", "return from exile", "forgiveness", "sin covered", "anger turned away"],
+      "people": ["the sons of Korah", "Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "4-7",
+      "about": "Restore us again, God of our salvation; will you be angry forever; revive us so your people rejoice; show us your steadfast love.",
+      "themes": ["restore us", "anger of God", "how long", "God revives", "joy", "steadfast love", "salvation"],
+      "people": ["God", "Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "8-13",
+      "about": "I will hear what Yahweh says: peace to his people; his salvation is near those who fear him; steadfast love and truth meet, righteousness and peace kiss.",
+      "themes": ["listening to God's voice", "peace", "do not return to folly", "salvation is near", "fear of God", "glory in the land", "steadfast love and faithfulness", "righteousness", "abundance of the land"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

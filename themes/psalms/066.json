@@ -1,0 +1,35 @@
+{
+  "book": "Psalms",
+  "chapter": 66,
+  "summary": "All the earth is called to praise God for his awesome works, his rescue of his people through testing, and his hearing of the psalmist's prayer.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "A song: let all the earth shout to God and sing his glory; come and see his works, who turned the sea to dry land and rules forever.",
+      "themes": ["song of praise", "all the earth praises God", "God's awesome deeds", "enemies cringe before God", "crossing the sea", "remembering the exodus", "God rules the nations", "warning to the rebellious"],
+      "people": ["God"],
+      "events": ["the sea turned to dry land"]
+    },
+    {
+      "verses": "8-12",
+      "about": "Peoples, bless our God, who kept us alive; he tested and refined us like silver, laid burdens on us, brought us through fire and water to abundance.",
+      "themes": ["blessing God", "God keeps his people alive", "God tests his people", "refining like silver", "suffering", "through fire and water", "God brings to abundance", "God's hand in hardship"],
+      "people": ["God"],
+      "events": []
+    },
+    {
+      "verses": "13-15",
+      "about": "The psalmist will come to God's house with burnt offerings and pay the vows his lips spoke in distress.",
+      "themes": ["vows", "keeping one's word", "burnt offering", "the house of God", "promises made in distress", "thanksgiving"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "16-20",
+      "about": "Hear what God did for me: I cried to him; had I cherished wickedness he would not hear, but God heard; blessed be he who kept his steadfast love.",
+      "themes": ["testimony", "crying out to God", "God hears prayer", "sin hinders prayer", "a clean heart", "answered prayer", "steadfast love", "blessing God", "those who fear God"],
+      "people": ["God"],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "book": "Psalms",
+  "chapter": 84,
+  "summary": "The sons of Korah long for Yahweh's courts: blessed are those who dwell there and travel to Zion; one day there is better than a thousand elsewhere.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "A psalm of the sons of Korah: how lovely your dwellings, Yahweh of hosts; my soul longs for your courts; even the sparrow nests by your altars.",
+      "themes": ["longing for God", "the house of God", "the living God", "God as king", "birds", "blessed are those who dwell", "praise"],
+      "people": ["the sons of Korah", "Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "5-7",
+      "about": "Blessed are those whose strength is in God, with highways in their hearts; passing through the valley of Baca they make it springs; they go to Zion.",
+      "themes": ["pilgrimage", "strength from God", "a valley of weeping", "springs in dry places", "going from strength to strength", "appearing before God", "Zion"],
+      "people": ["God"],
+      "events": []
+    },
+    {
+      "verses": "8-12",
+      "about": "Hear my prayer; look on your anointed; one day in your courts beats a thousand; Yahweh is sun and shield and withholds no good from the blameless.",
+      "themes": ["prayer", "God is a shield", "Yahweh's anointed", "better a doorkeeper", "the house of God", "God gives grace and glory", "blamelessness", "trust in God", "the God of Jacob"],
+      "people": ["Yahweh", "God"],
+      "events": []
+    }
+  ]
+}

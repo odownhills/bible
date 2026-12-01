@@ -1,0 +1,21 @@
+{
+  "book": "Psalms",
+  "chapter": 76,
+  "summary": "Asaph praises God, known in Judah and dwelling in Zion, who broke the weapons of war, struck the warriors still, and rose to judge and save the humble.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "A song of Asaph: God is known in Judah, his dwelling in Salem and Zion; there he broke bow, shield and sword; at his rebuke horse and rider lay stunned.",
+      "themes": ["song of praise", "God dwells in Zion", "Jerusalem", "God ends war", "weapons broken", "mighty warriors fall", "the rebuke of God", "horses and chariots", "the God of Jacob"],
+      "people": ["Asaph", "God"],
+      "events": ["God breaks the weapons of war"]
+    },
+    {
+      "verses": "7-12",
+      "about": "God is to be feared; who can stand before his anger; he judged from heaven to save the humble; even human wrath praises him; make vows and bring gifts.",
+      "themes": ["fear of God", "who can stand before God", "anger of God", "God is judge", "God saves the humble", "human wrath serves God", "vows", "gifts to God", "God humbles rulers"],
+      "people": ["God", "Yahweh"],
+      "events": []
+    }
+  ]
+}
