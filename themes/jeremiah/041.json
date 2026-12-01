@@ -1,0 +1,66 @@
+{
+  "book": "Jeremiah",
+  "chapter": 41,
+  "summary": "Ishmael, of royal descent, murders Gedaliah and others at Mizpah, slaughters pilgrims and carries off the remnant; Johanan rescues them, and fearing Babylon they head toward Egypt.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "In the seventh month Ishmael son of Nethaniah, of royal descent, eats with Gedaliah at Mizpah, then strikes him down with the Judeans and Chaldean soldiers there.",
+      "themes": [
+        "murder of a governor",
+        "betrayal at a meal",
+        "conspiracy",
+        "murder",
+        "a shared meal"
+      ],
+      "people": [
+        "Ishmael son of Nethaniah",
+        "Gedaliah son of Ahikam"
+      ],
+      "events": [
+        "Ishmael murders Gedaliah"
+      ]
+    },
+    {
+      "verses": "4-10",
+      "about": "Eighty mourning pilgrims bringing offerings come; Ishmael, weeping, lures them in and slaughters them into a cistern, sparing ten who have hidden stores, then takes the remnant captive toward Ammon.",
+      "themes": [
+        "murder",
+        "deception",
+        "false weeping",
+        "pilgrims bringing offerings",
+        "mourning",
+        "a cistern of corpses",
+        "taking captives",
+        "the king's daughters"
+      ],
+      "people": [
+        "Ishmael son of Nethaniah"
+      ],
+      "events": [
+        "Ishmael slaughters the pilgrims",
+        "Ishmael takes the remnant captive"
+      ]
+    },
+    {
+      "verses": "11-18",
+      "about": "Johanan and the officers pursue Ishmael to Gibeon; the captives join Johanan, Ishmael escapes to Ammon, and fearing the Chaldeans they stop near Bethlehem on the way to Egypt.",
+      "themes": [
+        "rescue",
+        "pursuit",
+        "escape",
+        "fear of Babylon",
+        "going down to Egypt",
+        "the remnant"
+      ],
+      "people": [
+        "Johanan son of Kareah",
+        "Ishmael son of Nethaniah"
+      ],
+      "events": [
+        "Johanan rescues the captives",
+        "the remnant heads for Egypt"
+      ]
+    }
+  ]
+}
