@@ -154,3 +154,11 @@ Tag in canonical order (`python3 scripts/topic.py theme-todo`), a batch of about
 helpers at a time at most, and no new batch after 9 PM Pacific (the night is for translation). A topic study
 searches the index with `python3 scripts/topic.py themes <words>` beside the word searches; until every
 chapter is tagged, it says how far the index reached.
+
+### Concepts
+`data/theme_concepts.json` groups the theme phrases by idea, so that a search for one wording finds the others
+("forgiveness" also finds "God forgives", "sins remembered no more", and the word "pardon"): a list of
+`{"name", "also", "phrases"}`. It was made once (2026-12-01) from all phrases then in use; a phrase in no group
+still matches by its own words. Group only what is the same idea, never what is merely related ("forgiveness" and
+"mercy" stay apart), and use plain words in `also`, never tradition's terms. `scripts/study.py` builds the search
+data (`topics/themes.json`) and the A to Z list of themes (`topics/all-themes.html`) from it.
