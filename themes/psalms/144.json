@@ -1,0 +1,65 @@
+{
+  "book": "Psalms",
+  "chapter": 144,
+  "summary": "David blesses Yahweh who trains him for war, marvels that God regards fleeting man, asks rescue from lying foreigners, sings a new song, and pictures a blessed, prosperous people.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Of David: blessed be Yahweh my rock, who trains my hands for battle, my fortress and shield; what is man that you know him? His days are a passing shadow.",
+      "themes": [
+        "blessing God",
+        "God is a rock",
+        "God trains for war",
+        "God as fortress",
+        "God as shield",
+        "what is man",
+        "the shortness of life",
+        "life as a breath"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-11",
+      "about": "Bend your heavens and come down with lightning and arrows; rescue me from great waters and lying foreigners; I will sing a new song to you, who saves David.",
+      "themes": [
+        "God comes down",
+        "storm and lightning",
+        "rescue from deep waters",
+        "foreigners",
+        "lies",
+        "false oaths",
+        "a new song",
+        "music in worship",
+        "God gives victory",
+        "God saves the king"
+      ],
+      "people": [
+        "Yahweh",
+        "God",
+        "David"
+      ],
+      "events": []
+    },
+    {
+      "verses": "12-15",
+      "about": "Our sons like grown plants, daughters like carved pillars, barns full, flocks multiplied, no breach in the walls; blessed is the people whose God is Yahweh.",
+      "themes": [
+        "children as blessing",
+        "abundance",
+        "flocks and herds",
+        "peace",
+        "security of the city",
+        "blessed is the one",
+        "a people whose God is Yahweh"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "book": "Psalms",
+  "chapter": 145,
+  "summary": "David's alphabetic song of praise to God the King: Yahweh is great, gracious and good to all, his kingdom lasts forever, and he is near to all who call on him.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "A praise of David: I will exalt you, my God the King, and bless your name every day; Yahweh is great beyond searching; generation to generation will tell your works.",
+      "themes": [
+        "praise",
+        "God as king",
+        "blessing God",
+        "greatness of God",
+        "telling the next generation",
+        "the wonders of God",
+        "God's goodness",
+        "acrostic"
+      ],
+      "people": [
+        "David",
+        "Yahweh",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "8-13",
+      "about": "Yahweh is gracious and compassionate, slow to anger, great in steadfast love, good to all; all his works thank him; his kingdom is everlasting.",
+      "themes": [
+        "God's compassion",
+        "grace",
+        "slow to anger",
+        "steadfast love",
+        "God is good",
+        "creation praises God",
+        "Yahweh is king",
+        "an everlasting kingdom",
+        "news of God's works"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "14-21",
+      "about": "Yahweh upholds the falling, feeds every living thing in its time, is near to all who call on him truly, keeps those who love him and destroys the wicked.",
+      "themes": [
+        "God lifts the fallen",
+        "God provides",
+        "God feeds all creatures",
+        "God is righteous",
+        "God is near",
+        "calling on God",
+        "God hears prayer",
+        "love for God",
+        "the wicked destroyed",
+        "all flesh praises God"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}
