@@ -1,0 +1,35 @@
+{
+  "book": "Isaiah",
+  "chapter": 41,
+  "summary": "Yahweh summons the coastlands to judgment over the one he stirred from the east, tells Israel his chosen servant not to fear, and challenges the idols to foretell anything.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Yahweh calls the coastlands to court: who roused one from the east, giving him nations and kings? Yahweh, first and last; the nations brace each other and nail down idols.",
+      "themes": ["a court case with the nations", "God raises up a conqueror", "God controls history", "the first and the last", "idols made by hands", "fear of the nations"],
+      "people": ["Yahweh", "the one from the east"],
+      "events": []
+    },
+    {
+      "verses": "8-16",
+      "about": "Israel, Yahweh's servant, chosen offspring of Abraham his friend, need not fear; Yahweh holds him, his enemies vanish, and the worm Jacob becomes a threshing sledge.",
+      "themes": ["servant of Yahweh", "God chooses", "Abraham the friend of God", "do not be afraid", "God is with a person", "God helps", "God as redeemer", "enemies come to nothing", "the weak made strong"],
+      "people": ["Yahweh", "Israel", "Jacob", "Abraham", "the Holy One of Israel"],
+      "events": []
+    },
+    {
+      "verses": "17-20",
+      "about": "When the poor and needy seek water, Yahweh answers: rivers on bare heights, pools in the desert, trees in the wilderness, so all know his hand did it.",
+      "themes": ["the poor and needy", "thirst", "water in the desert", "God will not forsake", "the wilderness made fruitful", "so all may know", "God as creator"],
+      "people": ["Yahweh", "the Holy One of Israel"],
+      "events": []
+    },
+    {
+      "verses": "21-29",
+      "about": "Yahweh challenges the idols to tell former things or things to come; they are nothing; he stirred one from the north and told Zion first, while no idol answered.",
+      "themes": ["idols are nothing", "foretelling the future", "a court case with the gods", "God raises up a conqueror", "good news to Zion", "the gods cannot answer", "abomination"],
+      "people": ["Yahweh", "the King of Jacob", "the one from the north"],
+      "events": []
+    }
+  ]
+}
