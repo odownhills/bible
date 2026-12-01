@@ -1,0 +1,116 @@
+{
+  "book": "1 Kings",
+  "chapter": 1,
+  "summary": "As David grows old, Adonijah exalts himself as king; Nathan and Bathsheba remind David of his oath, he has Solomon anointed at Gihon, and Adonijah's guests scatter.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Old David cannot keep warm, so his servants find Abishag the Shunammite, a beautiful young woman, to care for him and lie beside him; the king does not know her.",
+      "themes": [
+        "old age",
+        "a king's weakness",
+        "a beautiful woman",
+        "care for the aged"
+      ],
+      "people": [
+        "David",
+        "Abishag",
+        "David's servants"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-10",
+      "about": "Adonijah, never rebuked by his father, exalts himself to be king; Joab and Abiathar back him; he sacrifices and feasts, leaving out Solomon and David's loyal men.",
+      "themes": [
+        "ambition",
+        "a father who does nothing",
+        "succession",
+        "a rival king",
+        "a feast as a claim",
+        "taking sides"
+      ],
+      "people": [
+        "Adonijah",
+        "Joab",
+        "Abiathar",
+        "Zadok",
+        "Benaiah",
+        "Nathan"
+      ],
+      "events": [
+        "Adonijah exalts himself as king"
+      ]
+    },
+    {
+      "verses": "11-27",
+      "about": "Nathan counsels Bathsheba to remind David of his oath that Solomon would reign; she speaks, then Nathan comes in and asks whether the king has ordered this.",
+      "themes": [
+        "succession",
+        "an oath",
+        "a prophet's counsel",
+        "a mother's plea",
+        "keeping one's word",
+        "the eyes of all Israel"
+      ],
+      "people": [
+        "Nathan",
+        "Bathsheba",
+        "David"
+      ],
+      "events": [
+        "Nathan and Bathsheba go to David"
+      ]
+    },
+    {
+      "verses": "28-40",
+      "about": "David swears by Yahweh that Solomon will reign; Zadok and Nathan anoint Solomon at Gihon, the trumpet sounds, and the people rejoice until the earth splits with the noise.",
+      "themes": [
+        "a king's oath",
+        "God delivers",
+        "anointing a king",
+        "succession",
+        "trumpets",
+        "joy",
+        "God is with a person",
+        "long live the king"
+      ],
+      "people": [
+        "David",
+        "Bathsheba",
+        "Zadok",
+        "Nathan",
+        "Benaiah",
+        "Solomon",
+        "the people"
+      ],
+      "events": [
+        "Solomon is anointed king at Gihon"
+      ]
+    },
+    {
+      "verses": "41-53",
+      "about": "Jonathan brings Adonijah's feast the news; the guests scatter in fear; Adonijah grasps the horns of the altar, and Solomon spares him if he proves worthy.",
+      "themes": [
+        "news of defeat",
+        "fear",
+        "horns of the altar",
+        "asking for mercy",
+        "a conditional pardon",
+        "David blesses God",
+        "a son on the throne"
+      ],
+      "people": [
+        "Adonijah",
+        "Joab",
+        "Jonathan son of Abiathar",
+        "Solomon",
+        "David"
+      ],
+      "events": [
+        "Adonijah's guests scatter",
+        "Adonijah grasps the horns of the altar"
+      ]
+    }
+  ]
+}

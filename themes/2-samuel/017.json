@@ -1,0 +1,93 @@
+{
+  "book": "2 Samuel",
+  "chapter": 17,
+  "summary": "Hushai's counsel defeats Ahithophel's, as Yahweh ordained; messengers hidden in a well warn David to cross the Jordan; Ahithophel hangs himself, and friends feed David at Mahanaim.",
+  "sections": [
+    {
+      "verses": "1-14",
+      "about": "Ahithophel proposes striking David at once while he is weary; Hushai urges gathering all Israel first; Absalom prefers Hushai's counsel, for Yahweh ordained to defeat Ahithophel's good counsel.",
+      "themes": [
+        "counsel",
+        "a spy",
+        "God overrules counsel",
+        "answered prayer",
+        "a bear robbed of her cubs",
+        "pride",
+        "Yahweh brings disaster"
+      ],
+      "people": [
+        "Ahithophel",
+        "Absalom",
+        "Hushai",
+        "Yahweh",
+        "the elders of Israel"
+      ],
+      "events": [
+        "Hushai defeats Ahithophel's counsel"
+      ]
+    },
+    {
+      "verses": "15-22",
+      "about": "Hushai tells the priests; Jonathan and Ahimaaz, seen by a boy, hide in a well covered by a woman, then warn David, who crosses the Jordan by morning.",
+      "themes": [
+        "messengers",
+        "hiding in a well",
+        "a woman protects",
+        "deception",
+        "escape",
+        "crossing the Jordan"
+      ],
+      "people": [
+        "Hushai",
+        "Zadok",
+        "Abiathar",
+        "Jonathan",
+        "Ahimaaz",
+        "the woman of Bahurim",
+        "David"
+      ],
+      "events": [
+        "the messengers hide in a well",
+        "David crosses the Jordan"
+      ]
+    },
+    {
+      "verses": "23",
+      "about": "Seeing his counsel not followed, Ahithophel goes home, sets his house in order, and hangs himself.",
+      "themes": [
+        "suicide",
+        "rejected counsel",
+        "despair",
+        "burial"
+      ],
+      "people": [
+        "Ahithophel"
+      ],
+      "events": [
+        "Ahithophel hangs himself"
+      ]
+    },
+    {
+      "verses": "24-29",
+      "about": "Absalom crosses the Jordan with Amasa over his army; at Mahanaim Shobi, Machir and Barzillai bring beds, food and supplies for David's hungry, weary people.",
+      "themes": [
+        "provisions in the wilderness",
+        "hospitality",
+        "generosity",
+        "loyalty",
+        "hunger"
+      ],
+      "people": [
+        "David",
+        "Absalom",
+        "Amasa",
+        "Shobi",
+        "Machir",
+        "Barzillai"
+      ],
+      "events": [
+        "Barzillai and others feed David at Mahanaim"
+      ]
+    }
+  ]
+}

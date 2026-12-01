@@ -1,0 +1,108 @@
+{
+  "book": "2 Samuel",
+  "chapter": 2,
+  "summary": "David is anointed king over Judah at Hebron while Abner makes Ish-bosheth king over Israel; at Gibeon their men fight, Abner kills Asahel, and Joab calls off the pursuit.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "David asks Yahweh and goes up to Hebron; the men of Judah anoint him king over Judah, and he blesses the men of Jabesh-gilead for burying Saul.",
+      "themes": [
+        "asking God",
+        "anointing a king",
+        "Hebron",
+        "kindness remembered",
+        "steadfast love",
+        "blessing",
+        "be strong and courageous",
+        "burial"
+      ],
+      "people": [
+        "David",
+        "Yahweh",
+        "the men of Judah",
+        "the men of Jabesh-gilead"
+      ],
+      "events": [
+        "David is anointed king over Judah"
+      ]
+    },
+    {
+      "verses": "8-11",
+      "about": "Abner, Saul's commander, makes Ish-bosheth king over Israel at Mahanaim, while Judah follows David, who reigns in Hebron seven and a half years.",
+      "themes": [
+        "a rival king",
+        "divided kingdom",
+        "a kingmaker",
+        "length of a reign"
+      ],
+      "people": [
+        "Abner",
+        "Ish-bosheth",
+        "David"
+      ],
+      "events": [
+        "Abner makes Ish-bosheth king"
+      ]
+    },
+    {
+      "verses": "12-17",
+      "about": "At the pool of Gibeon, twelve young men from each side fight and all fall together; then a hard battle follows and Abner is defeated by David's servants.",
+      "themes": [
+        "civil war",
+        "a contest of champions",
+        "naming a place",
+        "war",
+        "defeat"
+      ],
+      "people": [
+        "Abner",
+        "Joab",
+        "David's servants"
+      ],
+      "events": [
+        "the fight at the pool of Gibeon"
+      ]
+    },
+    {
+      "verses": "18-23",
+      "about": "Swift Asahel chases Abner and will not turn aside though warned twice; Abner kills him with the butt of his spear.",
+      "themes": [
+        "warning ignored",
+        "stubbornness",
+        "a reluctant killing",
+        "speed of foot",
+        "death of a brother",
+        "blood feud"
+      ],
+      "people": [
+        "Asahel",
+        "Abner"
+      ],
+      "events": [
+        "Abner kills Asahel"
+      ]
+    },
+    {
+      "verses": "24-32",
+      "about": "Joab and Abishai pursue until Abner asks whether the sword must devour forever; Joab blows the trumpet, the fighting stops, and Asahel is buried at Bethlehem.",
+      "themes": [
+        "brothers fighting brothers",
+        "calling for peace",
+        "the sword devours",
+        "trumpets",
+        "casualties counted",
+        "burial"
+      ],
+      "people": [
+        "Joab",
+        "Abishai",
+        "Abner",
+        "the Benjaminites"
+      ],
+      "events": [
+        "Joab calls off the pursuit",
+        "Asahel is buried"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "book": "2 Samuel",
+  "chapter": 15,
+  "summary": "Absalom steals the hearts of Israel and proclaims himself king in Hebron; David flees Jerusalem weeping, sends the ark back, and plants Hushai to defeat Ahithophel's counsel.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Absalom sets up chariots and runners and waits at the gate, telling those with lawsuits the king will not hear them, and so steals the hearts of Israel.",
+      "themes": [
+        "ambition",
+        "flattery",
+        "stealing hearts",
+        "justice",
+        "a would-be judge",
+        "conspiracy",
+        "political scheming"
+      ],
+      "people": [
+        "Absalom",
+        "the men of Israel"
+      ],
+      "events": [
+        "Absalom steals the hearts of Israel"
+      ]
+    },
+    {
+      "verses": "7-12",
+      "about": "Claiming a vow to keep in Hebron, Absalom goes there, sends spies to proclaim him king, and draws Ahithophel and a growing following into the conspiracy.",
+      "themes": [
+        "vows",
+        "religion as cover",
+        "deception",
+        "conspiracy",
+        "rebellion",
+        "a rival king",
+        "a counselor turns traitor"
+      ],
+      "people": [
+        "Absalom",
+        "David",
+        "Ahithophel"
+      ],
+      "events": [
+        "Absalom proclaims himself king in Hebron"
+      ]
+    },
+    {
+      "verses": "13-23",
+      "about": "David flees Jerusalem, leaving ten concubines; Ittai the Gittite, a foreigner, swears to stay with him in life or death; the land weeps as they cross.",
+      "themes": [
+        "a king in flight",
+        "loyalty",
+        "a faithful outsider",
+        "steadfast love",
+        "in life or death",
+        "weeping",
+        "exile"
+      ],
+      "people": [
+        "David",
+        "Ittai",
+        "the king's servants"
+      ],
+      "events": [
+        "David flees Jerusalem",
+        "Ittai swears loyalty to David"
+      ]
+    },
+    {
+      "verses": "24-29",
+      "about": "Zadok and the Levites bring the ark, but David sends it back: if he finds favor Yahweh will bring him back, and if not, let him do what seems good.",
+      "themes": [
+        "the ark of the covenant",
+        "accepting God's will",
+        "trust in God",
+        "favor in God's eyes",
+        "priests",
+        "God does what seems good"
+      ],
+      "people": [
+        "Zadok",
+        "Abiathar",
+        "David",
+        "the Levites"
+      ],
+      "events": [
+        "David sends the ark back"
+      ]
+    },
+    {
+      "verses": "30-37",
+      "about": "David climbs the Mount of Olives weeping and barefoot, prays Yahweh to make Ahithophel's counsel foolish, and sends Hushai back to pose as Absalom's servant.",
+      "themes": [
+        "weeping",
+        "humility",
+        "prayer",
+        "answered prayer",
+        "counsel",
+        "a spy",
+        "a loyal friend"
+      ],
+      "people": [
+        "David",
+        "Hushai",
+        "Zadok",
+        "Abiathar",
+        "Ahimaaz",
+        "Jonathan"
+      ],
+      "events": [
+        "David climbs the Mount of Olives",
+        "Hushai is sent back as a spy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "book": "2 Samuel",
+  "chapter": 9,
+  "summary": "For Jonathan's sake David seeks out Saul's grandson Mephibosheth, restores Saul's land to him, and has him eat at the king's table always.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "David asks if anyone is left of Saul's house to show kindness for Jonathan's sake; Ziba tells of Mephibosheth, who is brought and bows, calling himself a dead dog.",
+      "themes": [
+        "kindness for a friend's sake",
+        "steadfast love",
+        "keeping one's word",
+        "covenant between friends",
+        "a disabled man",
+        "do not be afraid",
+        "humility",
+        "restoring land"
+      ],
+      "people": [
+        "David",
+        "Ziba",
+        "Mephibosheth",
+        "Machir"
+      ],
+      "events": [
+        "David seeks out Mephibosheth"
+      ]
+    },
+    {
+      "verses": "9-13",
+      "about": "David gives Mephibosheth all Saul's property, has Ziba and his sons work it, and Mephibosheth, lame in both feet, eats always at the king's table in Jerusalem.",
+      "themes": [
+        "inheritance",
+        "eating at the king's table",
+        "generosity",
+        "grace to an enemy's house",
+        "servants",
+        "a disabled man"
+      ],
+      "people": [
+        "David",
+        "Ziba",
+        "Mephibosheth",
+        "Mica"
+      ],
+      "events": [
+        "Mephibosheth eats at the king's table"
+      ]
+    }
+  ]
+}
