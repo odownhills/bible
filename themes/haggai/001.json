@@ -1,0 +1,21 @@
+{
+  "book": "Haggai",
+  "chapter": 1,
+  "summary": "In Darius's second year Haggai tells Zerubbabel, Joshua and the people that drought and want come because God's house lies in ruins; they obey, Yahweh stirs their spirit, and they start work.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "The people say it is not time to build Yahweh's house while they live in paneled houses; consider your ways: you sow much and harvest little, for God withheld dew.",
+      "themes": ["rebuilding the temple", "priorities", "consider your ways", "the temple in ruins", "futility curses", "sowing without reaping", "drought", "God withholds rain", "excuses", "glory of God"],
+      "people": ["Haggai", "Yahweh of hosts", "Zerubbabel", "Joshua the high priest", "Darius"],
+      "events": []
+    },
+    {
+      "verses": "12-15",
+      "about": "Zerubbabel, Joshua and the remnant obey Yahweh's voice and fear him; Haggai says I am with you; Yahweh stirs their spirits, and they begin work on the house.",
+      "themes": ["obedience", "fear of God", "God is with a person", "God stirs the spirit", "the remnant", "building the temple", "a prophet's message heeded"],
+      "people": ["Zerubbabel", "Joshua the high priest", "Haggai", "Yahweh"],
+      "events": ["work on the temple resumes"]
+    }
+  ]
+}
