@@ -1,0 +1,80 @@
+{
+  "book": "Psalms",
+  "chapter": 22,
+  "summary": "A psalm of David: a sufferer asks why God has forsaken him, surrounded and mocked by enemies, then praises God who heard him, and all the earth turns to Yahweh.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "My God, why have you forsaken me? He cries unanswered; the fathers trusted and were saved, but he is a worm, mocked; yet God has been his God from birth.",
+      "themes": [
+        "forsaken by God",
+        "God's silence",
+        "unanswered cries",
+        "trust in God",
+        "the fathers trusted",
+        "mockery",
+        "scorn",
+        "God from birth",
+        "no one to help"
+      ],
+      "people": [
+        "David",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "12-21",
+      "about": "Bulls, lions and dogs surround him; he is poured out like water, his strength dried up, his clothes divided by lot; he begs Yahweh to rescue him.",
+      "themes": [
+        "enemies surround",
+        "suffering",
+        "near death",
+        "the wicked like a lion",
+        "dividing clothes by lot",
+        "asking for rescue",
+        "God answers"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "22-26",
+      "about": "He will praise God in the assembly; those who fear Yahweh should praise him, for he did not despise the afflicted or hide his face; the poor will eat.",
+      "themes": [
+        "praise in the assembly",
+        "fear of God",
+        "God hears",
+        "God does not hide his face",
+        "care for the poor",
+        "paying vows",
+        "the humble satisfied"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "27-31",
+      "about": "All the ends of the earth will turn to Yahweh and bow before him, for the kingdom is his; even the dying bow, and future generations will be told.",
+      "themes": [
+        "the nations turn to God",
+        "Yahweh is king",
+        "worship",
+        "bowing down",
+        "death",
+        "telling the next generation",
+        "righteousness of God"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

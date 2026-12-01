@@ -1,0 +1,44 @@
+{
+  "book": "Psalms",
+  "chapter": 28,
+  "summary": "A psalm of David: he cries to Yahweh not to be silent or drag him off with the wicked, then blesses Yahweh who heard him and is his strength.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "David cries to Yahweh not to be silent, lest he go down to the pit, and asks God to repay the wicked who speak peace but plan evil.",
+      "themes": [
+        "crying out to God",
+        "God's silence",
+        "the pit",
+        "lifting hands in prayer",
+        "hypocrisy",
+        "God repays",
+        "the wicked"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-9",
+      "about": "Blessed be Yahweh, who heard his pleading; Yahweh is his strength and shield, a stronghold for his anointed; David asks him to save, bless, shepherd and carry his people forever.",
+      "themes": [
+        "answered prayer",
+        "praise",
+        "God gives strength",
+        "God is a shield",
+        "Yahweh's anointed",
+        "God is a shepherd",
+        "God's people",
+        "God's inheritance"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

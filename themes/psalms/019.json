@@ -1,0 +1,58 @@
+{
+  "book": "Psalms",
+  "chapter": 19,
+  "summary": "A psalm of David: the heavens speak God's glory without words, the law of Yahweh is perfect and sweet, and the psalmist asks to be kept from hidden and willful sins.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "The heavens tell God's glory; day and night pour out knowledge without speech through all the earth; the sun runs its course like a bridegroom.",
+      "themes": [
+        "creation praises God",
+        "glory of God",
+        "the heavens",
+        "God known through creation",
+        "speech without words",
+        "the sun"
+      ],
+      "people": [
+        "David"
+      ],
+      "events": []
+    },
+    {
+      "verses": "7-11",
+      "about": "The law of Yahweh is perfect, restoring the soul and making the simple wise; his commands are more desired than gold, sweeter than honey, and bring great reward.",
+      "themes": [
+        "the law of God",
+        "God's word",
+        "wisdom",
+        "fear of God",
+        "joy",
+        "God's word is sweet",
+        "reward for obedience",
+        "more precious than gold"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "12-14",
+      "about": "Who can discern his errors? He asks to be cleared of hidden faults, kept from willful sins, and that his words please Yahweh, his rock and redeemer.",
+      "themes": [
+        "hidden sins",
+        "willful sin",
+        "asking for cleansing",
+        "blamelessness",
+        "words of the mouth",
+        "God is a rock",
+        "God the redeemer"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

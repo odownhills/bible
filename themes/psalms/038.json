@@ -1,0 +1,61 @@
+{
+  "book": "Psalms",
+  "chapter": 38,
+  "summary": "A psalm of David, to bring to remembrance: sick and crushed under God's anger for his sin, abandoned by friends and hunted by enemies, he confesses and begs Yahweh not to forsake him.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "A psalm to bring to remembrance: David asks Yahweh not to rebuke him in anger; God's arrows have struck him, and his wounds fester because of his sin.",
+      "themes": [
+        "anger of God",
+        "God disciplines",
+        "sickness",
+        "sin brings suffering",
+        "guilt",
+        "folly",
+        "groaning",
+        "God's heavy hand"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "9-14",
+      "about": "All David's longing is before the Lord; his strength fails; friends and kin stand far off; enemies plot deceit; he is like a deaf, mute man.",
+      "themes": [
+        "God sees longing",
+        "weakness",
+        "abandoned by friends",
+        "plots to kill",
+        "deception",
+        "silence before enemies"
+      ],
+      "people": [
+        "David",
+        "the Lord"
+      ],
+      "events": []
+    },
+    {
+      "verses": "15-22",
+      "about": "David waits for Yahweh to answer; he confesses his guilt; enemies repay him evil for good; he begs God not to forsake him but hurry to help.",
+      "themes": [
+        "waiting for God",
+        "confession of wrong",
+        "sorrow for sin",
+        "evil for good",
+        "hated without cause",
+        "do not forsake me",
+        "asking for rescue"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "book": "Psalms",
+  "chapter": 25,
+  "summary": "An acrostic psalm of David: he lifts his soul to Yahweh, asks to be taught God's ways, forgiven the sins of his youth, and rescued from his enemies.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "David lifts his soul to Yahweh and trusts him; none who wait for him will be shamed; he asks to learn God's paths and that God forget his youthful sins.",
+      "themes": [
+        "acrostic",
+        "trust in God",
+        "waiting for God",
+        "not put to shame",
+        "teach me your ways",
+        "sins of youth",
+        "God's compassion",
+        "steadfast love"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "8-15",
+      "about": "Yahweh is good and upright and teaches sinners the way; he guides the humble; David asks pardon for his great guilt; Yahweh shares his counsel with those who fear him.",
+      "themes": [
+        "God teaches",
+        "God guides",
+        "humility",
+        "forgiveness",
+        "for the sake of God's name",
+        "fear of God",
+        "keeping the covenant",
+        "friendship with God"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "16-22",
+      "about": "David is lonely and afflicted; he asks God to turn to him, free him from distress, forgive his sins, guard him from many hateful enemies, and redeem Israel.",
+      "themes": [
+        "loneliness",
+        "affliction",
+        "asking for rescue",
+        "forgiveness",
+        "enemies",
+        "integrity",
+        "waiting for God",
+        "redemption of Israel"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "book": "Psalms",
+  "chapter": 37,
+  "summary": "An acrostic psalm of David: do not fret over evildoers, who will soon wither, but trust Yahweh and do good; the humble and righteous will inherit the land.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "Do not fret over evildoers, who wither like grass; trust Yahweh, do good, delight in him, commit your way to him and wait; the humble inherit the land.",
+      "themes": [
+        "acrostic",
+        "do not envy the wicked",
+        "the wicked wither",
+        "trust in God",
+        "delight in God",
+        "be still before God",
+        "anger",
+        "waiting for God",
+        "the humble inherit the land"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "12-22",
+      "about": "The wicked plot against the righteous, but the Lord laughs, seeing their day coming; their sword pierces their own heart; a righteous man's little is better.",
+      "themes": [
+        "the wicked plot",
+        "God laughs at the wicked",
+        "caught in their own trap",
+        "better a little with righteousness",
+        "care for the poor",
+        "generosity",
+        "inheritance",
+        "the wicked perish"
+      ],
+      "people": [
+        "the Lord",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "23-31",
+      "about": "Yahweh establishes a man's steps and holds him when he falls; David, now old, has never seen the righteous forsaken; God's law is in their heart.",
+      "themes": [
+        "God guides",
+        "God upholds the fallen",
+        "old age",
+        "the righteous not forsaken",
+        "generosity",
+        "turn from evil and do good",
+        "justice",
+        "the law in the heart",
+        "wisdom"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "32-40",
+      "about": "The wicked lie in wait to kill the righteous, but Yahweh will not abandon him; the ruthless vanish, and the man of peace has a future.",
+      "themes": [
+        "the wicked lie in wait",
+        "God does not abandon",
+        "waiting for God",
+        "the wicked vanish",
+        "a future for the peaceful",
+        "God is a refuge",
+        "God delivers",
+        "integrity"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

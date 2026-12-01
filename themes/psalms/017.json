@@ -1,0 +1,59 @@
+{
+  "book": "Psalms",
+  "chapter": 17,
+  "summary": "A prayer of David: he asks Yahweh to hear his just cause, tested and found clean, and to rescue him from the wicked who surround him like a lion.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "David asks Yahweh to hear a just plea from lips without deceit; God has tested his heart by night and found nothing, and he has held to God's paths.",
+      "themes": [
+        "prayer",
+        "a plea for justice",
+        "God tests the heart",
+        "innocence",
+        "keeping God's ways",
+        "truthfulness"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-12",
+      "about": "David asks God to show his steadfast love and hide him in the shadow of his wings from proud enemies who surround him like a lion.",
+      "themes": [
+        "crying out to God",
+        "steadfast love",
+        "shadow of God's wings",
+        "God protects",
+        "enemies surround",
+        "pride",
+        "the wicked like a lion"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-15",
+      "about": "David asks Yahweh to rise against the wicked, whose portion is in this life; he himself will see God's face in righteousness and be satisfied on waking.",
+      "themes": [
+        "God arise",
+        "rescue from the wicked",
+        "portion in this life",
+        "seeing God's face",
+        "satisfied with God",
+        "righteousness"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

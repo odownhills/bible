@@ -1,0 +1,51 @@
+{
+  "book": "Psalms",
+  "chapter": 34,
+  "summary": "An acrostic psalm of David from when he feigned madness before Abimelech: he praises Yahweh, who answered him, and teaches the fear of Yahweh and turning from evil.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "When David feigned madness before Abimelech and was driven away, he blessed Yahweh who delivered him; the angel of Yahweh guards those who fear him; taste and see.",
+      "themes": [
+        "acrostic",
+        "feigning madness",
+        "praise",
+        "answered prayer",
+        "God delivers",
+        "the angel of Yahweh",
+        "fear of God",
+        "God is good",
+        "God provides"
+      ],
+      "people": [
+        "David",
+        "Yahweh",
+        "Abimelech",
+        "the angel of Yahweh"
+      ],
+      "events": [
+        "David feigns madness before Abimelech"
+      ]
+    },
+    {
+      "verses": "11-22",
+      "about": "David teaches the fear of Yahweh: guard the tongue, turn from evil, seek peace; Yahweh is near the brokenhearted and rescues the righteous from many troubles.",
+      "themes": [
+        "fear of God",
+        "guarding the tongue",
+        "turn from evil and do good",
+        "seeking peace",
+        "God hears the righteous",
+        "the brokenhearted",
+        "the righteous suffer",
+        "no bone broken",
+        "the wicked condemned"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}
