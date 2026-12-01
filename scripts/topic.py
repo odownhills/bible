@@ -27,6 +27,7 @@ Writing and building:
     python3 scripts/topic.py build                         (run by scripts/study.py) the Topics pages of site-study/
 """
 import json
+import urllib.parse
 import os
 import re
 import sys
@@ -755,8 +756,17 @@ def entry_html(e, kind, group, tagnames, k):
         "".join("<p>%s</p>" % esc(p) for p in e["paras"]))
 
 
-def build_theme_search(d):
-    """Write topics/themes.json, the theme index in short form for the search box; return the chapters in it."""
+CONCEPTS = os.path.join(ROOT, "data", "theme_concepts.json")
+
+
+def concepts():
+    """[{"name", "also", "phrases"}]: theme phrases grouped by idea, so that one wording finds the others."""
+    return json.load(open(CONCEPTS, encoding="utf-8")) if os.path.exists(CONCEPTS) else []
+
+
+def build_theme_search(d, page=None):
+    """Write topics/themes.json (the theme index in short form, for the search box) and topics/all-themes.html
+    (every theme, A to Z); return how many chapters are in it."""
     books, rows, seen = [], [], set()
     for b, c, t in theme_entries():
         if b["name"] not in books:
@@ -766,38 +776,73 @@ def build_theme_search(d):
         for sec in t["sections"]:
             rows.append([books.index(b["name"]), c, sec["verses"], sec["about"], "|".join(sec["themes"]),
                          "|".join(sec["people"]), "|".join(sec["events"]), pub])
+    used = {}
+    for r in rows:
+        for t in r[4].split("|"):
+            used[t] = used.get(t, 0) + 1
+    groups = []
+    for g in concepts():
+        ph = [x for x in g["phrases"] if x in used]
+        if ph:
+            groups.append([g["name"], g.get("also", []), ph])
     slugs = [BY_NAME[n]["slug"] for n in books]
-    data = {"books": books, "slugs": slugs, "bible": BIBLE_URL, "s": rows}
+    data = {"books": books, "slugs": slugs, "bible": BIBLE_URL, "s": rows, "c": groups}
     with open(os.path.join(d, "themes.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+    if page:
+        # every idea with the number of passages tagged with it; a phrase in no group stands as its own idea
+        inany = {x for g in groups for x in g[2]}
+        ideas = [(g[0], sum(1 for r in rows if set(r[4].split("|")) & set(g[2]))) for g in groups]
+        ideas += [(t, n) for t, n in used.items() if t not in inany]
+        ideas = sorted([i for i in ideas if i[1] >= 3], key=lambda i: re.sub(r"^(a|an|the) ", "", i[0].lower()))
+        letters, out, cur = [], [], None
+        for name, n in ideas:
+            first = re.sub(r"^(a|an|the) ", "", name.lower())[:1].upper()
+            if not first.isalpha():
+                first = "#"
+            if first != cur:
+                cur = first
+                letters.append(first)
+                out.append('</div><h2 class="sec" id="l-%s"><span>%s</span></h2><div class="alist">' % (first, first))
+            out.append('<a href="./#q=%s">%s <small>%d</small></a>' % (
+                urllib.parse.quote(name), esc(name), n))
+        body = ('<p class="sub"><a href="./">Topics</a></p><h1>All themes</h1><p class="sub">Every theme used for '
+                'three or more passages of the Bible, A to Z, with how many passages carry it. Tap one to list them.</p>'
+                '<p class="jump">%s</p><div>%s</div>' % (
+                    " ".join('<a href="#l-%s">%s</a>' % (l, l) for l in letters), "".join(out)))
+        open(os.path.join(d, "all-themes.html"), "w", encoding="utf-8").write(page("All themes", body, 1, CSS + THEME_CSS))
     return len(seen)
 
 
 THEME_BOX = """<h3 class="group">Search by theme</h3>
 <form class="tsearch" id="tform" role="search"><input id="tq" type="search" autocomplete="off" placeholder="A theme, person or event: forgiveness, Elijah, a prophet who lies"
  aria-label="Search the themes of every chapter"><button type="submit">Search</button></form>
-<div id="tsug" class="tsug"></div>
+<div id="tsug" class="tsug"></div><p class="sub" style="margin:.1rem 0 .4rem"><a href="all-themes.html">Browse all themes, A to Z &rarr;</a></p>
 <p class="sub" id="tnote">%s a short record of what each part is about. Type a theme to list
 every passage where it comes up, even where the words differ. The one-line descriptions only help you find a passage; read the passage itself.</p>
 <div id="tres"></div>
 <script>
 (function(){var D=null,F=null,q=document.getElementById('tq'),res=document.getElementById('tres'),sug=document.getElementById('tsug'),shown=0,hits=[];
 function load(cb){if(D)return cb();res.textContent='Loading the themes...';fetch('themes.json').then(function(r){return r.json()}).then(function(j){D=j;F={};
-D.s.forEach(function(r){r[4].split('|').concat(r[6]?r[6].split('|'):[]).forEach(function(t){if(t)F[t]=(F[t]||0)+1})});res.textContent='';cb()}).catch(function(){res.textContent='The themes could not be loaded. Check your connection and try again.'})}
+D.s.forEach(function(r){r[4].split('|').concat(r[6]?r[6].split('|'):[]).forEach(function(t){if(t)F[t]=(F[t]||0)+1})});(D.c||[]).forEach(function(c){var n=0;c[2].forEach(function(x){n+=F[x]||0});F[c[0]]=Math.max(F[c[0]]||0,n)});res.textContent='';cb()}).catch(function(){res.textContent='The themes could not be loaded. Check your connection and try again.'})}
 function norm(x){return x.toLowerCase().replace(/[\\u2019']/g,"'").replace(/[^a-z0-9' ]+/g,' ').replace(/\\s+/g,' ').trim()}
 function toks(x){return norm(x).split(' ')}
 function has(tk,w){for(var i=0;i<tk.length;i++){var t=tk[i];if(t===w||(w.length>2&&t.indexOf(w)===0&&t.length-w.length<=3))return true}return false}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function canon(x){return norm(x).replace(/^(a|an|the) /,'').replace(/s$/,'')}
+var E={},EL=[];
 function search(text){var p=norm(text),ws=p.split(' ').filter(function(w){return w&&['a','an','the','of','to','and','in'].indexOf(w)<0});
-if(!ws.length)return;hits=[];D.s.forEach(function(r,i){var th=r[4].split('|'),pe=r[5]?r[5].split('|'):[],ev=r[6]?r[6].split('|'):[],tags=th.concat(pe,ev),
-all=toks(tags.join(' ')+' '+r[3]),tt=toks(tags.join(' '));if(!ws.every(function(w){return has(all,w)}))return;
-var sc=1,m=[],full=0;tags.forEach(function(t){var n=norm(t),tk=toks(t);if(n===p||n===p+'s'||n+'s'===p)sc=Math.max(sc,10);
+if(!ws.length)return;E={};EL=[];var cp=canon(text);(D.c||[]).forEach(function(c){if([c[0]].concat(c[1],c[2]).some(function(k){return canon(k)===cp}))
+c[2].forEach(function(ph){if(!E[ph]){E[ph]=1;if(canon(ph)!==cp)EL.push(ph)}})});
+hits=[];D.s.forEach(function(r,i){var th=r[4].split('|'),pe=r[5]?r[5].split('|'):[],ev=r[6]?r[6].split('|'):[],tags=th.concat(pe,ev),
+all=toks(tags.join(' ')+' '+r[3]),tt=toks(tags.join(' ')),viaC=th.some(function(t){return E[t]});if(!viaC&&!ws.every(function(w){return has(all,w)}))return;
+var sc=1,m=[],full=0;tags.forEach(function(t){var n=norm(t),tk=toks(t);if(E[t]&&m.indexOf(t)<0){m.push(t);sc=Math.max(sc,canon(t)===cp?10:8)}if(n===p||n===p+'s'||n+'s'===p)sc=Math.max(sc,10);
 else if(ws.every(function(w){return has(tk,w)})){sc=Math.max(sc,6);full++}if(m.indexOf(t)<0&&ws.some(function(w){return has(tk,w)}))m.push(t)});
 if(sc<3&&ws.every(function(w){return has(tt,w)}))sc=3;hits.push([sc+Math.min(full,4)*.5+Math.min(m.length,6)*.1,i,m])});
 hits.sort(function(a,b){return b[0]-a[0]||a[1]-b[1]});shown=0;render(text)}
 function render(text){res.innerHTML='';sug.innerHTML='';var ch={};hits.forEach(function(h){var r=D.s[h[1]];ch[r[0]+':'+r[1]]=1});
 var head=el('p','sub');head.textContent=hits.length?hits.length+' passage'+(hits.length>1?'s':'')+' in '+Object.keys(ch).length+' chapter'+(Object.keys(ch).length>1?'s':'')+', closest matches first.':'Nothing found for \\u201c'+text+'\\u201d. Try another word, or a shorter one.';
-res.appendChild(head);more()}
+res.appendChild(head);if(EL.length){var ex=el('p','texp');ex.textContent='Also finding the same idea worded as: '+EL.slice(0,8).join(', ')+(EL.length>8?', and '+(EL.length-8)+' more.':'.');res.appendChild(ex)}more()}
 function more(){var end=Math.min(hits.length,shown+60);for(;shown<end;shown++){var h=hits[shown],r=D.s[h[1]],b=D.books[r[0]],ref=b+' '+r[1]+':'+r[2],
 box=el('div','thit'),top=el('p','ref');if(r[7]){var a=el('a',null,ref);a.href=D.bible+'/'+D.slugs[r[0]]+'/'+r[1]+'.html#v'+parseInt(r[2],10);top.appendChild(a)}else top.appendChild(el('span',null,ref));
 box.appendChild(top);box.appendChild(el('p','one',r[3]));if(h[2].length){var tg=el('div','legend');h[2].slice(0,4).forEach(function(t){tg.appendChild(el('span','tag',t))});box.appendChild(tg)}
@@ -807,7 +852,7 @@ out.sort(function(a,b){return F[b]-F[a]});out.slice(0,8).forEach(function(t){var
 function go(){var v=q.value.trim();if(!v)return;try{history.replaceState(null,'','#q='+encodeURIComponent(v))}catch(e){}load(function(){search(v)})}
 document.getElementById('tform').addEventListener('submit',function(e){e.preventDefault();q.blur();go()});
 q.addEventListener('focus',function(){load(function(){})});q.addEventListener('input',function(){load(suggest)});
-var m=location.hash.match(/^#q=(.+)$/);if(m){q.value=decodeURIComponent(m[1]);go()}})();
+function fromHash(){var m=location.hash.match(/^#q=(.+)$/);if(m){q.value=decodeURIComponent(m[1]);go()}}fromHash();window.addEventListener('hashchange',fromHash)})();
 </script>"""
 
 THEME_CSS = """
@@ -821,6 +866,12 @@ THEME_CSS = """
 .thit .ref{font-family:var(--sans);font-size:.8rem;letter-spacing:.04em;color:var(--accent);margin:0 0 .2rem}
 .thit .one{margin:0;line-height:1.55;font-size:.95em}
 .thit .legend{margin-top:.4rem}
+.alist{display:flex;flex-wrap:wrap;gap:.35rem .5rem;margin:0 0 1rem}
+.alist a{font-family:var(--sans);font-size:.85rem;text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:.2rem .65rem;color:var(--text)}
+.alist a small{color:var(--num);margin-left:.2rem}
+.jump{font-family:var(--sans);font-size:.9rem;line-height:2;word-spacing:.35rem}
+.jump a{text-decoration:none}
+.texp{font-family:var(--sans);font-size:.8rem;color:var(--text-soft);margin:-.3rem 0 .9rem}
 """
 
 
@@ -869,7 +920,7 @@ def build(out, page):
         os.makedirs(os.path.dirname(target), exist_ok=True)
         open(target, "w", encoding="utf-8").write(page(meta["title"], body, 1 if kind == "bible" else 2, CSS))
 
-    n_themes = build_theme_search(d)
+    n_themes = build_theme_search(d, page)
 
     def cards(kind):
         return "".join('<a href="%s%s.html">%s<small>%s</small></a>' % (
