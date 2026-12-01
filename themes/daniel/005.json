@@ -1,0 +1,125 @@
+{
+  "book": "Daniel",
+  "chapter": 5,
+  "summary": "At a feast Belshazzar drinks from the Jerusalem temple vessels and praises idols; a hand writes on the wall, Daniel reads it as judgment, and that night Belshazzar is killed and Darius the Mede takes the kingdom.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "King Belshazzar feasts with a thousand nobles and, drinking, has the gold and silver vessels from God's house in Jerusalem brought to drink from while praising idols.",
+      "themes": [
+        "a royal feast",
+        "drunkenness",
+        "temple vessels profaned",
+        "mocking God",
+        "idols of gold and silver",
+        "pride of a king"
+      ],
+      "people": [
+        "Belshazzar",
+        "his nobles",
+        "his wives and concubines"
+      ],
+      "events": [
+        "Belshazzar's feast"
+      ]
+    },
+    {
+      "verses": "5-9",
+      "about": "Fingers of a human hand write on the palace wall; the king turns pale and shakes, and none of Babylon's wise men can read the writing or its meaning.",
+      "themes": [
+        "the writing on the wall",
+        "a sign from God",
+        "terror",
+        "the limits of human knowledge",
+        "magicians"
+      ],
+      "people": [
+        "Belshazzar",
+        "the wise men of Babylon"
+      ],
+      "events": [
+        "a hand writes on the wall"
+      ]
+    },
+    {
+      "verses": "10-16",
+      "about": "The queen recalls Daniel, in whom is the spirit of the holy gods, from Nebuchadnezzar's days; the king summons him and promises purple, a gold chain and third rank.",
+      "themes": [
+        "a wise woman",
+        "spirit of the holy gods",
+        "a forgotten servant remembered",
+        "interpreting dreams",
+        "rewards offered by a king"
+      ],
+      "people": [
+        "the queen",
+        "Belshazzar",
+        "Daniel",
+        "Nebuchadnezzar"
+      ],
+      "events": [
+        "the queen recommends Daniel"
+      ]
+    },
+    {
+      "verses": "17-24",
+      "about": "Daniel refuses the gifts and reminds Belshazzar how God humbled proud Nebuchadnezzar; yet he did not humble himself but exalted himself against the Lord of heaven and praised idols.",
+      "themes": [
+        "refusing gifts",
+        "a prophet confronts a king",
+        "pride brought low",
+        "the Most High rules over kingdoms",
+        "not learning from the past",
+        "idols cannot see or hear",
+        "God holds a person's breath"
+      ],
+      "people": [
+        "Daniel",
+        "Belshazzar",
+        "Nebuchadnezzar",
+        "the Most High God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "25-28",
+      "about": "The writing is MENE, MENE, TEKEL, PARSIN: God has numbered his kingdom and ended it, he is weighed and found lacking, his kingdom is divided for the Medes and Persians.",
+      "themes": [
+        "the writing on the wall",
+        "weighed and found lacking",
+        "a kingdom taken away",
+        "judgment on a king",
+        "the Medes and Persians",
+        "God numbers a kingdom's days"
+      ],
+      "people": [
+        "Daniel",
+        "Belshazzar"
+      ],
+      "events": [
+        "Daniel reads the writing"
+      ]
+    },
+    {
+      "verses": "29-31",
+      "about": "Belshazzar has Daniel clothed in purple and proclaimed third ruler; that night Belshazzar the Chaldean king is killed, and Darius the Mede receives the kingdom at sixty-two.",
+      "themes": [
+        "death of a king",
+        "a prophet's word comes true",
+        "fall of Babylon",
+        "sudden judgment",
+        "the Medes",
+        "succession of kingdoms"
+      ],
+      "people": [
+        "Belshazzar",
+        "Daniel",
+        "Darius the Mede"
+      ],
+      "events": [
+        "Belshazzar is killed",
+        "Darius the Mede receives the kingdom"
+      ]
+    }
+  ]
+}
