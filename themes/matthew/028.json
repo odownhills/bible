@@ -1,0 +1,74 @@
+{
+  "book": "Matthew",
+  "chapter": 28,
+  "summary": "An angel tells the women Jesus has risen, Jesus meets them, the guards are bribed to say the body was stolen, and Jesus sends the eleven to make disciples of all nations.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "At dawn after the sabbath an angel rolls away the stone and tells the women Jesus has been raised as he said; Jesus meets them, and they worship him.",
+      "themes": [
+        "the resurrection of Jesus",
+        "the empty tomb",
+        "an angel appears",
+        "do not be afraid",
+        "fear and joy",
+        "worship of Jesus",
+        "the earth shaken",
+        "as he said",
+        "women as first witnesses"
+      ],
+      "people": [
+        "Mary Magdalene",
+        "the other Mary",
+        "an angel of the Lord",
+        "the guards",
+        "Jesus"
+      ],
+      "events": [
+        "Jesus rises from the dead",
+        "Jesus appears to the women"
+      ]
+    },
+    {
+      "verses": "11-15",
+      "about": "The guards report to the chief priests, who pay them to say the disciples stole the body while they slept; the story spreads to this day.",
+      "themes": [
+        "bribery",
+        "a false story",
+        "lying",
+        "covering up the truth",
+        "religious leaders oppose Jesus"
+      ],
+      "people": [
+        "the guards",
+        "the chief priests",
+        "the elders"
+      ],
+      "events": [
+        "the guards are bribed"
+      ]
+    },
+    {
+      "verses": "16-20",
+      "about": "In Galilee the eleven worship him, some doubting; with all authority, Jesus sends them to disciple all nations, baptizing and teaching, and promises to be with them.",
+      "themes": [
+        "authority of Jesus",
+        "make disciples of all nations",
+        "baptism",
+        "teaching obedience",
+        "Jesus present with his followers",
+        "worship of Jesus",
+        "doubt",
+        "Father Son and holy spirit",
+        "until the end of the age"
+      ],
+      "people": [
+        "Jesus",
+        "the eleven disciples"
+      ],
+      "events": [
+        "Jesus sends out the eleven"
+      ]
+    }
+  ]
+}

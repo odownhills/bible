@@ -1,0 +1,108 @@
+{
+  "book": "Matthew",
+  "chapter": 22,
+  "summary": "Jesus tells of a king's wedding feast, answers questions on taxes to Caesar, the resurrection and the greatest commandment, and asks how the Christ is both David's son and Lord.",
+  "sections": [
+    {
+      "verses": "1-14",
+      "about": "Invited guests refuse a king's wedding feast and kill his servants; he destroys them, gathers others from the roads, and casts out one without wedding clothes.",
+      "themes": [
+        "a parable",
+        "the wedding feast",
+        "refusing the invitation",
+        "the kingdom of heaven",
+        "anger of God",
+        "the outsiders invited",
+        "wedding clothes",
+        "outer darkness",
+        "many called few chosen"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": [
+        "the parable of the wedding feast"
+      ]
+    },
+    {
+      "verses": "15-22",
+      "about": "Pharisees and Herodians try to trap him on paying tax to Caesar; seeing their malice, he says give Caesar what is Caesar's and God what is God's.",
+      "themes": [
+        "a trap with words",
+        "taxes to Caesar",
+        "give to God what is God's",
+        "hypocrisy",
+        "flattery",
+        "testing Jesus",
+        "amazement"
+      ],
+      "people": [
+        "Jesus",
+        "the Pharisees' disciples",
+        "the Herodians"
+      ],
+      "events": [
+        "the question about taxes to Caesar"
+      ]
+    },
+    {
+      "verses": "23-33",
+      "about": "Sadducees, denying resurrection, ask whose wife a woman of seven brothers will be; Jesus says in the resurrection none marry, and God is God of the living.",
+      "themes": [
+        "resurrection of the dead",
+        "denying the resurrection",
+        "marriage",
+        "like angels",
+        "God of Abraham, Isaac and Jacob",
+        "God of the living",
+        "knowing the Scriptures",
+        "the power of God"
+      ],
+      "people": [
+        "Jesus",
+        "the Sadducees",
+        "the crowds"
+      ],
+      "events": [
+        "the Sadducees ask about the resurrection"
+      ]
+    },
+    {
+      "verses": "34-40",
+      "about": "A lawyer asks the greatest commandment; Jesus says love God with all your heart, soul and mind, and love your neighbor as yourself; on these hang the law and prophets.",
+      "themes": [
+        "the greatest commandment",
+        "love for God",
+        "love your neighbor",
+        "with all your heart",
+        "the law and the prophets",
+        "testing Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "a lawyer",
+        "the Pharisees"
+      ],
+      "events": []
+    },
+    {
+      "verses": "41-46",
+      "about": "Jesus asks whose son the Christ is; if David by the spirit calls him Lord, how is he his son? No one can answer or dares ask more.",
+      "themes": [
+        "the Christ",
+        "son of David",
+        "David's Lord",
+        "seated at God's right hand",
+        "Scripture quoted",
+        "silencing opponents",
+        "who is Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "the Pharisees",
+        "David"
+      ],
+      "events": []
+    }
+  ]
+}

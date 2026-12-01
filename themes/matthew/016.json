@@ -1,0 +1,109 @@
+{
+  "book": "Matthew",
+  "chapter": 16,
+  "summary": "Jesus refuses a sign except Jonah's, warns of the Pharisees' leaven, Peter confesses him as the Christ, and Jesus foretells his death and rising and calls disciples to take up the cross.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Pharisees and Sadducees test him for a sign from heaven; they read the sky but not the signs of the times, and only Jonah's sign is given.",
+      "themes": [
+        "demanding a sign",
+        "testing Jesus",
+        "signs of the times",
+        "an evil and adulterous generation",
+        "the sign of Jonah",
+        "unbelief"
+      ],
+      "people": [
+        "Jesus",
+        "the Pharisees",
+        "the Sadducees"
+      ],
+      "events": [
+        "the Pharisees ask for a sign"
+      ]
+    },
+    {
+      "verses": "5-12",
+      "about": "Jesus warns of the leaven of the Pharisees and Sadducees; the disciples think of bread, he rebukes their little faith, and they understand he means their teaching.",
+      "themes": [
+        "false teaching",
+        "leaven as teaching",
+        "little faith",
+        "disciples fail to understand",
+        "remembering God's works",
+        "warning against religious leaders"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-20",
+      "about": "Jesus asks who people say he is; Peter says the Christ, the Son of the living God, revealed by the Father, and Jesus will build his assembly on this rock.",
+      "themes": [
+        "who is Jesus",
+        "the Christ",
+        "Son of the living God",
+        "revelation from the Father",
+        "the rock",
+        "building the assembly",
+        "gates of Hades",
+        "keys of the kingdom",
+        "binding and loosing",
+        "keeping the messiah secret"
+      ],
+      "people": [
+        "Jesus",
+        "Simon Peter",
+        "the disciples",
+        "the Father"
+      ],
+      "events": [
+        "Peter confesses Jesus as the Christ"
+      ]
+    },
+    {
+      "verses": "21-23",
+      "about": "Jesus begins to show he must suffer from the elders, chief priests and scribes, be killed and be raised; Peter rebukes him, and Jesus calls him Satan.",
+      "themes": [
+        "death foretold",
+        "rising on the third day",
+        "suffering of the messiah",
+        "rebuke",
+        "a stumbling block",
+        "human thinking against God",
+        "Satan"
+      ],
+      "people": [
+        "Jesus",
+        "Peter"
+      ],
+      "events": [
+        "Jesus foretells his death",
+        "Jesus rebukes Peter"
+      ]
+    },
+    {
+      "verses": "24-28",
+      "about": "Followers must deny themselves and take up the cross; losing life for him finds it; the Son of Man will come in glory and repay each one.",
+      "themes": [
+        "take up the cross",
+        "denying oneself",
+        "losing life to find it",
+        "the worth of a soul",
+        "the Son of Man comes",
+        "God repays",
+        "following Jesus",
+        "seeing the kingdom before death"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples"
+      ],
+      "events": []
+    }
+  ]
+}

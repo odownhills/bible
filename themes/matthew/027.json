@@ -1,0 +1,189 @@
+{
+  "book": "Matthew",
+  "chapter": 27,
+  "summary": "Jesus is handed to Pilate, Judas hangs himself, the crowd chooses Barabbas, Jesus is mocked, crucified and dies, the curtain tears, Joseph buries him, and the tomb is sealed and guarded.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "In the morning the chief priests and elders take counsel to put Jesus to death, bind him, and hand him over to Pilate the governor.",
+      "themes": [
+        "conspiracy",
+        "handed over to the nations",
+        "religious leaders oppose Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "the chief priests",
+        "the elders",
+        "Pilate"
+      ],
+      "events": [
+        "Jesus is handed over to Pilate"
+      ]
+    },
+    {
+      "verses": "3-10",
+      "about": "Judas, regretting, returns the silver saying he betrayed innocent blood, and hangs himself; the priests buy the potter's field with it, fulfilling what Jeremiah spoke.",
+      "themes": [
+        "remorse",
+        "innocent blood",
+        "suicide",
+        "thirty pieces of silver",
+        "blood money",
+        "a prophecy fulfilled",
+        "naming a place",
+        "burial of strangers"
+      ],
+      "people": [
+        "Judas",
+        "the chief priests",
+        "the elders",
+        "Jeremiah the prophet"
+      ],
+      "events": [
+        "Judas hangs himself",
+        "the potter's field is bought"
+      ]
+    },
+    {
+      "verses": "11-26",
+      "about": "Asked if he is king of the Jews, Jesus says little; urged by the leaders, the crowd demands Barabbas and crucifixion, and Pilate washes his hands.",
+      "themes": [
+        "trial before Pilate",
+        "king of the Jews",
+        "silence before accusers",
+        "envy",
+        "a warning dream",
+        "the crowd chooses Barabbas",
+        "innocent blood",
+        "washing hands of guilt",
+        "unjust judgment",
+        "his blood on us"
+      ],
+      "people": [
+        "Jesus",
+        "Pilate",
+        "Pilate's wife",
+        "Barabbas",
+        "the chief priests",
+        "the elders",
+        "the crowds"
+      ],
+      "events": [
+        "Jesus before Pilate",
+        "Barabbas is released"
+      ]
+    },
+    {
+      "verses": "27-31",
+      "about": "The soldiers dress him in scarlet with a crown of thorns and a reed, kneel in mockery as king of the Jews, spit on him and strike him.",
+      "themes": [
+        "mockery",
+        "crown of thorns",
+        "king of the Jews",
+        "humiliation",
+        "violence"
+      ],
+      "people": [
+        "Jesus",
+        "the soldiers"
+      ],
+      "events": [
+        "the soldiers mock Jesus"
+      ]
+    },
+    {
+      "verses": "32-44",
+      "about": "Simon of Cyrene carries the cross; at Golgotha they crucify Jesus, divide his clothes, post the charge king of the Jews, and passers-by, leaders and robbers mock him.",
+      "themes": [
+        "crucifixion",
+        "carrying the cross",
+        "casting lots for clothes",
+        "king of the Jews",
+        "mockery",
+        "save yourself",
+        "trust in God mocked",
+        "Son of God",
+        "crucified with robbers"
+      ],
+      "people": [
+        "Jesus",
+        "Simon of Cyrene",
+        "the soldiers",
+        "the chief priests",
+        "the scribes",
+        "the elders",
+        "two robbers"
+      ],
+      "events": [
+        "Jesus is crucified"
+      ]
+    },
+    {
+      "verses": "45-56",
+      "about": "Darkness falls; Jesus cries, My God, why have you forsaken me, and dies; the curtain tears, the earth shakes, saints rise, and the centurion says, Truly this was God's Son.",
+      "themes": [
+        "death of Jesus",
+        "darkness",
+        "forsaken by God",
+        "the temple curtain torn",
+        "the earth shaken",
+        "the dead raised",
+        "Son of God",
+        "women who followed",
+        "Elijah"
+      ],
+      "people": [
+        "Jesus",
+        "bystanders",
+        "the centurion",
+        "Mary Magdalene",
+        "Mary mother of James and Joseph",
+        "the mother of Zebedee's sons"
+      ],
+      "events": [
+        "Jesus dies",
+        "the temple curtain tears"
+      ]
+    },
+    {
+      "verses": "57-61",
+      "about": "Joseph of Arimathea, a rich disciple, asks Pilate for the body, wraps it in clean linen, lays it in his new rock tomb, and rolls a stone over the door.",
+      "themes": [
+        "burial",
+        "a rich disciple",
+        "a new tomb",
+        "the stone at the tomb",
+        "faithful women watch"
+      ],
+      "people": [
+        "Joseph of Arimathea",
+        "Pilate",
+        "Mary Magdalene",
+        "the other Mary"
+      ],
+      "events": [
+        "Jesus is buried"
+      ]
+    },
+    {
+      "verses": "62-66",
+      "about": "The chief priests and Pharisees recall he said he would rise after three days and ask Pilate to secure the tomb; they seal the stone and set a guard.",
+      "themes": [
+        "rising on the third day",
+        "fear of a stolen body",
+        "called a deceiver",
+        "the tomb sealed",
+        "a guard at the tomb"
+      ],
+      "people": [
+        "the chief priests",
+        "the Pharisees",
+        "Pilate"
+      ],
+      "events": [
+        "the tomb is sealed and guarded"
+      ]
+    }
+  ]
+}

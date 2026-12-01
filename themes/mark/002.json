@@ -1,0 +1,100 @@
+{
+  "book": "Mark",
+  "chapter": 2,
+  "summary": "Jesus forgives and heals a paralyzed man, calls Levi and eats with sinners, answers questions about fasting, and says the sabbath was made for people.",
+  "sections": [
+    {
+      "verses": "1-12",
+      "about": "Four men lower a paralyzed man through a roof; seeing their faith Jesus forgives his sins, scribes think it blasphemy, and Jesus heals him to show his authority.",
+      "themes": [
+        "forgiveness of sins",
+        "faith of friends",
+        "healing the paralyzed",
+        "authority to forgive",
+        "blasphemy charge",
+        "only God forgives",
+        "Jesus knows thoughts",
+        "the Son of Man",
+        "glory of God",
+        "amazement"
+      ],
+      "people": [
+        "Jesus",
+        "a paralyzed man",
+        "four men",
+        "the scribes",
+        "the crowd"
+      ],
+      "events": [
+        "Jesus heals the paralyzed man"
+      ]
+    },
+    {
+      "verses": "13-17",
+      "about": "Jesus calls Levi from the tax booth and eats with tax collectors and sinners; to the scribes he says the sick need a doctor, and he came to call sinners.",
+      "themes": [
+        "calling of disciples",
+        "tax collectors and sinners",
+        "eating with sinners",
+        "the sick need a doctor",
+        "calling sinners",
+        "following Jesus",
+        "criticism of Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "Levi son of Alphaeus",
+        "tax collectors",
+        "sinners",
+        "the scribes of the Pharisees",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus calls Levi"
+      ]
+    },
+    {
+      "verses": "18-22",
+      "about": "Asked why his disciples do not fast, Jesus says wedding guests do not fast while the bridegroom is with them; new wine needs new wineskins.",
+      "themes": [
+        "fasting",
+        "the bridegroom",
+        "the bridegroom taken away",
+        "new wine in new wineskins",
+        "old and new",
+        "a parable"
+      ],
+      "people": [
+        "Jesus",
+        "John's disciples",
+        "the Pharisees"
+      ],
+      "events": [
+        "the question about fasting"
+      ]
+    },
+    {
+      "verses": "23-28",
+      "about": "When disciples pick grain on the sabbath, Jesus recalls David eating the holy bread; the sabbath was made for man, and the Son of Man is its lord.",
+      "themes": [
+        "sabbath",
+        "lord of the sabbath",
+        "the sabbath made for man",
+        "David eats the holy bread",
+        "need over ritual",
+        "criticism of Jesus",
+        "Scripture example"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "the Pharisees",
+        "David",
+        "Abiathar"
+      ],
+      "events": [
+        "the disciples pick grain on the sabbath"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "book": "Matthew",
+  "chapter": 26,
+  "summary": "The leaders plot, a woman anoints Jesus, Judas agrees to betray him, Jesus eats the Passover and gives bread and cup, prays in Gethsemane, is arrested, condemned by the council, and denied by Peter.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Jesus says he will be handed over to be crucified at Passover; the chief priests and elders plot at Caiaphas's court to seize him by deceit.",
+      "themes": [
+        "death foretold",
+        "Passover",
+        "conspiracy",
+        "deception",
+        "fear of the crowd",
+        "religious leaders oppose Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "the chief priests",
+        "the elders",
+        "Caiaphas"
+      ],
+      "events": [
+        "the leaders plot to kill Jesus"
+      ]
+    },
+    {
+      "verses": "6-13",
+      "about": "At Bethany a woman pours costly ointment on his head; the disciples call it waste, but Jesus says she has prepared him for burial and will be remembered.",
+      "themes": [
+        "anointing",
+        "devotion to Jesus",
+        "a beautiful act",
+        "the poor always with you",
+        "preparing for burial",
+        "remembered for her deed",
+        "indignation"
+      ],
+      "people": [
+        "Jesus",
+        "a woman",
+        "the disciples",
+        "Simon the leper"
+      ],
+      "events": [
+        "a woman anoints Jesus at Bethany"
+      ]
+    },
+    {
+      "verses": "14-16",
+      "about": "Judas Iscariot, one of the twelve, goes to the chief priests, who pay him thirty pieces of silver to hand Jesus over.",
+      "themes": [
+        "betrayal",
+        "thirty pieces of silver",
+        "greed",
+        "a friend turns against"
+      ],
+      "people": [
+        "Judas Iscariot",
+        "the chief priests"
+      ],
+      "events": [
+        "Judas agrees to betray Jesus"
+      ]
+    },
+    {
+      "verses": "17-25",
+      "about": "The disciples prepare the Passover; at the meal Jesus says one of them will betray him, as it is written, and woe to that man; Judas asks, Is it I?",
+      "themes": [
+        "Passover",
+        "betrayal foretold",
+        "as it is written",
+        "woe to the betrayer",
+        "grief",
+        "is it I"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "Judas"
+      ],
+      "events": [
+        "the Last Supper",
+        "Jesus foretells his betrayal"
+      ]
+    },
+    {
+      "verses": "26-30",
+      "about": "Jesus gives bread as his body and the cup as his covenant blood, poured out for many for forgiveness of sins; they sing and go out.",
+      "themes": [
+        "the bread is his body",
+        "blood of the covenant",
+        "forgiveness of sins",
+        "poured out for many",
+        "thanksgiving",
+        "new wine in the kingdom",
+        "a shared meal",
+        "singing a hymn"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus gives the bread and cup"
+      ]
+    },
+    {
+      "verses": "31-35",
+      "about": "Jesus says all will fall away, as written, strike the shepherd and the sheep scatter, but he will go ahead to Galilee; Peter vows never to deny him.",
+      "themes": [
+        "falling away foretold",
+        "the shepherd struck",
+        "a prophecy fulfilled",
+        "Peter's denial foretold",
+        "overconfidence",
+        "rising from the dead"
+      ],
+      "people": [
+        "Jesus",
+        "Peter",
+        "the disciples"
+      ],
+      "events": []
+    },
+    {
+      "verses": "36-46",
+      "about": "In Gethsemane Jesus, deeply grieved, prays that the cup pass, yet your will be done; three times he finds the disciples sleeping, and the hour has come.",
+      "themes": [
+        "prayer in anguish",
+        "your will be done",
+        "the cup of suffering",
+        "watch and pray",
+        "the spirit willing flesh weak",
+        "disciples sleep",
+        "the hour has come",
+        "grief"
+      ],
+      "people": [
+        "Jesus",
+        "Peter",
+        "the sons of Zebedee",
+        "the Father"
+      ],
+      "events": [
+        "Jesus prays in Gethsemane"
+      ]
+    },
+    {
+      "verses": "47-56",
+      "about": "Judas betrays him with a kiss; a follower strikes the high priest's servant, but Jesus says the sword-takers perish by it and Scripture must be fulfilled; all flee.",
+      "themes": [
+        "betrayal with a kiss",
+        "arrest",
+        "rejecting violence",
+        "the sword",
+        "legions of angels",
+        "Scriptures fulfilled",
+        "the disciples abandon Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "Judas",
+        "a disciple",
+        "the high priest's servant",
+        "the crowd"
+      ],
+      "events": [
+        "Jesus is arrested"
+      ]
+    },
+    {
+      "verses": "57-68",
+      "about": "Before Caiaphas false witnesses accuse him; he is silent, then says they will see the Son of Man at the right hand; condemned for blasphemy, he is struck.",
+      "themes": [
+        "trial before the council",
+        "false witness",
+        "silence before accusers",
+        "the Christ the Son of God",
+        "the Son of Man comes",
+        "blasphemy charge",
+        "death penalty",
+        "mockery",
+        "tearing clothes"
+      ],
+      "people": [
+        "Jesus",
+        "Caiaphas",
+        "the scribes",
+        "the elders",
+        "the council",
+        "false witnesses"
+      ],
+      "events": [
+        "Jesus before Caiaphas"
+      ]
+    },
+    {
+      "verses": "69-75",
+      "about": "In the courtyard Peter three times denies knowing Jesus, the last with oaths; the rooster crows, and remembering Jesus' word he goes out and weeps bitterly.",
+      "themes": [
+        "denying Jesus",
+        "fear",
+        "oath",
+        "a prophet's word comes true",
+        "weeping",
+        "remorse"
+      ],
+      "people": [
+        "Peter",
+        "a servant girl",
+        "another servant girl",
+        "bystanders"
+      ],
+      "events": [
+        "Peter denies Jesus"
+      ]
+    }
+  ]
+}
