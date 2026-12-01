@@ -1,0 +1,124 @@
+{
+  "book": "John",
+  "chapter": 6,
+  "summary": "Jesus feeds five thousand, walks on the sea, and says he is the bread of life come down from heaven; many disciples leave over his words, but Peter says he has words of eternal life.",
+  "sections": [
+    {
+      "verses": "1-15",
+      "about": "Near Passover Jesus tests Philip, then feeds about five thousand with a boy's five barley loaves and two fish; twelve baskets remain, and they want to make him king.",
+      "themes": [
+        "feeding the crowd",
+        "testing a disciple",
+        "a boy's loaves and fish",
+        "thanksgiving",
+        "abundance",
+        "nothing lost",
+        "the prophet who is coming",
+        "the signs of Jesus",
+        "refusing to be made king"
+      ],
+      "people": [
+        "Jesus",
+        "Philip",
+        "Andrew",
+        "a boy",
+        "the crowd"
+      ],
+      "events": [
+        "Jesus feeds five thousand"
+      ]
+    },
+    {
+      "verses": "16-21",
+      "about": "In the dark the disciples row against a strong wind and see Jesus walking on the sea; he says 'It is I; do not be afraid.'",
+      "themes": [
+        "walking on the sea",
+        "a storm at sea",
+        "do not be afraid",
+        "I am",
+        "fear",
+        "darkness"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus walks on the sea"
+      ]
+    },
+    {
+      "verses": "22-40",
+      "about": "The crowd seeks him for bread; he says work for food lasting to eternal life, to believe in the one God sent; he is the bread of life from heaven.",
+      "themes": [
+        "seeking Jesus for food",
+        "food that lasts",
+        "the work of God is believing",
+        "demanding a sign",
+        "manna in the wilderness",
+        "true bread from heaven",
+        "I am the bread of life",
+        "never hunger or thirst",
+        "doing the will of God",
+        "raised on the last day"
+      ],
+      "people": [
+        "Jesus",
+        "the crowd",
+        "the Father"
+      ],
+      "events": []
+    },
+    {
+      "verses": "41-59",
+      "about": "The Jews grumble that he is Joseph's son; no one comes unless the Father draws him; whoever eats his flesh and drinks his blood has eternal life.",
+      "themes": [
+        "grumbling",
+        "son of Joseph",
+        "drawn by the Father",
+        "taught by God",
+        "Scripture quoted",
+        "the living bread",
+        "his flesh for the world",
+        "eating flesh and drinking blood",
+        "remaining in him",
+        "eternal life",
+        "raised on the last day"
+      ],
+      "people": [
+        "Jesus",
+        "the Jews",
+        "the Father"
+      ],
+      "events": [
+        "the bread of life teaching in Capernaum"
+      ]
+    },
+    {
+      "verses": "60-71",
+      "about": "Many disciples find this hard and leave; Peter says, 'To whom shall we go? You have words of eternal life'; Jesus says one of the twelve is a devil.",
+      "themes": [
+        "a hard saying",
+        "taking offense",
+        "the spirit gives life",
+        "words of spirit and life",
+        "disciples turn back",
+        "to whom shall we go",
+        "the Holy One of God",
+        "a confession of faith",
+        "betrayal foretold"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "Simon Peter",
+        "the twelve",
+        "Judas"
+      ],
+      "events": [
+        "many disciples leave Jesus",
+        "Peter's confession"
+      ]
+    }
+  ]
+}

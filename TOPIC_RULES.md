@@ -136,6 +136,7 @@ One file per chapter, `themes/<book-slug>/<NNN>.json`:
 - Read the chapter in the original (`python3 scripts/topic.py read <slug> <n>`), not from memory or an English
   version. The sections cover every verse in order (English verse numbers), cut where the subject changes:
   usually 2 to 6 for a chapter.
+  Verses the source text does not have (John 7:53-8:11 in the Greek used here) are left out, and the check allows it.
 - `themes`: 3 to 15 short phrases (at most 6 words) for the ideas a reader might search for, including ones
   the text shows without naming: "a prophet who lies", "God tests a person", "a true word from an outsider",
   "jealousy between brothers", "repentance", "God's silence". Include what a section pushes against as well

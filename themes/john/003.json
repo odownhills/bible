@@ -1,0 +1,96 @@
+{
+  "book": "John",
+  "chapter": 3,
+  "summary": "Jesus tells Nicodemus a person must be born from above, of water and spirit, and that God gave his only Son so believers have eternal life; John says he must decrease.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "Nicodemus comes by night, saying Jesus is a teacher from God; Jesus says no one sees God's kingdom unless born from above, of water and spirit.",
+      "themes": [
+        "coming by night",
+        "a teacher from God",
+        "born from above",
+        "born of water and spirit",
+        "the kingdom of God",
+        "flesh and spirit",
+        "the wind blows where it wills",
+        "a teacher who does not understand"
+      ],
+      "people": [
+        "Jesus",
+        "Nicodemus"
+      ],
+      "events": [
+        "Nicodemus visits Jesus by night"
+      ]
+    },
+    {
+      "verses": "11-21",
+      "about": "Only the Son of Man came down from heaven, and he must be lifted up like Moses' serpent; God so loved the world that he gave his only Son.",
+      "themes": [
+        "testimony not received",
+        "earthly and heavenly things",
+        "the Son of Man",
+        "lifted up like the serpent",
+        "God's love for the world",
+        "the only Son",
+        "eternal life",
+        "believing in the Son",
+        "not sent to condemn",
+        "already judged",
+        "loving darkness rather than light",
+        "doing the truth"
+      ],
+      "people": [
+        "Jesus",
+        "God",
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "22-30",
+      "about": "Jesus' disciples baptize in Judea while John baptizes at Aenon; told that all go to Jesus, John says he is the bridegroom's friend: he must increase, I decrease.",
+      "themes": [
+        "baptism",
+        "purification",
+        "not the Christ",
+        "the bridegroom",
+        "friend of the bridegroom",
+        "joy",
+        "he must increase",
+        "humility",
+        "all is given from heaven"
+      ],
+      "people": [
+        "Jesus",
+        "John",
+        "John's disciples"
+      ],
+      "events": [
+        "John says he must decrease"
+      ]
+    },
+    {
+      "verses": "31-36",
+      "about": "The one from heaven is above all and speaks God's words; the Father has given the Son all; believers have eternal life, but God's anger remains on the disobedient.",
+      "themes": [
+        "the one from above",
+        "speaking God's words",
+        "the spirit without measure",
+        "the Father loves the Son",
+        "all things in his hand",
+        "eternal life",
+        "anger of God",
+        "disobedience",
+        "testimony"
+      ],
+      "people": [
+        "the Son",
+        "the Father",
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}

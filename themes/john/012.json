@@ -1,0 +1,18 @@
+{"book": "John", "chapter": 12, "summary": "Mary anoints Jesus at Bethany; he enters Jerusalem on a donkey as king; he says his hour has come, the grain must die, and many still do not believe, fulfilling Isaiah.",
+"sections": [
+{"verses": "1-11", "about": "Six days before Passover Mary anoints Jesus' feet with costly perfume; Judas, a thief, objects; Jesus says she kept it for his burial; the priests plot against Lazarus too.",
+ "themes": ["anointing", "costly devotion", "a woman's devotion", "greed", "Judas a thief", "care for the poor", "prepared for burial", "plot against Lazarus", "many believe"],
+ "people": ["Jesus", "Mary", "Martha", "Lazarus", "Judas Iscariot", "the chief priests"], "events": ["Mary anoints Jesus at Bethany"]},
+{"verses": "12-19", "about": "The crowd meets him with palm branches crying Hosanna, king of Israel; he sits on a young donkey as written of Zion's king; the disciples understand later.",
+ "themes": ["the king comes", "king of Israel", "Hosanna", "blessed is he who comes", "riding a donkey", "Scripture fulfilled", "remembering after glory", "raising of Lazarus", "the world follows him"],
+ "people": ["Jesus", "the crowd", "the disciples", "the Pharisees"], "events": ["Jesus enters Jerusalem on a donkey"]},
+{"verses": "20-36", "about": "Greeks ask to see Jesus; his hour has come; a grain must die to bear fruit; a voice from heaven answers; lifted up, he will draw all to himself.",
+ "themes": ["Greeks seek Jesus", "the hour has come", "the Son of Man glorified", "a grain of wheat dies", "losing life to find it", "serving and following", "a troubled soul", "a voice from heaven", "judgment of this world", "ruler of this world cast out", "lifted up", "walking in the light"],
+ "people": ["Jesus", "Greeks", "Philip", "Andrew", "the Father", "the crowd"], "events": ["a voice from heaven answers Jesus"]},
+{"verses": "37-43", "about": "Despite many signs they do not believe, fulfilling Isaiah's words on unbelief and blinded eyes; many rulers believe but will not confess, loving human glory.",
+ "themes": ["unbelief", "Scripture fulfilled", "blinded eyes", "hardening of the heart", "Isaiah saw his glory", "secret believers", "fear of the Pharisees", "glory from people"],
+ "people": ["Isaiah", "the rulers", "the Pharisees"], "events": []},
+{"verses": "44-50", "about": "Jesus cries that believing in him is believing in the sender; he came as light not to judge but to save, and the Father commanded what he speaks.",
+ "themes": ["sent by the Father", "seeing the Father in Jesus", "light in darkness", "not sent to condemn", "his word will judge", "the Father's command", "eternal life"],
+ "people": ["Jesus", "the Father"], "events": []}
+]}

@@ -1,0 +1,73 @@
+{
+  "book": "John",
+  "chapter": 2,
+  "summary": "At a wedding in Cana Jesus turns water into wine, the first of his signs; at Passover he drives traders from the temple and speaks of raising the temple of his body.",
+  "sections": [
+    {
+      "verses": "1-12",
+      "about": "At a wedding in Cana the wine runs out; at his mother's word Jesus turns jars of water into fine wine, the first of his signs, revealing his glory.",
+      "themes": [
+        "a wedding",
+        "water into wine",
+        "the first sign",
+        "the signs of Jesus",
+        "my hour has not yet come",
+        "do whatever he tells you",
+        "the best kept for last",
+        "glory of Jesus",
+        "disciples believe"
+      ],
+      "people": [
+        "Jesus",
+        "the mother of Jesus",
+        "the servants",
+        "the master of the banquet",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus turns water into wine"
+      ]
+    },
+    {
+      "verses": "13-22",
+      "about": "At Passover Jesus drives traders from the temple, his Father's house; asked for a sign, he says destroy this sanctuary and in three days he will raise it.",
+      "themes": [
+        "cleansing the temple",
+        "my Father's house",
+        "a house of trade",
+        "zeal for God's house",
+        "Scripture fulfilled",
+        "demanding a sign",
+        "the temple of his body",
+        "raised in three days",
+        "remembering his words",
+        "Passover"
+      ],
+      "people": [
+        "Jesus",
+        "the traders",
+        "the disciples",
+        "the Jews"
+      ],
+      "events": [
+        "Jesus drives the traders from the temple"
+      ]
+    },
+    {
+      "verses": "23-25",
+      "about": "Many believe in his name at the festival when they see his signs, but Jesus does not entrust himself to them, for he knows what is in a person.",
+      "themes": [
+        "belief from signs",
+        "Jesus knows the heart",
+        "God knows the heart",
+        "shallow belief",
+        "the signs of Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "the crowds"
+      ],
+      "events": []
+    }
+  ]
+}

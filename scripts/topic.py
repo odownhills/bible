@@ -594,6 +594,14 @@ def theme_check(path):
     if not isinstance(d.get("summary"), str) or not 5 <= len(d.get("summary", "").split()) <= 40:
         errs.append('"summary" is one sentence of 5 to 40 words')
     last, want = 0, b["verses"][c - 1]
+    # Verses the source text does not have (John 7:53-8:11, for one) may be left out of the sections.
+    have = {v for cc, v, _ in verses_of(b) if cc == c}
+    absent = {v for v in range(1, want + 1) if v not in have} if have else set()
+
+    def skip(n):
+        while n in absent:
+            n += 1
+        return n
     for k, sec in enumerate(d.get("sections") or []):
         where = "section %d" % (k + 1)
         if set(sec) != SECTION_KEYS:
@@ -603,8 +611,8 @@ def theme_check(path):
         if not sp:
             errs.append('%s: "verses" is like "1-12" or "7"' % where)
             continue
-        if sp[0] != last + 1 or sp[1] < sp[0]:
-            errs.append("%s: verses %s should start at %d (sections cover the chapter in order, with no gaps)" % (where, sec["verses"], last + 1))
+        if sp[0] not in (last + 1, skip(last + 1)) or sp[1] < sp[0]:
+            errs.append("%s: verses %s should start at %d (sections cover the chapter in order, with no gaps)" % (where, sec["verses"], skip(last + 1)))
         last = sp[1]
         if not isinstance(sec["about"], str) or not 3 <= len(sec["about"].split()) <= 30:
             errs.append('%s: "about" is one line of 3 to 30 words' % where)
@@ -618,7 +626,7 @@ def theme_check(path):
                 errs.append('%s: a theme is a short phrase of at most 6 words' % where)
     if not d.get("sections"):
         errs.append('no "sections"')
-    elif last != want:
+    elif last != want and skip(last + 1) != want + 1:
         errs.append("the sections end at verse %d; %s %d has %d verses" % (last, b["name"], c, want))
     if re.search(SCRIPT, open(path, encoding="utf-8").read()):
         errs.append("contains Hebrew, Greek or Arabic script")

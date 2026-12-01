@@ -1,0 +1,18 @@
+{"book": "John", "chapter": 11, "summary": "Jesus raises Lazarus, four days dead, after saying he is the resurrection and the life; many believe, and the council, after Caiaphas says one man should die for the people, plots his death.",
+"sections": [
+{"verses": "1-16", "about": "Lazarus, whom Jesus loves, is sick; Jesus says it is for God's glory, waits two days, then goes to Judea despite danger; Thomas says let us die with him.",
+ "themes": ["sickness", "Jesus loves his friends", "for the glory of God", "delay", "walking in the light", "death as sleep", "so that you may believe", "courage", "dying with Jesus"],
+ "people": ["Jesus", "Lazarus", "Mary", "Martha", "the disciples", "Thomas"], "events": []},
+{"verses": "17-27", "about": "Lazarus has been four days in the tomb; Martha meets Jesus, who says he is the resurrection and the life, and she confesses him the Christ, the Son of God.",
+ "themes": ["grief", "if you had been here", "resurrection on the last day", "the resurrection and the life", "never die", "a confession of faith", "the Christ", "Son of God", "comfort"],
+ "people": ["Jesus", "Martha", "the Jews"], "events": ["Martha confesses Jesus as the Christ"]},
+{"verses": "28-37", "about": "Mary falls at his feet weeping; Jesus is deeply moved and troubled, asks where Lazarus is laid, and weeps; some ask why he did not prevent this death.",
+ "themes": ["weeping", "Jesus weeps", "deeply moved", "mourning", "if you had been here", "Jesus loves his friends", "doubt"],
+ "people": ["Jesus", "Mary", "the Jews"], "events": ["Jesus weeps"]},
+{"verses": "38-44", "about": "At the tomb Jesus has the stone removed, thanks the Father for hearing him, and calls Lazarus out; the dead man comes out bound, and Jesus says unbind him.",
+ "themes": ["raising the dead", "the glory of God", "believe and see", "answered prayer", "thanksgiving", "so that they may believe", "the signs of Jesus", "life from death"],
+ "people": ["Jesus", "Martha", "the Father", "Lazarus"], "events": ["Jesus raises Lazarus"]},
+{"verses": "45-57", "about": "Many believe, but the council fears Rome; Caiaphas says one man should die for the people, unknowingly prophesying; they plot to kill Jesus, who withdraws to Ephraim.",
+ "themes": ["many believe", "leaders plot against Jesus", "fear of Rome", "one man dies for the people", "an unwitting prophecy", "gathering the scattered", "children of God", "withdrawal", "Passover"],
+ "people": ["the chief priests", "the Pharisees", "Caiaphas", "Jesus", "the disciples"], "events": ["the council plots Jesus' death"]}
+]}

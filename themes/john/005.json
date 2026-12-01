@@ -1,0 +1,92 @@
+{
+  "book": "John",
+  "chapter": 5,
+  "summary": "Jesus heals a man sick thirty-eight years on the sabbath; accused of making himself equal to God, he says the Son does the Father's works, gives life, judges, and is testified to by John, his works, the Father and Scripture.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "At the pool of Bethesda Jesus asks a man ill thirty-eight years if he wants to be well, and tells him to take up his mat and walk.",
+      "themes": [
+        "healing",
+        "the pool of Bethesda",
+        "long illness",
+        "do you want to be well",
+        "no one to help",
+        "take up your mat",
+        "healing on the sabbath",
+        "the signs of Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "the sick man"
+      ],
+      "events": [
+        "Jesus heals the man at Bethesda"
+      ]
+    },
+    {
+      "verses": "10-18",
+      "about": "The Jews object to carrying a mat on the sabbath; Jesus tells the man to sin no more; they seek to kill Jesus for making himself equal to God.",
+      "themes": [
+        "sabbath",
+        "breaking the sabbath",
+        "sin no more",
+        "my Father is working",
+        "equal with God",
+        "persecution of Jesus",
+        "plot to kill Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "the healed man",
+        "the Jews"
+      ],
+      "events": []
+    },
+    {
+      "verses": "19-30",
+      "about": "The Son does only what he sees the Father doing; he is given to give life and to judge; the dead will hear his voice and rise.",
+      "themes": [
+        "the Son and the Father",
+        "the Father loves the Son",
+        "the Son gives life",
+        "all judgment given to the Son",
+        "honor the Son",
+        "eternal life",
+        "from death to life",
+        "resurrection of the dead",
+        "the Son of Man",
+        "seeking the will of God"
+      ],
+      "people": [
+        "Jesus",
+        "the Father",
+        "the Son"
+      ],
+      "events": []
+    },
+    {
+      "verses": "31-47",
+      "about": "John, his works, the Father and the Scriptures testify to him, yet they will not come to him for life; Moses, in whom they hope, accuses them.",
+      "themes": [
+        "testimony",
+        "John a burning lamp",
+        "works that testify",
+        "the Father testifies",
+        "the Scriptures testify about him",
+        "refusing to come for life",
+        "glory from people",
+        "love of God lacking",
+        "Moses wrote about him",
+        "unbelief"
+      ],
+      "people": [
+        "Jesus",
+        "John",
+        "the Father",
+        "Moses"
+      ],
+      "events": []
+    }
+  ]
+}

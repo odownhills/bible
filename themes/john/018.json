@@ -1,0 +1,15 @@
+{"book": "John", "chapter": 18, "summary": "Jesus is arrested in a garden, questioned by Annas while Peter denies him, and brought to Pilate, to whom he says his kingdom is not of this world; the crowd asks for Barabbas.",
+"sections": [
+{"verses": "1-11", "about": "Judas brings soldiers to the garden; Jesus says 'I am,' and they fall back; he asks them to let the disciples go, and tells Peter to sheathe his sword.",
+ "themes": ["arrest of Jesus", "betrayal", "I am", "falling to the ground", "Jesus protects his own", "a word of Jesus comes true", "the sword", "the cup of suffering", "submission to God"],
+ "people": ["Jesus", "Judas", "the soldiers", "Simon Peter", "Malchus", "the Father"], "events": ["Jesus is arrested", "Peter cuts off Malchus' ear"]},
+{"verses": "12-18", "about": "He is bound and taken to Annas, father-in-law of Caiaphas; another disciple brings Peter into the courtyard, where Peter denies being a disciple.",
+ "themes": ["one man dies for the people", "Peter's denial", "denying Jesus", "fear", "warming by the fire"],
+ "people": ["Jesus", "Annas", "Caiaphas", "Simon Peter", "another disciple", "the servant girl"], "events": ["Peter denies Jesus"]},
+{"verses": "19-27", "about": "Questioned by the high priest, Jesus says he taught openly; an officer strikes him; Peter denies him twice more and a rooster crows.",
+ "themes": ["trial of Jesus", "teaching openly", "struck unjustly", "testify about the wrong", "Peter's denial", "a word of Jesus comes true"],
+ "people": ["Jesus", "Annas", "an officer", "Simon Peter", "a servant of the high priest"], "events": ["Jesus before Annas", "Peter denies Jesus again"]},
+{"verses": "28-40", "about": "Before Pilate he says his kingdom is not of this world and he came to testify to the truth; Pilate finds no guilt, but the crowd asks for Barabbas.",
+ "themes": ["Jesus before Pilate", "ritual purity", "a word of Jesus comes true", "king of the Jews", "kingdom not of this world", "testifying to the truth", "what is truth", "no guilt found", "Barabbas released"],
+ "people": ["Jesus", "Pilate", "the Jews", "Barabbas"], "events": ["Jesus before Pilate"]}
+]}
