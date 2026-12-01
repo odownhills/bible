@@ -1,0 +1,16 @@
+{
+  "book": "Psalms",
+  "chapter": 136,
+  "summary": "A litany of thanks to Yahweh for creation, the exodus, the wilderness and the gift of the land, each line answered: his steadfast love endures forever.",
+  "sections": [
+    {"verses": "1-9", "about": "Give thanks to Yahweh, God of gods and Lord of lords, who alone does great wonders, made the heavens with understanding, spread the earth, and made the great lights.",
+     "themes": ["thanksgiving", "steadfast love endures forever", "God is good", "God of gods", "God's wonderful works", "creation", "sun, moon and stars", "God's understanding", "a repeated refrain"],
+     "people": ["Yahweh"], "events": []},
+    {"verses": "10-22", "about": "He struck Egypt's firstborn, brought Israel out with a strong hand, split the Red Sea, led them through the wilderness, killed Sihon and Og, and gave their land to Israel.",
+     "themes": ["death of the firstborn", "God who brought them out", "a strong hand", "crossing the sea", "Pharaoh's army drowned", "God leads his people", "conquest", "God gives the land", "inheritance", "remembering the exodus"],
+     "people": ["Yahweh", "Pharaoh", "Sihon", "Og"], "events": ["the exodus from Egypt", "the crossing of the Red Sea", "the defeat of Sihon and Og"]},
+    {"verses": "23-26", "about": "He remembered us in our low estate, rescued us from our enemies, and gives food to all flesh; give thanks to the God of heaven.",
+     "themes": ["God remembers", "the lowly lifted up", "God delivers", "God provides food", "God of heaven", "thanksgiving"],
+     "people": ["Yahweh"], "events": []}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "book": "Psalms",
+  "chapter": 123,
+  "summary": "A song of ascents: as servants watch their master's hand, the people look to Yahweh for mercy, for they are filled with the contempt of the proud.",
+  "sections": [
+    {"verses": "1-4", "about": "A song of ascents: I lift my eyes to you enthroned in heaven; like servants watching a master's hand we look to Yahweh until he shows us mercy.",
+     "themes": ["song of ascents", "God enthroned in heaven", "eyes turned to God", "servants and masters", "waiting for God", "plea for mercy", "scorn and contempt", "mockery", "pride", "people at ease"],
+     "people": ["Yahweh"], "events": []}
+  ]
+}

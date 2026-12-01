@@ -1,0 +1,13 @@
+{
+  "book": "Psalms",
+  "chapter": 116,
+  "summary": "The psalmist loves Yahweh, who heard him when the cords of death surrounded him, and he will lift the cup of salvation and pay his vows in Jerusalem.",
+  "sections": [
+    {"verses": "1-11", "about": "I love Yahweh because he heard my plea; the cords of death and distress of Sheol caught me, I called on his name, and he delivered me from death.",
+     "themes": ["love for God", "God hears", "answered prayer", "rescue from death", "Sheol", "calling on the name of Yahweh", "God is gracious", "God protects the simple", "rest for the soul", "everyone is a liar", "faith in distress"],
+     "people": ["Yahweh"], "events": []},
+    {"verses": "12-19", "about": "What can I return to Yahweh? I will lift the cup of salvation, pay my vows before his people, and offer a thanksgiving sacrifice in the courts of his house.",
+     "themes": ["gratitude to God", "cup of salvation", "vows", "thanksgiving sacrifice", "the death of the faithful", "servant of God", "freed from bonds", "worship in the temple courts", "Jerusalem", "praise"],
+     "people": ["Yahweh"], "events": []}
+  ]
+}

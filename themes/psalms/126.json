@@ -1,0 +1,13 @@
+{
+  "book": "Psalms",
+  "chapter": 126,
+  "summary": "A song of ascents: when Yahweh restored Zion it was like a dream and the nations saw his great deeds; now the people pray for restoration, sowing in tears.",
+  "sections": [
+    {"verses": "1-3", "about": "A song of ascents: when Yahweh restored the fortunes of Zion we were like dreamers, mouths filled with laughter; the nations said Yahweh has done great things.",
+     "themes": ["song of ascents", "restoration", "return from exile", "Zion", "laughter", "joy", "the nations see God's deeds", "God has done great things"],
+     "people": ["Yahweh"], "events": ["Yahweh restores Zion"]},
+    {"verses": "4-6", "about": "Restore our fortunes like streams in the Negev; those who sow in tears will reap with shouts of joy, carrying their sheaves.",
+     "themes": ["prayer for restoration", "streams in the desert", "sowing in tears", "harvest", "weeping", "joy after sorrow"],
+     "people": ["Yahweh"], "events": []}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "book": "Psalms",
+  "chapter": 130,
+  "summary": "A song of ascents: from the depths the psalmist cries to Yahweh, who forgives, and waits for him more than watchmen for morning; Yahweh will redeem Israel from all its iniquities.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "A song of ascents: from the depths I cry to Yahweh; if he kept count of iniquities, who could stand? But with him is forgiveness.",
+      "themes": [
+        "song of ascents",
+        "crying out from the depths",
+        "plea for mercy",
+        "no one could stand",
+        "record of sins",
+        "forgiveness",
+        "God forgives",
+        "fear of God"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-8",
+      "about": "I wait for Yahweh and hope in his word, more than watchmen for the morning; let Israel hope in Yahweh, for with him is steadfast love and full redemption.",
+      "themes": [
+        "waiting for God",
+        "hope in God's word",
+        "watchmen waiting for morning",
+        "hope for Israel",
+        "steadfast love",
+        "redemption",
+        "God redeems from sin"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

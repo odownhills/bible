@@ -1,0 +1,13 @@
+{
+  "book": "Psalms",
+  "chapter": 127,
+  "summary": "A song of ascents of Solomon: unless Yahweh builds the house and guards the city, labor is in vain; children are a heritage from Yahweh.",
+  "sections": [
+    {"verses": "1-2", "about": "A song of ascents of Solomon: unless Yahweh builds the house its builders labor in vain; rising early and toiling is vain, for he gives sleep to his beloved.",
+     "themes": ["song of ascents", "God builds the house", "labor in vain", "God guards the city", "anxious toil", "sleep as a gift", "dependence on God", "God provides"],
+     "people": ["Solomon", "Yahweh"], "events": []},
+    {"verses": "3-5", "about": "Children are a heritage from Yahweh, like arrows in a warrior's hand; blessed is the man whose quiver is full; he will not be shamed at the gate.",
+     "themes": ["children as a gift", "inheritance", "children like arrows", "blessed is the one", "not ashamed", "speaking at the gate"],
+     "people": ["Yahweh"], "events": []}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "book": "Psalms",
+  "chapter": 135,
+  "summary": "A call to praise Yahweh, who chose Israel, rules creation, struck Egypt and the kings of Canaan, and gave their land to Israel, unlike the lifeless idols of the nations.",
+  "sections": [
+    {"verses": "1-7", "about": "Praise Yahweh, you servants in his house, for he is good and chose Jacob as his treasured possession; he is greater than all gods and does whatever he pleases.",
+     "themes": ["call to praise", "servants in the temple", "God is good", "God chooses", "a treasured possession", "greater than all gods", "God does as he pleases", "God rules creation", "rain and wind"],
+     "people": ["Yahweh"], "events": []},
+    {"verses": "8-14", "about": "He struck the firstborn of Egypt, sent signs against Pharaoh, killed Sihon, Og and the kings of Canaan, and gave their land to Israel; his name endures forever.",
+     "themes": ["death of the firstborn", "the plagues of Egypt", "signs and wonders", "conquest", "God gives the land", "inheritance", "the name of God", "remembering God's works", "God vindicates his people", "God's compassion"],
+     "people": ["Yahweh", "Pharaoh", "Sihon", "Og"], "events": ["the death of Egypt's firstborn", "the defeat of Sihon and Og"]},
+    {"verses": "15-21", "about": "The nations' idols are silver and gold with mouths that cannot speak, and those who trust them become like them; Israel, Aaron, Levi and all who fear Yahweh, bless him.",
+     "themes": ["idols", "made by human hands", "becoming like what you worship", "blessing God", "the Levites", "fear of God", "Zion", "Jerusalem"],
+     "people": ["Yahweh"], "events": []}
+  ]
+}

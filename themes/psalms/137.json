@@ -1,0 +1,16 @@
+{
+  "book": "Psalms",
+  "chapter": 137,
+  "summary": "By the rivers of Babylon the exiles weep for Zion and refuse to sing Yahweh's song in a foreign land, swear never to forget Jerusalem, and call for repayment on Edom and Babylon.",
+  "sections": [
+    {"verses": "1-4", "about": "By the rivers of Babylon we sat and wept remembering Zion; we hung our lyres on the willows when our captors demanded a song of Zion.",
+     "themes": ["exile", "Babylon", "weeping", "remembering Zion", "captors mock the captives", "silenced music", "singing in a foreign land", "grief"],
+     "people": [], "events": ["the exiles weep by the rivers of Babylon"]},
+    {"verses": "5-6", "about": "If I forget you, Jerusalem, may my right hand forget its skill and my tongue stick to my palate; Jerusalem above my highest joy.",
+     "themes": ["Jerusalem", "not forgetting", "a self-curse", "love for Zion", "loyalty"],
+     "people": [], "events": []},
+    {"verses": "7-9", "about": "Remember, Yahweh, how Edom said strip Jerusalem to its foundations on its day; blessed is the one who repays Babylon and dashes its infants against the rock.",
+     "themes": ["Edom", "the fall of Jerusalem", "a call for revenge", "God repays", "Babylon", "blessed is the one", "killing of children", "prayer against enemies"],
+     "people": ["Yahweh"], "events": ["the destruction of Jerusalem"]}
+  ]
+}
