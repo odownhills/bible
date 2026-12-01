@@ -1,16 +1,70 @@
-{"book": "2 Chronicles", "chapter": 3,
- "summary": "Solomon builds Yahweh's house on Mount Moriah at Ornan's threshing floor, overlaying it with gold, with cherubim in the most holy place, a veil, and two pillars.",
- "sections": [
-  {"verses": "1-2", "about": "Solomon begins to build on Mount Moriah, where Yahweh appeared to David, on the threshing floor of Ornan, in his fourth year.",
-   "themes": ["building the temple", "Mount Moriah", "a threshing floor", "the place God chooses", "God appears to a person"],
-   "people": ["Solomon", "David", "Ornan"], "events": ["Solomon begins the temple"]},
-  {"verses": "3-9", "about": "The measurements of the house and porch, the main hall paneled with cypress and gold and precious stones, and the most holy place covered with six hundred talents of gold.",
-   "themes": ["measurements", "gold", "craftsmanship", "most holy things", "beauty", "cherubim"],
-   "people": ["Solomon"], "events": []},
-  {"verses": "10-14", "about": "Two great cherubim overlaid with gold stand in the most holy place with wings spanning twenty cubits, and a veil of blue, purple and crimson with cherubim.",
-   "themes": ["cherubim", "the veil", "most holy things", "craftsmanship", "gold"],
-   "people": ["Solomon"], "events": []},
-  {"verses": "15-17", "about": "Two pillars with chains and a hundred pomegranates stand before the temple, named Jachin and Boaz.",
-   "themes": ["pillars", "naming objects", "craftsmanship", "bronze"],
-   "people": ["Solomon"], "events": []}
- ]}
+{
+  "book": "2 Chronicles",
+  "chapter": 3,
+  "summary": "Solomon builds Yahweh's house on Mount Moriah at Ornan's threshing floor, overlaying it with gold, with cherubim in the most holy place, a veil, and two pillars.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "Solomon begins to build on Mount Moriah, where Yahweh appeared to David, on the threshing floor of Ornan, in his fourth year.",
+      "themes": [
+        "building the temple",
+        "Mount Moriah",
+        "a threshing floor",
+        "the place God chooses",
+        "God appears to a person"
+      ],
+      "people": [
+        "Solomon",
+        "David",
+        "Ornan"
+      ],
+      "events": [
+        "Solomon begins the temple"
+      ]
+    },
+    {
+      "verses": "3-9",
+      "about": "The measurements of the house and porch, the main hall paneled with cypress and gold and precious stones, and the most holy place covered with six hundred talents of gold.",
+      "themes": [
+        "measurements",
+        "gold",
+        "craftsmanship",
+        "most holy things",
+        "beauty",
+        "cherubim"
+      ],
+      "people": [
+        "Solomon"
+      ],
+      "events": []
+    },
+    {
+      "verses": "10-14",
+      "about": "Two great cherubim overlaid with gold stand in the most holy place with wings spanning twenty cubits, and a veil of blue, purple and crimson with cherubim.",
+      "themes": [
+        "cherubim",
+        "the veil",
+        "most holy things",
+        "craftsmanship",
+        "gold"
+      ],
+      "people": [
+        "Solomon"
+      ],
+      "events": []
+    },
+    {
+      "verses": "15-17",
+      "about": "Two pillars with chains and a hundred pomegranates stand before the temple, named Jachin and Boaz.",
+      "themes": [
+        "pillars",
+        "naming objects",
+        "craftsmanship"
+      ],
+      "people": [
+        "Solomon"
+      ],
+      "events": []
+    }
+  ]
+}

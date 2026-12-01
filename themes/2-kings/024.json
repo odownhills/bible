@@ -6,23 +6,72 @@
     {
       "verses": "1-7",
       "about": "Jehoiakim serves Nebuchadnezzar then rebels; Yahweh sends Chaldean, Aramean, Moabite and Ammonite raiders to destroy Judah for Manasseh's sins and innocent blood, which Yahweh would not pardon.",
-      "themes": ["Babylon", "rebellion against a king", "God sends enemies", "by the word of Yahweh", "sins of fathers on children", "innocent blood", "God would not forgive", "Egypt"],
-      "people": ["Nebuchadnezzar", "Jehoiakim", "Yahweh", "Jehoiachin"],
-      "events": ["raiders attack Judah", "Jehoiakim dies"]
+      "themes": [
+        "Babylon",
+        "rebellion against a king",
+        "God sends enemies",
+        "by the word of Yahweh",
+        "sins of fathers on children",
+        "innocent blood",
+        "God would not forgive",
+        "Egypt"
+      ],
+      "people": [
+        "Nebuchadnezzar",
+        "Jehoiakim",
+        "Yahweh",
+        "Jehoiachin"
+      ],
+      "events": [
+        "raiders attack Judah",
+        "Jehoiakim dies"
+      ]
     },
     {
       "verses": "8-17",
-      "about": "Jehoiachin does evil, Nebuchadnezzar besieges Jerusalem, Jehoiachin surrenders, and the king takes the treasures and Solomon's gold vessels and exiles the royal household, officials, warriors and craftsmen.",
-      "themes": ["doing evil in God's eyes", "siege", "surrender", "temple treasures", "exile", "a prophet's word comes true", "only the poor left", "a foreign king sets up kings", "a new name"],
-      "people": ["Jehoiachin", "Nehushta", "Nebuchadnezzar", "Mattaniah", "Zedekiah"],
-      "events": ["the first exile to Babylon", "Jehoiachin surrenders", "Zedekiah is made king"]
+      "about": "Jehoiachin does evil, Nebuchadnezzar besieges Jerusalem, Jehoiachin surrenders, the king cuts up Solomon's gold vessels, takes the treasures, and exiles officials, warriors and craftsmen.",
+      "themes": [
+        "doing evil in God's eyes",
+        "siege",
+        "surrender",
+        "temple treasures",
+        "exile",
+        "a prophet's word comes true",
+        "only the poor left",
+        "a foreign king sets up kings",
+        "a new name"
+      ],
+      "people": [
+        "Jehoiachin",
+        "Nehushta",
+        "Nebuchadnezzar",
+        "Mattaniah",
+        "Zedekiah"
+      ],
+      "events": [
+        "the first exile to Babylon",
+        "Jehoiachin surrenders",
+        "Zedekiah is made king"
+      ]
     },
     {
       "verses": "18-20",
       "about": "Zedekiah does evil like Jehoiakim; because of Yahweh's anger he casts Jerusalem and Judah from his presence, and Zedekiah rebels against Babylon.",
-      "themes": ["reign of a king", "doing evil in God's eyes", "anger of God", "cast out from God's presence", "rebellion against a king"],
-      "people": ["Zedekiah", "Hamutal", "Yahweh"],
-      "events": ["Zedekiah rebels against Babylon"]
+      "themes": [
+        "reign of a king",
+        "doing evil in God's eyes",
+        "anger of God",
+        "cast out from God's presence",
+        "rebellion against a king"
+      ],
+      "people": [
+        "Zedekiah",
+        "Hamutal",
+        "Yahweh"
+      ],
+      "events": [
+        "Zedekiah rebels against Babylon"
+      ]
     }
   ]
 }
