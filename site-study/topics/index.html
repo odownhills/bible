@@ -171,6 +171,9 @@ details.e[open]>summary::after{content:"\2212"}
 .tsearch input{flex:1;min-width:0;font:inherit;font-size:1rem;color:var(--text);background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:.55rem .75rem}
 .tsearch button,.tmore{font:inherit;font-family:var(--sans);font-size:.85rem;color:var(--bg);background:var(--accent);border:0;border-radius:8px;padding:.5rem .9rem;cursor:pointer}
 .tmore{display:block;margin:.6rem auto 1rem}
+.tswitch{display:inline-flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden;margin:.2rem 0 .5rem}
+.tswitch button{font:inherit;font-family:var(--sans);font-size:.8rem;color:var(--text-soft);background:transparent;border:0;padding:.35rem .9rem;cursor:pointer}
+.tswitch button.on{background:var(--accent);color:var(--bg)}
 .tsug{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .4rem}
 .tsug button{font:inherit;font-family:var(--sans);font-size:.78rem;color:var(--accent);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.25rem .7rem;cursor:pointer}
 .thit{background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:8px;padding:.65rem 1rem;margin:0 0 .6rem}
@@ -189,13 +192,13 @@ details.e[open]>summary::after{content:"\2212"}
 <h1>Topics</h1><p class="sub">Where an idea comes up across Scripture, found in the Hebrew, Greek and Arabic, not by English words alone. Each study lists the passages that speak to it, the ones that challenge it, and the ones related to it, and ends with what Scripture says overall.</p><h3 class="group">Search by theme</h3>
 <form class="tsearch" id="tform" role="search"><input id="tq" type="search" autocomplete="off" placeholder="A theme, person or event: forgiveness, Elijah, a prophet who lies"
  aria-label="Search the themes of every chapter"><button type="submit">Search</button></form>
-<div id="tsug" class="tsug"></div><p class="sub" style="margin:.1rem 0 .4rem"><a href="all-themes.html">Browse all themes, A to Z &rarr;</a></p>
+<div class="tswitch" role="tablist"><button type="button" data-in="bible" class="on">Bible</button><button type="button" data-in="quran">Quran (37 of 114 surahs so far)</button></div><div id="tsug" class="tsug"></div><p class="sub" style="margin:.1rem 0 .4rem"><a href="all-themes.html">Browse all themes, A to Z &rarr;</a></p>
 <p class="sub" id="tnote">Every chapter of the Bible has a short record of what each part is about. Type a theme to list
 every passage where it comes up, even where the words differ. The one-line descriptions only help you find a passage; read the passage itself.</p>
 <div id="tres"></div>
 <script>
-(function(){var D=null,F=null,q=document.getElementById('tq'),res=document.getElementById('tres'),sug=document.getElementById('tsug'),shown=0,hits=[];
-function load(cb){if(D)return cb();res.textContent='Loading the themes...';fetch('themes.json').then(function(r){return r.json()}).then(function(j){D=j;F={};
+(function(){var M='bible',DS={},FS={},D=null,F=null,q=document.getElementById('tq'),res=document.getElementById('tres'),sug=document.getElementById('tsug'),shown=0,hits=[];
+function load(cb){if(DS[M]){D=DS[M];F=FS[M];return cb()}res.textContent='Loading the themes...';var mode=M;fetch(M==='quran'?'themes-quran.json':'themes.json').then(function(r){return r.json()}).then(function(j){DS[mode]=D=j;FS[mode]=F={};
 D.s.forEach(function(r){r[4].split('|').concat(r[6]?r[6].split('|'):[]).forEach(function(t){if(t)F[t]=(F[t]||0)+1})});(D.c||[]).forEach(function(c){var n=0;c[2].forEach(function(x){n+=F[x]||0});F[c[0]]=Math.max(F[c[0]]||0,n)});res.textContent='';cb()}).catch(function(){res.textContent='The themes could not be loaded. Check your connection and try again.'})}
 function norm(x){return x.toLowerCase().replace(/[\u2019']/g,"'").replace(/[^a-z0-9' ]+/g,' ').replace(/\s+/g,' ').trim()}
 function toks(x){return norm(x).split(' ')}
@@ -213,18 +216,20 @@ else if(ws.every(function(w){return has(tk,w)})){sc=Math.max(sc,6);full++}if(m.i
 if(sc<3&&ws.every(function(w){return has(tt,w)}))sc=3;hits.push([sc+Math.min(full,4)*.5+Math.min(m.length,6)*.1,i,m])});
 hits.sort(function(a,b){return b[0]-a[0]||a[1]-b[1]});shown=0;render(text)}
 function render(text){res.innerHTML='';sug.innerHTML='';var ch={};hits.forEach(function(h){var r=D.s[h[1]];ch[r[0]+':'+r[1]]=1});
-var head=el('p','sub');head.textContent=hits.length?hits.length+' passage'+(hits.length>1?'s':'')+' in '+Object.keys(ch).length+' chapter'+(Object.keys(ch).length>1?'s':'')+', closest matches first.':'Nothing found for \u201c'+text+'\u201d. Try another word, or a shorter one.';
+var nc=Object.keys(ch).length,unit=M==='quran'?' surah':' chapter',head=el('p','sub');head.textContent=hits.length?hits.length+' passage'+(hits.length>1?'s':'')+' in '+nc+unit+(nc>1?'s':'')+(M==='quran'?' of the Quran':'')+', closest matches first.':'Nothing found for \u201c'+text+'\u201d. Try another word, or a shorter one.';
 res.appendChild(head);if(EL.length){var ex=el('p','texp');ex.textContent='Also finding the same idea worded as: '+EL.slice(0,8).join(', ')+(EL.length>8?', and '+(EL.length-8)+' more.':'.');res.appendChild(ex)}more()}
 function more(){var end=Math.min(hits.length,shown+60);for(;shown<end;shown++){var h=hits[shown],r=D.s[h[1]],b=D.books[r[0]],ref=b+' '+r[1]+':'+r[2],
-box=el('div','thit'),top=el('p','ref');if(r[7]){var a=el('a',null,ref);a.href=D.bible+'/'+D.slugs[r[0]]+'/'+r[1]+'.html#v'+parseInt(r[2],10);top.appendChild(a)}else top.appendChild(el('span',null,ref));
+box=el('div','thit'),top=el('p','ref');if(r[7]){var a=el('a',null,ref);a.href=D.quran?D.quran+'/quran-'+r[1]+'/#v'+parseInt(r[2],10):D.bible+'/'+D.slugs[r[0]]+'/'+r[1]+'.html#v'+parseInt(r[2],10);top.appendChild(a)}else top.appendChild(el('span',null,ref));
 box.appendChild(top);box.appendChild(el('p','one',r[3]));if(h[2].length){var tg=el('div','legend');h[2].slice(0,4).forEach(function(t){tg.appendChild(el('span','tag',t))});box.appendChild(tg)}
 res.appendChild(box)}var old=document.getElementById('tmore');if(old)old.remove();if(shown<hits.length){var bt=el('button','tmore','Show more ('+(hits.length-shown)+' left)');bt.id='tmore';bt.onclick=more;res.appendChild(bt)}}
 function suggest(){var p=norm(q.value);sug.innerHTML='';if(!D||p.length<3)return;var out=[];for(var t in F){if((' '+norm(t)).indexOf(' '+p)>=0)out.push(t)}
 out.sort(function(a,b){return F[b]-F[a]});out.slice(0,8).forEach(function(t){var b=el('button',null,t);b.type='button';b.onclick=function(){q.value=t;go()};sug.appendChild(b)})}
-function go(){var v=q.value.trim();if(!v)return;try{history.replaceState(null,'','#q='+encodeURIComponent(v))}catch(e){}load(function(){search(v)})}
+function go(){var v=q.value.trim();if(!v)return;try{history.replaceState(null,'','#q='+encodeURIComponent(v)+(M==='quran'?'&in=quran':''))}catch(e){}load(function(){search(v)})}
+function setM(m){M=m;document.querySelectorAll('.tswitch button').forEach(function(b){b.className=b.dataset.in===m?'on':''})}
+document.querySelectorAll('.tswitch button').forEach(function(b){b.addEventListener('click',function(){setM(b.dataset.in);sug.innerHTML='';if(q.value.trim())go();else{res.innerHTML='';load(function(){})}})});
 document.getElementById('tform').addEventListener('submit',function(e){e.preventDefault();q.blur();go()});
 q.addEventListener('focus',function(){load(function(){})});q.addEventListener('input',function(){load(suggest)});
-function fromHash(){var m=location.hash.match(/^#q=(.+)$/);if(m){q.value=decodeURIComponent(m[1]);go()}}fromHash();window.addEventListener('hashchange',fromHash)})();
+function fromHash(){var m=location.hash.match(/^#q=([^&]+)(&in=quran)?$/);if(m){if(m[2]&&document.querySelector('.tswitch'))setM('quran');else setM('bible');q.value=decodeURIComponent(m[1]);go()}}fromHash();window.addEventListener('hashchange',fromHash)})();
 </script><h3 class="group">Topic studies: the Bible</h3><div class="grid"><a href="false-prophets.html">False prophets<small>105 passages</small></a></div><h3 class="group">Topic studies: the Quran</h3><div class="grid"><span>None yet<small>coming</small></span></div>
 <footer>A close reading of each chapter of The Bible, Freshly Translated, with Scripture explaining Scripture.</footer>
 </div></body></html>

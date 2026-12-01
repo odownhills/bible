@@ -26,6 +26,11 @@ The index of one site, under <site>/search/:
     ar.txt, ar/      (the Quran site) every verse of the Arabic, in plain letters for matching and as the pages
                      show it in the traditional script (see arabic_files)
     arm/             the same verses as the pages show them in modern spelling, the default
+    rel.json         related words, from the theme index's concepts (data/theme_concepts.json): the one-word
+                     members of each idea, {"r": {"desire": ["appetite", "craving", "lust"], ...}, "b": {"craving":
+                     ["crave", "crav"], ...}} ("b": the words a related word may be a form of, tried when the text
+                     does not use it as it is). A search for one word also lists, after its own results, the places
+                     of these words (labeled as related).
     index.html, search.js   the search page
 The site's _headers file lets the other two sites read its index (the Quran's: all its files, for its font and casting).
 
@@ -382,6 +387,29 @@ def history_link(up):
     return '<a class="find" href="%shistory/" aria-label="History" title="History">%s</a>' % (up, HISTORY_ICON)
 
 
+def related_words():
+    """{word: [related words]} from the concepts of the theme index: every word that is a whole member of an idea
+    (its name, another name for it, or a one-word theme phrase in it) is related to the idea's other one-word
+    members. Nothing is invented here: the groups are the ones the Topics search already uses."""
+    path = os.path.join(ROOT, "data", "theme_concepts.json")
+    if not os.path.exists(path):
+        return {}
+    rel = {}
+    for c in json.load(open(path, encoding="utf-8")):
+        ws = []
+        for x in [c["name"]] + c.get("also", []) + c["phrases"]:
+            if re.fullmatch(r"[A-Za-z]+", x) and x.lower() not in ws:
+                ws.append(x.lower())
+        for w in ws:
+            # also under the words it may be a form of, so that "covet" finds what "coveting" is related to
+            for k in [w] + bases(w):
+                rel.setdefault(k, set()).update(o for o in ws if o != w and o != k)
+    r = {w: sorted(o) for w, o in sorted(rel.items()) if o}
+    # a related word the text does not use may still be there in another form: craving -> crave
+    b = {o: bases(o) for v in r.values() for o in v if bases(o)}
+    return {"r": r, "b": dict(sorted(b.items()))}
+
+
 def page_body(work, js_name):
     # The Bible site is the translation alone (Obay, 2026-11-25: "pure Bible and plain. No analysis"): its search
     # leaves out the study notes. The Quran and study sites still search all three.
@@ -407,7 +435,8 @@ def page_body(work, js_name):
 <div id="res"></div>
 <div class="stips" id="stips">
 <p>Type a word to find every verse that uses it, in %s. Its other forms are
-found too: <em>love</em> also finds <em>loved</em>, <em>loves</em> and <em>loving</em>.</p>
+found too: <em>love</em> also finds <em>loved</em>, <em>loves</em> and <em>loving</em>. Words for the same idea come
+after, marked as related: <em>desire</em> also finds <em>crave</em> and <em>appetite</em>.</p>
 <p>Several words find the verses that have all of them. Put words in quotes to find them together, in that order.
 Typing in Arabic searches the Quran's Arabic, every surah, with or without vowel marks.</p>
 <div class="chips">%s</div>
@@ -431,6 +460,7 @@ def build(work, out, x):
     else:
         books, files, units = study_units(x)
     known = write_index(work, out, books, files, units, extra)
+    open(os.path.join(out, "search", "rel.json"), "w", encoding="utf-8").write(dumps(related_words()))
     js = open(os.path.join(ROOT, "scripts", "search.js"), encoding="utf-8").read()
     open(os.path.join(out, "search", "search.js"), "w", encoding="utf-8").write(js)
     js_name = "search.js?v=%s" % hashlib.sha1(js.encode("utf-8")).hexdigest()[:8]

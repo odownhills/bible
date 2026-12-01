@@ -7,6 +7,8 @@
      does not know is taken as the start of words (forg: forgive, forgiven, forgiveness)
    - several words find the verses that have all of them; "words in quotes" must stand together, in that order
    - very common words (the, and, of ...) are only used to check a phrase in quotes
+   - one word also finds its related words (desire: craving, lust, appetite), from the ideas the Topics search
+     groups (search/rel.json); their places are listed after the word's own, labeled as related
    - Arabic searches the Quran's Arabic (every surah), matching the start of a word after any of the small words
      joined to its front (and, so, with, the ...), with or without vowel marks */
 (function(){
@@ -100,6 +102,45 @@ function lookup(s,w,exact){
       return {forms:forms,places:places};
     });
   });
+}
+/* Related words (search/rel.json, read from this page's own site): {word: [related words]}. */
+var relP=null;
+function loadRel(){
+  if(!relP) relP=fetchOnce(byId[cfg.home].root+'search/rel.json','json',true).catch(function(){ relP=null; return {}; });
+  return relP;
+}
+/* For a search of one word: the related words, and in each site the places that have one of them but not the word. */
+function addRelated(Q,list){
+  var g=Q.groups;
+  if(g.length!==1||g[0].phrase||g[0].words.length!==1||STOP.has(g[0].words[0])) return Promise.resolve(list);
+  var forms=new Set([g[0].words[0]]);
+  list.forEach(function(r){ r.forms.forEach(function(f){ forms.add(f); }); });
+  return loadRel().then(function(rel){
+    var words=[];
+    forms.forEach(function(f){ ((rel.r||{})[f]||[]).forEach(function(w){ if(!forms.has(w)&&words.indexOf(w)<0) words.push(w); }); });
+    words=words.slice(0,12);
+    if(!words.length) return list;
+    return Promise.all(list.map(function(r){
+      r.rel=[]; r.relForms=new Set(); r.relWords=new Set();
+      if(r.failed||!r.site.meta) return r;
+      function look(w,alts){
+        return lookup(r.site,w,true).then(function(f){
+          return f.forms.length||!alts.length?f:look(alts[0],alts.slice(1));
+        },function(){ return {forms:[],places:new Map()}; });
+      }
+      return Promise.all(words.map(function(w){ return look(w,(rel.b||{})[w]||[]); })).then(function(found){
+        var places=new Map(),own=new Set(r.hits.map(function(h){ return h[0]+':'+h[1]; }));
+        found.forEach(function(f,i){
+          if(!f.forms.length) return;
+          f.forms.forEach(function(x){ if(!forms.has(x)){ r.relForms.add(x); r.relWords.add(x); } });
+          union(places,f.places);
+        });
+        places.forEach(function(set,k){ set.forEach(function(u){ if(!own.has(k+':'+u)) r.rel.push([k,u]); }); });
+        r.rel.sort(function(a,b){ return a[0]-b[0]||a[1]-b[1]; });
+        return r;
+      });
+    }));
+  },function(){ return list; });
 }
 function intersect(a,b){
   var out=new Map();
@@ -305,7 +346,7 @@ function search(q){
             if(r.phrases.every(function(ph){ return hasPhrase(toks,ph); })) keep.push(h);
           },function(){});
         })).then(function(){ keep.sort(function(a,b){ return a[0]-b[0]||a[1]-b[1]; }); r.hits=keep; return r; });
-      })).then(function(list){ return {arabic:false,list:list}; });
+      })).then(function(list){ return addRelated(Q,list); }).then(function(list){ return {arabic:false,list:list}; });
     });
   }
   work.then(function(R){ if(my!==run)return; state.results=R; state.shown={}; render(); },
@@ -315,29 +356,39 @@ function search(q){
 function render(){
   var R=state.results; res.innerHTML='';
   if(R.arabic) return renderArabic(R);
-  var list=R.list,total=0,forms=new Set(),loose=false,failed=[];
-  list.forEach(function(r){ total+=r.hits.length; r.forms.forEach(function(f){ forms.add(f); }); if(r.loose) loose=true; if(r.failed) failed.push(r.site.name); });
-  if(state.scope!=='all'&&!list.some(function(r){ return r.site.id===state.scope&&r.hits.length; })) state.scope='all';
+  var list=R.list,total=0,relTotal=0,forms=new Set(),relWords=new Set(),loose=false,failed=[];
+  list.forEach(function(r){ total+=r.hits.length; r.forms.forEach(function(f){ forms.add(f); }); if(r.loose) loose=true; if(r.failed) failed.push(r.site.name);
+    if(r.rel){ relTotal+=r.rel.length; if(r.rel.length) r.relWords.forEach(function(w){ relWords.add(w); }); } });
+  function count(r){ return r.hits.length+(r.rel?r.rel.length:0); }
+  if(state.scope!=='all'&&!list.some(function(r){ return r.site.id===state.scope&&count(r); })) state.scope='all';
   // the scope buttons: All, then each site with its count
   scopeEl.innerHTML='';
-  scopeEl.appendChild(scopeButton('all','All',total));
-  list.forEach(function(r){ scopeEl.appendChild(scopeButton(r.site.id,r.site.name,r.hits.length,r.failed)); });
+  scopeEl.appendChild(scopeButton('all','All',total+relTotal));
+  list.forEach(function(r){ scopeEl.appendChild(scopeButton(r.site.id,r.site.name,count(r),r.failed)); });
   scopeEl.hidden=false;
   var typed=new Set(); parseQuery(state.q).groups.forEach(function(g){ g.words.forEach(function(w){ typed.add(w); }); });
   var extra=[...forms].filter(function(f){ return !typed.has(f); }).sort();
-  var line=total?plural(total,'result','results')+'.':'Nothing found.';
+  var line=total?plural(total,'result','results')+'.':(relTotal?'Nothing found for the word itself.':'Nothing found.');
   if(loose) line='No one place has all of these words, so these have any of them. '+line;
   if(extra.length) line+=' Also matching: <em>'+esc(extra.slice(0,12).join(', '))+(extra.length>12?', \u2026':'')+'</em>';
+  if(relTotal) line+=' <br>Related words: <em>'+esc([...relWords].join(', '))+'</em> ('+plural(relTotal,'more result','more results')+', listed after).';
+  // the study site's own Topics section searches ideas, not words (scripts/topic.py)
+  if(cfg.home==='study') line+=' <br><a href="../topics/#q='+encodeURIComponent(state.q)+'">Search the themes for \u201c'+esc(state.q)+'\u201d in Topics \u2192</a>';
   if(failed.length) line+=' <br>'+esc(failed.map(function(n){ return n==='Study'?'The study notes':'The '+n; }).join(' and '))+' could not be reached just now.';
   setStat(line);
   list.forEach(function(r){
-    if(!r.hits.length||(state.scope!=='all'&&state.scope!==r.site.id))return;
-    var sec=d.createElement('section');
-    var h=d.createElement('h2'); h.className='grp';
-    h.innerHTML=esc(r.site.id==='study'?'Study notes':r.site.name)+'<span>'+esc(unitName(r.site,r.hits.length))+'</span>';
-    sec.appendChild(h);
-    var box=d.createElement('div'); sec.appendChild(box); res.appendChild(sec);
-    showMore(r,box,sec,state.scope==='all'?PER_GROUP:PAGE,forms);
+    if(state.scope!=='all'&&state.scope!==r.site.id)return;
+    var name=r.site.id==='study'?'Study notes':r.site.name;
+    var both=new Set(forms); if(r.relForms) r.relForms.forEach(function(f){ both.add(f); });
+    [[r.hits,name,both],[r.rel||[],name+' \u00b7 related words',r.relForms]].forEach(function(g){
+      if(!g[0].length)return;
+      var sec=d.createElement('section');
+      var h=d.createElement('h2'); h.className='grp';
+      h.innerHTML=esc(g[1])+'<span>'+esc(unitName(r.site,g[0].length))+'</span>';
+      sec.appendChild(h);
+      var box=d.createElement('div'); sec.appendChild(box); res.appendChild(sec);
+      showMore(r,g[0],box,sec,state.scope==='all'?PER_GROUP:PAGE,g[2]);
+    });
   });
 }
 function scopeButton(id,name,n,failed){
@@ -348,8 +399,8 @@ function scopeButton(id,name,n,failed){
   b.onclick=function(){ state.scope=id; search(state.q); window.scrollTo(0,0); };
   return b;
 }
-function showMore(r,box,sec,step,forms){
-  var from=box.childElementCount,slice=r.hits.slice(from,from+step);
+function showMore(r,hits,box,sec,step,forms){
+  var from=box.childElementCount,slice=hits.slice(from,from+step);
   var old=sec.querySelector('.smore'); if(old) old.remove();
   Promise.all(slice.map(function(h){
     var p=place(r.site,h[0],h[1]);
@@ -366,12 +417,12 @@ function showMore(r,box,sec,step,forms){
       a.innerHTML='<span class="ref">'+label+'</span><p>'+(r.site.id==='study'?excerpt(text,forms):markVerse(text,forms))+'</p>';
       box.appendChild(a);
     });
-    var left=r.hits.length-box.childElementCount;
+    var left=hits.length-box.childElementCount;
     if(left>0){
       var b=d.createElement('button'); b.type='button'; b.className='smore';
-      if(state.scope==='all'){ b.textContent='See all '+unitName(r.site,r.hits.length)+(r.site.id==='study'?' of the study notes':' in the '+r.site.name);
+      if(state.scope==='all'){ b.textContent='See all '+unitName(r.site,hits.length)+(r.site.id==='study'?' of the study notes':' in the '+r.site.name);
         b.onclick=function(){ state.scope=r.site.id; search(state.q); window.scrollTo(0,0); }; }
-      else { b.textContent='Show '+Math.min(PAGE,left)+' more'; b.onclick=function(){ showMore(r,box,sec,PAGE,forms); }; }
+      else { b.textContent='Show '+Math.min(PAGE,left)+' more'; b.onclick=function(){ showMore(r,hits,box,sec,PAGE,forms); }; }
       sec.appendChild(b);
     }
   });

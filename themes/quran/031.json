@@ -1,0 +1,27 @@
+{
+  "surah": 31,
+  "summary": "The wise Book guides those who do good; some buy idle talk; God's creation; Luqman counsels his son against associating partners, on parents, prayer and humility; God's words never run out.",
+  "sections": [
+    {"verses": "1-9", "about": "The verses of the wise Book are guidance and mercy for those who do good and pray; some buy idle talk to mislead and turn away proudly.",
+     "themes": ["the Book sent down", "guidance", "prayer and alms", "certainty of the life to come", "idle talk", "leading astray", "mockery", "pride", "deaf to God's word", "reward of the garden"],
+     "people": ["God"], "events": []},
+    {"verses": "10-11", "about": "God raised the heavens without visible pillars, set mountains, spread animals and sent rain; show what those besides him created.",
+     "themes": ["God as creator", "mountains", "rain", "plants", "signs in creation", "false gods fail them"],
+     "people": ["God"], "events": []},
+    {"verses": "12-19", "about": "God gave Luqman wisdom; he counsels his son against associating partners, and to pray, command right, endure and walk humbly; parents are honored but not obeyed in associating.",
+     "themes": ["wisdom from God", "thanksgiving", "a father's counsel", "no partner with God", "honoring parents", "a mother's labor", "obedience to God above parents", "God knows all", "prayer", "commanding right", "patience", "pride", "humility", "a gentle voice"],
+     "people": ["God", "Luqman", "Luqman's son"], "events": ["Luqman counsels his son"]},
+    {"verses": "20-24", "about": "God made all in heaven and earth serve people, yet some argue about God without knowledge and follow their fathers; whoever submits holds the firmest handhold.",
+     "themes": ["creation made to serve people", "God's favor", "speaking without knowledge", "ancestors' ways", "Satan's call", "submission to God", "doing good", "the firm handhold", "do not grieve over unbelief", "brief enjoyment"],
+     "people": ["God", "the messenger", "Satan"], "events": []},
+    {"verses": "25-30", "about": "They admit God created the heavens and earth; all is his; if trees were pens and seas ink God's words would not run out; he merges night and day.",
+     "themes": ["God as creator", "praise", "God needs nothing", "God's words without end", "resurrection of the dead", "night and day", "sun and moon", "an appointed time", "God is the truth", "false gods"],
+     "people": ["God"], "events": []},
+    {"verses": "31-32", "about": "Ships run on the sea by God's grace; when waves cover them people call on God sincerely, but once saved some deny.",
+     "themes": ["ships at sea", "signs in creation", "patience", "thanksgiving", "prayer in danger", "ingratitude", "treachery"],
+     "people": ["God"], "events": []},
+    {"verses": "33-34", "about": "Fear a day when no parent can help a child; do not be deceived; God alone knows the Hour, the rain, the womb, tomorrow, and the place of death.",
+     "themes": ["fear of God", "the Day of Judgment", "each answers for himself", "deceived by this life", "God knows the unseen", "the Hour", "the limits of human knowledge", "rain", "death"],
+     "people": ["God"], "events": []}
+  ]
+}

@@ -577,26 +577,46 @@ def span(v):
     return (int(m.group(1)), int(m.group(2) or m.group(1))) if m else None
 
 
+QURAN_THEME_KEYS = {"surah", "summary", "sections"}
+
+
+def quran_theme_path(s):
+    return os.path.join(ROOT, "themes", "quran", "%03d.json" % s)
+
+
+def quran_theme_entries():
+    """[(surah, data)] for every tagged surah, in order."""
+    return [(n, json.load(open(quran_theme_path(n), encoding="utf-8"))) for n in sorted(QURAN)
+            if os.path.exists(quran_theme_path(n))]
+
+
 def theme_check(path):
     rel = os.path.relpath(os.path.abspath(path), ROOT).replace(os.sep, "/")
     m = re.match(r"^themes/([a-z0-9-]+)/(\d{3})\.json$", rel)
-    if not m or m.group(1) not in BY_SLUG:
-        return ["%s: a chapter's themes are themes/<book-slug>/<NNN>.json" % rel]
-    b, c = BY_SLUG[m.group(1)], int(m.group(2))
+    quran = bool(m) and m.group(1) == "quran"
+    if not m or not (quran and int(m.group(2)) in QURAN or m.group(1) in BY_SLUG):
+        return ["%s: a chapter's themes are themes/<book-slug>/<NNN>.json, a surah's themes/quran/<NNN>.json" % rel]
+    c = int(m.group(2))
+    b = {"name": "Surah", "verses": {c: QURAN[c]["verses"]}} if quran else BY_SLUG[m.group(1)]
     errs = []
     try:
         d = json.load(open(path, encoding="utf-8"))
     except ValueError as e:
         return ["%s: not valid JSON (%s)" % (rel, e)]
-    if set(d) != THEME_KEYS:
+    if quran:
+        if set(d) != QURAN_THEME_KEYS:
+            errs.append("keys should be exactly %s" % sorted(QURAN_THEME_KEYS))
+        if d.get("surah") != c:
+            errs.append('"surah" should be %d' % c)
+    elif set(d) != THEME_KEYS:
         errs.append("keys should be exactly %s" % sorted(THEME_KEYS))
-    if d.get("book") != b["name"] or d.get("chapter") != c:
+    if not quran and (d.get("book") != b["name"] or d.get("chapter") != c):
         errs.append('"book" should be "%s" and "chapter" %d' % (b["name"], c))
     if not isinstance(d.get("summary"), str) or not 5 <= len(d.get("summary", "").split()) <= 40:
         errs.append('"summary" is one sentence of 5 to 40 words')
-    last, want = 0, b["verses"][c - 1]
+    last, want = 0, (b["verses"][c] if quran else b["verses"][c - 1])
     # Verses the source text does not have (John 7:53-8:11, for one) may be left out of the sections.
-    have = {v for cc, v, _ in verses_of(b) if cc == c}
+    have = {v for cc, v, _ in verses_of("quran" if quran else b) if cc == c}
     absent = {v for v in range(1, want + 1) if v not in have} if have else set()
 
     def skip(n):
@@ -639,6 +659,20 @@ def cmd_themes(args):
     words = [a.lower() for a in args if not a.startswith("--")]
     if not words:
         raise SystemExit("Give words to look for, like: themes prophet lie")
+    if "--quran" in args:
+        hits = []
+        for n, d in quran_theme_entries():
+            for sec in d["sections"]:
+                tags = [t.lower() for t in sec["themes"] + sec["events"]]
+                text = " ".join(tags + [sec["about"].lower(), " ".join(sec["people"]).lower()])
+                found = [w for w in words if re.search(r"\b" + re.escape(w), text)]
+                if found:
+                    hits.append((len(found), n, sec))
+        hits.sort(key=lambda h: -h[0])
+        print("%d sections (Quran theme index: %d of 114 surahs tagged)" % (len(hits), len(quran_theme_entries())))
+        for k, n, sec in hits:
+            print("Surah %d:%s  %s  [%s]" % (n, sec["verses"], sec["about"], "; ".join(sec["themes"])))
+        return
     books = {b["slug"] for b in where(args)}
     hits = []
     for b, c, d in theme_entries():
@@ -659,6 +693,12 @@ def cmd_themes(args):
 
 
 def cmd_theme_todo(args):
+    if args and args[0] == "quran":
+        todo = [n for n in sorted(QURAN) if not os.path.exists(quran_theme_path(n))]
+        print("%d of 114 surahs still to tag (%d verses)" % (len(todo), sum(QURAN[n]["verses"] for n in todo)))
+        for n in todo:
+            print("surah %d  %s  %d verses" % (n, QURAN[n].get("name", ""), QURAN[n]["verses"]))
+        return
     n = int(args[0]) if args and args[0].isdigit() else 25
     todo = [(b, c) for b, c in all_chapters() if not os.path.exists(theme_path(b, c))]
     print("%d of 1,189 chapters still to tag" % len(todo))
@@ -668,7 +708,9 @@ def cmd_theme_todo(args):
 
 def cmd_theme_vocab(args):
     count = {}
-    for _, _, d in theme_entries():
+    quran = "quran" in args
+    args = [a for a in args if a != "quran"]
+    for _, _, d in ([(0, 0, d) for _, d in quran_theme_entries()] if quran else theme_entries()):
         for sec in d["sections"]:
             for t in sec["themes"]:
                 count[t] = count.get(t, 0) + 1
@@ -789,6 +831,23 @@ def build_theme_search(d, page=None):
     data = {"books": books, "slugs": slugs, "bible": BIBLE_URL, "s": rows, "c": groups}
     with open(os.path.join(d, "themes.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+    # the Quran's index, a file of its own: its results are never mixed with the Bible's
+    qrows = []
+    for n, t in quran_theme_entries():
+        eng = quran_english(n) or {}
+        for sec in t["sections"]:
+            qrows.append([0, n, sec["verses"], sec["about"], "|".join(sec["themes"]), "|".join(sec["people"]),
+                          "|".join(sec["events"]), 1 if span(sec["verses"])[0] in eng else 0])
+    qp = os.path.join(d, "themes-quran.json")
+    if qrows:
+        qused = {x for r in qrows for x in r[4].split("|")}
+        qgroups = [[g[0], g[1], [x for x in g[2] if x in qused]] for g in groups]
+        with open(qp, "w", encoding="utf-8") as f:
+            json.dump({"books": ["Surah"], "slugs": [""], "quran": QURAN_URL, "s": qrows,
+                       "c": [g for g in qgroups if g[2]]}, f, ensure_ascii=False, separators=(",", ":"))
+    elif os.path.exists(qp):
+        os.remove(qp)
+    build_theme_search.surahs = len({r[1] for r in qrows})
     if page:
         # every idea with the number of passages tagged with it; a phrase in no group stands as its own idea
         inany = {x for g in groups for x in g[2]}
@@ -817,13 +876,13 @@ def build_theme_search(d, page=None):
 THEME_BOX = """<h3 class="group">Search by theme</h3>
 <form class="tsearch" id="tform" role="search"><input id="tq" type="search" autocomplete="off" placeholder="A theme, person or event: forgiveness, Elijah, a prophet who lies"
  aria-label="Search the themes of every chapter"><button type="submit">Search</button></form>
-<div id="tsug" class="tsug"></div><p class="sub" style="margin:.1rem 0 .4rem"><a href="all-themes.html">Browse all themes, A to Z &rarr;</a></p>
+%s<div id="tsug" class="tsug"></div><p class="sub" style="margin:.1rem 0 .4rem"><a href="all-themes.html">Browse all themes, A to Z &rarr;</a></p>
 <p class="sub" id="tnote">%s a short record of what each part is about. Type a theme to list
 every passage where it comes up, even where the words differ. The one-line descriptions only help you find a passage; read the passage itself.</p>
 <div id="tres"></div>
 <script>
-(function(){var D=null,F=null,q=document.getElementById('tq'),res=document.getElementById('tres'),sug=document.getElementById('tsug'),shown=0,hits=[];
-function load(cb){if(D)return cb();res.textContent='Loading the themes...';fetch('themes.json').then(function(r){return r.json()}).then(function(j){D=j;F={};
+(function(){var M='bible',DS={},FS={},D=null,F=null,q=document.getElementById('tq'),res=document.getElementById('tres'),sug=document.getElementById('tsug'),shown=0,hits=[];
+function load(cb){if(DS[M]){D=DS[M];F=FS[M];return cb()}res.textContent='Loading the themes...';var mode=M;fetch(M==='quran'?'themes-quran.json':'themes.json').then(function(r){return r.json()}).then(function(j){DS[mode]=D=j;FS[mode]=F={};
 D.s.forEach(function(r){r[4].split('|').concat(r[6]?r[6].split('|'):[]).forEach(function(t){if(t)F[t]=(F[t]||0)+1})});(D.c||[]).forEach(function(c){var n=0;c[2].forEach(function(x){n+=F[x]||0});F[c[0]]=Math.max(F[c[0]]||0,n)});res.textContent='';cb()}).catch(function(){res.textContent='The themes could not be loaded. Check your connection and try again.'})}
 function norm(x){return x.toLowerCase().replace(/[\\u2019']/g,"'").replace(/[^a-z0-9' ]+/g,' ').replace(/\\s+/g,' ').trim()}
 function toks(x){return norm(x).split(' ')}
@@ -841,18 +900,20 @@ else if(ws.every(function(w){return has(tk,w)})){sc=Math.max(sc,6);full++}if(m.i
 if(sc<3&&ws.every(function(w){return has(tt,w)}))sc=3;hits.push([sc+Math.min(full,4)*.5+Math.min(m.length,6)*.1,i,m])});
 hits.sort(function(a,b){return b[0]-a[0]||a[1]-b[1]});shown=0;render(text)}
 function render(text){res.innerHTML='';sug.innerHTML='';var ch={};hits.forEach(function(h){var r=D.s[h[1]];ch[r[0]+':'+r[1]]=1});
-var head=el('p','sub');head.textContent=hits.length?hits.length+' passage'+(hits.length>1?'s':'')+' in '+Object.keys(ch).length+' chapter'+(Object.keys(ch).length>1?'s':'')+', closest matches first.':'Nothing found for \\u201c'+text+'\\u201d. Try another word, or a shorter one.';
+var nc=Object.keys(ch).length,unit=M==='quran'?' surah':' chapter',head=el('p','sub');head.textContent=hits.length?hits.length+' passage'+(hits.length>1?'s':'')+' in '+nc+unit+(nc>1?'s':'')+(M==='quran'?' of the Quran':'')+', closest matches first.':'Nothing found for \\u201c'+text+'\\u201d. Try another word, or a shorter one.';
 res.appendChild(head);if(EL.length){var ex=el('p','texp');ex.textContent='Also finding the same idea worded as: '+EL.slice(0,8).join(', ')+(EL.length>8?', and '+(EL.length-8)+' more.':'.');res.appendChild(ex)}more()}
 function more(){var end=Math.min(hits.length,shown+60);for(;shown<end;shown++){var h=hits[shown],r=D.s[h[1]],b=D.books[r[0]],ref=b+' '+r[1]+':'+r[2],
-box=el('div','thit'),top=el('p','ref');if(r[7]){var a=el('a',null,ref);a.href=D.bible+'/'+D.slugs[r[0]]+'/'+r[1]+'.html#v'+parseInt(r[2],10);top.appendChild(a)}else top.appendChild(el('span',null,ref));
+box=el('div','thit'),top=el('p','ref');if(r[7]){var a=el('a',null,ref);a.href=D.quran?D.quran+'/quran-'+r[1]+'/#v'+parseInt(r[2],10):D.bible+'/'+D.slugs[r[0]]+'/'+r[1]+'.html#v'+parseInt(r[2],10);top.appendChild(a)}else top.appendChild(el('span',null,ref));
 box.appendChild(top);box.appendChild(el('p','one',r[3]));if(h[2].length){var tg=el('div','legend');h[2].slice(0,4).forEach(function(t){tg.appendChild(el('span','tag',t))});box.appendChild(tg)}
 res.appendChild(box)}var old=document.getElementById('tmore');if(old)old.remove();if(shown<hits.length){var bt=el('button','tmore','Show more ('+(hits.length-shown)+' left)');bt.id='tmore';bt.onclick=more;res.appendChild(bt)}}
 function suggest(){var p=norm(q.value);sug.innerHTML='';if(!D||p.length<3)return;var out=[];for(var t in F){if((' '+norm(t)).indexOf(' '+p)>=0)out.push(t)}
 out.sort(function(a,b){return F[b]-F[a]});out.slice(0,8).forEach(function(t){var b=el('button',null,t);b.type='button';b.onclick=function(){q.value=t;go()};sug.appendChild(b)})}
-function go(){var v=q.value.trim();if(!v)return;try{history.replaceState(null,'','#q='+encodeURIComponent(v))}catch(e){}load(function(){search(v)})}
+function go(){var v=q.value.trim();if(!v)return;try{history.replaceState(null,'','#q='+encodeURIComponent(v)+(M==='quran'?'&in=quran':''))}catch(e){}load(function(){search(v)})}
+function setM(m){M=m;document.querySelectorAll('.tswitch button').forEach(function(b){b.className=b.dataset.in===m?'on':''})}
+document.querySelectorAll('.tswitch button').forEach(function(b){b.addEventListener('click',function(){setM(b.dataset.in);sug.innerHTML='';if(q.value.trim())go();else{res.innerHTML='';load(function(){})}})});
 document.getElementById('tform').addEventListener('submit',function(e){e.preventDefault();q.blur();go()});
 q.addEventListener('focus',function(){load(function(){})});q.addEventListener('input',function(){load(suggest)});
-function fromHash(){var m=location.hash.match(/^#q=(.+)$/);if(m){q.value=decodeURIComponent(m[1]);go()}}fromHash();window.addEventListener('hashchange',fromHash)})();
+function fromHash(){var m=location.hash.match(/^#q=([^&]+)(&in=quran)?$/);if(m){if(m[2]&&document.querySelector('.tswitch'))setM('quran');else setM('bible');q.value=decodeURIComponent(m[1]);go()}}fromHash();window.addEventListener('hashchange',fromHash)})();
 </script>"""
 
 THEME_CSS = """
@@ -860,6 +921,9 @@ THEME_CSS = """
 .tsearch input{flex:1;min-width:0;font:inherit;font-size:1rem;color:var(--text);background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:.55rem .75rem}
 .tsearch button,.tmore{font:inherit;font-family:var(--sans);font-size:.85rem;color:var(--bg);background:var(--accent);border:0;border-radius:8px;padding:.5rem .9rem;cursor:pointer}
 .tmore{display:block;margin:.6rem auto 1rem}
+.tswitch{display:inline-flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden;margin:.2rem 0 .5rem}
+.tswitch button{font:inherit;font-family:var(--sans);font-size:.8rem;color:var(--text-soft);background:transparent;border:0;padding:.35rem .9rem;cursor:pointer}
+.tswitch button.on{background:var(--accent);color:var(--bg)}
 .tsug{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .4rem}
 .tsug button{font:inherit;font-family:var(--sans);font-size:.78rem;color:var(--accent);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.25rem .7rem;cursor:pointer}
 .thit{background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:8px;padding:.65rem 1rem;margin:0 0 .6rem}
@@ -921,6 +985,10 @@ def build(out, page):
         open(target, "w", encoding="utf-8").write(page(meta["title"], body, 1 if kind == "bible" else 2, CSS))
 
     n_themes = build_theme_search(d, page)
+    nq = build_theme_search.surahs
+    switch = ('<div class="tswitch" role="tablist"><button type="button" data-in="bible" class="on">Bible</button>'
+              '<button type="button" data-in="quran">Quran (%s)</button></div>' % (
+                  "all 114 surahs" if nq >= 114 else "%d of 114 surahs so far" % nq)) if nq else ""
 
     def cards(kind):
         return "".join('<a href="%s%s.html">%s<small>%s</small></a>' % (
@@ -932,7 +1000,7 @@ def build(out, page):
             '%s'
             '<h3 class="group">Topic studies: the Bible</h3><div class="grid">%s</div>'
             '<h3 class="group">Topic studies: the Quran</h3><div class="grid">%s</div>') % (
-        THEME_BOX % ("Every chapter of the Bible has" if n_themes >= len(all_chapters()) else "{:,} of the Bible's {:,} chapters have".format(n_themes, len(all_chapters()))) if n_themes else "", cards("bible"), cards("quran"))
+        THEME_BOX % (switch, "Every chapter of the Bible has" if n_themes >= len(all_chapters()) else "{:,} of the Bible's {:,} chapters have".format(n_themes, len(all_chapters()))) if n_themes else "", cards("bible"), cards("quran"))
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page("Topics", body, 1, CSS + THEME_CSS))
     return len(all_)
 

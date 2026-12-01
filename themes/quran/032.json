@@ -1,0 +1,27 @@
+{
+  "surah": 32,
+  "summary": "The Book from the Lord of the worlds; God created in six days and made man from clay; the guilty beg to return; believers bow and rise at night; Moses given the Book; wait for the decision.",
+  "sections": [
+    {"verses": "1-3", "about": "The Book sent down without doubt from the Lord of the worlds; it is not invented but the truth, to warn a people who had no warner before.",
+     "themes": ["the Book sent down", "no doubt in the Book", "accused of inventing it", "warning", "a people never warned", "guidance"],
+     "people": ["God", "the messenger"], "events": []},
+    {"verses": "4-9", "about": "God created heaven and earth in six days and rose on the Throne; he directs the command; he began man from clay and breathed into him of his spirit.",
+     "themes": ["God as creator", "six days of creation", "the throne", "no ally but God", "intercession", "a day like a thousand years", "God knows the unseen", "creation of man", "God's spirit", "hearing, sight and hearts", "ingratitude"],
+     "people": ["God"], "events": []},
+    {"verses": "10-14", "about": "They doubt a new creation; the angel of death takes them; the guilty hang their heads and beg to return, but are told to taste the punishment for forgetting.",
+     "themes": ["doubting the resurrection", "the angel of death", "return to God", "regret", "belief too late", "asking to return", "Hell", "humans and jinn", "God forgets them", "forgetting God"],
+     "people": ["God", "the angel of death", "the guilty"], "events": []},
+    {"verses": "15-20", "about": "Believers fall bowing when reminded, rise from their beds to call on their Lord in fear and hope; a hidden joy awaits them; believer and defiant are not equal.",
+     "themes": ["bowing down", "humility", "prayer at night", "fear and hope", "giving from what God provides", "hidden reward", "reward of the garden", "the righteous and the wicked", "the Fire"],
+     "people": ["God", "the believers", "the defiant"], "events": []},
+    {"verses": "21-22", "about": "God gives a nearer punishment before the greater so they may return; none is more wrong than one reminded who turns away.",
+     "themes": ["hardship as warning", "repentance", "turning from signs", "God repays"],
+     "people": ["God"], "events": []},
+    {"verses": "23-25", "about": "God gave Moses the Book as guidance for the Children of Israel and made leaders among them who guided by his command because they endured.",
+     "themes": ["the book of Moses", "guidance", "leaders who guide", "patience", "certainty", "God as judge", "disagreement"],
+     "people": ["God", "Moses", "the Children of Israel", "the messenger"], "events": ["Moses given the Book"]},
+    {"verses": "26-30", "about": "Destroyed generations and water driven to dry land are signs; they ask when the decision will come; on that day belief will not help, so turn away and wait.",
+     "themes": ["destroyed generations", "rain", "the earth revived", "signs in creation", "mocking the promised punishment", "belief too late", "waiting for God", "turning away from them"],
+     "people": ["God", "the messenger", "those who disbelieve"], "events": []}
+  ]
+}

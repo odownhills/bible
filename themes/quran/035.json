@@ -1,0 +1,30 @@
+{
+  "surah": 35,
+  "summary": "Praise to God, originator of heaven and earth, who made angels messengers; his mercy cannot be held back; Satan is an enemy; the blind and seeing are not equal; heirs of the Book; God holds the heavens.",
+  "sections": [
+    {"verses": "1-3", "about": "Praise belongs to God, originator of heaven and earth, who makes angels messengers with wings; no one can withhold the mercy he opens; no creator but God provides.",
+     "themes": ["praise", "God as creator", "angels", "angels as messengers", "God's mercy", "God provides", "one God", "remembering God's favor"],
+     "people": ["God", "the angels"], "events": []},
+    {"verses": "4-8", "about": "Messengers before were called liars; God's promise is true, so do not be deceived; Satan is an enemy; one whose evil deeds are made attractive is not guided.",
+     "themes": ["rejecting God's messengers", "God keeps his word", "deceived by this life", "Satan as enemy", "evil made to seem good", "God leaves astray", "God guides", "grief over unbelievers"],
+     "people": ["God", "the messenger", "Satan"], "events": []},
+    {"verses": "9-14", "about": "God sends rain to revive dead land, and so is the raising; power belongs to God; he made people from dust; the false gods own nothing.",
+     "themes": ["wind", "rain", "the earth revived", "resurrection of the dead", "power belongs to God", "good words rise to God", "plots fail", "creation of humankind", "God knows the womb", "fresh and salt water", "ships at sea", "night and day", "false gods fail them"],
+     "people": ["God"], "events": []},
+    {"verses": "15-26", "about": "People are needy of God; no bearer carries another's load; the blind and the seeing, darkness and light are not equal; every nation had a warner; deniers were seized.",
+     "themes": ["God needs nothing", "dependence on God", "God replaces a people", "each answers for himself", "fear of God", "light and darkness", "spiritual blindness", "the living and the dead", "a warner for every nation", "rejecting God's messengers"],
+     "people": ["God", "the messenger", "the messengers"], "events": []},
+    {"verses": "27-30", "about": "Rain brings fruits of many colors, and mountains, people and animals differ in color; the knowing fear God; those who recite, pray and give hope for a lasting trade.",
+     "themes": ["signs in creation", "rain", "variety of colors", "knowledge and fear of God", "reciting the Book", "prayer", "giving in secret and openly", "a trade that never fails", "God rewards"],
+     "people": ["God"], "events": []},
+    {"verses": "31-35", "about": "The revealed Book is the truth confirming what came before; God gave it to chosen servants, some wronging themselves, some moderate, some foremost in good; they enter gardens of Eden.",
+     "themes": ["the Book confirms what came before", "heirs of the Book", "God chooses", "wronging oneself", "racing in good deeds", "reward of the garden", "grief removed", "praise", "rest"],
+     "people": ["God", "the messenger"], "events": []},
+    {"verses": "36-39", "about": "In the Fire the disbelievers neither die nor find relief, crying to be let out; they were given time enough and a warner; God made people successors on the earth.",
+     "themes": ["Hell", "asking to return", "regret", "a long enough life", "warning", "God knows the heart", "successors on the earth", "unbelief brings loss"],
+     "people": ["God", "those who disbelieve"], "events": []},
+    {"verses": "40-45", "about": "Partners created nothing; God holds the heavens and earth; they swore to be better guided, then fled the warner; God's way does not change; he delays to a term.",
+     "themes": ["false gods fail them", "God holds creation", "God's patience", "false oaths", "pride", "plots fail", "God's way unchanged", "travel and see", "an appointed time", "God delays judgment"],
+     "people": ["God", "the messenger"], "events": []}
+  ]
+}

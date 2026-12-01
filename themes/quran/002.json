@@ -1,0 +1,854 @@
+{
+  "surah": 2,
+  "summary": "Guidance for the mindful set against unbelief and hypocrisy; Adam, the Children of Israel and Abraham; laws for prayer direction, food, fasting, pilgrimage, fighting, family, charity and debts; and a closing prayer.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "The Book is guidance for those mindful of God, who believe in the unseen, keep up the prayer, spend, and are certain of the hereafter.",
+      "themes": [
+        "guidance",
+        "the Book",
+        "mindfulness of God",
+        "faith in the unseen",
+        "prayer",
+        "giving to the poor",
+        "the hereafter",
+        "succeeding",
+        "earlier scriptures"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-7",
+      "about": "For those who disbelieve, warning makes no difference; God has set a seal on their hearts and hearing, and a great punishment awaits them.",
+      "themes": [
+        "unbelief",
+        "hardening of the heart",
+        "warning",
+        "God seals the heart",
+        "punishment"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "8-16",
+      "about": "Some say they believe but do not: they try to deceive God, claim to set things right while causing corruption, mock in private, and buy error for guidance.",
+      "themes": [
+        "hypocrisy",
+        "deception",
+        "self-deception",
+        "a sick heart",
+        "corruption",
+        "mockery",
+        "the fool",
+        "error bought for guidance",
+        "two-faced speech"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "17-20",
+      "about": "Their example is one whose kindled fire goes out, leaving darkness, and people caught in a rainstorm, thunder and lightning, stopping their ears for fear of death.",
+      "themes": [
+        "a parable",
+        "light and darkness",
+        "spiritual blindness",
+        "storm",
+        "fear of death",
+        "God's power"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "21-29",
+      "about": "People are called to worship their Creator; doubters are challenged to bring a surah like it; the Fire and gardens are set out; God's examples mislead only the defiant.",
+      "themes": [
+        "worship",
+        "God as creator",
+        "no rivals to God",
+        "challenge to produce a surah",
+        "the Fire",
+        "the garden",
+        "good news",
+        "breaking the covenant",
+        "life and death from God",
+        "seven heavens"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "30-39",
+      "about": "God tells the angels he is placing a successor on earth and teaches Adam the names; Iblis refuses to bow; Satan makes Adam slip; God relents.",
+      "themes": [
+        "creation of man",
+        "a successor on the earth",
+        "angels",
+        "knowledge given by God",
+        "pride",
+        "refusing to bow",
+        "temptation",
+        "the forbidden tree",
+        "the fall",
+        "repentance",
+        "God relents",
+        "guidance promised"
+      ],
+      "people": [
+        "God",
+        "the angels",
+        "Adam",
+        "Iblis",
+        "Satan",
+        "Adam's wife"
+      ],
+      "events": [
+        "the angels bow to Adam",
+        "Iblis refuses to bow",
+        "Adam and his spouse leave the Garden"
+      ]
+    },
+    {
+      "verses": "40-48",
+      "about": "The Children of Israel are told to remember God's favor, keep his covenant, not hide the truth, and fear a day when no soul helps another.",
+      "themes": [
+        "the Children of Israel",
+        "remembering God's favor",
+        "covenant",
+        "concealing the truth",
+        "selling God's signs",
+        "hypocrisy",
+        "patience",
+        "prayer",
+        "the Day of Judgment",
+        "no intercession",
+        "humility"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "49-61",
+      "about": "God recalls saving Israel from Pharaoh, parting the sea, pardoning the calf, raising them after the thunderbolt, giving manna and quails and water from the rock, and their complaints.",
+      "themes": [
+        "out of Egypt",
+        "crossing the sea",
+        "the golden calf",
+        "God pardons",
+        "seeing God",
+        "manna",
+        "water from the rock",
+        "grumbling",
+        "ingratitude",
+        "killing the prophets",
+        "anger of God"
+      ],
+      "people": [
+        "God",
+        "Pharaoh",
+        "Moses",
+        "the Children of Israel"
+      ],
+      "events": [
+        "the parting of the sea",
+        "Israel worships the calf",
+        "Moses strikes the rock",
+        "God sends manna and quails"
+      ]
+    },
+    {
+      "verses": "62-66",
+      "about": "Believers, Jews, Christians and Sabians who believe in God and the Last Day and do right have their reward; Israel's pledge under the Mount, and Sabbath-breakers made apes.",
+      "themes": [
+        "reward for righteousness",
+        "faith in God",
+        "the Last Day",
+        "pledge",
+        "Mount Sinai",
+        "sabbath",
+        "breaking the sabbath",
+        "punishment as a warning"
+      ],
+      "people": [
+        "God",
+        "the Children of Israel"
+      ],
+      "events": [
+        "the Mount raised over Israel",
+        "Sabbath-breakers become apes"
+      ]
+    },
+    {
+      "verses": "67-74",
+      "about": "Moses tells his people to slaughter a cow; they question it at length before obeying; a slain man is struck with part of it; their hearts harden like stone.",
+      "themes": [
+        "obedience",
+        "excuses",
+        "testing a person",
+        "sacrifice",
+        "murder",
+        "life to the dead",
+        "hardening of the heart",
+        "hearts like stone"
+      ],
+      "people": [
+        "God",
+        "Moses",
+        "Moses' people"
+      ],
+      "events": [
+        "Moses commands the slaughter of a cow"
+      ]
+    },
+    {
+      "verses": "75-82",
+      "about": "Some twisted God's speech, some hide what they know, some write the Book with their hands for gain, and they claim the Fire will touch them briefly.",
+      "themes": [
+        "twisting God's words",
+        "concealing the truth",
+        "writing a false scripture",
+        "selling God's signs",
+        "wishful thinking",
+        "false security",
+        "the Fire",
+        "the garden"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "83-86",
+      "about": "Israel's pledge to worship God alone, honor parents and not shed one another's blood is broken; they expel their own and believe in part of the Book.",
+      "themes": [
+        "pledge",
+        "honoring parents",
+        "care for the poor",
+        "orphans",
+        "breaking the covenant",
+        "violence",
+        "captives",
+        "selective obedience",
+        "this world over the hereafter"
+      ],
+      "people": [
+        "God",
+        "the Children of Israel"
+      ],
+      "events": []
+    },
+    {
+      "verses": "87-96",
+      "about": "Moses and Jesus came with clear proofs, yet messengers were called liars and killed; the people refuse the new Book from envy and cling to life.",
+      "themes": [
+        "rejecting God's messengers",
+        "killing the prophets",
+        "the Holy Spirit",
+        "envy",
+        "the golden calf",
+        "unbelief",
+        "love of life",
+        "fear of death",
+        "curse"
+      ],
+      "people": [
+        "God",
+        "Moses",
+        "Jesus",
+        "the Holy Spirit"
+      ],
+      "events": []
+    },
+    {
+      "verses": "97-103",
+      "about": "Whoever is an enemy to Gabriel or God's angels, God is their enemy; some threw away God's Book and followed magic taught in Babylon.",
+      "themes": [
+        "angels",
+        "revelation",
+        "magic",
+        "sorcery",
+        "devils",
+        "throwing away the Book",
+        "a trial",
+        "separating husband and wife"
+      ],
+      "people": [
+        "God",
+        "Gabriel",
+        "Michael",
+        "Solomon",
+        "the devils",
+        "Harut",
+        "Marut"
+      ],
+      "events": []
+    },
+    {
+      "verses": "104-110",
+      "about": "God cancels no sign without bringing a better or like one; many People of the Book envy believers, who are to pardon, pray and give alms.",
+      "themes": [
+        "God's power",
+        "a sign replaced",
+        "the kingdom of God",
+        "envy",
+        "forgiveness",
+        "prayer",
+        "alms",
+        "the People of the Book"
+      ],
+      "people": [
+        "God",
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "111-121",
+      "about": "Jews and Christians each claim the Garden; whoever submits to God and does good is rewarded; the claim that God has a child is denied.",
+      "themes": [
+        "exclusive claims",
+        "submission to God",
+        "religious rivalry",
+        "places of worship",
+        "God is everywhere",
+        "God has no child",
+        "God as creator",
+        "be and it is",
+        "following others' desires"
+      ],
+      "people": [
+        "God",
+        "the messenger"
+      ],
+      "events": []
+    },
+    {
+      "verses": "122-134",
+      "about": "Abraham is tested and made a leader; with Ishmael he raises the House and prays for a messenger; Abraham and Jacob charge their sons to submit.",
+      "themes": [
+        "God testing a person",
+        "the House",
+        "a place of safety",
+        "prayer",
+        "submission to God",
+        "the creed of Abraham",
+        "a messenger promised",
+        "last words of a father",
+        "one god",
+        "each answers for himself"
+      ],
+      "people": [
+        "God",
+        "Abraham",
+        "Ishmael",
+        "Jacob",
+        "Isaac",
+        "Jacob's sons"
+      ],
+      "events": [
+        "Abraham and Ishmael raise the House",
+        "Jacob charges his sons before death"
+      ]
+    },
+    {
+      "verses": "135-141",
+      "about": "Told to be Jews or Christians, believers answer with Abraham's creed and belief in all the prophets; Abraham and his sons were neither.",
+      "themes": [
+        "the creed of Abraham",
+        "no distinction among prophets",
+        "religious rivalry",
+        "submission to God",
+        "concealing testimony",
+        "each answers for himself"
+      ],
+      "people": [
+        "God",
+        "Abraham",
+        "Ishmael",
+        "Isaac",
+        "Jacob",
+        "Moses",
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "142-152",
+      "about": "The fools ask why believers changed their direction; God makes them a middle community and turns them toward the Sacred Place of Worship.",
+      "themes": [
+        "direction of prayer",
+        "a middle community",
+        "witness to the nations",
+        "testing a person",
+        "the Sacred Place of Worship",
+        "following others' desires",
+        "race to do good",
+        "God remembers",
+        "thanksgiving"
+      ],
+      "people": [
+        "God",
+        "the messenger"
+      ],
+      "events": []
+    },
+    {
+      "verses": "153-157",
+      "about": "Believers seek help through patience and prayer; those killed in God's way are alive; God tests with fear and loss, and the patient return to him.",
+      "themes": [
+        "patience",
+        "prayer",
+        "death for God's cause",
+        "life after death",
+        "God testing a person",
+        "loss",
+        "we return to God",
+        "mercy"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "158-162",
+      "about": "Safa and Marwa are God's symbols; those who conceal what God made clear are cursed unless they repent, and those who die disbelieving forever.",
+      "themes": [
+        "pilgrimage",
+        "symbols of God",
+        "concealing the truth",
+        "curse",
+        "repentance",
+        "God relents",
+        "dying in unbelief"
+      ],
+      "people": [
+        "God",
+        "the angels"
+      ],
+      "events": []
+    },
+    {
+      "verses": "163-167",
+      "about": "Your god is one; creation, night and day, ships, rain and winds are signs; some love rivals as God, and on that day leaders and followers disown one another.",
+      "themes": [
+        "one god",
+        "signs in creation",
+        "God as creator",
+        "idols",
+        "love for God",
+        "leaders and followers",
+        "regret",
+        "the Fire"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "168-176",
+      "about": "Eat what is lawful and good, not following Satan or fathers blindly; only carrion, blood, pork and offerings to other gods are forbidden, except under need.",
+      "themes": [
+        "food laws",
+        "following Satan",
+        "blind tradition",
+        "deaf and blind",
+        "thanksgiving",
+        "forbidden foods",
+        "necessity",
+        "concealing the truth",
+        "selling God's signs"
+      ],
+      "people": [
+        "God",
+        "Satan"
+      ],
+      "events": []
+    },
+    {
+      "verses": "177",
+      "about": "Virtue is not facing east or west but belief in God, the Last Day, angels, Book and prophets, giving to the needy, freeing slaves, prayer, alms, keeping promises and patience.",
+      "themes": [
+        "true virtue",
+        "faith",
+        "generosity",
+        "care for the poor",
+        "freeing slaves",
+        "keeping one's word",
+        "patience",
+        "outward ritual"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "178-182",
+      "about": "Retaliation for killing is prescribed, with pardon and payment allowed, for there is life in it; and those near death are to make a fair bequest to parents and relatives.",
+      "themes": [
+        "retaliation",
+        "murder",
+        "forgiveness",
+        "compensation",
+        "justice",
+        "bequest",
+        "inheritance",
+        "changing a will"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "183-187",
+      "about": "Fasting is prescribed in Ramadan, when the Quran was sent down, with ease for the sick and travelers; God is near and answers those who call.",
+      "themes": [
+        "fasting",
+        "Ramadan",
+        "the Quran sent down",
+        "ease not hardship",
+        "God is near",
+        "answered prayer",
+        "marriage",
+        "God's limits"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "188-189",
+      "about": "Do not eat up wealth by falsehood or bribe judges; the new moons are times for people and pilgrimage; virtue is mindfulness of God, not entering houses from the back.",
+      "themes": [
+        "bribery",
+        "theft",
+        "injustice",
+        "new moons",
+        "pilgrimage",
+        "true virtue"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "190-195",
+      "about": "Fight those who fight you without overstepping; persecution is worse than killing; if they stop, God forgives; spend in God's way.",
+      "themes": [
+        "war",
+        "fighting in God's way",
+        "self-defense",
+        "do not overstep",
+        "persecution",
+        "the sacred month",
+        "retaliation",
+        "giving to God"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "196-203",
+      "about": "Rules for the pilgrimage: offerings, shaving, fasting when none is found, no quarrels, remembering God at Arafat, and asking for good in both worlds.",
+      "themes": [
+        "pilgrimage",
+        "sacrifice",
+        "fasting",
+        "remembering God",
+        "asking God",
+        "this world and the hereafter",
+        "mindfulness of God",
+        "forgiveness"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "204-212",
+      "about": "Some speak finely but spread corruption, while others sell themselves to please God; believers are to enter peace wholly; disbelievers love this life and mock believers.",
+      "themes": [
+        "hypocrisy",
+        "corruption",
+        "pride",
+        "self-sacrifice",
+        "peace",
+        "following Satan",
+        "judgment",
+        "mockery",
+        "love of this world"
+      ],
+      "people": [
+        "God",
+        "Satan",
+        "the angels"
+      ],
+      "events": []
+    },
+    {
+      "verses": "213-218",
+      "about": "People were one, then differed from envy; believers will be tested before the Garden; fighting is prescribed though hated, and is grave in the sacred month.",
+      "themes": [
+        "unity",
+        "division",
+        "prophets sent",
+        "testing a person",
+        "suffering",
+        "God's aid",
+        "giving to the poor",
+        "fighting in God's way",
+        "the sacred month",
+        "falling away",
+        "emigration"
+      ],
+      "people": [
+        "God",
+        "the messenger"
+      ],
+      "events": []
+    },
+    {
+      "verses": "219-221",
+      "about": "Wine and gambling hold great sin and some benefit; give what you can spare; treat orphans well; do not marry those who give God partners until they believe.",
+      "themes": [
+        "drunkenness",
+        "gambling",
+        "generosity",
+        "orphans",
+        "marriage",
+        "marrying unbelievers"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "222-232",
+      "about": "Rules on menstruation, oaths, swearing off wives, divorce and waiting periods, and against holding women to harm them or keeping them from remarrying.",
+      "themes": [
+        "menstruation",
+        "marriage",
+        "oaths",
+        "divorce",
+        "waiting period",
+        "rights of women",
+        "God's limits",
+        "harm to a wife",
+        "remarriage"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "233-237",
+      "about": "Mothers nurse two years with support from the father; widows wait four months and ten days; proposals may be hinted; dowry rules when divorce comes before touching.",
+      "themes": [
+        "nursing a child",
+        "provision for the family",
+        "no burden beyond capacity",
+        "widows",
+        "waiting period",
+        "marriage proposal",
+        "dowry",
+        "divorce",
+        "forgiveness"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "238-242",
+      "about": "Watch over the prayers, praying on foot or riding in fear; widows are to have a year's support, and divorced women fair provision.",
+      "themes": [
+        "prayer",
+        "prayer in danger",
+        "widows",
+        "provision",
+        "divorce"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "243-252",
+      "about": "Israel asks for a king; God raises Saul; most drink from the river; a few believers defeat Goliath's forces, and David kills Goliath.",
+      "themes": [
+        "life and death from God",
+        "lending to God",
+        "asking for a king",
+        "God chooses",
+        "the ark",
+        "testing a person",
+        "the few against the many",
+        "patience",
+        "victory",
+        "wisdom"
+      ],
+      "people": [
+        "God",
+        "Saul",
+        "David",
+        "Goliath",
+        "a prophet of Israel",
+        "the angels"
+      ],
+      "events": [
+        "Israel asks for a king",
+        "Saul tests the army at a river",
+        "David kills Goliath"
+      ]
+    },
+    {
+      "verses": "253-257",
+      "about": "God set some messengers above others; there is no god but him, the Living; there is no compulsion in religion; God brings believers into light.",
+      "themes": [
+        "messengers ranked",
+        "the Holy Spirit",
+        "God's will",
+        "God the living",
+        "God's knowledge",
+        "intercession",
+        "no compulsion in religion",
+        "false gods",
+        "light and darkness",
+        "God as ally"
+      ],
+      "people": [
+        "God",
+        "Jesus",
+        "the Holy Spirit"
+      ],
+      "events": []
+    },
+    {
+      "verses": "258-260",
+      "about": "Abraham silences a king who claims to give life; a doubter is made to die a hundred years; Abraham sees birds brought back to life.",
+      "themes": [
+        "God gives life",
+        "resurrection of the dead",
+        "doubt",
+        "a sign from God",
+        "assurance of faith",
+        "arguing with God's prophet"
+      ],
+      "people": [
+        "God",
+        "Abraham",
+        "a king who argued with Abraham",
+        "a man who passed a ruined town"
+      ],
+      "events": [
+        "Abraham argues with a king",
+        "a man dies a hundred years and is raised",
+        "birds come back to Abraham"
+      ]
+    },
+    {
+      "verses": "261-274",
+      "about": "Spending in God's way grows like a grain of seven ears; charity spoiled by reminders and hurt is lost; give good things, secretly, seeking God's face.",
+      "themes": [
+        "generosity",
+        "giving to God",
+        "a parable",
+        "charity spoiled by pride",
+        "showing off",
+        "secret giving",
+        "care for the poor",
+        "Satan promises poverty",
+        "wisdom"
+      ],
+      "people": [
+        "God",
+        "Satan"
+      ],
+      "events": []
+    },
+    {
+      "verses": "275-281",
+      "about": "Those who eat up interest are like those struck by Satan; God permits trade and forbids interest; forgive debtors in hardship and fear the day.",
+      "themes": [
+        "interest",
+        "trade",
+        "greed",
+        "war from God",
+        "mercy to debtors",
+        "repentance",
+        "the Day of Judgment"
+      ],
+      "people": [
+        "God",
+        "Satan",
+        "the messenger"
+      ],
+      "events": []
+    },
+    {
+      "verses": "282-283",
+      "about": "Debts are to be written down by a fair scribe before witnesses; pledges are taken on a journey; trusts must be returned and testimony not concealed.",
+      "themes": [
+        "debt",
+        "writing in a book",
+        "witnesses",
+        "trust",
+        "honesty",
+        "testimony",
+        "justice"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "284-286",
+      "about": "God will reckon with hidden thoughts; the messenger and believers believe in all his messengers, and pray not to be burdened beyond their strength.",
+      "themes": [
+        "God knows the heart",
+        "faith",
+        "no distinction among prophets",
+        "we hear and obey",
+        "no burden beyond capacity",
+        "forgiveness",
+        "prayer",
+        "God's mercy"
+      ],
+      "people": [
+        "God",
+        "the messenger"
+      ],
+      "events": []
+    }
+  ]
+}
