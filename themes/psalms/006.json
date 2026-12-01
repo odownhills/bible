@@ -1,0 +1,42 @@
+{
+  "book": "Psalms",
+  "chapter": 6,
+  "summary": "A psalm of David for the leader: he begs Yahweh not to rebuke him in anger, weeps all night, then declares that Yahweh has heard and his enemies will be ashamed.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "In a psalm of David for the leader, he asks Yahweh not to discipline him in anger but to heal and save him, for the dead do not praise.",
+      "themes": [
+        "anger of God",
+        "plea for mercy",
+        "healing",
+        "how long",
+        "steadfast love",
+        "no praise in Sheol",
+        "weeping",
+        "despair"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "8-10",
+      "about": "He tells evildoers to depart, for Yahweh has heard his weeping and accepted his prayer; all his enemies will be ashamed and turn back in sudden dismay.",
+      "themes": [
+        "God hears",
+        "answered prayer",
+        "confidence in God",
+        "enemies put to shame",
+        "sudden turn from lament"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

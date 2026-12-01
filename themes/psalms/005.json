@@ -1,0 +1,61 @@
+{
+  "book": "Psalms",
+  "chapter": 5,
+  "summary": "A psalm of David for the leader: a morning prayer to Yahweh, who hates evil and liars, asking to be led in righteousness and for joy and protection for all who take refuge in him.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "In a psalm of David for the leader, he asks his King to hear him each morning; God hates evildoers and destroys liars and men of blood.",
+      "themes": [
+        "morning prayer",
+        "God as king",
+        "waiting for God",
+        "God hates evil",
+        "the boastful cannot stand",
+        "liars",
+        "bloodshed and deceit"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "7-10",
+      "about": "By God's steadfast love David will enter his house to worship; he asks to be led in righteousness, for his enemies' throat is an open grave; condemn them.",
+      "themes": [
+        "steadfast love",
+        "worship in the temple",
+        "fear of God",
+        "God leads",
+        "a smooth tongue",
+        "an open grave",
+        "prayer against enemies",
+        "rebellion against God"
+      ],
+      "people": [
+        "David",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "11-12",
+      "about": "Let all who take refuge in Yahweh rejoice and sing forever, sheltered by him; he blesses the righteous and surrounds him with favor like a shield.",
+      "themes": [
+        "taking refuge in God",
+        "joy",
+        "loving God's name",
+        "God protects his people",
+        "blessing",
+        "God as shield",
+        "God's favor"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

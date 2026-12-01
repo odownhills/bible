@@ -1,0 +1,41 @@
+{
+  "book": "Psalms",
+  "chapter": 13,
+  "summary": "A psalm of David for the leader: he asks how long Yahweh will forget him and hide his face, begs for an answer lest he die, and ends trusting in his steadfast love.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "In a psalm of David for the leader, he asks how long Yahweh will forget him and hide his face, and begs an answer lest he die and enemies gloat.",
+      "themes": [
+        "how long",
+        "God seems to forget",
+        "God hides his face",
+        "sorrow",
+        "plea for an answer",
+        "fear of death",
+        "enemies gloating"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-6",
+      "about": "But he trusts in Yahweh's steadfast love, his heart will rejoice in his salvation, and he will sing to Yahweh because he has dealt well with him.",
+      "themes": [
+        "trust in God",
+        "steadfast love",
+        "joy in salvation",
+        "singing to God",
+        "sudden turn from lament"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

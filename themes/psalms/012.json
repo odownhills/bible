@@ -1,0 +1,42 @@
+{
+  "book": "Psalms",
+  "chapter": 12,
+  "summary": "A psalm of David for the leader: the faithful have vanished and people speak flattering lies, but Yahweh promises to rise for the oppressed, and his words are pure as refined silver.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "In a psalm of David for the leader, he asks Yahweh to save, for the faithful are gone; people speak flattery with double hearts and boast of their lips.",
+      "themes": [
+        "the faithful have vanished",
+        "flattery",
+        "a double heart",
+        "lying",
+        "boasting",
+        "who is lord over us",
+        "a smooth tongue"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-8",
+      "about": "Because the poor are plundered, Yahweh will rise and set them in safety; his words are pure as silver refined seven times; he guards them from the wicked.",
+      "themes": [
+        "God speaks",
+        "God rises for the poor",
+        "God's word is pure",
+        "refined silver",
+        "God protects his people",
+        "vileness exalted"
+      ],
+      "people": [
+        "Yahweh",
+        "David"
+      ],
+      "events": []
+    }
+  ]
+}
