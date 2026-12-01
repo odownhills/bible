@@ -1,0 +1,21 @@
+{
+  "book": "Esther",
+  "chapter": 7,
+  "summary": "At the second feast Esther reveals that she and her people are sold to be destroyed and names Haman, who is hanged on the gallows he built for Mordecai.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Asked again her request, Esther pleads for her life and her people, sold to be destroyed and killed, and names the enemy: this wicked Haman.",
+      "themes": ["pleading for one's people", "a hidden identity revealed", "courage", "a plot exposed", "the enemy named", "genocide", "a shared meal"],
+      "people": ["Ahasuerus", "Esther", "Haman"],
+      "events": ["Esther accuses Haman"]
+    },
+    {
+      "verses": "7-10",
+      "about": "The king leaves in rage; Haman begs Esther for his life and falls on her couch; Harbona mentions the gallows, and Haman is hanged on it.",
+      "themes": ["rage", "begging for one's life", "punishment in kind", "reversal", "caught in one's own trap", "execution", "the wicked fall"],
+      "people": ["Ahasuerus", "Haman", "Esther", "Harbona"],
+      "events": ["Haman is hanged on his own gallows"]
+    }
+  ]
+}

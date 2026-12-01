@@ -1,0 +1,28 @@
+{
+  "book": "Esther",
+  "chapter": 3,
+  "summary": "Haman is promoted, Mordecai will not bow to him, and Haman casts lots and obtains the king's decree to destroy all the Jews on one day.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "The king exalts Haman the Agagite and orders all to bow to him; Mordecai, a Jew, refuses, and Haman, enraged, plans to destroy all Mordecai's people.",
+      "themes": ["refusing to bow", "pride", "rage", "a hidden identity revealed", "hatred of the Jews", "Amalek", "civil disobedience", "revenge"],
+      "people": ["Ahasuerus", "Haman", "Mordecai", "the king's servants"],
+      "events": ["Mordecai refuses to bow to Haman"]
+    },
+    {
+      "verses": "7-11",
+      "about": "Haman casts pur to pick a day, tells the king a scattered people keeps different laws, offers ten thousand talents, and the king gives him his signet ring.",
+      "themes": ["casting lots", "false accusation", "a scattered people", "different laws", "bribery", "a plot to destroy a people", "a king's signet ring", "abuse of power"],
+      "people": ["Haman", "Ahasuerus"],
+      "events": ["Haman casts pur", "Haman obtains the king's ring"]
+    },
+    {
+      "verses": "12-15",
+      "about": "Letters sealed with the king's ring order all Jews, young and old, women and children, killed on the thirteenth of Adar; the king and Haman drink while Susa is confused.",
+      "themes": ["a royal decree", "genocide", "letters to all provinces", "death sentence", "indifference of the powerful", "a city in confusion", "plunder"],
+      "people": ["the king's scribes", "Haman", "Ahasuerus", "the couriers"],
+      "events": ["the decree against the Jews"]
+    }
+  ]
+}

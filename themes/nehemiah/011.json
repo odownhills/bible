@@ -1,0 +1,28 @@
+{
+  "book": "Nehemiah",
+  "chapter": 11,
+  "summary": "Lots bring one in ten of the people to live in Jerusalem, and the chapter lists who settled in the holy city and in the towns of Judah and Benjamin.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "The leaders live in Jerusalem, the rest cast lots to bring one in ten to live in the holy city, and the people bless those who volunteer.",
+      "themes": ["casting lots", "Jerusalem", "the holy city", "repopulating a city", "volunteers", "blessing", "a willing heart"],
+      "people": ["the leaders of the people", "the people"],
+      "events": ["one in ten moves to Jerusalem"]
+    },
+    {
+      "verses": "3-24",
+      "about": "A list of the heads living in Jerusalem: men of Judah and Benjamin, priests, Levites, gatekeepers and temple servants, with overseers, the leader of thanksgiving, and the king's agent.",
+      "themes": ["family list", "genealogy", "priests", "the Levites", "gatekeepers", "singers", "temple servants", "mighty warriors", "thanksgiving and prayer", "the king's command"],
+      "people": ["Athaiah", "Maaseiah", "Sallu", "Joel", "Seraiah", "Shemaiah", "Mattaniah", "Akkub", "Talmon", "Uzzi", "Pethahiah"],
+      "events": ["the list of those in Jerusalem"]
+    },
+    {
+      "verses": "25-36",
+      "about": "The towns and villages where people of Judah settled, from Beersheba to the valley of Hinnom, and those of Benjamin, with divisions of Levites assigned to Benjamin.",
+      "themes": ["list of towns", "settling in the land", "Judah and Benjamin", "inheritance", "the Levites"],
+      "people": [],
+      "events": ["the people settle in the towns"]
+    }
+  ]
+}

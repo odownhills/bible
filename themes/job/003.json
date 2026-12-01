@@ -1,0 +1,61 @@
+{
+  "book": "Job",
+  "chapter": 3,
+  "summary": "Job breaks his silence and curses the day of his birth, wishing he had died at birth and asking why life is given to those in misery.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "Job curses the day he was born and the night he was conceived: let it be darkness, unremembered, barren and cursed, for it did not hide misery from him.",
+      "themes": [
+        "cursing one's birth",
+        "despair",
+        "darkness",
+        "lament",
+        "wishing never to have been born",
+        "Leviathan"
+      ],
+      "people": [
+        "Job"
+      ],
+      "events": [
+        "Job curses his day"
+      ]
+    },
+    {
+      "verses": "11-19",
+      "about": "Job asks why he did not die at birth; then he would rest with kings and princes, where the wicked cease troubling, prisoners are at ease and slaves are free.",
+      "themes": [
+        "longing for death",
+        "death as rest",
+        "Sheol",
+        "rich and poor alike",
+        "the stillborn",
+        "freedom of the dead",
+        "despair"
+      ],
+      "people": [
+        "Job"
+      ],
+      "events": []
+    },
+    {
+      "verses": "20-26",
+      "about": "Job asks why God gives light to the bitter who long for death, a man God has hedged in; what he dreaded has come, and he has no rest.",
+      "themes": [
+        "why",
+        "longing for death",
+        "bitterness of spirit",
+        "God hedges a man in",
+        "dread",
+        "no rest",
+        "complaint against God",
+        "God's hiddenness"
+      ],
+      "people": [
+        "Job",
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}

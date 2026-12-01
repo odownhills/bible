@@ -1,0 +1,35 @@
+{
+  "book": "Esther",
+  "chapter": 2,
+  "summary": "Young women are gathered for the king, and Esther, an orphan raised by her cousin Mordecai, is made queen without revealing her people; Mordecai uncovers a plot against the king.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "When the king's anger subsides, his servants propose gathering beautiful young virgins from every province, and the one who pleases him will be queen instead of Vashti.",
+      "themes": ["search for a queen", "beauty", "women taken by a king", "a king's harem"],
+      "people": ["Ahasuerus", "the king's servants", "Hegai"],
+      "events": ["virgins are gathered for the king"]
+    },
+    {
+      "verses": "5-11",
+      "about": "Mordecai, a Benjaminite exile in Susa, raised his orphaned cousin Esther; she is taken to the women's house, wins Hegai's favor, and hides her people as Mordecai commands.",
+      "themes": ["exile", "an orphan", "adoption", "beauty", "favor in the eyes of others", "a hidden identity", "living among the nations", "care for family"],
+      "people": ["Mordecai", "Esther", "Hegai", "Jeconiah", "Nebuchadnezzar"],
+      "events": ["Esther is taken to the palace"]
+    },
+    {
+      "verses": "12-18",
+      "about": "After a year of beauty treatments each woman goes in to the king for a night; Esther asks for nothing extra, the king loves her most and crowns her queen.",
+      "themes": ["a king's harem", "beauty", "humility", "favor in the eyes of others", "a queen chosen", "a king's feast", "a crown"],
+      "people": ["Esther", "Ahasuerus", "Hegai", "Shaashgaz"],
+      "events": ["Esther is made queen"]
+    },
+    {
+      "verses": "19-23",
+      "about": "Esther still keeps her people secret; Mordecai learns that two eunuchs plot to kill the king, tells Esther, and the men are hanged and the matter recorded.",
+      "themes": ["a hidden identity", "obedience", "conspiracy", "loyalty to a foreign king", "a good deed recorded", "writing in a book", "execution"],
+      "people": ["Esther", "Mordecai", "Bigthan", "Teresh", "Ahasuerus"],
+      "events": ["Mordecai uncovers a plot against the king"]
+    }
+  ]
+}

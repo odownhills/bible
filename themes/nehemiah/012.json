@@ -1,0 +1,99 @@
+{
+  "book": "Nehemiah",
+  "chapter": 12,
+  "summary": "Lists of priests and Levites from Zerubbabel to Nehemiah's day, then the dedication of Jerusalem's wall with two thanksgiving choirs and great joy, and the appointing of keepers of the storerooms.",
+  "sections": [
+    {
+      "verses": "1-26",
+      "about": "The priests and Levites who came up with Zerubbabel and Jeshua, the line of high priests, the heads of priestly families, and the Levites who praised by David's command.",
+      "themes": [
+        "list of names",
+        "priests",
+        "the Levites",
+        "genealogy",
+        "the high priest",
+        "succession",
+        "praise and thanksgiving",
+        "serving in order",
+        "gatekeepers",
+        "the command of David"
+      ],
+      "people": [
+        "Zerubbabel",
+        "Jeshua",
+        "Joiakim",
+        "Eliashib",
+        "Joiada",
+        "Jonathan",
+        "Jaddua",
+        "David",
+        "Nehemiah",
+        "Ezra"
+      ],
+      "events": [
+        "the list of priests and Levites"
+      ]
+    },
+    {
+      "verses": "27-43",
+      "about": "At the wall's dedication priests and Levites purify people, gates and wall; two thanksgiving choirs walk the wall to God's house, sacrifices are offered, and Jerusalem's joy is heard afar.",
+      "themes": [
+        "dedication of the wall",
+        "music in worship",
+        "singers",
+        "thanksgiving",
+        "purification",
+        "a procession",
+        "trumpets",
+        "sacrifice",
+        "joy",
+        "God gives joy",
+        "women and children rejoice",
+        "the wall of Jerusalem"
+      ],
+      "people": [
+        "Nehemiah",
+        "the leaders of Judah",
+        "Ezra",
+        "Hoshaiah",
+        "Zechariah",
+        "the priests",
+        "the Levites",
+        "the singers",
+        "Jezrahiah",
+        "God"
+      ],
+      "events": [
+        "the dedication of the wall"
+      ]
+    },
+    {
+      "verses": "44-47",
+      "about": "Men are set over the storerooms for firstfruits and tithes, for Judah rejoices in the priests and Levites; singers and gatekeepers serve by David's command, and Israel gives portions.",
+      "themes": [
+        "tithes",
+        "firstfruits",
+        "storerooms",
+        "gifts to the priests",
+        "singers",
+        "gatekeepers",
+        "the command of David",
+        "giving to God",
+        "daily portions",
+        "purification"
+      ],
+      "people": [
+        "David",
+        "Solomon",
+        "Asaph",
+        "Zerubbabel",
+        "Nehemiah",
+        "the priests",
+        "the Levites"
+      ],
+      "events": [
+        "keepers of the storerooms are appointed"
+      ]
+    }
+  ]
+}

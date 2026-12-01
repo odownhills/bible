@@ -1,0 +1,28 @@
+{
+  "book": "Job",
+  "chapter": 4,
+  "summary": "Eliphaz answers that Job, who strengthened others, now despairs; the innocent never perish but those who sow trouble reap it, and a night vision says no mortal is righteous before God.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Eliphaz says Job once instructed and strengthened the weak, but now that trouble touches him he is dismayed; should not his fear of God be his confidence?",
+      "themes": ["a friend's rebuke", "comforter needs comfort", "strengthening the weak", "fear of God", "hope", "integrity"],
+      "people": ["Eliphaz", "Job"],
+      "events": ["Eliphaz's first speech"]
+    },
+    {
+      "verses": "7-11",
+      "about": "Eliphaz claims no innocent person ever perished; those who plow evil reap it and perish by God's breath, like lions broken and scattered.",
+      "themes": ["reaping what one sows", "the innocent never perish", "suffering as punishment", "anger of God", "retribution", "a claim the book disputes", "a lion"],
+      "people": ["Eliphaz", "God"],
+      "events": []
+    },
+    {
+      "verses": "12-21",
+      "about": "Eliphaz tells of a spirit in a night vision saying no mortal is righteous or clean before God, who trusts not even his angels; humans of clay perish without wisdom.",
+      "themes": ["a vision in the night", "a spirit", "dread", "no one righteous before God", "human frailty", "angels", "mortality", "revelation claimed by a friend"],
+      "people": ["Eliphaz", "a spirit", "God"],
+      "events": ["Eliphaz's night vision"]
+    }
+  ]
+}
