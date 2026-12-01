@@ -1,0 +1,46 @@
+{
+  "book": "Psalms",
+  "chapter": 110,
+  "summary": "A psalm of David: Yahweh tells David's lord to sit at his right hand until his enemies are crushed, and swears he is a priest forever after the order of Melchizedek.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "Of David: Yahweh says to my lord, sit at my right hand until I make your enemies your footstool; rule from Zion; your people volunteer willingly.",
+      "themes": [
+        "Yahweh speaks",
+        "the man at God's right hand",
+        "enemies as a footstool",
+        "rule over enemies",
+        "Zion",
+        "a willing people",
+        "a royal ruler"
+      ],
+      "people": [
+        "David",
+        "Yahweh",
+        "my lord"
+      ],
+      "events": []
+    },
+    {
+      "verses": "4-7",
+      "about": "Yahweh has sworn: you are a priest forever after Melchizedek; the Lord at your right hand shatters kings in his day of wrath and judges nations.",
+      "themes": [
+        "oath of God",
+        "God does not relent",
+        "a priest forever",
+        "a priest-king",
+        "day of wrath",
+        "God judges the nations",
+        "kings crushed",
+        "victory"
+      ],
+      "people": [
+        "Yahweh",
+        "the Lord",
+        "Melchizedek"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "book": "Psalms",
+  "chapter": 101,
+  "summary": "A psalm of David: he will sing of steadfast love and justice, walk with a blameless heart in his house, and remove slanderers, the proud and liars from his presence and the city.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "A psalm of David: I will sing of love and justice, walk blamelessly in my house, and set nothing worthless before my eyes.",
+      "themes": [
+        "steadfast love",
+        "justice",
+        "blamelessness",
+        "integrity",
+        "walking in God's ways",
+        "hating evil",
+        "avoiding the wicked",
+        "a crooked heart"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-8",
+      "about": "I will destroy secret slanderers and not endure the proud; the faithful will serve me, liars will not stay; each morning I will cut off the wicked.",
+      "themes": [
+        "slander",
+        "pride",
+        "faithfulness",
+        "lies",
+        "deception",
+        "a righteous king",
+        "the wicked cut off",
+        "the city of God",
+        "choosing companions"
+      ],
+      "people": [
+        "David"
+      ],
+      "events": []
+    }
+  ]
+}
