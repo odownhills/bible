@@ -1,0 +1,78 @@
+{
+  "book": "1 Samuel",
+  "chapter": 13,
+  "summary": "Saul gathers an army, Jonathan strikes a Philistine outpost, Saul offers the burnt offering before Samuel comes, and Samuel says his kingdom will not last; Israel has no weapons.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Saul chooses three thousand men; Jonathan strikes the Philistine garrison; the Philistines gather a huge army and the Israelites hide in caves or flee across the Jordan.",
+      "themes": [
+        "the Philistines",
+        "war",
+        "a standing army",
+        "Jonathan's boldness",
+        "trumpets",
+        "fear of enemies",
+        "hiding in caves",
+        "trembling",
+        "a vast enemy army"
+      ],
+      "people": [
+        "Saul",
+        "Jonathan",
+        "the Philistines",
+        "the Hebrews"
+      ],
+      "events": [
+        "Jonathan strikes the Philistine garrison"
+      ]
+    },
+    {
+      "verses": "8-15",
+      "about": "Saul waits seven days, the people scatter, and he offers the burnt offering; Samuel arrives and says he acted foolishly, so Yahweh has sought a man after his own heart.",
+      "themes": [
+        "impatience",
+        "waiting seven days",
+        "burnt offering",
+        "disobedience",
+        "excuses",
+        "fear of losing followers",
+        "a kingdom taken away",
+        "a man after God's heart",
+        "incomplete obedience",
+        "rebuke",
+        "foolishness"
+      ],
+      "people": [
+        "Saul",
+        "Samuel",
+        "Yahweh"
+      ],
+      "events": [
+        "Saul offers the burnt offering",
+        "Samuel rebukes Saul"
+      ]
+    },
+    {
+      "verses": "16-23",
+      "about": "Philistine raiders go out in three companies; no smith is found in Israel, so Israel goes to the Philistines to sharpen tools, and only Saul and Jonathan have swords.",
+      "themes": [
+        "raiding parties",
+        "oppression",
+        "no weapons",
+        "dependence on enemies",
+        "control of iron",
+        "the Philistines",
+        "smiths"
+      ],
+      "people": [
+        "Saul",
+        "Jonathan",
+        "the Philistines"
+      ],
+      "events": [
+        "the Philistine raiders go out"
+      ]
+    }
+  ]
+}

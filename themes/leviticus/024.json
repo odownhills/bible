@@ -1,0 +1,19 @@
+{"book": "Leviticus", "chapter": 24,
+ "summary": "Oil for the continual lamp and the twelve loaves set before Yahweh each sabbath; a man of mixed parentage blasphemes the Name and is stoned, and the law of life for life is given.",
+ "sections": [
+  {"verses": "1-4", "about": "Israel brings pure olive oil so Aaron can keep the lamps burning continually before Yahweh outside the veil.",
+   "themes": ["the lampstand", "pure olive oil", "a lamp that burns continually", "continual offering", "evening to morning", "statute forever"],
+   "people": ["Yahweh", "Moses", "Aaron"], "events": []},
+  {"verses": "5-9", "about": "Twelve loaves are set in two rows on the pure table with frankincense every sabbath, an everlasting covenant, then eaten by the priests in a holy place.",
+   "themes": ["the bread of the presence", "twelve loaves", "the twelve tribes", "sabbath", "frankincense", "memorial portion", "everlasting covenant", "the priests' portion", "eaten in a holy place"],
+   "people": ["Aaron", "Aaron's sons"], "events": []},
+  {"verses": "10-16", "about": "The son of an Israelite woman and an Egyptian man fights, blasphemes the Name and curses; he is held until Yahweh decides, and Yahweh commands he be stoned.",
+   "themes": ["blasphemy", "cursing God", "the name of Yahweh", "a quarrel in the camp", "mixed parentage", "waiting for God's answer", "stoning", "death penalty", "the stranger and the native", "laying on of hands"],
+   "people": ["the son of Shelomith", "Shelomith", "Dibri", "Moses", "Yahweh", "the congregation"], "events": ["a man blasphemes the Name"]},
+  {"verses": "17-22", "about": "Whoever kills a person is put to death; whoever kills an animal repays it; injury for injury, eye for eye, tooth for tooth; one law for stranger and native.",
+   "themes": ["murder", "death penalty", "life for life", "eye for eye", "just punishment", "restitution", "one law for all", "the stranger and the native"],
+   "people": [], "events": []},
+  {"verses": "23", "about": "Moses speaks to Israel and they take the blasphemer outside the camp and stone him, as Yahweh commanded.",
+   "themes": ["stoning", "obedience", "doing all God commanded", "outside the camp"],
+   "people": ["Moses", "the sons of Israel", "the son of Shelomith"], "events": ["the blasphemer is stoned"]}
+ ]}

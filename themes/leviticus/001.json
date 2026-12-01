@@ -1,0 +1,13 @@
+{"book": "Leviticus", "chapter": 1,
+ "summary": "Yahweh calls Moses from the tent of meeting and gives the law of the burnt offering from the herd, the flock, or birds, wholly burned as a pleasing aroma.",
+ "sections": [
+  {"verses": "1-9", "about": "A person bringing a burnt offering from the herd offers a flawless male, lays a hand on its head, and the priests sprinkle its blood and burn it all.",
+   "themes": ["burnt offering", "God speaks from the tent", "drawing near to God", "laying on of hands", "atonement", "accepted before Yahweh", "a male without blemish", "blood on the altar", "a pleasing aroma", "priests", "sacrifice"],
+   "people": ["Yahweh", "Moses", "Aaron's sons"], "events": ["Yahweh calls Moses from the tent of meeting"]},
+  {"verses": "10-13", "about": "A burnt offering from the flock, a flawless male sheep or goat, is slaughtered on the north side of the altar and burned whole.",
+   "themes": ["burnt offering", "a male without blemish", "sheep and goats", "blood on the altar", "washing with water", "a pleasing aroma", "sacrifice"],
+   "people": ["Aaron's sons"], "events": []},
+  {"verses": "14-17", "about": "A burnt offering of turtledoves or young pigeons: the priest wrings off the head, drains the blood on the altar wall, and burns it.",
+   "themes": ["burnt offering", "an offering the poor can afford", "birds as offerings", "a pleasing aroma", "priests", "sacrifice"],
+   "people": [], "events": []}
+ ]}

@@ -1,0 +1,16 @@
+{"book": "Leviticus", "chapter": 11,
+ "summary": "Yahweh tells which land animals, water creatures, birds, winged insects and swarming things Israel may eat and which are unclean, how touching their carcasses defiles, and calls Israel to be holy because he is holy.",
+ "sections": [
+  {"verses": "1-8", "about": "Land animals with split hooves that chew the cud may be eaten; the camel, hyrax, hare and pig are unclean, and their carcasses must not be touched.",
+   "themes": ["clean and unclean animals", "food laws", "split hooves and chewing cud", "the pig", "touching the unclean", "making distinctions"],
+   "people": ["Yahweh", "Moses", "Aaron"], "events": []},
+  {"verses": "9-23", "about": "Water creatures with fins and scales may be eaten and the rest are detestable; listed birds are detestable; winged insects are detestable except locusts and grasshoppers that leap.",
+   "themes": ["clean and unclean animals", "food laws", "fins and scales", "detestable things", "unclean birds", "locusts allowed as food"],
+   "people": [], "events": []},
+  {"verses": "24-40", "about": "Touching or carrying carcasses of unclean animals and eight swarming creatures makes one unclean until evening; vessels, food, ovens and seed they fall on are defiled, but springs stay clean.",
+   "themes": ["touching the unclean", "carcasses defile", "unclean until evening", "washing clothes", "breaking clay vessels", "uncleanness spreads", "springs stay clean", "swarming creatures"],
+   "people": [], "events": []},
+  {"verses": "41-47", "about": "Nothing that swarms on the ground may be eaten; be holy because I am holy, Yahweh who brought you up from Egypt, so as to separate unclean from clean.",
+   "themes": ["swarming creatures", "be holy because I am holy", "holiness", "do not defile yourselves", "God who brought them out", "I will be their God", "clean and unclean", "making distinctions", "food laws"],
+   "people": ["Yahweh"], "events": []}
+ ]}

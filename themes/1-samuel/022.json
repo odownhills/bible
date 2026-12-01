@@ -1,0 +1,94 @@
+{
+  "book": "1 Samuel",
+  "chapter": 22,
+  "summary": "David gathers the distressed at Adullam and shelters his parents in Moab; Doeg informs on Ahimelech, Saul has the priests of Nob massacred, and Abiathar escapes to David.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "At the cave of Adullam David's family and four hundred distressed, indebted and bitter men join him; he shelters his parents in Moab, and Gad sends him to Judah.",
+      "themes": [
+        "refuge",
+        "hiding in caves",
+        "the outcast and distressed",
+        "debt",
+        "bitterness of soul",
+        "care for parents",
+        "Moab",
+        "a prophet's guidance",
+        "a fugitive leader"
+      ],
+      "people": [
+        "David",
+        "David's brothers",
+        "the king of Moab",
+        "Gad"
+      ],
+      "events": [
+        "David gathers men at Adullam"
+      ]
+    },
+    {
+      "verses": "6-10",
+      "about": "Saul accuses his Benjaminite servants of conspiring with Jonathan and David; Doeg the Edomite reports that Ahimelech inquired of Yahweh for David and gave him food and the sword.",
+      "themes": [
+        "suspicion",
+        "paranoia",
+        "accusation",
+        "an informer",
+        "conspiracy",
+        "tribal favoritism",
+        "self-pity"
+      ],
+      "people": [
+        "Saul",
+        "Saul's servants",
+        "Doeg"
+      ],
+      "events": [
+        "Doeg informs on Ahimelech"
+      ]
+    },
+    {
+      "verses": "11-19",
+      "about": "Ahimelech defends David's loyalty, but Saul orders the priests killed; his guards refuse, and Doeg kills eighty-five priests and puts Nob to the sword.",
+      "themes": [
+        "innocence",
+        "killing of priests",
+        "refusing an evil order",
+        "massacre",
+        "killing of the whole city",
+        "abuse of power",
+        "innocent blood",
+        "unjust judgment"
+      ],
+      "people": [
+        "Saul",
+        "Ahimelech",
+        "the guards",
+        "Doeg"
+      ],
+      "events": [
+        "Saul massacres the priests of Nob"
+      ]
+    },
+    {
+      "verses": "20-23",
+      "about": "Abiathar escapes to David; David says he knew Doeg would tell, takes blame for the deaths, and promises Abiathar safety with him.",
+      "themes": [
+        "a survivor",
+        "taking responsibility",
+        "guilt",
+        "do not be afraid",
+        "protection",
+        "shared danger"
+      ],
+      "people": [
+        "Abiathar",
+        "David"
+      ],
+      "events": [
+        "Abiathar escapes to David"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "book": "Deuteronomy",
+  "chapter": 21,
+  "summary": "An unsolved murder is atoned for with a heifer; a captive woman taken as wife; the firstborn of an unloved wife keeps his double share; a rebellious son is stoned; a hanged body is buried the same day.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "When the killer of a slain man is unknown, the nearest town's elders break a heifer's neck in a valley, wash their hands, and ask Yahweh to atone.",
+      "themes": [
+        "unsolved murder",
+        "innocent blood",
+        "bloodguilt on the land",
+        "atonement",
+        "washing hands",
+        "elders",
+        "priests",
+        "a heifer",
+        "declaring innocence",
+        "prayer for the people",
+        "doing right in God's eyes",
+        "redemption"
+      ],
+      "people": [
+        "the elders",
+        "the priests",
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "10-14",
+      "about": "A captive taken as wife shaves her head and mourns her parents a month before marriage; if he no longer wants her, she goes free and may not be sold.",
+      "themes": [
+        "captives",
+        "marriage",
+        "war",
+        "mourning for parents",
+        "a woman not to be sold",
+        "humbling a woman",
+        "protecting the vulnerable",
+        "desire"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "15-17",
+      "about": "A man with a loved and an unloved wife may not favor the loved wife's son; the firstborn of the unloved wife receives the double portion.",
+      "themes": [
+        "rivalry between wives",
+        "favoritism by parents",
+        "rights of the firstborn",
+        "double portion",
+        "inheritance",
+        "loved and unloved"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "18-21",
+      "about": "A stubborn, rebellious son who will not obey his parents, a glutton and drunkard, is brought to the elders and stoned by the men of his city.",
+      "themes": [
+        "a rebellious son",
+        "honoring parents",
+        "discipline",
+        "gluttony and drunkenness",
+        "elders",
+        "stoning",
+        "death penalty",
+        "purging evil from among you",
+        "hear and fear"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "22-23",
+      "about": "A man executed and hung on a tree must be buried that day, for one hanged is a curse of God, and the land must not be defiled.",
+      "themes": [
+        "hanged on a tree",
+        "curse",
+        "burial",
+        "defiling the land",
+        "death penalty",
+        "respect for the dead"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    }
+  ]
+}

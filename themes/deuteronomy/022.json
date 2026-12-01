@@ -1,0 +1,100 @@
+{
+  "book": "Deuteronomy",
+  "chapter": 22,
+  "summary": "Help a brother's lost or fallen animals; keep distinctions in clothing, seed and yoking; a mother bird is spared; laws on a slandered bride, adultery, rape and a seized virgin.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Do not ignore a brother's stray ox or sheep or lost goods; keep them until he seeks them and return them; help lift his fallen donkey or ox.",
+      "themes": [
+        "lost property",
+        "returning what is lost",
+        "care for animals",
+        "not turning away from need",
+        "love of neighbor",
+        "helping a brother"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-12",
+      "about": "Do not wear the other sex's clothing; spare the mother bird; build a roof parapet; do not mix seed, yoke ox with donkey, or weave wool with linen; make tassels.",
+      "themes": [
+        "men's and women's clothing",
+        "abomination",
+        "care for animals",
+        "the mother bird",
+        "long lives",
+        "a parapet on the roof",
+        "bloodguilt",
+        "mixing kinds",
+        "tassels",
+        "making distinctions"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-21",
+      "about": "A husband who falsely accuses his bride of not being a virgin is fined and may never divorce her; if the charge is true, she is stoned.",
+      "themes": [
+        "false accusation",
+        "virginity",
+        "marriage",
+        "slander",
+        "elders",
+        "a father defends his daughter",
+        "evidence",
+        "divorce forbidden",
+        "stoning",
+        "folly in Israel",
+        "sexual sin",
+        "purging evil from among you"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "22-29",
+      "about": "Adultery means death for both; with a betrothed woman in the field only the man dies, for she cried out and none saved her; a seized virgin is married.",
+      "themes": [
+        "adultery",
+        "death penalty",
+        "betrothal",
+        "rape",
+        "crying for help",
+        "no one to save",
+        "innocence",
+        "bride price",
+        "humbling a woman",
+        "divorce forbidden",
+        "stoning",
+        "purging evil from among you"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "30",
+      "about": "A man must not take his father's wife.",
+      "themes": [
+        "incest",
+        "sexual sin in a family",
+        "honoring a father"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    }
+  ]
+}

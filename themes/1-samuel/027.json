@@ -1,0 +1,51 @@
+{
+  "book": "1 Samuel",
+  "chapter": 27,
+  "summary": "Despairing of escape from Saul, David goes over to Achish of Gath, receives Ziklag, raids Israel's enemies leaving no survivors, and deceives Achish into trusting him.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "David thinks he will perish by Saul, so he takes six hundred men and his two wives to Achish in Gath; Saul stops seeking him, and Achish gives him Ziklag.",
+      "themes": [
+        "despair",
+        "refuge among enemies",
+        "living among the nations",
+        "the Philistines",
+        "a fugitive leader",
+        "favor in the eyes of others"
+      ],
+      "people": [
+        "David",
+        "Achish",
+        "Ahinoam",
+        "Abigail",
+        "Saul"
+      ],
+      "events": [
+        "David goes over to Achish",
+        "Achish gives David Ziklag"
+      ]
+    },
+    {
+      "verses": "8-12",
+      "about": "David raids the Geshurites, Girzites and Amalekites, leaving no man or woman alive, and tells Achish he raided Judah's south; Achish believes David has made himself hated by Israel.",
+      "themes": [
+        "deception",
+        "raiding parties",
+        "no survivors",
+        "Amalek",
+        "covering up",
+        "a double life",
+        "misplaced trust",
+        "plunder"
+      ],
+      "people": [
+        "David",
+        "Achish"
+      ],
+      "events": [
+        "David raids the peoples of the south"
+      ]
+    }
+  ]
+}

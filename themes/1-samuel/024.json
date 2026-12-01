@@ -1,0 +1,74 @@
+{
+  "book": "1 Samuel",
+  "chapter": 24,
+  "summary": "In a cave at En-gedi David spares Saul, cutting off only the corner of his robe; he pleads his innocence, and Saul weeps, admits David is more righteous, and asks for an oath.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Saul enters a cave at En-gedi where David hides; David's men urge him to kill Saul, but he only cuts off the robe's corner, and his heart strikes him.",
+      "themes": [
+        "sparing an enemy",
+        "the anointed of Yahweh",
+        "not harming the king",
+        "a troubled conscience",
+        "restraint",
+        "a cave",
+        "temptation to take revenge",
+        "a torn robe",
+        "misreading God's promise"
+      ],
+      "people": [
+        "Saul",
+        "David",
+        "David's men"
+      ],
+      "events": [
+        "David spares Saul in the cave"
+      ]
+    },
+    {
+      "verses": "8-15",
+      "about": "David bows to Saul, shows the robe's corner as proof he meant no harm, and asks Yahweh to judge between them, for his hand will not be against Saul.",
+      "themes": [
+        "innocence",
+        "God as judge",
+        "leaving vengeance to God",
+        "bowing down",
+        "respect for authority",
+        "a dead dog",
+        "from the wicked comes wickedness",
+        "listening to slander"
+      ],
+      "people": [
+        "David",
+        "Saul",
+        "Yahweh"
+      ],
+      "events": [
+        "David pleads with Saul"
+      ]
+    },
+    {
+      "verses": "16-22",
+      "about": "Saul weeps, says David is more righteous and will surely be king, and asks him to swear not to cut off his descendants; David swears and they part.",
+      "themes": [
+        "weeping",
+        "repaying evil with good",
+        "righteousness",
+        "the future king",
+        "an oath",
+        "protection of descendants",
+        "confession of wrong",
+        "God repays"
+      ],
+      "people": [
+        "Saul",
+        "David"
+      ],
+      "events": [
+        "Saul admits David will be king",
+        "David swears to Saul"
+      ]
+    }
+  ]
+}

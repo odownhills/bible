@@ -1,0 +1,53 @@
+{
+  "book": "1 Samuel",
+  "chapter": 21,
+  "summary": "Fleeing Saul, David deceives the priest Ahimelech at Nob to get holy bread and Goliath's sword, then flees to Achish of Gath and pretends to be mad.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "At Nob David tells Ahimelech he is on the king's secret mission and receives the holy bread and Goliath's sword; Doeg the Edomite is there.",
+      "themes": [
+        "deception",
+        "a lie to protect",
+        "holy bread",
+        "the bread of the presence",
+        "hunger",
+        "need overrides ritual",
+        "sexual abstinence",
+        "Goliath's sword",
+        "an informer present",
+        "priests"
+      ],
+      "people": [
+        "David",
+        "Ahimelech",
+        "Doeg"
+      ],
+      "events": [
+        "David eats the holy bread",
+        "Ahimelech gives David Goliath's sword"
+      ]
+    },
+    {
+      "verses": "10-15",
+      "about": "David flees to Achish king of Gath; recognized as the David of the women's song, he fears and pretends madness, and Achish sends him away.",
+      "themes": [
+        "refuge among enemies",
+        "fear",
+        "pretending to be mad",
+        "a reputation follows",
+        "cunning",
+        "the Philistines",
+        "escape"
+      ],
+      "people": [
+        "David",
+        "Achish",
+        "Achish's servants"
+      ],
+      "events": [
+        "David feigns madness at Gath"
+      ]
+    }
+  ]
+}

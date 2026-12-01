@@ -1,0 +1,94 @@
+{
+  "book": "1 Samuel",
+  "chapter": 20,
+  "summary": "Jonathan tests his father's intent at the new moon feast; Saul rages and hurls his spear at Jonathan, and by a sign of arrows Jonathan warns David, and they part weeping.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "David asks Jonathan what his sin is that Saul seeks his life, a step from death; they plan to test Saul at the new moon feast.",
+      "themes": [
+        "innocence",
+        "a step from death",
+        "friendship",
+        "loyalty between friends",
+        "covenant between friends",
+        "the new moon",
+        "a plan to discover the truth",
+        "steadfast love"
+      ],
+      "people": [
+        "David",
+        "Jonathan"
+      ],
+      "events": []
+    },
+    {
+      "verses": "12-23",
+      "about": "Jonathan swears to warn David and asks him to show Yahweh's steadfast love to his house forever; they renew their covenant and agree on the sign of the arrows.",
+      "themes": [
+        "covenant between friends",
+        "steadfast love",
+        "an oath",
+        "kindness to descendants",
+        "loving another as oneself",
+        "Yahweh as witness",
+        "a secret sign",
+        "God is with a person"
+      ],
+      "people": [
+        "Jonathan",
+        "David",
+        "Yahweh"
+      ],
+      "events": [
+        "Jonathan and David renew their covenant"
+      ]
+    },
+    {
+      "verses": "24-34",
+      "about": "David's seat is empty at the feast; Saul curses Jonathan, says David must die so Jonathan's kingdom will stand, and hurls his spear at his own son.",
+      "themes": [
+        "an empty seat",
+        "a father's rage",
+        "shaming a son",
+        "rivalry for the throne",
+        "defending a friend",
+        "attempted murder",
+        "grief",
+        "fasting"
+      ],
+      "people": [
+        "Saul",
+        "Jonathan",
+        "Abner",
+        "David"
+      ],
+      "events": [
+        "Saul hurls his spear at Jonathan"
+      ]
+    },
+    {
+      "verses": "35-42",
+      "about": "Jonathan shoots arrows beyond the boy as the sign; David comes out, bows three times, they kiss and weep, and part in peace under their oath in Yahweh's name.",
+      "themes": [
+        "a secret sign",
+        "parting of friends",
+        "weeping",
+        "friendship",
+        "an oath",
+        "bowing down",
+        "covenant between friends",
+        "go in peace"
+      ],
+      "people": [
+        "Jonathan",
+        "the boy",
+        "David"
+      ],
+      "events": [
+        "Jonathan warns David with arrows",
+        "David and Jonathan part"
+      ]
+    }
+  ]
+}

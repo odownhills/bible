@@ -1,0 +1,102 @@
+{
+  "book": "1 Samuel",
+  "chapter": 7,
+  "summary": "The ark stays at Kiriath-jearim; Samuel calls Israel to put away foreign gods, prays at Mizpah, Yahweh thunders against the Philistines, and Samuel judges Israel all his life.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "The men of Kiriath-jearim bring the ark to Abinadab's house and consecrate Eleazar to guard it; twenty years pass and Israel laments after Yahweh.",
+      "themes": [
+        "the ark",
+        "the ark of Yahweh",
+        "consecration",
+        "guarding the holy",
+        "twenty years of waiting",
+        "longing for God"
+      ],
+      "people": [
+        "the men of Kiriath-jearim",
+        "Abinadab",
+        "Eleazar"
+      ],
+      "events": [
+        "the ark is brought to Kiriath-jearim"
+      ]
+    },
+    {
+      "verses": "3-6",
+      "about": "Samuel tells Israel to return to Yahweh with all their heart and put away the Baals and Ashtaroth; they gather at Mizpah, pour out water, fast and confess their sin.",
+      "themes": [
+        "repentance",
+        "with all your heart",
+        "destroying idols",
+        "serving God alone",
+        "Baal",
+        "Ashtaroth",
+        "fasting",
+        "confession of wrong",
+        "pouring out water",
+        "intercession",
+        "judges"
+      ],
+      "people": [
+        "Samuel",
+        "the Israelites"
+      ],
+      "events": [
+        "Israel puts away foreign gods",
+        "the gathering at Mizpah"
+      ]
+    },
+    {
+      "verses": "7-12",
+      "about": "The Philistines come up against Mizpah; Israel begs Samuel to keep crying out; he offers a lamb, Yahweh thunders and routs the Philistines, and Samuel sets up the stone Ebenezer.",
+      "themes": [
+        "fear of enemies",
+        "crying out to God",
+        "intercession",
+        "burnt offering",
+        "answered prayer",
+        "thunder from heaven",
+        "God throws enemies into panic",
+        "Yahweh fights for his people",
+        "standing stone",
+        "naming a place",
+        "the Philistines",
+        "help from God"
+      ],
+      "people": [
+        "Samuel",
+        "Yahweh",
+        "the Israelites",
+        "the Philistines"
+      ],
+      "events": [
+        "Yahweh thunders against the Philistines",
+        "Samuel sets up Ebenezer"
+      ]
+    },
+    {
+      "verses": "13-17",
+      "about": "The Philistines are subdued all Samuel's days and the cities are returned; Samuel judges Israel on a yearly circuit and builds an altar at Ramah.",
+      "themes": [
+        "the hand of Yahweh",
+        "restoration",
+        "peace",
+        "judges",
+        "justice",
+        "altar building",
+        "a judge's circuit"
+      ],
+      "people": [
+        "Samuel",
+        "the Philistines",
+        "the Amorites"
+      ],
+      "events": [
+        "the Philistines are subdued",
+        "Samuel judges Israel"
+      ]
+    }
+  ]
+}

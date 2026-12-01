@@ -1,0 +1,76 @@
+{
+  "book": "1 Samuel",
+  "chapter": 19,
+  "summary": "Saul orders David killed; Jonathan pleads for him, Michal helps him escape through a window, and when Saul pursues him to Samuel at Ramah, the spirit of God makes Saul prophesy.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Saul tells Jonathan and his servants to kill David; Jonathan speaks well of David and warns against innocent blood, and Saul swears by Yahweh that David will not die.",
+      "themes": [
+        "a friend's warning",
+        "speaking up for another",
+        "innocent blood",
+        "killing without cause",
+        "an oath",
+        "reconciliation",
+        "loyalty between friends",
+        "a son opposes his father"
+      ],
+      "people": [
+        "Saul",
+        "Jonathan",
+        "David"
+      ],
+      "events": [
+        "Jonathan pleads for David"
+      ]
+    },
+    {
+      "verses": "8-17",
+      "about": "An evil spirit from Yahweh comes on Saul and he throws his spear at David; Michal lets David down through a window and fools Saul's messengers with household gods.",
+      "themes": [
+        "an evil spirit from God",
+        "attempted murder",
+        "escape by night",
+        "a wife's help",
+        "deception",
+        "household gods",
+        "escape through a window",
+        "a lie to protect"
+      ],
+      "people": [
+        "David",
+        "Saul",
+        "Michal",
+        "Saul's messengers"
+      ],
+      "events": [
+        "Saul throws his spear at David again",
+        "Michal helps David escape"
+      ]
+    },
+    {
+      "verses": "18-24",
+      "about": "David flees to Samuel at Ramah; three groups of Saul's messengers and then Saul himself are seized by the spirit of God and prophesy, and Saul lies naked all night.",
+      "themes": [
+        "refuge",
+        "spirit of God",
+        "prophesying",
+        "God protects his people",
+        "a band of prophets",
+        "nakedness",
+        "a saying among the people",
+        "God overrules a king"
+      ],
+      "people": [
+        "David",
+        "Samuel",
+        "Saul's messengers",
+        "Saul"
+      ],
+      "events": [
+        "Saul prophesies at Naioth"
+      ]
+    }
+  ]
+}

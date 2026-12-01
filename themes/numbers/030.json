@@ -1,0 +1,72 @@
+{
+  "book": "Numbers",
+  "chapter": 30,
+  "summary": "A man must keep every vow and oath; a young woman's vow may be annulled by her father and a wife's by her husband on the day he hears, while a widow's or divorced woman's stands.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "Moses tells the tribal heads: a man who vows to Yahweh or binds himself by oath must not break his word but do all that came from his mouth.",
+      "themes": [
+        "vows",
+        "oath",
+        "keeping one's word",
+        "speech matters",
+        "faithfulness"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "3-5",
+      "about": "A young woman in her father's house: if her father is silent her vow stands; if he forbids it on the day he hears, it falls and Yahweh forgives her.",
+      "themes": [
+        "vows",
+        "a father's authority",
+        "daughters",
+        "silence as consent",
+        "God forgives",
+        "annulling a vow"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-15",
+      "about": "A wife's vow stands if her husband is silent when he hears; if he annuls it then, Yahweh forgives her; if later, he bears her guilt. A widow's vow stands.",
+      "themes": [
+        "vows",
+        "marriage",
+        "a husband's authority",
+        "silence as consent",
+        "God forgives",
+        "bearing guilt",
+        "widows",
+        "divorce",
+        "afflicting the soul"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "16",
+      "about": "These are the statutes Yahweh commanded between a man and his wife, and a father and his young daughter.",
+      "themes": [
+        "statutes",
+        "household order",
+        "marriage",
+        "daughters"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses"
+      ],
+      "events": []
+    }
+  ]
+}
