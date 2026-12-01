@@ -1,0 +1,84 @@
+{
+  "book": "Joshua",
+  "chapter": 13,
+  "summary": "Yahweh tells the aged Joshua that much land remains and to divide it among nine and a half tribes; the inheritance Moses gave Reuben, Gad and half Manasseh east of the Jordan is described, and Levi has no land.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Joshua is old; Yahweh lists the land still to be taken, Philistine and Sidonian territory, promises to drive them out, and says to allot it to the tribes.",
+      "themes": [
+        "old age",
+        "land still to be taken",
+        "unfinished work",
+        "the Philistines",
+        "God will drive out the nations",
+        "dividing the land",
+        "inheritance",
+        "borders of the land"
+      ],
+      "people": [
+        "Yahweh",
+        "Joshua"
+      ],
+      "events": [
+        "Yahweh tells Joshua to divide the land"
+      ]
+    },
+    {
+      "verses": "8-14",
+      "about": "Moses' gift to Reuben, Gad and half Manasseh east of the Jordan, the kingdoms of Sihon and Og; Geshur and Maacah were not driven out; Levi's inheritance is Yahweh's offerings.",
+      "themes": [
+        "the tribes east of the Jordan",
+        "borders of the land",
+        "nations not driven out",
+        "incomplete obedience",
+        "the Levites",
+        "no land inheritance",
+        "Yahweh is their inheritance",
+        "the priests' portion",
+        "giants"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "15-23",
+      "about": "Reuben's territory by clans, from Aroer through the plateau to the Jordan, once Sihon's; there Israel killed Balaam son of Beor, the diviner.",
+      "themes": [
+        "inheritance of Reuben",
+        "borders of the land",
+        "list of towns",
+        "divination",
+        "Balaam",
+        "judgment on a false prophet",
+        "remembering past victories"
+      ],
+      "people": [
+        "Moses",
+        "Balaam",
+        "Sihon"
+      ],
+      "events": [
+        "Balaam is killed"
+      ]
+    },
+    {
+      "verses": "24-33",
+      "about": "Gad's territory in Gilead, and half Manasseh's in Bashan for the sons of Machir, given by Moses in the plains of Moab; Levi again has Yahweh as inheritance.",
+      "themes": [
+        "inheritance of Gad",
+        "inheritance of Manasseh",
+        "borders of the land",
+        "list of towns",
+        "Yahweh is their inheritance",
+        "the Levites"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    }
+  ]
+}

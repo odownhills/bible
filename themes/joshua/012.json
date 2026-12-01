@@ -1,0 +1,46 @@
+{
+  "book": "Joshua",
+  "chapter": 12,
+  "summary": "A list of the kings Israel defeated: Sihon and Og east of the Jordan under Moses, and thirty-one kings west of the Jordan under Joshua.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "The kings east of the Jordan: Sihon of Heshbon and Og of Bashan, of the Rephaim, struck by Moses, who gave their land to Reuben, Gad and half Manasseh.",
+      "themes": [
+        "list of conquered kings",
+        "borders of the land",
+        "the tribes east of the Jordan",
+        "giants",
+        "inheritance",
+        "servant of Yahweh",
+        "remembering past victories"
+      ],
+      "people": [
+        "Moses",
+        "Sihon",
+        "Og"
+      ],
+      "events": [
+        "Moses defeats Sihon and Og"
+      ]
+    },
+    {
+      "verses": "7-24",
+      "about": "The kings west of the Jordan whom Joshua struck, from Baal-gad to Mount Halak, land given to the tribes: thirty-one kings named one by one.",
+      "themes": [
+        "list of conquered kings",
+        "the nations of Canaan",
+        "inheritance",
+        "conquest of the land",
+        "completeness of victory",
+        "promise fulfilled"
+      ],
+      "people": [
+        "Joshua"
+      ],
+      "events": [
+        "Joshua defeats thirty-one kings"
+      ]
+    }
+  ]
+}
