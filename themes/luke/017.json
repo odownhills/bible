@@ -1,0 +1,117 @@
+{
+  "book": "Luke",
+  "chapter": 17,
+  "summary": "Jesus warns against causing others to stumble, teaches forgiveness, faith and humble service, heals ten lepers of whom only a Samaritan returns, and speaks of the kingdom and the sudden day of the Son of Man.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Stumbling blocks will come, but woe to the one through whom they come; rebuke a brother who sins and forgive him even seven times a day if he repents.",
+      "themes": [
+        "causing others to stumble",
+        "a millstone around the neck",
+        "the little ones",
+        "rebuke",
+        "forgiving others",
+        "seven times a day",
+        "repentance"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-6",
+      "about": "The apostles ask for more faith; the Lord says faith like a mustard seed could uproot a mulberry tree into the sea.",
+      "themes": [
+        "increase our faith",
+        "faith like a mustard seed",
+        "a tree uprooted",
+        "faith"
+      ],
+      "people": [
+        "the apostles",
+        "the Lord Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "7-10",
+      "about": "A servant who has done what he was told earns no thanks; so say, We are unworthy servants, we have only done our duty.",
+      "themes": [
+        "unworthy servants",
+        "only our duty",
+        "humility",
+        "serving the master",
+        "a parable"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "11-19",
+      "about": "Between Samaria and Galilee ten lepers cry for mercy and are cleansed on the way to the priests; only a Samaritan returns to glorify God, and his faith saves him.",
+      "themes": [
+        "healing ten lepers",
+        "skin disease",
+        "have mercy on us",
+        "thanksgiving",
+        "only the foreigner returned",
+        "glorifying God",
+        "your faith has saved you",
+        "ingratitude",
+        "Samaritans"
+      ],
+      "people": [
+        "Jesus",
+        "ten lepers",
+        "a Samaritan"
+      ],
+      "events": [
+        "Jesus heals ten lepers"
+      ]
+    },
+    {
+      "verses": "20-21",
+      "about": "Asked by Pharisees when the kingdom comes, Jesus says it does not come with observation; the kingdom of God is in your midst.",
+      "themes": [
+        "when the kingdom comes",
+        "the kingdom of God",
+        "not by observation",
+        "the kingdom among you"
+      ],
+      "people": [
+        "Jesus",
+        "the Pharisees"
+      ],
+      "events": []
+    },
+    {
+      "verses": "22-37",
+      "about": "The Son of Man's day will be like lightning, after he suffers; like Noah's and Lot's days, people will be eating until sudden destruction; one taken, one left.",
+      "themes": [
+        "the Son of Man's day",
+        "like lightning",
+        "he must suffer first",
+        "the days of Noah",
+        "the days of Lot",
+        "sudden destruction",
+        "remember Lot's wife",
+        "losing life to find it",
+        "one taken, one left",
+        "do not go back"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "Noah",
+        "Lot",
+        "Lot's wife"
+      ],
+      "events": []
+    }
+  ]
+}

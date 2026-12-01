@@ -1,0 +1,134 @@
+{
+  "book": "Luke",
+  "chapter": 18,
+  "summary": "Jesus tells of a persistent widow and of a Pharisee and a tax collector at prayer, welcomes children, tells a rich ruler to sell all, foretells his death, and heals a blind man near Jericho.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "To teach constant prayer, Jesus tells of a widow whose persistence wins justice from an unjust judge; God will give justice to his chosen who cry to him.",
+      "themes": [
+        "Jesus tells of a persistent widow",
+        "a parable",
+        "persistence in prayer",
+        "do not lose heart",
+        "an unjust judge",
+        "widows",
+        "justice for the chosen",
+        "crying out to God",
+        "will he find faith"
+      ],
+      "people": [
+        "Jesus",
+        "an unjust judge",
+        "a widow"
+      ],
+      "events": []
+    },
+    {
+      "verses": "9-14",
+      "about": "To those trusting in their own righteousness, Jesus tells of a Pharisee who boasts in prayer and a tax collector who begs mercy; the tax collector goes home justified.",
+      "themes": [
+        "the Pharisee and the tax collector",
+        "a parable",
+        "self-righteousness",
+        "despising others",
+        "God be merciful to me",
+        "justified before God",
+        "humility",
+        "the humble exalted",
+        "pride brought low",
+        "prayer"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "15-17",
+      "about": "People bring babies for him to touch; the disciples rebuke them, but Jesus says let the children come, for the kingdom belongs to such, received like a child.",
+      "themes": [
+        "welcoming children",
+        "let the children come",
+        "receiving the kingdom like a child",
+        "disciples rebuked",
+        "the kingdom of God"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "the children"
+      ],
+      "events": [
+        "Jesus welcomes children"
+      ]
+    },
+    {
+      "verses": "18-30",
+      "about": "A rich ruler who kept the commandments is told to sell all and follow; he grows sad, and Jesus says it is hard for the rich, but possible with God.",
+      "themes": [
+        "eternal life",
+        "no one good but God",
+        "the commandments",
+        "sell all and give",
+        "treasure in heaven",
+        "following Jesus",
+        "wealth hinders the kingdom",
+        "a camel through a needle",
+        "possible with God",
+        "leaving all for the kingdom",
+        "reward in this age"
+      ],
+      "people": [
+        "Jesus",
+        "a rich ruler",
+        "Peter"
+      ],
+      "events": [
+        "a rich ruler questions Jesus"
+      ]
+    },
+    {
+      "verses": "31-34",
+      "about": "Jesus tells the twelve that what the prophets wrote of the Son of Man will be fulfilled: he will be killed and rise the third day; they do not understand.",
+      "themes": [
+        "death foretold",
+        "Scripture fulfilled",
+        "handed over to the Gentiles",
+        "mocked and beaten",
+        "rising on the third day",
+        "disciples fail to understand",
+        "meaning hidden from them"
+      ],
+      "people": [
+        "Jesus",
+        "the twelve"
+      ],
+      "events": [
+        "Jesus again foretells his death"
+      ]
+    },
+    {
+      "verses": "35-43",
+      "about": "Near Jericho a blind beggar cries, Jesus, Son of David, have mercy; rebuked, he cries louder, and Jesus restores his sight because of his faith; he follows, glorifying God.",
+      "themes": [
+        "healing the blind",
+        "son of David",
+        "have mercy on me",
+        "persistence",
+        "your faith has saved you",
+        "following Jesus",
+        "glorifying God",
+        "praise"
+      ],
+      "people": [
+        "Jesus",
+        "a blind beggar",
+        "the crowd"
+      ],
+      "events": [
+        "Jesus heals a blind man near Jericho"
+      ]
+    }
+  ]
+}

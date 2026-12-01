@@ -1,0 +1,128 @@
+{
+  "book": "Luke",
+  "chapter": 13,
+  "summary": "Jesus calls all to repent, tells of a fruitless fig tree given another year, heals a bent woman on the sabbath, likens the kingdom to mustard seed and leaven, urges the narrow door, and laments Jerusalem.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Told of Galileans Pilate killed and eighteen crushed by the tower in Siloam, Jesus says they were not worse sinners: unless you repent, you will all perish likewise.",
+      "themes": [
+        "repentance",
+        "suffering not proof of sin",
+        "sudden death",
+        "unless you repent",
+        "a tower falls",
+        "Pilate's violence",
+        "warning before judgment"
+      ],
+      "people": [
+        "Jesus",
+        "Pilate",
+        "the Galileans"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-9",
+      "about": "Jesus tells of a fig tree without fruit for three years; the gardener asks for one more year to dig and fertilize before it is cut down.",
+      "themes": [
+        "Jesus tells of a fig tree",
+        "a parable",
+        "a fig tree without fruit",
+        "patience before judgment",
+        "one more year",
+        "bearing fruit",
+        "intercession"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "10-17",
+      "about": "On the sabbath Jesus frees a woman bent for eighteen years; the synagogue ruler objects, and Jesus says a daughter of Abraham bound by Satan should be loosed.",
+      "themes": [
+        "healing on the sabbath",
+        "a bent woman",
+        "bound by Satan",
+        "daughter of Abraham",
+        "laying on of hands",
+        "hypocrisy",
+        "opponents put to shame",
+        "glorifying God",
+        "joy"
+      ],
+      "people": [
+        "Jesus",
+        "a woman bent over",
+        "the ruler of the synagogue",
+        "the crowd",
+        "Satan"
+      ],
+      "events": [
+        "Jesus heals a bent woman"
+      ]
+    },
+    {
+      "verses": "18-21",
+      "about": "The kingdom of God is like a mustard seed that grows into a tree for birds, and like leaven hidden in flour until all is leavened.",
+      "themes": [
+        "the kingdom of God",
+        "a mustard seed",
+        "leaven",
+        "small beginnings",
+        "hidden growth",
+        "a parable"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "22-30",
+      "about": "Asked if few are saved, Jesus says strive to enter the narrow door; many will be shut out, while people from every direction recline in God's kingdom.",
+      "themes": [
+        "the narrow door",
+        "are few saved",
+        "the door shut",
+        "I do not know you",
+        "weeping and gnashing of teeth",
+        "from east and west",
+        "the last will be first",
+        "the kingdom of God",
+        "workers of unrighteousness"
+      ],
+      "people": [
+        "Jesus",
+        "Abraham",
+        "Isaac",
+        "Jacob"
+      ],
+      "events": []
+    },
+    {
+      "verses": "31-35",
+      "about": "Warned that Herod wants to kill him, Jesus calls him a fox and says a prophet cannot perish outside Jerusalem; he laments the city that kills the prophets.",
+      "themes": [
+        "Herod the fox",
+        "a prophet dies in Jerusalem",
+        "Jerusalem kills the prophets",
+        "a hen gathering her chicks",
+        "you were not willing",
+        "your house left desolate",
+        "blessed is he who comes",
+        "lament"
+      ],
+      "people": [
+        "Jesus",
+        "some Pharisees",
+        "Herod"
+      ],
+      "events": [
+        "Jesus laments over Jerusalem"
+      ]
+    }
+  ]
+}

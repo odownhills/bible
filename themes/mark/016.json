@@ -1,0 +1,98 @@
+{
+  "book": "Mark",
+  "chapter": 16,
+  "summary": "Women find Jesus' tomb open and a young man says he is raised; the text as given goes on to his appearances, the disciples' unbelief, their sending to preach, and his being taken up.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "Women find the stone rolled away; a young man in white says Jesus is raised and going to Galilee; they flee afraid, and verse 8 adds a brief report.",
+      "themes": [
+        "the empty tomb",
+        "the resurrection of Jesus",
+        "he is not here",
+        "women at the tomb",
+        "do not be afraid",
+        "go and tell",
+        "trembling and fear",
+        "first day of the week",
+        "as he told you",
+        "eternal salvation proclaimed"
+      ],
+      "people": [
+        "Mary Magdalene",
+        "Mary the mother of James",
+        "Salome",
+        "a young man in white",
+        "Peter",
+        "the disciples"
+      ],
+      "events": [
+        "the women find the tomb empty"
+      ]
+    },
+    {
+      "verses": "9-14",
+      "about": "Risen, he appears first to Mary Magdalene, then to two walking, then to the eleven; each report is disbelieved, and he rebukes their unbelief and hard hearts.",
+      "themes": [
+        "the risen Jesus appears",
+        "unbelief",
+        "hardness of heart",
+        "rebuke",
+        "mourning and weeping",
+        "seven demons cast out",
+        "witnesses not believed"
+      ],
+      "people": [
+        "Jesus",
+        "Mary Magdalene",
+        "two disciples",
+        "the eleven"
+      ],
+      "events": [
+        "Jesus appears to Mary Magdalene",
+        "Jesus appears to the eleven"
+      ]
+    },
+    {
+      "verses": "15-18",
+      "about": "He sends them into all the world to preach the gospel to all creation; whoever believes and is baptized will be saved, and signs will follow believers.",
+      "themes": [
+        "preach the gospel to all creation",
+        "believe and be baptized",
+        "salvation",
+        "condemnation",
+        "signs following believers",
+        "casting out demons",
+        "speaking in new tongues",
+        "laying hands on the sick",
+        "in my name"
+      ],
+      "people": [
+        "Jesus",
+        "the eleven"
+      ],
+      "events": [
+        "Jesus sends the disciples out"
+      ]
+    },
+    {
+      "verses": "19-20",
+      "about": "The Lord Jesus is taken up into heaven and sits at God's right hand; they preach everywhere, the Lord working with them and confirming the word by signs.",
+      "themes": [
+        "taken up into heaven",
+        "at the right hand of God",
+        "preaching everywhere",
+        "the Lord works with them",
+        "signs confirm the word"
+      ],
+      "people": [
+        "the Lord Jesus",
+        "God",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus is taken up into heaven"
+      ]
+    }
+  ]
+}
