@@ -1,0 +1,28 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 18,
+  "summary": "Yahweh gives David victory wherever he goes over the Philistines, Moab, Zobah, Aram and Edom; David dedicates the spoil to Yahweh, rules with justice, and his officials are listed.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "David defeats the Philistines, taking Gath, then Moab and Hadadezer of Zobah and the Arameans; Yahweh saves him wherever he goes; Solomon later makes the bronze sea from captured bronze.",
+      "themes": ["victory", "Yahweh gives victory", "the Philistines", "Moab", "Aram", "tribute", "hamstringing horses", "plunder", "preparing for the temple"],
+      "people": ["David", "the Philistines", "Moab", "Hadadezer", "the Arameans", "Yahweh", "Solomon"],
+      "events": ["David defeats the Philistines and Moab", "David defeats Hadadezer", "David takes gold shields to Jerusalem"]
+    },
+    {
+      "verses": "9-13",
+      "about": "Tou of Hamath sends his son with gifts to bless David; David dedicates them to Yahweh with the spoil of the nations; Abishai strikes Edom, and Yahweh saves David everywhere.",
+      "themes": ["gifts", "a foreign king's help", "giving to God", "dedicated plunder", "Edom", "Yahweh gives victory", "the Valley of Salt"],
+      "people": ["Tou", "Hadoram", "David", "Abishai", "Yahweh"],
+      "events": ["Tou sends gifts to David", "David dedicates the spoil to Yahweh", "Abishai strikes Edom"]
+    },
+    {
+      "verses": "14-17",
+      "about": "David reigns over all Israel doing justice and righteousness for all his people; his commander, recorder, priests, scribe and guard chief are named, and his sons serve beside him.",
+      "themes": ["justice", "righteousness", "a just king", "officials of a kingdom", "priests", "list of rulers"],
+      "people": ["David", "Joab", "Jehoshaphat", "Zadok", "Abimelech", "Shavsha", "Benaiah"],
+      "events": []
+    }
+  ]
+}

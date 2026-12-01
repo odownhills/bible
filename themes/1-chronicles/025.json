@@ -1,0 +1,21 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 25,
+  "summary": "David and the army commanders set apart the sons of Asaph, Heman and Jeduthun to prophesy with lyres, harps and cymbals, and their 288 trained singers are divided by lot into twenty-four groups.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "The sons of Asaph, Jeduthun and Heman prophesy with instruments under their fathers and the king, giving thanks and praise; God gave Heman fourteen sons and three daughters.",
+      "themes": ["music in worship", "prophecy through music", "singers", "thanksgiving", "praise", "skilled workers", "a father teaches his sons", "God gives children", "set apart for service"],
+      "people": ["David", "Asaph", "Heman", "Jeduthun", "God"],
+      "events": ["David sets apart the musicians"]
+    },
+    {
+      "verses": "8-31",
+      "about": "They cast lots for their duties, small and great alike, teacher with pupil; each of the twenty-four lots falls to a leader with twelve of his sons and brothers.",
+      "themes": ["casting lots", "rich and poor alike", "teacher and pupil", "serving in order", "list of names", "singers"],
+      "people": ["Joseph", "Gedaliah", "Zaccur", "Nethaniah", "Mattaniah", "Shimei", "Romamti-ezer"],
+      "events": ["the musicians cast lots for their duties"]
+    }
+  ]
+}

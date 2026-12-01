@@ -1,0 +1,93 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 14,
+  "summary": "Hiram sends builders for David's house and David knows Yahweh has established him; sons are born in Jerusalem; God gives him two victories over the Philistines and his fame spreads.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "Hiram king of Tyre sends cedar and craftsmen to build David a house; David knows Yahweh has established him king and exalted his kingdom for the sake of Israel.",
+      "themes": [
+        "a foreign king's help",
+        "cedar",
+        "building a house",
+        "God establishes a king",
+        "for the sake of his people"
+      ],
+      "people": [
+        "Hiram",
+        "David",
+        "Yahweh"
+      ],
+      "events": [
+        "Hiram builds David a house"
+      ]
+    },
+    {
+      "verses": "3-7",
+      "about": "David takes more wives in Jerusalem and fathers more sons and daughters, whose names are listed.",
+      "themes": [
+        "many wives",
+        "family list",
+        "sons of David",
+        "Jerusalem"
+      ],
+      "people": [
+        "David",
+        "Shammua",
+        "Shobab",
+        "Nathan",
+        "Solomon",
+        "Elishama",
+        "Beeliada",
+        "Eliphelet"
+      ],
+      "events": []
+    },
+    {
+      "verses": "8-12",
+      "about": "The Philistines come for David; he asks God and Yahweh promises to give them into his hand; God breaks through at Baal-perazim, and David orders their abandoned gods burned.",
+      "themes": [
+        "the Philistines",
+        "asking God",
+        "Yahweh gives the enemy",
+        "naming a place",
+        "idols",
+        "destroying idols",
+        "victory"
+      ],
+      "people": [
+        "the Philistines",
+        "David",
+        "God",
+        "Yahweh"
+      ],
+      "events": [
+        "David defeats the Philistines at Baal-perazim",
+        "David burns the Philistines' gods"
+      ]
+    },
+    {
+      "verses": "13-17",
+      "about": "The Philistines raid again; God tells David to attack at the sound of marching in the trees, for God goes before him; Yahweh puts dread of David on the nations.",
+      "themes": [
+        "asking God",
+        "Yahweh goes out before them",
+        "a sign from God",
+        "doing all God commanded",
+        "victory",
+        "fame",
+        "fear of Israel"
+      ],
+      "people": [
+        "the Philistines",
+        "David",
+        "God",
+        "Yahweh"
+      ],
+      "events": [
+        "the sound of marching in the trees",
+        "David strikes the Philistines from Gibeon to Gezer"
+      ]
+    }
+  ]
+}

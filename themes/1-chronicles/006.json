@@ -1,0 +1,138 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 6,
+  "summary": "The descendants of Levi: the line of high priests from Aaron to the exile, the Levite clans, the singers David appointed, the work of Aaron's sons, and the Levites' towns.",
+  "sections": [
+    {
+      "verses": "1-15",
+      "about": "Levi's sons and the line of priests from Aaron through Eleazar and Zadok to Jehozadak, who went when Yahweh exiled Judah and Jerusalem by Nebuchadnezzar.",
+      "themes": [
+        "family list",
+        "descendants",
+        "the Levites",
+        "priests",
+        "Aaron and his sons",
+        "the high priest",
+        "exile",
+        "Yahweh sends his people into exile",
+        "the temple Solomon built"
+      ],
+      "people": [
+        "Levi",
+        "Gershon",
+        "Kohath",
+        "Merari",
+        "Amram",
+        "Aaron",
+        "Moses",
+        "Miriam",
+        "Eleazar",
+        "Phinehas",
+        "Zadok",
+        "Azariah",
+        "Jehozadak",
+        "Nebuchadnezzar",
+        "Yahweh"
+      ],
+      "events": [
+        "Yahweh exiles Judah by Nebuchadnezzar"
+      ]
+    },
+    {
+      "verses": "16-30",
+      "about": "The clans of Gershom, Kohath and Merari and their lines, including the line of Elkanah and the sons of Samuel.",
+      "themes": [
+        "family list",
+        "descendants",
+        "the Levites",
+        "clans of the Levites"
+      ],
+      "people": [
+        "Gershom",
+        "Kohath",
+        "Merari",
+        "Libni",
+        "Shimei",
+        "Mahli",
+        "Mushi",
+        "Korah",
+        "Elkanah",
+        "Samuel",
+        "Joel",
+        "Abijah"
+      ],
+      "events": []
+    },
+    {
+      "verses": "31-48",
+      "about": "The singers David appointed for Yahweh's house after the ark came to rest, serving before the tabernacle until Solomon built the house: Heman, Asaph and Ethan.",
+      "themes": [
+        "music in worship",
+        "singers",
+        "the ark comes to rest",
+        "the tabernacle",
+        "the house of Yahweh",
+        "the Levites",
+        "family list",
+        "serving in order"
+      ],
+      "people": [
+        "David",
+        "Solomon",
+        "Heman",
+        "Asaph",
+        "Ethan",
+        "Samuel",
+        "Korah"
+      ],
+      "events": [
+        "David appoints singers"
+      ]
+    },
+    {
+      "verses": "49-53",
+      "about": "Aaron and his sons offer on the altars of burnt offering and incense and make atonement for Israel as Moses commanded; Aaron's line to Ahimaaz.",
+      "themes": [
+        "priests",
+        "Aaron and his sons",
+        "atonement",
+        "burnt offering",
+        "incense",
+        "most holy things",
+        "doing all God commanded",
+        "family list"
+      ],
+      "people": [
+        "Aaron",
+        "Moses",
+        "Eleazar",
+        "Phinehas",
+        "Zadok",
+        "Ahimaaz"
+      ],
+      "events": []
+    },
+    {
+      "verses": "54-81",
+      "about": "The towns and pasture lands given by lot to the sons of Aaron and the Levite clans out of all the tribes, including Hebron and the cities of refuge.",
+      "themes": [
+        "the Levites",
+        "list of towns",
+        "towns for the Levites",
+        "pasture lands",
+        "cities of refuge",
+        "casting lots",
+        "Caleb",
+        "no inheritance for the Levites"
+      ],
+      "people": [
+        "the sons of Aaron",
+        "Caleb",
+        "the sons of Israel"
+      ],
+      "events": [
+        "the Levites receive their towns"
+      ]
+    }
+  ]
+}
