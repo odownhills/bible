@@ -1,0 +1,136 @@
+{
+  "book": "Matthew",
+  "chapter": 12,
+  "summary": "Jesus defends his disciples on the sabbath and heals on it, fulfilling Isaiah's servant word; accused of casting out demons by Beelzebul, he warns about blasphemy against the spirit, gives only Jonah's sign, and names his true family.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "Pharisees object when the hungry disciples pick grain on the sabbath; Jesus cites David and the priests: something greater than the temple is here; I desire mercy, not sacrifice.",
+      "themes": [
+        "sabbath",
+        "hunger",
+        "David and the holy bread",
+        "greater than the temple",
+        "mercy not sacrifice",
+        "Lord of the sabbath",
+        "condemning the innocent"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "the Pharisees",
+        "David"
+      ],
+      "events": [
+        "the disciples pick grain on the sabbath"
+      ]
+    },
+    {
+      "verses": "9-14",
+      "about": "In the synagogue they ask if healing on the sabbath is lawful; Jesus says doing good is lawful, heals a withered hand, and the Pharisees plot against him.",
+      "themes": [
+        "sabbath",
+        "healing",
+        "doing good on the sabbath",
+        "people worth more than sheep",
+        "a plot to kill",
+        "seeking to accuse"
+      ],
+      "people": [
+        "Jesus",
+        "a man with a withered hand",
+        "the Pharisees"
+      ],
+      "events": [
+        "Jesus heals a withered hand",
+        "the Pharisees plot to destroy Jesus"
+      ]
+    },
+    {
+      "verses": "15-21",
+      "about": "Jesus withdraws, heals all who follow, and orders them not to make him known, fulfilling Isaiah: my chosen servant will not quarrel, nor break a bruised reed; nations will hope.",
+      "themes": [
+        "Scripture fulfilled",
+        "servant of God",
+        "God's chosen",
+        "spirit on the servant",
+        "justice to the nations",
+        "gentleness",
+        "a bruised reed",
+        "hope of the nations"
+      ],
+      "people": [
+        "Jesus",
+        "Isaiah",
+        "the crowds"
+      ],
+      "events": []
+    },
+    {
+      "verses": "22-37",
+      "about": "He heals a blind, mute demonized man; Pharisees say Beelzebul; Jesus answers a divided kingdom falls, he casts out by God's spirit, and blasphemy against the spirit is unforgivable.",
+      "themes": [
+        "demons cast out",
+        "son of David",
+        "accused of serving demons",
+        "a divided kingdom",
+        "binding the strong man",
+        "the kingdom of God",
+        "blasphemy against the spirit",
+        "known by their fruits",
+        "words judged"
+      ],
+      "people": [
+        "Jesus",
+        "a blind and mute demonized man",
+        "the Pharisees",
+        "Beelzebul",
+        "Satan",
+        "the holy spirit"
+      ],
+      "events": [
+        "Jesus heals a blind and mute man"
+      ]
+    },
+    {
+      "verses": "38-45",
+      "about": "Scribes and Pharisees ask a sign; an evil generation gets only Jonah's sign, three days in the earth; Nineveh and the southern queen will condemn it; a returning unclean spirit.",
+      "themes": [
+        "demanding a sign",
+        "the sign of Jonah",
+        "three days and three nights",
+        "an evil generation",
+        "Nineveh repented",
+        "the queen of the south",
+        "greater than Solomon",
+        "an unclean spirit returns"
+      ],
+      "people": [
+        "Jesus",
+        "the scribes",
+        "the Pharisees",
+        "Jonah",
+        "the queen of the south",
+        "Solomon"
+      ],
+      "events": []
+    },
+    {
+      "verses": "46-50",
+      "about": "When his mother and brothers ask for him, Jesus points to his disciples: whoever does the will of my Father in heaven is my brother, sister and mother.",
+      "themes": [
+        "true family",
+        "doing the Father's will",
+        "family of Jesus",
+        "disciples as family"
+      ],
+      "people": [
+        "Jesus",
+        "Jesus' mother",
+        "Jesus' brothers",
+        "the disciples"
+      ],
+      "events": []
+    }
+  ]
+}

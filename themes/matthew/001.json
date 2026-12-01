@@ -1,0 +1,21 @@
+{
+  "book": "Matthew",
+  "chapter": 1,
+  "summary": "The genealogy of Jesus the Christ, son of David, son of Abraham, in three sets of fourteen generations, and how Mary was found pregnant from the holy spirit and Joseph took her as wife.",
+  "sections": [
+    {
+      "verses": "1-17",
+      "about": "The book of the origin of Jesus Christ: from Abraham through David and the deportation to Babylon down to Joseph, husband of Mary, in three sets of fourteen generations.",
+      "themes": ["genealogy", "family list", "the line of David", "son of Abraham", "women in the genealogy", "the deportation to Babylon", "the Christ", "fourteen generations"],
+      "people": ["Jesus", "Abraham", "David", "Judah", "Tamar", "Rahab", "Ruth", "the wife of Uriah", "Jeconiah", "Joseph", "Mary"],
+      "events": []
+    },
+    {
+      "verses": "18-25",
+      "about": "Mary, engaged to Joseph, is found pregnant from the holy spirit; a righteous Joseph plans a quiet divorce, but an angel in a dream tells him to take her.",
+      "themes": ["birth of Jesus", "conceived by the holy spirit", "a virgin conceives", "a righteous man", "mercy over exposure", "an angel in a dream", "the name Jesus", "saving from sins", "Scripture fulfilled", "God with us"],
+      "people": ["Mary", "Joseph", "the angel of the Lord", "the holy spirit", "Jesus", "the prophet"],
+      "events": ["an angel appears to Joseph in a dream", "Jesus is born and named"]
+    }
+  ]
+}

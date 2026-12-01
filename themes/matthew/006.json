@@ -1,0 +1,42 @@
+{
+  "book": "Matthew",
+  "chapter": 6,
+  "summary": "Jesus teaches to give, pray and fast in secret rather than to be seen, gives a pattern of prayer, and tells his hearers to store treasure in heaven, serve God not wealth, and not worry.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Do not practice righteousness to be seen; give to the poor in secret, not trumpeting like hypocrites, and your Father who sees in secret will repay.",
+      "themes": ["giving to the poor", "hypocrisy", "religion for show", "secret giving", "reward from God", "God sees in secret"],
+      "people": ["Jesus"],
+      "events": []
+    },
+    {
+      "verses": "5-15",
+      "about": "Pray in your room, not for show or with many words; the Father knows your needs. Pray like this: Our Father; forgive others, or you will not be forgiven.",
+      "themes": ["prayer", "hypocrisy", "prayer in secret", "empty repetition", "God knows our needs", "the Lord's prayer", "your kingdom come", "daily bread", "forgiveness", "forgive to be forgiven"],
+      "people": ["Jesus"],
+      "events": []
+    },
+    {
+      "verses": "16-18",
+      "about": "When you fast, do not look gloomy like the hypocrites; wash your face, so only your Father who sees in secret knows, and he will repay.",
+      "themes": ["fasting", "hypocrisy", "religion for show", "God sees in secret", "reward from God"],
+      "people": ["Jesus"],
+      "events": []
+    },
+    {
+      "verses": "19-24",
+      "about": "Store treasure in heaven, not on earth, for where your treasure is, your heart is; the eye is the body's lamp; no one can serve God and wealth.",
+      "themes": ["treasure in heaven", "trust in wealth", "the heart follows treasure", "the eye as lamp", "light and darkness", "serving two masters", "God or money", "greed"],
+      "people": ["Jesus"],
+      "events": []
+    },
+    {
+      "verses": "25-34",
+      "about": "Do not worry about food or clothes; the Father feeds birds and clothes lilies; seek first his kingdom and righteousness, and do not worry about tomorrow.",
+      "themes": ["worry", "God provides", "birds of the air", "lilies of the field", "little faith", "seek first the kingdom", "trust in God", "tomorrow"],
+      "people": ["Jesus", "Solomon"],
+      "events": []
+    }
+  ]
+}

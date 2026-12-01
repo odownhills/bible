@@ -1,0 +1,42 @@
+{
+  "book": "Matthew",
+  "chapter": 11,
+  "summary": "Jesus answers John's question from prison, praises John as more than a prophet and Elijah who was to come, rebukes this generation and unrepentant towns, thanks the Father for revealing to little ones, and invites the weary.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "John in prison sends to ask, are you the one who is coming? Jesus answers: the blind see, the lame walk, the dead are raised, the poor hear good news.",
+      "themes": ["doubt", "the one who is coming", "works as evidence", "healing", "good news to the poor", "not offended by Jesus", "John in prison"],
+      "people": ["Jesus", "John the Baptist", "John's disciples"],
+      "events": ["John sends disciples to Jesus"]
+    },
+    {
+      "verses": "7-15",
+      "about": "Jesus tells the crowds John is more than a prophet, the messenger Scripture foretold, none greater born of women, and the Elijah who was to come.",
+      "themes": ["more than a prophet", "a messenger who prepares the way", "Scripture fulfilled", "Elijah", "the kingdom suffers violence", "the least in the kingdom", "whoever has ears"],
+      "people": ["Jesus", "John the Baptist", "the crowds", "Elijah"],
+      "events": []
+    },
+    {
+      "verses": "16-19",
+      "about": "This generation is like children complaining in the market; John fasted and they said he has a demon, the Son of Man eats and they call him a glutton.",
+      "themes": ["this generation", "rejecting God's messengers", "never satisfied", "friend of sinners", "accused of drunkenness", "wisdom justified by her deeds"],
+      "people": ["Jesus", "John the Baptist"],
+      "events": []
+    },
+    {
+      "verses": "20-24",
+      "about": "Jesus denounces Chorazin, Bethsaida and Capernaum, where his mighty works were done, for not repenting; Tyre, Sidon and Sodom will fare better on judgment day.",
+      "themes": ["woe", "refusing to repent", "mighty works", "the day of judgment", "worse than Sodom", "pride brought low"],
+      "people": ["Jesus"],
+      "events": ["Jesus denounces unrepentant towns"]
+    },
+    {
+      "verses": "25-30",
+      "about": "Jesus thanks the Father for hiding these things from the wise and revealing them to little children; only the Son knows the Father; come to me and find rest.",
+      "themes": ["thanksgiving", "revealed to little children", "hidden from the wise", "the Father and the Son", "come to me", "rest for the weary", "gentle and humble", "an easy yoke"],
+      "people": ["Jesus", "the Father"],
+      "events": []
+    }
+  ]
+}

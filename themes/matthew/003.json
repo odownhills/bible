@@ -1,0 +1,28 @@
+{
+  "book": "Matthew",
+  "chapter": 3,
+  "summary": "John the Baptist preaches repentance in the wilderness and baptizes in the Jordan, warns the Pharisees and Sadducees, and baptizes Jesus, on whom the spirit descends as a voice from heaven speaks.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "John the Baptist preaches in the Judean wilderness, repent, the kingdom of heaven has come near; he is the voice Isaiah spoke of, and people confess sins and are baptized.",
+      "themes": ["repentance", "the kingdom of heaven", "a voice in the wilderness", "preparing the way", "Scripture fulfilled", "baptism", "confession of wrong", "a prophet's clothing"],
+      "people": ["John the Baptist", "Isaiah", "the people of Jerusalem and Judea"],
+      "events": ["John preaches in the wilderness", "John baptizes in the Jordan"]
+    },
+    {
+      "verses": "7-12",
+      "about": "John calls Pharisees and Sadducees a brood of vipers: bear fruit fitting repentance, do not trust in Abraham; the axe is at the root, and one stronger is coming.",
+      "themes": ["rebuke of religious leaders", "brood of vipers", "the coming wrath", "fruit of repentance", "false security", "descent from Abraham", "a tree cut down", "baptism with spirit and fire", "wheat and chaff"],
+      "people": ["John the Baptist", "the Pharisees", "the Sadducees", "the one coming after John"],
+      "events": []
+    },
+    {
+      "verses": "13-17",
+      "about": "Jesus comes to be baptized; John objects, but Jesus says it is fitting to fulfill all righteousness; the heavens open, the spirit descends like a dove, and a voice speaks.",
+      "themes": ["baptism of Jesus", "humility", "fulfilling all righteousness", "heavens opened", "spirit of God", "the spirit like a dove", "a voice from heaven", "beloved son", "God's pleasure"],
+      "people": ["Jesus", "John the Baptist", "the spirit of God", "God"],
+      "events": ["Jesus is baptized", "the spirit descends on Jesus"]
+    }
+  ]
+}
