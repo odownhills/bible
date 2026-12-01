@@ -1,0 +1,92 @@
+{
+  "book": "Leviticus",
+  "chapter": 27,
+  "summary": "Laws for vows and dedications: the value of persons by age and sex, animals, houses and fields, with redemption by adding a fifth; firstborn, devoted things and tithes belong to Yahweh.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "When someone vows a person's value to Yahweh, the price is set by age and sex; a poor person is valued by the priest according to what he can afford.",
+      "themes": [
+        "vows",
+        "valuing a person",
+        "men and women valued differently",
+        "shekel of the sanctuary",
+        "care for the poor",
+        "what one can afford",
+        "giving to God"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses",
+        "the priest"
+      ],
+      "events": []
+    },
+    {
+      "verses": "9-13",
+      "about": "An animal vowed as an offering is holy and may not be exchanged; an unclean animal is valued by the priest and redeemed by adding a fifth.",
+      "themes": [
+        "vows",
+        "holy to Yahweh",
+        "no exchanging good for bad",
+        "redemption",
+        "adding a fifth",
+        "clean and unclean animals"
+      ],
+      "people": [
+        "the priest"
+      ],
+      "events": []
+    },
+    {
+      "verses": "14-25",
+      "about": "A dedicated house or field is valued by the priest, a field by its seed and the years to jubilee, and may be redeemed by adding a fifth.",
+      "themes": [
+        "dedicating property",
+        "fields and houses",
+        "jubilee",
+        "redemption",
+        "adding a fifth",
+        "the priests' portion",
+        "holy to Yahweh",
+        "shekel of the sanctuary"
+      ],
+      "people": [
+        "the priest"
+      ],
+      "events": []
+    },
+    {
+      "verses": "26-29",
+      "about": "No one may dedicate a firstborn animal, already Yahweh's; anything devoted to destruction cannot be sold or redeemed, and a devoted person is put to death.",
+      "themes": [
+        "the firstborn belongs to God",
+        "devoted to destruction",
+        "most holy things",
+        "cannot be redeemed",
+        "death penalty",
+        "giving to God"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "30-34",
+      "about": "A tenth of the land's produce and every tenth animal passing under the rod is holy to Yahweh; these are the commands Yahweh gave Moses on Mount Sinai.",
+      "themes": [
+        "the tithe",
+        "a tenth to God",
+        "holy to Yahweh",
+        "no exchanging good for bad",
+        "adding a fifth",
+        "God's commands",
+        "Mount Sinai"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses"
+      ],
+      "events": []
+    }
+  ]
+}

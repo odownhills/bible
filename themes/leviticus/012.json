@@ -1,0 +1,41 @@
+{
+  "book": "Leviticus",
+  "chapter": 12,
+  "summary": "A woman who gives birth is unclean for a time, twice as long for a daughter; the boy is circumcised the eighth day; then she brings offerings, or two birds if poor.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "After a son a woman is unclean seven days and waits thirty-three more, touching nothing holy; for a daughter, two weeks and sixty-six days; the son is circumcised.",
+      "themes": [
+        "childbirth",
+        "uncleanness after birth",
+        "blood of purification",
+        "circumcision",
+        "the eighth day",
+        "son and daughter differ",
+        "kept from holy things",
+        "purification"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-8",
+      "about": "When her days are complete she brings a lamb for a burnt offering and a bird for a sin offering, or two birds if poor; she is clean.",
+      "themes": [
+        "burnt offering",
+        "sin offering",
+        "an offering the poor can afford",
+        "birds as offerings",
+        "atonement",
+        "purification",
+        "mothers"
+      ],
+      "people": [],
+      "events": []
+    }
+  ]
+}

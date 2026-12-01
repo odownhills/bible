@@ -1,0 +1,98 @@
+{
+  "book": "Leviticus",
+  "chapter": 13,
+  "summary": "The priest examines swellings, spots, boils, burns, scalp sores and baldness to judge defiling skin disease; the diseased person lives alone outside the camp; mold in garments is judged likewise.",
+  "sections": [
+    {
+      "verses": "1-17",
+      "about": "The priest examines a swelling or spot: if deep with white hair it is skin disease; if unsure he isolates the person seven days; raw flesh is unclean.",
+      "themes": [
+        "skin disease",
+        "leprosy",
+        "the priest examines",
+        "clean and unclean",
+        "declared unclean",
+        "declared clean",
+        "seven days",
+        "isolation",
+        "waiting to see"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses",
+        "Aaron",
+        "the priest"
+      ],
+      "events": []
+    },
+    {
+      "verses": "18-28",
+      "about": "A healed boil or a burn showing a white or reddish spot is examined: deeper than the skin with white hair is skin disease; unspread, only a scar.",
+      "themes": [
+        "skin disease",
+        "boils",
+        "burns",
+        "the priest examines",
+        "a scar is clean",
+        "seven days",
+        "declared clean",
+        "declared unclean"
+      ],
+      "people": [
+        "the priest"
+      ],
+      "events": []
+    },
+    {
+      "verses": "29-44",
+      "about": "Scalp and beard sores with thin yellow hair are unclean, tested over weeks; dull white spots and ordinary baldness are clean, but a reddish sore there is disease.",
+      "themes": [
+        "skin disease",
+        "sores on head or beard",
+        "baldness is clean",
+        "the priest examines",
+        "shaving",
+        "healing",
+        "declared clean",
+        "declared unclean"
+      ],
+      "people": [
+        "the priest"
+      ],
+      "events": []
+    },
+    {
+      "verses": "45-46",
+      "about": "The one with the disease wears torn clothes and loose hair, covers his lip, cries 'Unclean, unclean', and lives alone outside the camp as long as he has it.",
+      "themes": [
+        "skin disease",
+        "living outside the camp",
+        "isolation",
+        "torn clothes",
+        "crying unclean",
+        "shame",
+        "loneliness",
+        "excluded from the community"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "47-59",
+      "about": "A green or red spot in wool, linen or leather is shown to the priest; if it spreads the item is burned; if it fades after washing, it is clean.",
+      "themes": [
+        "mold in garments",
+        "the priest examines",
+        "seven days",
+        "burning what is unclean",
+        "washing clothes",
+        "clean and unclean",
+        "declared clean"
+      ],
+      "people": [
+        "the priest"
+      ],
+      "events": []
+    }
+  ]
+}

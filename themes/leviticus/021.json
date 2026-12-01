@@ -1,0 +1,71 @@
+{
+  "book": "Leviticus",
+  "chapter": 21,
+  "summary": "Holiness rules for priests: limits on mourning and defilement by the dead, whom they may marry, stricter rules for the high priest, and no priest with a physical defect may offer the food of God.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "A priest may defile himself only for close kin, must not shave or gash himself in mourning, nor marry a prostitute or divorced woman; a priest's prostituting daughter is burned.",
+      "themes": [
+        "priests",
+        "holiness of priests",
+        "defilement by the dead",
+        "mourning rites for the dead",
+        "cutting the body",
+        "whom a priest may marry",
+        "divorce",
+        "prostitution",
+        "profaning God's name",
+        "food of God",
+        "God makes his people holy",
+        "burning with fire"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses",
+        "Aaron's sons"
+      ],
+      "events": []
+    },
+    {
+      "verses": "10-15",
+      "about": "The high priest may not loosen his hair, tear his clothes, or go near any dead body, even his parents'; he must marry a virgin of his people.",
+      "themes": [
+        "the high priest",
+        "anointing oil",
+        "mourning forbidden",
+        "defilement by the dead",
+        "whom a priest may marry",
+        "a virgin bride",
+        "widows",
+        "holy offspring",
+        "God makes his people holy"
+      ],
+      "people": [
+        "the high priest"
+      ],
+      "events": []
+    },
+    {
+      "verses": "16-24",
+      "about": "No descendant of Aaron with a defect, blind, lame, deformed or injured, may approach to offer, though he may eat the holy food.",
+      "themes": [
+        "physical defects",
+        "disability",
+        "the blind and the lame",
+        "who may draw near",
+        "food of God",
+        "eating holy food",
+        "profaning the sanctuary",
+        "God makes his people holy",
+        "priests"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses",
+        "Aaron"
+      ],
+      "events": []
+    }
+  ]
+}

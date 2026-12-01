@@ -1,0 +1,77 @@
+{
+  "book": "Numbers",
+  "chapter": 23,
+  "summary": "Balaam has Balak build altars twice; each time Yahweh puts a word in his mouth and he blesses Israel instead of cursing; Balak takes him to a third place.",
+  "sections": [
+    {
+      "verses": "1-12",
+      "about": "After seven altars, God meets Balaam, who says: How can I curse whom God has not cursed? a people dwelling alone; may I die the death of the upright.",
+      "themes": [
+        "altar building",
+        "seven altars",
+        "sacrifice",
+        "God puts words in a mouth",
+        "a blessing instead of a curse",
+        "a people dwelling alone",
+        "countless as dust",
+        "promise of many descendants",
+        "the death of the upright",
+        "a true word from an outsider",
+        "God's word cannot be bought"
+      ],
+      "people": [
+        "Balaam",
+        "Balak",
+        "God",
+        "Yahweh",
+        "the officials of Moab"
+      ],
+      "events": [
+        "Balaam's first oracle"
+      ]
+    },
+    {
+      "verses": "13-26",
+      "about": "From Pisgah: God is not a man that he should lie or change his mind; he has blessed, I cannot reverse it; no sorcery against Israel, a rising lion.",
+      "themes": [
+        "God does not lie",
+        "God does not change",
+        "God keeps his word",
+        "a blessing that cannot be reversed",
+        "no sorcery against Israel",
+        "God sees no iniquity",
+        "the king's shout",
+        "God is with a person",
+        "out of Egypt",
+        "a lion",
+        "a true word from an outsider",
+        "seven altars"
+      ],
+      "people": [
+        "Balak",
+        "Balaam",
+        "Yahweh",
+        "God"
+      ],
+      "events": [
+        "Balaam's second oracle"
+      ]
+    },
+    {
+      "verses": "27-30",
+      "about": "Balak takes Balaam to the top of Peor, hoping God will let him curse from there, and builds seven more altars.",
+      "themes": [
+        "persistence in evil",
+        "seven altars",
+        "trying to change God's mind",
+        "hiring a curse",
+        "Peor"
+      ],
+      "people": [
+        "Balak",
+        "Balaam"
+      ],
+      "events": []
+    }
+  ]
+}
