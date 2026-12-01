@@ -1,0 +1,19 @@
+{"book": "2 Chronicles", "chapter": 8,
+ "summary": "Solomon builds cities and store cities, sets the remaining nations to forced labor, moves Pharaoh's daughter out of David's city, orders the worship as Moses and David commanded, and sends ships to Ophir.",
+ "sections": [
+  {"verses": "1-6", "about": "After twenty years Solomon rebuilds the cities Huram gave him, takes Hamath-zobah, and builds Tadmor, the Beth-horons and store, chariot and horsemen cities.",
+   "themes": ["building a city", "fortified cities", "store cities", "conquest", "military strength"],
+   "people": ["Solomon", "Huram"], "events": ["Solomon builds cities"]},
+  {"verses": "7-10", "about": "The descendants of the nations Israel did not destroy Solomon sets to forced labor; Israelites serve as soldiers, officers and two hundred fifty overseers.",
+   "themes": ["forced labor", "nations remaining", "the nations of Canaan", "officials of the king"],
+   "people": ["Solomon"], "events": []},
+  {"verses": "11", "about": "Solomon moves Pharaoh's daughter out of the city of David to a house he built, saying the places where the ark has come are holy.",
+   "themes": ["holiness", "the ark", "a foreign wife", "keeping the holy separate"],
+   "people": ["Solomon", "Pharaoh's daughter"], "events": []},
+  {"verses": "12-16", "about": "Solomon offers burnt offerings as Moses commanded on sabbaths, new moons and the three feasts, and sets priests, Levites and gatekeepers in divisions as David, man of God, commanded.",
+   "themes": ["burnt offering", "sabbath", "feasts of Yahweh", "unleavened bread", "the Levites", "gatekeepers", "doing all God commanded", "work completed"],
+   "people": ["Solomon", "Moses", "David"], "events": []},
+  {"verses": "17-18", "about": "Solomon goes to Ezion-geber in Edom; Huram sends ships and seamen who sail with Solomon's servants to Ophir and bring back four hundred fifty talents of gold.",
+   "themes": ["ships and the sea", "trade", "gold", "wealth", "covenant between peoples"],
+   "people": ["Solomon", "Huram"], "events": ["voyage to Ophir"]}
+ ]}

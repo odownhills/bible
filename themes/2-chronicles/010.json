@@ -1,0 +1,16 @@
+{"book": "2 Chronicles", "chapter": 10,
+ "summary": "At Shechem Rehoboam rejects the elders' advice and answers Israel harshly, and Israel breaks away from the house of David, as God had turned it to fulfill Ahijah's word.",
+ "sections": [
+  {"verses": "1-5", "about": "Israel gathers at Shechem to make Rehoboam king; Jeroboam returns from Egypt and the people ask Rehoboam to lighten his father's heavy yoke.",
+   "themes": ["a heavy yoke", "forced labor", "a request to a king", "succession", "a fugitive returns"],
+   "people": ["Rehoboam", "Jeroboam", "all Israel"], "events": ["Israel asks Rehoboam for relief"]},
+  {"verses": "6-11", "about": "The elders advise kindness so the people will serve him always; Rehoboam forsakes their counsel and takes the young men's advice to boast of whips and scorpions.",
+   "themes": ["wise counsel rejected", "advice of the young", "advice of elders", "pride", "a servant leader", "harshness"],
+   "people": ["Rehoboam", "the elders", "the young men"], "events": ["Rehoboam takes counsel"]},
+  {"verses": "12-15", "about": "On the third day the king answers harshly and does not listen to the people, for the turn was from God to fulfill his word through Ahijah to Jeroboam.",
+   "themes": ["refusing to listen", "harshness", "God's hand in events", "a prophet's word comes true", "God's purpose in judgment"],
+   "people": ["Rehoboam", "Jeroboam", "God", "Ahijah"], "events": ["Rehoboam answers harshly"]},
+  {"verses": "16-19", "about": "Israel says it has no portion in David and goes home; they stone Hadoram over the forced labor, Rehoboam flees to Jerusalem, and Israel rebels against David's house.",
+   "themes": ["division of the kingdom", "rebellion", "stoning", "forced labor", "flight from danger", "the line of David"],
+   "people": ["all Israel", "Rehoboam", "Hadoram"], "events": ["the kingdom divides", "Hadoram is stoned"]}
+ ]}

@@ -1,0 +1,16 @@
+{"book": "2 Chronicles", "chapter": 11,
+ "summary": "Yahweh forbids Rehoboam to fight Israel; he fortifies Judah's cities, priests, Levites and seekers of Yahweh come to him from all Israel, and he takes many wives and sets Abijah as chief.",
+ "sections": [
+  {"verses": "1-4", "about": "Rehoboam gathers an army to fight Israel, but Yahweh's word through Shemaiah forbids fighting their brothers, for this is from him, and they obey.",
+   "themes": ["civil war", "a prophet's message", "obedience", "brothers", "God's hand in events", "war prevented"],
+   "people": ["Rehoboam", "Shemaiah", "Yahweh"], "events": ["Shemaiah stops the war"]},
+  {"verses": "5-12", "about": "Rehoboam builds fortified cities throughout Judah and Benjamin, with commanders, food stores, shields and spears.",
+   "themes": ["fortified cities", "list of towns", "preparation for war", "military strength"],
+   "people": ["Rehoboam"], "events": ["Rehoboam fortifies Judah"]},
+  {"verses": "13-17", "about": "Jeroboam casts off the priests and Levites and appoints his own for high places, goat-demons and calves; they and all who set their heart to seek Yahweh come to Jerusalem.",
+   "themes": ["the Levites", "false priests", "golden calves", "goat-demons", "high places", "seeking God", "leaving home for God", "faithful remnant", "strengthening the kingdom"],
+   "people": ["Jeroboam", "the priests", "the Levites", "Rehoboam"], "events": ["the Levites come to Judah"]},
+  {"verses": "18-23", "about": "Rehoboam takes eighteen wives and sixty concubines, loves Maacah most, makes her son Abijah chief, and spreads his sons through the fortified cities.",
+   "themes": ["many wives", "concubine", "favoritism by parents", "succession", "family list", "a wise father"],
+   "people": ["Rehoboam", "Mahalath", "Abihail", "Maacah", "Abijah"], "events": ["Rehoboam chooses Abijah"]}
+ ]}

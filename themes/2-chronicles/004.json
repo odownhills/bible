@@ -1,0 +1,13 @@
+{"book": "2 Chronicles", "chapter": 4,
+ "summary": "Solomon makes the bronze altar, the sea on twelve oxen, basins, lampstands, tables and courts, while Huram finishes the bronze work and the gold furnishings are made.",
+ "sections": [
+  {"verses": "1-10", "about": "A bronze altar, the cast sea on twelve oxen for the priests to wash in, ten basins for rinsing burnt offerings, ten gold lampstands, ten tables and the courts.",
+   "themes": ["altar", "the sea of bronze", "washing with water", "the lampstand", "the table", "measurements", "craftsmanship", "bronze"],
+   "people": ["Solomon"], "events": []},
+  {"verses": "11-18", "about": "Huram finishes the bronze work for the house: pillars, capitals, pomegranates, stands and basins, cast in the Jordan plain in bronze beyond weighing.",
+   "themes": ["craftsmanship", "skilled workers", "bronze", "work completed", "abundance"],
+   "people": ["Huram", "Solomon"], "events": ["Huram finishes the bronze work"]},
+  {"verses": "19-22", "about": "Solomon makes the gold furnishings: the gold altar, tables for the bread of the presence, lampstands, utensils and gold doors.",
+   "themes": ["gold", "bread of the presence", "the lampstand", "incense", "most holy things"],
+   "people": ["Solomon"], "events": []}
+ ]}
