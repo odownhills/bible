@@ -1,0 +1,33 @@
+{
+  "surah": 19,
+  "summary": "God's mercy to Zechariah with John, and to Mary with Jesus, who speaks from the cradle; Abraham and his father; the prophets; the Garden and Hell; the All-Merciful has no son.",
+  "sections": [
+    {"verses": "1-15", "about": "Zechariah, old and with a barren wife, calls to his Lord in secret for an heir; he is given John and a sign of silence; John is blessed.",
+     "themes": ["answered prayer", "old age", "barrenness", "a child promised", "a sign from God", "silence as a sign", "praise morning and evening", "honoring parents", "peace on birth and death"],
+     "people": ["God", "Zechariah", "John"], "events": ["Zechariah prays for a son", "John's birth announced", "Zechariah made silent"]},
+    {"verses": "16-26", "about": "Mary withdraws; God's spirit appears to her as a man and announces a pure son; in labor under a palm she is given water and dates.",
+     "themes": ["God's spirit", "virgin birth", "a child promised", "a sign for the people", "God's mercy", "labor pains", "despair", "God provides", "a vow of silence"],
+     "people": ["God", "Mary", "God's spirit"], "events": ["the spirit appears to Mary", "Mary gives birth under the palm"]},
+    {"verses": "27-40", "about": "Mary's people accuse her; the baby speaks as God's servant and prophet; Jesus son of Mary; God takes no son; sects dispute; warn of the Day of Regret.",
+     "themes": ["false accusation", "a child speaks", "servant of God", "prayer and alms", "honoring parents", "God has no son", "be and it is", "the straight path", "division", "the Day of Judgment", "regret", "God inherits the earth"],
+     "people": ["Mary", "Jesus", "Mary's people", "God"], "events": ["Jesus speaks from the cradle"]},
+    {"verses": "41-50", "about": "Abraham pleads with his father not to worship what cannot hear or see; threatened, he leaves him in peace, and is given Isaac and Jacob.",
+     "themes": ["idols", "a son warns his father", "Satan's service", "threat of stoning", "leaving one's people", "praying for a father", "God's reward", "descendants"],
+     "people": ["Abraham", "Abraham's father", "God", "Isaac", "Jacob"], "events": ["Abraham leaves his father", "Isaac and Jacob given to Abraham"]},
+    {"verses": "51-58", "about": "Remember Moses, called at the mountain with Aaron given as prophet; Ishmael true to his promise; Idris raised high; prophets fall bowing and weeping.",
+     "themes": ["God chooses", "God speaks to Moses", "the mountain", "keeping a promise", "prayer and alms", "a prophet raised", "bowing down", "weeping", "descendants of Adam and Noah"],
+     "people": ["Moses", "Aaron", "Ishmael", "Idris", "God"], "events": ["God calls Moses at the mountain"]},
+    {"verses": "59-65", "about": "Later generations neglect prayer and follow desires, except those who repent; the Garden of Eden promised; the angels descend only by God's command.",
+     "themes": ["neglect of prayer", "following desire", "repentance", "the garden", "God keeps his word", "peace", "the angels", "none like God", "endurance in worship"],
+     "people": ["God", "the angels"], "events": []},
+    {"verses": "66-76", "about": "Man doubts being raised; all will be gathered around Hell and all will come to it; the mindful saved; the proud deniers given respite.",
+     "themes": ["doubting the resurrection", "God as creator", "Hell", "gathering on the Day", "the mindful saved", "mockery of believers", "destroyed towns", "respite before punishment", "good deeds that last"],
+     "people": ["God", "the satans"], "events": []},
+    {"verses": "77-87", "about": "One who denies yet expects wealth and children is answered; false gods will turn against their worshipers; the satans incite deniers; the mindful come as guests.",
+     "themes": ["trust in wealth", "false gods fail them", "Satan's incitement", "the book of deeds", "standing alone before God", "intercession", "the mindful gathered", "Hell"],
+     "people": ["God", "the satans"], "events": []},
+    {"verses": "88-98", "about": "Saying the All-Merciful has taken a son is monstrous; everything in heaven and earth comes to him as servant; love for believers; the Quran made easy.",
+     "themes": ["God has no son", "the earth shaken", "all are servants of God", "standing alone before God", "love from God", "the Quran made easy", "bringer of good news and warner", "destroyed towns"],
+     "people": ["God", "the messenger"], "events": []}
+  ]
+}
