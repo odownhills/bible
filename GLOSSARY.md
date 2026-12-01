@@ -2763,3 +2763,57 @@ closed. Close calls go in the chapter's decision log instead.
 - pishtah "flax"; se'orah "barley"; chittah "wheat"; kussemet (9:32; Isa 28:25; Ezek 4:9) "spelt". aviv of grain (9:31; Lev 2:14) "in the ear": what the month of the same name is to be called (13:4) is for that chapter. giv'ol (9:31; only here) "in bud". afilot (9:32; only here) "late crops".
 - hosif lachato (9:34) "sin again".
 - dibber beyad (9:35; Lev 10:11; Num 16:40) "speak through": the idiom is translated by its meaning ("send by the hand of" stays at 4:13, where a thing is carried).
+
+## Settled in Exodus 10
+- hit'allel be- (10:2; 1 Sam 6:6) "deal harshly with" [alt at 10:2: make a mockery of] (decision log, call: close).
+- shit ot be- (10:1) "set a sign in" and sim ot be- (10:2) "put a sign among": shit "set" and sim "put", as listed; beqirbo (10:1) "in his midst", singular as the Hebrew has it.
+- arbeh (10:4-19) "the locusts": a collective singular, plural in English, as tsefardea at 8:6; arbeh echad (10:19) "one locust".
+- en ha'arets (10:5, 15; Num 22:5, 11) "the surface of the land": the idiom ("the eye of the land") is translated by its meaning, and "face" stays for panim.
+- yeter happeletah (10:5) "the rest of what escaped"; hotir (10:15) "leave over" and notar "remain", kept distinct from hish'ir "leave" (10:12) and nish'ar "be left" (10:5, 19, 26).
+- ne'anah mippene (10:3) "humble oneself before".
+- moqesh (10:7; 23:33; 34:12) "snare"; zeh with no noun, of Moses (10:7) "this man".
+- mi wami (10:8) "Who exactly". ne'arim beside zeqenim (10:9) "our young", "our old". chag-YHWH (10:9) "a festival of Yahweh". taf (10:10, 24) "little ones". haggevarim (10:11) "you men", gever as listed.
+- ra'ah neged penekhem (10:10) "evil is what you have in view" [alt: harm is what lies ahead of you] (decision log, call: ask).
+- nihag of a wind (10:13) "drive"; nasa of a wind (10:13, 19) "carry"; nuach of the locusts (10:14) "come to rest", leaving "settle" for shakan; taqa of what the wind does with them (10:19) "thrust"; ruach-yam (10:19) "west wind", yam as in yammah "westward" (Gen 13:14).
+- nasa chatta't (10:17) "forgive sin"; akh happa'am (10:17) "only this once"; hammawet hazzeh "this death".
+- yam suf (10:19; 13:18; 15:4, 22) "the Sea of Rushes", suf as at 2:3 [alt at 10:19: the Red Sea, the old Greek's name and that of Acts 7:36 and Heb 11:29] (decision log, call: ask); the bracket is not repeated.
+- yamesh choshekh (10:21) "a darkness that one can feel" [alt: and let people grope in the darkness] (decision log, call: close). choshekh-afelah (10:22) "deep darkness": afelah (Deut 28:29) is the feminine of ofel and takes its English.
+- mittachtav (10:23) "from his place"; moshavot (10:23; 12:20) "the places where they lived", yashav "live" as listed.
+- hutstsag (10:24) "be left behind": it shares its English with nish'ar. asah of sacrifices (10:25) "offer"; zevachim we'olot "sacrifices and burnt offerings". parsah (10:26) "hoof". avah (10:27) "be willing".
+- ken dibbarta (10:29) "You have spoken rightly", ken as at Num 27:7; lo hosif od re'ot panim (10:29) "not see ... ever again", beside al-tosef re'ot (10:28) "not ... again".
+
+## Settled in Exodus 11
+- kalah as an adverb (11:1) "altogether", as at Gen 18:21; read with garesh yegaresh, as the accents divide [alt at 11:1: with keshallecho, "When he sends you out altogether"] (decision log, call: close). od nega echad "one more plague"; acharei-khen (11:1, 8) "after that"; mizzeh "from here".
+- ish me'et re'ehu, ishah me'et re'utah (11:2) "each man his neighbor", "each woman her neighbor": re'ut shares its English with rea and shekhenah (3:22).
+- natan et-chen ha'am be'ene (11:3; 12:36) "give the people favor in the eyes of", the wording of 3:21.
+- chatsot hallaylah (11:4; Job 34:20; Ps 119:62) "midnight"; ke- with it "about", as ka'et (9:18). yatsa betokh (11:4) "go out in the midst of".
+- rechayim (11:5; Num 11:8; Deut 24:6; Isa 47:2) "handmill", leaving "millstone" for pelach and rekhev.
+- tse'aqah gedolah (11:6; 12:30) "a great cry", tse'aqah as at 3:7. asher kamohu lo nihyatah wekhamohu lo tosif (11:6) "such as there has not been, and such as there will not be again", as at 9:18.
+- charats lashon le- (11:7; Josh 10:21) "sharpen one's tongue against": the picture is kept. leme'ish we'ad-behemah (11:7) "from man to beast", beside me'adam we'ad-behemah "from humans to beasts" (9:25).
+- asher beraglekha (11:8; Judg 4:10; 8:5; 1 Kgs 20:10) "who follow you": the idiom ("at your feet") is translated by its meaning, as leregel at Gen 33:14.
+- chori af (11:8; Deut 29:24; 1 Sam 20:34) "burning anger".
+- revot (the qal infinitive of ravah) of portents (11:9) "multiply", beside hirbah "multiply" (7:3).
+
+## Settled in Exodus 12
+- edah (12:3, 6, 19, 47) "community": adat Yisra'el "the community of Israel", beside qahal "assembly" (12:6 kol qehal adat-Yisra'el "the whole assembly of the community of Israel"); it is not edah "witness" (Gen 21:30).
+- seh (12:3, 4, 5) "an animal from the flock", then "the animal": 12:5 lets it be a goat, so "sheep" (Gen 22:7) does not fit here. tson as what is taken (12:21) "animals from the flock". kevasim beside izzim (12:5) "the sheep" and "the goats" ("lamb" stays for one keves).
+- rosh chodashim (12:2) "the beginning of months". bet-avot (12:3) "a father's house", beside bayit "household". be'asor lachodesh "on the tenth day of the month", with "day" supplied; barishon (12:18) "in the first month".
+- mikhsah (12:4) "count" and kasas (only here) "make the count"; lefi okhlo (12:4; 16:16, 18, 21) "according to what he eats".
+- tamim of an animal (12:5) "without defect" ("blemish" is left for mum). mishmeret of the animal (12:6) "keeping": lemishmeret "in your keeping" ("charge" at Gen 26:5).
+- ben ha'arbayim (12:6; 16:12; 29:39; 30:8) "at twilight": the idiom ("between the two evenings") is translated by its meaning (Deut 16:6 "in the evening, at the going in of the sun").
+- mezuzah "doorpost"; mashqof (12:7, 22, 23) "lintel". tseli-esh (12:8, 9) "roasted with fire"; merorim (12:8; Num 9:11) "bitter herbs", with "herbs" supplied; na (12:9; only here) "raw"; bashel mevushshal bammayim "boiled at all in water"; kera'ayim "legs"; qerev of an animal "inner parts".
+- motnayim chagurim (12:11) "waists belted"; chippazon (12:11; Deut 16:3; Isa 52:12) "haste", beside mihar "hurry".
+- pesach "Passover", as pascha; pasach al (12:13, 23, 27) "pass over" [alt at 12:13: protect] (decision log, call: ask), so that the name is heard in the verb and no wordplay note is needed. avar be- (12:12) and avar (12:23) "pass through". zevach-pesach (12:27) "the Passover sacrifice"; shachat happasach (12:21) "slaughter the Passover"; asah pesach (12:47, 48; Num 9:2; Deut 16:1) "hold the Passover"; akhal bo (12:43-48) "eat of it".
+- negef (12:13) "plague", the noun of nagaf, like maggefah. mashchit (12:13) "destroying" and hammashchit (12:23) "the destroyer": "ruin" (Gen 6:13; 19:13) does not fit a plague on people.
+- zikkaron (12:14; 13:9; 17:14; 28:12) "remembrance", beside zakar "remember". chagag with an object (12:14) "hold as a festival". chuqqat olam "an everlasting statute"; ledorotekhem "through your generations", as at Gen 17:12.
+- se'or (12:15, 19; 13:7) "leaven"; chamets (12:15; 13:3, 7) "leavened bread" and the verb (12:34, 39) "be leavened"; machmetset (12:19, 20; only here) "anything leavened". hishbit min (12:15) "make cease from", as at 5:5.
+- miqra-qodesh (12:16; Lev 23; Num 28-29) "a holy gathering", leaving "assembly" for qahal. melakhah "work".
+- shamar of the unleavened bread, the day, the word and the service (12:17, 24, 25) "keep"; et-hammatstsot (12:17) "the unleavened bread" [alt: the commandment] (decision log, call: clear). be'etsem hayyom hazzeh "on this very day" in speech (12:17), "on that very day" in the story (12:41, 51).
+- ezrach ha'arets (12:19, 48) "a native of the land"; ezrach (12:49) "the native". bagger uve'ezrach "whether a resident foreigner or a native".
+- aguddat ezov (12:22) "a bunch of hyssop". saf (12:22) "basin" [alt: threshold] (decision log, call: clear).
+- chatsi hallaylah (12:29; Judg 16:3; Ruth 3:8) "midnight": it shares its English with chatsot hallaylah (11:4), so that 12:29 is heard answering 11:4. shevi "captive"; bet habbor (12:29; Jer 37:16) "dungeon": the idiom ("the house of the pit") is translated by its meaning, and bor alone stays "pit".
+- chazaq al of people urging (12:33) "press strongly", so that "strong" is still heard (6:1). batseq "dough". hish'il (12:36; 1 Sam 1:28) "give what is asked for", beside sha'al "ask for" (not "lend"). uggot matstsot (12:39) "unleavened cakes"; hitmahmeah "delay".
+- ragli (12:37) "on foot"; levad min "besides". erev rav (12:38) "a great mixed crowd". miqneh kaved me'od (12:38) "very large herds", kaved as of a camp (Gen 50:9).
+- moshav of time (12:40) "the time that ... lived"; beMitsrayim there [alt: in the land of Egypt and in the land of Canaan, the old Greek and Samaritan copies] (decision log, call: ask).
+- lel shimmurim (12:42; only here) "a night of keeping watch", so that "keep" (12:17, 24, 25) is heard in it; laYHWH there "by Yahweh" [alt: a night to be kept for Yahweh] (decision log, call: close).
+- torah of a rule (12:49; Num 15:16, 29) "law", the same English as nomos: torah achat "one law" ("teaching" at Job 22:22). toshav wesakhir (12:45) "a settler or a hired worker". eved ish miqnat-kasef (12:44) "a slave of a man, bought with silver".
