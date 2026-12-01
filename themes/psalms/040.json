@@ -1,0 +1,71 @@
+{
+  "book": "Psalms",
+  "chapter": 40,
+  "summary": "A psalm of David: he waited for Yahweh, who lifted him from the pit and gave him a new song; he proclaims God's righteousness and asks again for quick help.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Yahweh heard David, drew him from a miry pit, set him on rock and gave him a new song; blessed is whoever trusts Yahweh.",
+      "themes": [
+        "waiting for God",
+        "answered prayer",
+        "God delivers",
+        "rescue from the pit",
+        "a new song",
+        "trust in God",
+        "fear of God",
+        "God's wonders beyond counting",
+        "blessed is the one",
+        "not trusting the proud"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": [
+        "Yahweh lifts David from the pit"
+      ]
+    },
+    {
+      "verses": "6-10",
+      "about": "God did not desire sacrifice and offering but opened his ear; he comes with the scroll written of him, delights to do God's will, and proclaims righteousness openly.",
+      "themes": [
+        "sacrifice not what God desires",
+        "obedience",
+        "doing God's will",
+        "the law in the heart",
+        "writing in a book",
+        "telling others what God did",
+        "praise in the assembly",
+        "steadfast love",
+        "faithfulness"
+      ],
+      "people": [
+        "David",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "11-17",
+      "about": "Troubles and his own iniquities overtake him; he asks Yahweh to hurry to save him, shame those who seek his life, and gladden all who seek him.",
+      "themes": [
+        "crying out to God",
+        "confession of wrong",
+        "overwhelmed by troubles",
+        "enemies seek his life",
+        "shame on enemies",
+        "mockery",
+        "joy of those who seek God",
+        "the poor and needy",
+        "God's help",
+        "do not delay"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

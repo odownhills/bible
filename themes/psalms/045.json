@@ -1,0 +1,56 @@
+{
+  "book": "Psalms",
+  "chapter": 45,
+  "summary": "A love song of the sons of Korah for a king's wedding: the king's beauty, victories and righteous throne, and the princess called to leave her father's house.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "The poet praises the king, fairest of men, riding out for truth and justice; his throne is forever, he is anointed, the queen at his right.",
+      "themes": [
+        "a song for the king",
+        "beauty",
+        "a righteous king",
+        "victory",
+        "truth and justice",
+        "an everlasting throne",
+        "anointing a king",
+        "loving righteousness",
+        "royal wedding",
+        "gold"
+      ],
+      "people": [
+        "the poet",
+        "the king",
+        "God",
+        "the queen"
+      ],
+      "events": [
+        "the king's wedding"
+      ]
+    },
+    {
+      "verses": "10-17",
+      "about": "The bride is told to forget her people and bow to the king; she is led in with joy; his sons will be princes, his name remembered.",
+      "themes": [
+        "royal wedding",
+        "leaving home",
+        "a bride",
+        "beauty",
+        "bowing down",
+        "gifts",
+        "joy",
+        "descendants",
+        "a name remembered",
+        "praise among the peoples"
+      ],
+      "people": [
+        "the bride",
+        "the king",
+        "the daughter of Tyre"
+      ],
+      "events": [
+        "the bride is brought to the king"
+      ]
+    }
+  ]
+}

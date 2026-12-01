@@ -1,0 +1,63 @@
+{
+  "book": "Psalms",
+  "chapter": 62,
+  "summary": "A psalm of David: his soul waits in silence for God alone, his rock and salvation, while men are a breath and power belongs to God.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "His soul is silent for God alone, his rock and fortress; how long will men attack one man like a leaning wall, blessing with mouths but cursing inwardly?",
+      "themes": [
+        "waiting for God",
+        "silence before God",
+        "God as rock",
+        "salvation",
+        "attacks by many",
+        "hypocrisy",
+        "lies",
+        "God as fortress"
+      ],
+      "people": [
+        "David",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-8",
+      "about": "Again his soul waits silently for God, his hope, rock and refuge; he urges the people to trust God at all times and pour out their hearts.",
+      "themes": [
+        "waiting for God",
+        "hope in God",
+        "God as rock",
+        "God as refuge",
+        "trust in God",
+        "pouring out the heart",
+        "glory of God"
+      ],
+      "people": [
+        "David",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "9-12",
+      "about": "Men low and high are a breath, lighter than breath on scales; do not trust extortion or riches; power and steadfast love belong to God, who repays each one.",
+      "themes": [
+        "the shortness of life",
+        "human weakness",
+        "do not trust in wealth",
+        "extortion",
+        "power belongs to God",
+        "steadfast love",
+        "God repays",
+        "God speaks"
+      ],
+      "people": [
+        "David",
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}

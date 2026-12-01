@@ -1,0 +1,63 @@
+{
+  "book": "Psalms",
+  "chapter": 41,
+  "summary": "A psalm of David: blessed is the one who cares for the poor; sick and betrayed by a close friend, he asks Yahweh for mercy and is upheld.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "Blessed is the one who considers the poor; Yahweh delivers, keeps and revives him and sustains him on his sickbed.",
+      "themes": [
+        "care for the poor",
+        "blessed is the one",
+        "God protects",
+        "God heals the sick",
+        "sickness",
+        "reward for kindness"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "4-9",
+      "about": "David asks for healing, for he has sinned; enemies wait for him to die and whisper, and even his trusted friend who ate his bread turns against him.",
+      "themes": [
+        "confession of wrong",
+        "healing",
+        "sickness",
+        "enemies wish his death",
+        "slander",
+        "false comfort",
+        "betrayal by a friend",
+        "a shared meal",
+        "whispering enemies"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": [
+        "David's friend turns against him"
+      ]
+    },
+    {
+      "verses": "10-13",
+      "about": "He asks Yahweh to raise him up to repay them; by his enemy's failure he knows God delights in him and upholds him in integrity; Yahweh is blessed forever.",
+      "themes": [
+        "God's mercy",
+        "repaying enemies",
+        "God's favor",
+        "integrity",
+        "standing before God forever",
+        "blessing God",
+        "amen"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

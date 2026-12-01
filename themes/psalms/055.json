@@ -1,0 +1,66 @@
+{
+  "book": "Psalms",
+  "chapter": 55,
+  "summary": "A maskil of David: terrified and betrayed by a close companion, he longs to fly away, calls on God evening, morning and noon, and casts his burden on Yahweh.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "David asks God to hear him; the enemy's voice brings terror and the fear of death; he wishes for wings like a dove to fly to the wilderness.",
+      "themes": [
+        "crying out to God",
+        "fear of death",
+        "terror",
+        "anguish",
+        "longing to escape",
+        "wings of a dove",
+        "refuge in the wilderness"
+      ],
+      "people": [
+        "David",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "9-15",
+      "about": "Violence and deceit fill the city; it is not an enemy who taunts him but his companion, with whom he walked to God's house; may death seize them.",
+      "themes": [
+        "violence",
+        "deceit",
+        "a corrupt city",
+        "betrayal by a friend",
+        "friendship",
+        "the house of God",
+        "curse on enemies",
+        "Sheol"
+      ],
+      "people": [
+        "David",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "16-23",
+      "about": "He calls on God evening, morning and noon, and is heard; his friend broke covenant with smooth words; cast your burden on Yahweh, who sustains the righteous.",
+      "themes": [
+        "prayer",
+        "God hears",
+        "God ransoms",
+        "breaking a covenant",
+        "smooth deceptive words",
+        "betrayal by a friend",
+        "cast your burden on God",
+        "God sustains the righteous",
+        "the wicked punished",
+        "trust in God"
+      ],
+      "people": [
+        "David",
+        "God",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

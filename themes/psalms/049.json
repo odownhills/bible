@@ -1,0 +1,61 @@
+{
+  "book": "Psalms",
+  "chapter": 49,
+  "summary": "A psalm of the sons of Korah to all peoples: the rich cannot ransom themselves from death and go down like animals, but God will ransom the speaker from Sheol.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "All peoples, low and high, rich and poor, are called to hear wisdom spoken as a riddle to the lyre.",
+      "themes": [
+        "call to the nations",
+        "wisdom",
+        "rich and poor alike",
+        "a riddle",
+        "music and instruments"
+      ],
+      "people": [
+        "the sons of Korah",
+        "the psalmist"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-12",
+      "about": "Why fear when those who trust in wealth surround him? No one can pay God a ransom for a life; wise and fool alike die and leave their wealth.",
+      "themes": [
+        "trust in wealth",
+        "no ransom from death",
+        "death comes to all",
+        "wise and foolish alike die",
+        "wealth left to others",
+        "the shortness of life",
+        "humans like animals",
+        "do not be afraid"
+      ],
+      "people": [
+        "the psalmist"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-20",
+      "about": "The self-confident are shepherded by death into Sheol, but God will ransom his life and take him; do not fear a rich man, who takes nothing when he dies.",
+      "themes": [
+        "Sheol",
+        "death",
+        "God ransoms from death",
+        "God takes a person",
+        "the fate of the wicked",
+        "wealth cannot be taken",
+        "do not be afraid",
+        "pride",
+        "lack of understanding"
+      ],
+      "people": [
+        "the psalmist",
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "book": "Psalms",
+  "chapter": 42,
+  "summary": "A maskil of the sons of Korah: far from God's house and mocked by enemies, the psalmist thirsts for God and tells his own soul to hope in him.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "As a deer pants for streams, his soul thirsts for the living God; tears are his food while men ask where his God is; he remembers leading the festal crowd.",
+      "themes": [
+        "longing for God",
+        "thirst for God",
+        "the living God",
+        "weeping",
+        "mockery",
+        "where is your God",
+        "remembering past worship",
+        "the house of God",
+        "despair",
+        "hope in God"
+      ],
+      "people": [
+        "the psalmist",
+        "the sons of Korah"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-11",
+      "about": "From the Jordan and Hermon he remembers God; deep calls to deep, waves pass over him; he asks God his rock why he is forgotten.",
+      "themes": [
+        "despair",
+        "far from God's house",
+        "overwhelmed by troubles",
+        "steadfast love",
+        "prayer in the night",
+        "feeling forgotten by God",
+        "God as rock",
+        "enemies taunt",
+        "hope in God",
+        "talking to one's own soul"
+      ],
+      "people": [
+        "the psalmist",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}
