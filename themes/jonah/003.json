@@ -1,0 +1,71 @@
+{
+  "book": "Jonah",
+  "chapter": 3,
+  "summary": "Yahweh sends Jonah to Nineveh a second time; Jonah announces its overthrow in forty days, the people and king believe God, fast and turn from evil, and God relents from the disaster.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Yahweh's word came to Jonah a second time; he went to Nineveh, a great city of three days' walk, crying: forty days and Nineveh is overthrown.",
+      "themes": [
+        "a second chance",
+        "obedience",
+        "Nineveh",
+        "a great city",
+        "warning before judgment",
+        "forty days",
+        "a prophet's message"
+      ],
+      "people": [
+        "Yahweh",
+        "Jonah"
+      ],
+      "events": [
+        "Jonah preaches in Nineveh"
+      ]
+    },
+    {
+      "verses": "5-9",
+      "about": "Nineveh believed God, fasted and wore sackcloth; the king sat in ashes and decreed that man and beast fast, cry to God, and turn from violence.",
+      "themes": [
+        "faith",
+        "repentance",
+        "fasting",
+        "sackcloth and ashes",
+        "a king humbles himself",
+        "animals in sackcloth",
+        "turning from evil",
+        "violence",
+        "who knows",
+        "outsiders turn to God",
+        "royal decree"
+      ],
+      "people": [
+        "the people of Nineveh",
+        "the king of Nineveh",
+        "God"
+      ],
+      "events": [
+        "Nineveh repents",
+        "the king of Nineveh proclaims a fast"
+      ]
+    },
+    {
+      "verses": "10",
+      "about": "God saw their works, that they turned from their evil way, and God relented of the disaster he had said he would do to them, and did not do it.",
+      "themes": [
+        "God relents",
+        "God's mercy",
+        "God sees",
+        "mercy to the nations",
+        "repentance answered",
+        "judgment withheld"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": [
+        "God spares Nineveh"
+      ]
+    }
+  ]
+}

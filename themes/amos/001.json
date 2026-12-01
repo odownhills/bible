@@ -1,0 +1,100 @@
+{
+  "book": "Amos",
+  "chapter": 1,
+  "summary": "The words of Amos, a shepherd of Tekoa, two years before the earthquake: Yahweh roars from Zion and sends fire on Damascus, Gaza, Tyre, Edom and Ammon for their crimes.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "The words of Amos, a shepherd from Tekoa, seen in the days of Uzziah and Jeroboam, before the earthquake; Yahweh roars from Zion and Carmel withers.",
+      "themes": [
+        "a prophet's call",
+        "a shepherd called as prophet",
+        "the earthquake",
+        "God roars from Zion",
+        "drought",
+        "Carmel"
+      ],
+      "people": [
+        "Amos",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "3-5",
+      "about": "For three crimes of Damascus, and for four, Yahweh will not turn back: they threshed Gilead with iron sledges; fire on Hazael's house, Aram exiled to Kir.",
+      "themes": [
+        "oracle against a nation",
+        "for three crimes, and four",
+        "Damascus",
+        "Aram",
+        "cruelty in war",
+        "fire from God",
+        "exile",
+        "Kir",
+        "judgment on the nations"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-8",
+      "about": "For Gaza's crimes, carrying whole communities captive to sell to Edom, fire on Gaza's wall; Ashdod, Ashkelon and Ekron cut off, the Philistine remnant perishes.",
+      "themes": [
+        "oracle against a nation",
+        "for three crimes, and four",
+        "the Philistines",
+        "Gaza",
+        "slave trade",
+        "captives",
+        "fire from God",
+        "the remnant destroyed"
+      ],
+      "people": [
+        "Yahweh",
+        "the Lord Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "9-12",
+      "about": "For Tyre's crimes, handing whole communities to Edom and forgetting a covenant of brothers, fire on Tyre; for Edom pursuing his brother with the sword, fire on Teman and Bozrah.",
+      "themes": [
+        "oracle against a nation",
+        "Tyre",
+        "slave trade",
+        "covenant between peoples",
+        "forgetting a covenant",
+        "Edom",
+        "hatred of a brother",
+        "no pity",
+        "anger kept forever",
+        "fire from God"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-15",
+      "about": "For Ammon's crimes, ripping open Gilead's pregnant women to enlarge their border, fire on Rabbah amid war cries and storm; their king and princes go into exile.",
+      "themes": [
+        "oracle against a nation",
+        "Ammon",
+        "pregnant women ripped open",
+        "cruelty in war",
+        "greed for land",
+        "fire from God",
+        "exile of a king",
+        "the day of battle"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}
