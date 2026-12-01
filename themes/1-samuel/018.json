@@ -1,0 +1,83 @@
+{
+  "book": "1 Samuel",
+  "chapter": 18,
+  "summary": "Jonathan loves David and makes a covenant with him; Saul grows jealous of David's success, tries to kill him, and offers his daughters hoping the Philistines will kill him; Michal loves David.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Jonathan's soul is bound to David's and he loves him as himself; they make a covenant, Jonathan gives David his robe and weapons, and David succeeds in everything.",
+      "themes": [
+        "friendship",
+        "love",
+        "covenant between friends",
+        "loving another as oneself",
+        "giving one's robe",
+        "success",
+        "favor in the eyes of others"
+      ],
+      "people": [
+        "Jonathan",
+        "David",
+        "Saul"
+      ],
+      "events": [
+        "Jonathan makes a covenant with David"
+      ]
+    },
+    {
+      "verses": "6-16",
+      "about": "The women sing that Saul struck thousands and David ten thousands; Saul becomes jealous and afraid, hurls his spear at David, and sends him away, yet Yahweh is with David.",
+      "themes": [
+        "jealousy",
+        "a song of victory",
+        "envy of another's praise",
+        "an evil spirit from God",
+        "attempted murder",
+        "fear of a rival",
+        "God is with a person",
+        "the spirit departs",
+        "love of the people",
+        "success"
+      ],
+      "people": [
+        "the women of Israel",
+        "Saul",
+        "David",
+        "Yahweh"
+      ],
+      "events": [
+        "Saul hurls his spear at David"
+      ]
+    },
+    {
+      "verses": "17-30",
+      "about": "Saul offers Merab, then Michal, scheming that the Philistines will kill David; David brings two hundred foreskins, marries Michal, and Saul becomes his enemy forever.",
+      "themes": [
+        "a snare",
+        "scheming to kill",
+        "humility",
+        "bride price",
+        "marriage",
+        "a broken promise",
+        "love",
+        "foreskins of the Philistines",
+        "God is with a person",
+        "fear of a rival",
+        "an enemy for life",
+        "success"
+      ],
+      "people": [
+        "Saul",
+        "David",
+        "Merab",
+        "Adriel",
+        "Michal",
+        "Saul's servants"
+      ],
+      "events": [
+        "Saul offers Merab",
+        "David marries Michal"
+      ]
+    }
+  ]
+}

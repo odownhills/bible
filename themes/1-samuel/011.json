@@ -1,0 +1,75 @@
+{
+  "book": "1 Samuel",
+  "chapter": 11,
+  "summary": "Nahash the Ammonite threatens Jabesh-gilead; the spirit of God rushes on Saul, who rallies Israel, rescues the city, spares his critics, and is made king at Gilgal.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Nahash besieges Jabesh-gilead and will make a treaty only by gouging out every right eye; the elders ask seven days to seek a savior, and Gibeah weeps.",
+      "themes": [
+        "siege",
+        "humiliation of enemies",
+        "cruelty",
+        "disgrace on Israel",
+        "seeking a savior",
+        "weeping",
+        "the Ammonites"
+      ],
+      "people": [
+        "Nahash",
+        "the men of Jabesh-gilead",
+        "the elders of Jabesh"
+      ],
+      "events": [
+        "Nahash besieges Jabesh-gilead"
+      ]
+    },
+    {
+      "verses": "5-11",
+      "about": "The spirit of God rushes on Saul and his anger burns; he cuts up oxen to summon Israel, the dread of Yahweh falls on the people, and he crushes Ammon.",
+      "themes": [
+        "spirit of God",
+        "righteous anger",
+        "a summons to war",
+        "dread of Yahweh",
+        "unity of the tribes",
+        "as one man",
+        "rescue of a city",
+        "victory",
+        "God saves",
+        "counting the people"
+      ],
+      "people": [
+        "Saul",
+        "the messengers",
+        "the men of Jabesh-gilead"
+      ],
+      "events": [
+        "Saul cuts up the oxen",
+        "Saul rescues Jabesh-gilead"
+      ]
+    },
+    {
+      "verses": "12-15",
+      "about": "The people want to kill those who scorned Saul, but he says no one dies on the day Yahweh saved Israel; at Gilgal they renew the kingdom with rejoicing.",
+      "themes": [
+        "mercy to opponents",
+        "sparing enemies",
+        "Yahweh saves",
+        "renewing the kingdom",
+        "peace offering",
+        "rejoicing before Yahweh",
+        "Gilgal"
+      ],
+      "people": [
+        "the people",
+        "Samuel",
+        "Saul",
+        "Yahweh"
+      ],
+      "events": [
+        "Saul is made king at Gilgal"
+      ]
+    }
+  ]
+}

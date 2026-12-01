@@ -1,0 +1,116 @@
+{
+  "book": "1 Samuel",
+  "chapter": 25,
+  "summary": "Samuel dies; Nabal insults David, who sets out for revenge, but Abigail's gifts and wise words stop him; Yahweh strikes Nabal dead, and David marries Abigail.",
+  "sections": [
+    {
+      "verses": "1",
+      "about": "Samuel dies, all Israel mourns and buries him at Ramah, and David goes down to the wilderness of Paran.",
+      "themes": [
+        "death of a leader",
+        "mourning",
+        "burial"
+      ],
+      "people": [
+        "Samuel",
+        "David"
+      ],
+      "events": [
+        "Samuel dies"
+      ]
+    },
+    {
+      "verses": "2-13",
+      "about": "David asks rich Nabal for provisions after guarding his shepherds; Nabal scorns him as a runaway servant, and David arms four hundred men to attack.",
+      "themes": [
+        "wealth",
+        "greed",
+        "a fool",
+        "ingratitude",
+        "insult",
+        "refusing hospitality",
+        "anger",
+        "revenge",
+        "repaying good with evil"
+      ],
+      "people": [
+        "Nabal",
+        "Abigail",
+        "David",
+        "David's young men"
+      ],
+      "events": [
+        "Nabal insults David"
+      ]
+    },
+    {
+      "verses": "14-31",
+      "about": "Told by a servant, Abigail hurries with food, bows before David, takes the blame, and urges him not to shed blood needlessly, for Yahweh will make him a sure house.",
+      "themes": [
+        "a wise woman",
+        "quick action",
+        "generosity",
+        "humility",
+        "taking the blame",
+        "innocent blood",
+        "leaving vengeance to God",
+        "a sure house",
+        "the bundle of the living",
+        "a woman's counsel",
+        "peacemaking"
+      ],
+      "people": [
+        "a servant",
+        "Abigail",
+        "David"
+      ],
+      "events": [
+        "Abigail meets David"
+      ]
+    },
+    {
+      "verses": "32-35",
+      "about": "David blesses Yahweh and Abigail for keeping him from bloodguilt and avenging himself, accepts her gift, and sends her home in peace.",
+      "themes": [
+        "blessing God",
+        "restraint",
+        "listening to counsel",
+        "bloodguilt avoided",
+        "God restrains a person",
+        "go in peace"
+      ],
+      "people": [
+        "David",
+        "Abigail"
+      ],
+      "events": []
+    },
+    {
+      "verses": "36-44",
+      "about": "Nabal feasts drunk; told in the morning, his heart dies within him and Yahweh strikes him; David marries Abigail and Ahinoam, while Saul gives Michal to Palti.",
+      "themes": [
+        "drunkenness",
+        "God judges the wicked",
+        "God repays",
+        "death",
+        "marriage",
+        "many wives",
+        "a wife given to another"
+      ],
+      "people": [
+        "Abigail",
+        "Nabal",
+        "Yahweh",
+        "David",
+        "Ahinoam",
+        "Saul",
+        "Michal",
+        "Palti"
+      ],
+      "events": [
+        "Yahweh strikes Nabal",
+        "David marries Abigail"
+      ]
+    }
+  ]
+}

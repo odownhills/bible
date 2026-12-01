@@ -1,0 +1,97 @@
+{
+  "book": "1 Samuel",
+  "chapter": 23,
+  "summary": "David asks Yahweh and saves Keilah, then learns Keilah would betray him; Jonathan strengthens him in God; the Ziphites betray him, and Saul nearly catches him until a Philistine raid calls him away.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "The Philistines raid Keilah; David asks Yahweh twice, though his men are afraid, and saves the town; Abiathar has brought the ephod.",
+      "themes": [
+        "asking God",
+        "Yahweh gives the enemy",
+        "fear",
+        "rescue of a city",
+        "the Philistines",
+        "the ephod",
+        "God speaks again to reassure"
+      ],
+      "people": [
+        "David",
+        "Yahweh",
+        "David's men",
+        "Abiathar"
+      ],
+      "events": [
+        "David saves Keilah"
+      ]
+    },
+    {
+      "verses": "7-14",
+      "about": "Saul thinks God has shut David in Keilah; through the ephod Yahweh says the town will hand him over, so David leaves, and God keeps him from Saul.",
+      "themes": [
+        "asking God",
+        "the ephod",
+        "ingratitude",
+        "betrayal",
+        "God reveals ahead of time",
+        "escape",
+        "God protects his people",
+        "a fugitive leader",
+        "wilderness"
+      ],
+      "people": [
+        "Saul",
+        "David",
+        "Abiathar",
+        "Yahweh"
+      ],
+      "events": [
+        "David escapes from Keilah"
+      ]
+    },
+    {
+      "verses": "15-18",
+      "about": "Jonathan goes to David at Horesh and strengthens his hand in God: do not fear, you will be king and I second to you; they make a covenant before Yahweh.",
+      "themes": [
+        "friendship",
+        "strengthening in God",
+        "do not be afraid",
+        "the future king",
+        "humility",
+        "covenant between friends",
+        "encouragement"
+      ],
+      "people": [
+        "Jonathan",
+        "David"
+      ],
+      "events": [
+        "Jonathan strengthens David at Horesh"
+      ]
+    },
+    {
+      "verses": "19-29",
+      "about": "The Ziphites offer to hand David over; Saul blesses them and closes in on David in the wilderness of Maon, but news of a Philistine raid turns him back.",
+      "themes": [
+        "betrayal",
+        "an informer",
+        "the hunter and the hunted",
+        "a narrow escape",
+        "God's timing",
+        "naming a place",
+        "wilderness",
+        "the Philistines"
+      ],
+      "people": [
+        "the Ziphites",
+        "Saul",
+        "David",
+        "the messenger"
+      ],
+      "events": [
+        "the Ziphites betray David",
+        "Saul is called away from Maon"
+      ]
+    }
+  ]
+}

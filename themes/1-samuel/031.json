@@ -1,0 +1,74 @@
+{
+  "book": "1 Samuel",
+  "chapter": 31,
+  "summary": "Israel is routed on Mount Gilboa; Saul's sons are killed and Saul falls on his sword; the Philistines hang his body on Beth-shan's wall, and the men of Jabesh-gilead bury him.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "The Philistines kill Jonathan and his brothers; badly wounded, Saul asks his armor-bearer to kill him, then falls on his own sword; Israel flees and the Philistines take the cities.",
+      "themes": [
+        "defeat",
+        "death of a king",
+        "suicide",
+        "the uncircumcised",
+        "fear of abuse",
+        "death of sons",
+        "death of Jonathan",
+        "prophecy fulfilled",
+        "the Philistines"
+      ],
+      "people": [
+        "the Philistines",
+        "Jonathan",
+        "Abinadab",
+        "Malchi-shua",
+        "Saul",
+        "Saul's armor-bearer"
+      ],
+      "events": [
+        "Saul dies on Mount Gilboa",
+        "Saul's sons are killed"
+      ]
+    },
+    {
+      "verses": "8-10",
+      "about": "The Philistines behead Saul, strip his armor, spread the news in their idols' temples, put his armor in the temple of Ashtaroth, and fasten his body to Beth-shan's wall.",
+      "themes": [
+        "humiliation of enemies",
+        "beheading",
+        "a body displayed",
+        "idols",
+        "Ashtaroth",
+        "triumph of the enemy"
+      ],
+      "people": [
+        "the Philistines",
+        "Saul"
+      ],
+      "events": [
+        "the Philistines hang Saul's body on Beth-shan's wall"
+      ]
+    },
+    {
+      "verses": "11-13",
+      "about": "The valiant men of Jabesh-gilead travel all night, take down the bodies of Saul and his sons, burn them, bury the bones under the tamarisk, and fast seven days.",
+      "themes": [
+        "kindness remembered",
+        "loyalty",
+        "courage",
+        "burial",
+        "burning the dead",
+        "fasting",
+        "seven days",
+        "mourning"
+      ],
+      "people": [
+        "the men of Jabesh-gilead",
+        "Saul"
+      ],
+      "events": [
+        "Jabesh-gilead buries Saul"
+      ]
+    }
+  ]
+}

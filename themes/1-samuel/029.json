@@ -1,0 +1,46 @@
+{
+  "book": "1 Samuel",
+  "chapter": 29,
+  "summary": "The Philistine commanders distrust David and refuse to let him fight against Israel; Achish, who finds no fault in him, sends him back.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "As the Philistines muster at Aphek, the commanders see David's men and demand he be sent back, fearing he will turn against them to regain Saul's favor.",
+      "themes": [
+        "distrust",
+        "divided loyalty",
+        "an adversary in battle",
+        "the Philistines",
+        "a reputation follows",
+        "a song of victory"
+      ],
+      "people": [
+        "the Philistine commanders",
+        "Achish",
+        "David"
+      ],
+      "events": [
+        "the Philistine commanders reject David"
+      ]
+    },
+    {
+      "verses": "6-11",
+      "about": "Achish swears by Yahweh that David is upright and good as an angel of God, but sends him away in peace; David protests, then leaves at dawn.",
+      "themes": [
+        "a true word from an outsider",
+        "God's hidden protection",
+        "an escape from a dilemma",
+        "protesting innocence",
+        "go in peace",
+        "an angel of God"
+      ],
+      "people": [
+        "Achish",
+        "David"
+      ],
+      "events": [
+        "Achish sends David back"
+      ]
+    }
+  ]
+}
