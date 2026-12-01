@@ -1,0 +1,35 @@
+{
+  "book": "Ezekiel",
+  "chapter": 25,
+  "summary": "Oracles against Israel's neighbors Ammon, Moab, Edom and Philistia, who gloated over Judah's fall or took revenge on it; Yahweh will judge each so that they know he is Yahweh.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Ammon said Aha over the profaned sanctuary, the desolate land and Judah's exile, and clapped and rejoiced; Yahweh will give them to the people of the east as plunder.",
+      "themes": ["oracle against a nation", "Ammon", "gloating over another's fall", "judgment on the nations", "knowing that I am Yahweh", "the people of the east"],
+      "people": ["Yahweh", "Ezekiel"],
+      "events": []
+    },
+    {
+      "verses": "8-11",
+      "about": "Moab and Seir said Judah is like all the nations; Yahweh will open Moab's flank to the people of the east and execute judgments on it.",
+      "themes": ["oracle against a nation", "Moab", "Seir", "contempt for God's people", "judgment on the nations"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "12-14",
+      "about": "Edom took vengeance on Judah; Yahweh will cut off man and beast from Edom, from Teman to Dedan, and lay his vengeance on Edom by Israel's hand.",
+      "themes": ["oracle against a nation", "Edom", "revenge", "God avenges", "judgment on the nations"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "15-17",
+      "about": "The Philistines took vengeance with spite and ancient enmity; Yahweh will cut off the Cherethites and the rest of the coast with great vengeance.",
+      "themes": ["oracle against a nation", "the Philistines", "revenge", "ancient hatred", "God avenges", "knowing that I am Yahweh"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

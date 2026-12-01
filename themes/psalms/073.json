@@ -1,0 +1,42 @@
+{
+  "book": "Psalms",
+  "chapter": 73,
+  "summary": "Asaph nearly slipped from envying the prosperous wicked, until in God's sanctuary he saw their end and found that nearness to God is his good.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "A psalm of Asaph: God is good to the pure in heart, but his own feet almost slipped when he envied the arrogant and saw the peace of the wicked.",
+      "themes": ["God is good", "a pure heart", "nearly falling away", "envy", "the prosperity of the wicked", "doubt"],
+      "people": ["Asaph", "God"],
+      "events": []
+    },
+    {
+      "verses": "4-12",
+      "about": "The wicked have no pangs, are healthy and free of trouble; they wear pride and violence, scoff, speak against heaven, and say God does not know.",
+      "themes": ["the prosperity of the wicked", "pride", "violence", "mockery", "speaking against God", "does God know", "oppression", "wealth", "the people follow the wicked"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "13-16",
+      "about": "In vain he kept his heart clean, struck all day; had he spoken so he would betray God's children; trying to understand it wearied him.",
+      "themes": ["is righteousness in vain", "the innocent suffer", "a clean heart", "God seems unjust", "restraint in speech", "loyalty to God's people", "a hard question"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "17-20",
+      "about": "Then he entered God's sanctuary and understood their end: God sets them on slippery ground; they are swept away in terror like a dream on waking.",
+      "themes": ["the sanctuary", "understanding in God's presence", "the fate of the wicked", "sudden destruction", "slippery places", "like a dream"],
+      "people": ["God", "the Lord"],
+      "events": []
+    },
+    {
+      "verses": "21-28",
+      "about": "He was brutish when bitter, yet God holds his hand, guides him, and will receive him to glory; God is his portion forever; nearness to God is good.",
+      "themes": ["bitterness of spirit", "confession of wrong", "God holds my hand", "God guides", "received into glory", "God is my portion", "desire for God alone", "nearness to God", "God is a refuge", "the unfaithful perish"],
+      "people": ["God", "the Lord Yahweh"],
+      "events": []
+    }
+  ]
+}

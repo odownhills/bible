@@ -1,0 +1,42 @@
+{
+  "book": "Psalms",
+  "chapter": 72,
+  "summary": "A prayer for Solomon that the king may judge with God's justice, defend the poor, rule to the ends of the earth and endure, ending the prayers of David.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Of Solomon: give the king your justice, God; may he judge the poor rightly, crush the oppressor, and be like rain on mown grass; may peace abound.",
+      "themes": ["prayer for the king", "justice", "righteousness", "a king who judges rightly", "defending the poor", "crushing the oppressor", "peace", "rain", "fear of God", "the righteous flourish"],
+      "people": ["Solomon", "God"],
+      "events": []
+    },
+    {
+      "verses": "8-11",
+      "about": "May he rule from sea to sea; enemies lick dust; kings of Tarshish, Sheba and Seba bring tribute; all kings bow and all nations serve him.",
+      "themes": ["rule over the nations", "the ends of the earth", "tribute", "kings bow down", "enemies humbled", "an everlasting kingdom"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "12-14",
+      "about": "For he rescues the needy who cry and the afflicted with no helper; he pities the weak, redeems them from violence; their blood is precious to him.",
+      "themes": ["care for the poor", "the poor and needy", "rescue of the helpless", "pity", "redemption", "violence", "oppression", "the value of life"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "15-17",
+      "about": "Long may he live, given gold of Sheba, prayed for always; may grain abound on the mountains; may his name endure and all nations be blessed in him.",
+      "themes": ["long life", "prayer for the king", "abundance of the land", "harvest", "an enduring name", "blessing to the nations", "gold"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "18-20",
+      "about": "Blessed be Yahweh God of Israel, who alone does wonders; may his glory fill the whole earth; amen; the prayers of David son of Jesse are ended.",
+      "themes": ["blessing God", "wonders", "glory of God", "the whole earth filled", "amen", "the prayers of David"],
+      "people": ["Yahweh", "David", "Jesse"],
+      "events": []
+    }
+  ]
+}

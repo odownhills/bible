@@ -1,0 +1,183 @@
+{
+  "book": "Luke",
+  "chapter": 11,
+  "summary": "Jesus teaches the disciples to pray, answers the charge that he casts out demons by Beelzebul, refuses a sign but Jonah's, speaks of the eye as lamp, and pronounces woes on Pharisees and lawyers.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Asked to teach prayer, Jesus says: Father, hallowed be your name, your kingdom come, give daily bread, forgive our sins, for we forgive, and do not bring us into testing.",
+      "themes": [
+        "the Lord's prayer",
+        "teach us to pray",
+        "God as father",
+        "hallowed be your name",
+        "your kingdom come",
+        "daily bread",
+        "forgiveness",
+        "forgiving others",
+        "temptation"
+      ],
+      "people": [
+        "Jesus",
+        "a disciple",
+        "John"
+      ],
+      "events": [
+        "Jesus teaches the disciples to pray"
+      ]
+    },
+    {
+      "verses": "5-13",
+      "about": "Jesus tells of a friend who knocks at midnight and gets bread for his boldness; ask, seek, knock, for the Father gives the holy spirit to those who ask.",
+      "themes": [
+        "a friend at midnight",
+        "a parable",
+        "persistence in prayer",
+        "ask, seek, knock",
+        "answered prayer",
+        "good gifts from the Father",
+        "the holy spirit given",
+        "God as father"
+      ],
+      "people": [
+        "Jesus",
+        "the Father"
+      ],
+      "events": []
+    },
+    {
+      "verses": "14-23",
+      "about": "Some say he casts out demons by Beelzebul; Jesus says a divided kingdom falls, he casts them out by God's finger, and a stronger one overpowers the strong man.",
+      "themes": [
+        "casting out demons",
+        "Beelzebul",
+        "a kingdom divided",
+        "the finger of God",
+        "the kingdom of God has come",
+        "the strong man overcome",
+        "whoever is not with me",
+        "demanding a sign",
+        "false accusation"
+      ],
+      "people": [
+        "Jesus",
+        "a mute man",
+        "the crowds",
+        "Satan"
+      ],
+      "events": [
+        "Jesus is accused of using Beelzebul"
+      ]
+    },
+    {
+      "verses": "24-26",
+      "about": "An unclean spirit that leaves a man returns with seven worse spirits to the swept house, and the last state is worse than the first.",
+      "themes": [
+        "an unclean spirit returns",
+        "the last state worse",
+        "seven worse spirits",
+        "an empty house"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "27-28",
+      "about": "A woman blesses the womb that bore him; Jesus says rather blessed are those who hear God's word and keep it.",
+      "themes": [
+        "blessed is the one",
+        "hearing and keeping the word",
+        "the word of God",
+        "true blessing"
+      ],
+      "people": [
+        "Jesus",
+        "a woman in the crowd"
+      ],
+      "events": []
+    },
+    {
+      "verses": "29-32",
+      "about": "This evil generation seeks a sign; only Jonah's sign will be given; the queen of the south and the men of Nineveh will condemn it, for one greater is here.",
+      "themes": [
+        "demanding a sign",
+        "the sign of Jonah",
+        "an evil generation",
+        "the queen of the south",
+        "the men of Nineveh repented",
+        "something greater than Solomon",
+        "judgment"
+      ],
+      "people": [
+        "Jesus",
+        "Jonah",
+        "Solomon",
+        "the queen of the south"
+      ],
+      "events": []
+    },
+    {
+      "verses": "33-36",
+      "about": "A lamp is set on a stand; your eye is the lamp of the body, so see that the light in you is not darkness.",
+      "themes": [
+        "a lamp on a stand",
+        "the eye as lamp",
+        "light and darkness",
+        "a body full of light",
+        "a parable"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "37-44",
+      "about": "At a Pharisee's meal Jesus says they clean the outside but are full of greed; woe to them for tithing herbs while neglecting justice and God's love, and loving honor.",
+      "themes": [
+        "clean outside, unclean inside",
+        "greed",
+        "giving to the poor",
+        "tithes",
+        "neglecting justice and love",
+        "love of honor",
+        "woe to the Pharisees",
+        "hypocrisy",
+        "unmarked graves"
+      ],
+      "people": [
+        "Jesus",
+        "a Pharisee"
+      ],
+      "events": [
+        "Jesus rebukes the Pharisees at a meal"
+      ]
+    },
+    {
+      "verses": "45-54",
+      "about": "Woe to lawyers who load burdens, build tombs of prophets their fathers killed, and take away the key of knowledge; the scribes and Pharisees begin to oppose him fiercely.",
+      "themes": [
+        "woe to the lawyers",
+        "heavy burdens",
+        "killing the prophets",
+        "blood of the prophets",
+        "from Abel to Zechariah",
+        "the key of knowledge",
+        "the wisdom of God",
+        "leaders plot against Jesus",
+        "warning against religious leaders"
+      ],
+      "people": [
+        "Jesus",
+        "a lawyer",
+        "the scribes",
+        "the Pharisees",
+        "Abel",
+        "Zechariah"
+      ],
+      "events": []
+    }
+  ]
+}

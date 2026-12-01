@@ -1,0 +1,35 @@
+{
+  "book": "Psalms",
+  "chapter": 74,
+  "summary": "Asaph asks why God has rejected his flock while enemies burn his sanctuary, recalls God's ancient power over sea and creation, and pleads with him to remember his covenant.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "A maskil of Asaph: why have you rejected us forever, God; remember your congregation, the tribe you redeemed, Mount Zion; see the ruin the enemy made.",
+      "themes": ["lament", "rejected by God", "anger of God", "God's flock", "remember your people", "redemption", "Zion", "the sanctuary destroyed"],
+      "people": ["Asaph", "God"],
+      "events": []
+    },
+    {
+      "verses": "4-11",
+      "about": "Enemies roared in the meeting place, smashed its carvings with axes and burned the sanctuary; no signs, no prophet remains; how long, and why does God withhold his hand?",
+      "themes": ["the sanctuary destroyed", "the temple burned", "profaning God's name", "enemies mock God", "no more prophets", "God's silence", "how long", "why does God not act"],
+      "people": ["God"],
+      "events": ["enemies burn the sanctuary"]
+    },
+    {
+      "verses": "12-17",
+      "about": "Yet God is king from of old, working salvation; he split the sea, broke the heads of the sea monsters and Leviathan, made springs, day and night, summer and winter.",
+      "themes": ["God as king", "salvation", "God divides the sea", "Leviathan", "sea monsters", "God as creator", "day and night", "seasons", "remembering God's works"],
+      "people": ["God"],
+      "events": []
+    },
+    {
+      "verses": "18-23",
+      "about": "Remember how the foolish enemy reviles your name; do not forget the afflicted; look to the covenant; arise, God, plead your own cause.",
+      "themes": ["remember, God", "enemies mock God", "a foolish people", "the afflicted", "a dove given to beasts", "look to the covenant", "violence", "the poor and needy", "God's own cause"],
+      "people": ["Yahweh", "God"],
+      "events": []
+    }
+  ]
+}

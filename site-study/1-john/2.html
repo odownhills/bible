@@ -118,6 +118,16 @@ body.lr .toast{bottom:calc(10.5rem + env(safe-area-inset-bottom,0px))}
 .top span{display:flex;gap:1.4rem}
 .btn.tv{background:var(--shade);color:var(--heading);border-color:var(--accent)}
 .btn.tv svg{width:1.15em;height:1.15em;vertical-align:-.2em;margin-right:.4em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.heard-line{font-family:var(--sans);font-size:.8rem;color:var(--text-soft);margin:-1.1rem 0 1.6rem}
+.heard-line a{color:var(--accent)}
+.grid a.was-heard{position:relative;border-color:var(--accent)}
+.grid a span.heard{display:inline;padding:0;border:0;border-radius:0;background:none;color:var(--accent);font-family:var(--sans)}
+.grid.ch a.was-heard{background:var(--shade)}
+.grid.ch a span.heard{position:absolute;top:3px;right:6px;font-size:.6rem;line-height:1}
+.grid:not(.ch) a span.heard{display:block;margin-top:.25rem;font-size:.72rem}
+.tvh a .heard{font-size:.72rem;color:var(--accent);font-family:var(--sans)}
+.tvh a .heard{position:absolute;top:.4rem;left:.4rem;margin:0;padding:.1rem .45rem;border-radius:999px;background:rgba(23,18,35,.85);border:1px solid var(--accent);z-index:1}
+.tvh a.was-heard{position:relative}
 
 .top a.out{color:var(--accent)}
 p.open{color:var(--text-soft);margin:0 0 .5rem}

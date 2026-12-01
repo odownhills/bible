@@ -1,0 +1,28 @@
+{
+  "book": "Psalms",
+  "chapter": 79,
+  "summary": "Asaph laments that nations have defiled God's temple and ruined Jerusalem, and asks God to forgive his people, avenge their blood, and save them for his name's sake.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "A psalm of Asaph: nations have defiled your temple and ruined Jerusalem; your servants' bodies feed the birds, blood flows, none buries them; we are mocked.",
+      "themes": ["lament", "the temple defiled", "Jerusalem in ruins", "unburied dead", "innocent blood", "mocked by others", "shame", "God's inheritance"],
+      "people": ["Asaph", "God"],
+      "events": ["nations defile the temple"]
+    },
+    {
+      "verses": "5-7",
+      "about": "How long, Yahweh, will your jealousy burn; pour out your wrath on the nations that do not know you, who devoured Jacob.",
+      "themes": ["how long", "anger of God", "God's jealousy", "judgment on the nations", "nations that do not know God", "Jacob devoured"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "8-13",
+      "about": "Do not hold former sins against us; help us and atone for our sins for your name's sake; avenge your servants' blood; we, your flock, will praise you.",
+      "themes": ["sins of the fathers", "God's mercy", "atonement", "for the sake of God's name", "where is their God", "revenge", "God sets prisoners free", "God's flock", "thanksgiving", "telling the next generation"],
+      "people": ["God", "the Lord"],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 19,
+  "summary": "David's kindness to the new Ammonite king is taken for spying and his envoys are shamed; the Ammonites hire Arameans, and Joab, Abishai and then David defeat them.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "David sends envoys to comfort Hanun for his father's death; Hanun's princes call them spies, and Hanun shaves them and cuts their garments; David tells them to wait in Jericho.",
+      "themes": [
+        "kindness repaid with insult",
+        "showing kindness",
+        "comfort in mourning",
+        "suspicion",
+        "false accusation",
+        "humiliation",
+        "shame",
+        "Ammon"
+      ],
+      "people": [
+        "Nahash",
+        "Hanun",
+        "David",
+        "the princes of Ammon",
+        "David's envoys"
+      ],
+      "events": [
+        "Hanun shames David's envoys"
+      ]
+    },
+    {
+      "verses": "6-15",
+      "about": "The Ammonites hire Aramean chariots; Joab divides the army with Abishai: be strong for our people and our God's cities, and Yahweh do what is good; the enemy flee.",
+      "themes": [
+        "war",
+        "hired soldiers",
+        "be strong and courageous",
+        "fighting for God's people",
+        "trust in God",
+        "helping one another",
+        "Aram",
+        "Ammon",
+        "victory"
+      ],
+      "people": [
+        "Hanun",
+        "the Ammonites",
+        "the Arameans",
+        "Joab",
+        "Abishai",
+        "Yahweh"
+      ],
+      "events": [
+        "Joab and Abishai defeat Aram and Ammon"
+      ]
+    },
+    {
+      "verses": "16-19",
+      "about": "The Arameans bring forces from beyond the River under Shophach; David crosses the Jordan and defeats them, killing Shophach; Hadadezer's servants make peace and serve David.",
+      "themes": [
+        "war",
+        "victory",
+        "Aram",
+        "making peace",
+        "serving a conqueror",
+        "alliance broken"
+      ],
+      "people": [
+        "the Arameans",
+        "Shophach",
+        "David",
+        "all Israel",
+        "Hadadezer"
+      ],
+      "events": [
+        "David defeats the Arameans",
+        "Hadadezer's servants make peace with David"
+      ]
+    }
+  ]
+}

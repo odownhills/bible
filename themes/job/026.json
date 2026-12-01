@@ -1,0 +1,44 @@
+{
+  "book": "Job",
+  "chapter": 26,
+  "summary": "Job mocks Bildad's useless help, then describes God's power over Sheol, the earth hung on nothing, the clouds, the sea and Rahab, saying these are only the edges of his ways.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Job sarcastically asks how Bildad has helped the powerless and counseled the one without wisdom, and whose spirit has spoken through him.",
+      "themes": [
+        "sarcasm",
+        "worthless comforters",
+        "empty words",
+        "whose spirit speaks"
+      ],
+      "people": [
+        "Job",
+        "Bildad"
+      ],
+      "events": [
+        "Job answers Bildad"
+      ]
+    },
+    {
+      "verses": "5-14",
+      "about": "Job says Sheol lies naked before God, who hangs the earth on nothing, binds water in clouds, stills the sea and pierces Rahab; this is a whisper of his might.",
+      "themes": [
+        "God's power in creation",
+        "Sheol laid bare",
+        "the dead",
+        "the earth hung on nothing",
+        "the boundary of the sea",
+        "God defeats the sea monster",
+        "Rahab",
+        "the edges of God's ways",
+        "God cannot be searched out"
+      ],
+      "people": [
+        "Job",
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}

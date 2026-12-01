@@ -1,0 +1,50 @@
+{
+  "book": "Psalms",
+  "chapter": 63,
+  "summary": "A psalm of David in the wilderness of Judah: he thirsts for God in a dry land, finds God's love better than life, and clings to him while enemies go down.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "In the wilderness of Judah David seeks God, his soul thirsting in a dry land; he has seen God's power in the sanctuary, and God's love is better than life.",
+      "themes": [
+        "longing for God",
+        "thirst for God",
+        "seeking God",
+        "the wilderness",
+        "the sanctuary",
+        "glory of God",
+        "steadfast love",
+        "praise",
+        "lifting hands in prayer",
+        "satisfied in God"
+      ],
+      "people": [
+        "David",
+        "God"
+      ],
+      "events": [
+        "David in the wilderness of Judah"
+      ]
+    },
+    {
+      "verses": "6-11",
+      "about": "He remembers God on his bed through the night watches, sings in the shadow of his wings, and clings to him; those seeking his life will fall; the king rejoices.",
+      "themes": [
+        "meditating at night",
+        "shadow of God's wings",
+        "holding fast to God",
+        "God upholds",
+        "enemies seek his life",
+        "the wicked punished",
+        "the king rejoices in God",
+        "liars silenced"
+      ],
+      "people": [
+        "David",
+        "God",
+        "the king"
+      ],
+      "events": []
+    }
+  ]
+}

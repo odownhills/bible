@@ -1,0 +1,74 @@
+{
+  "book": "Matthew",
+  "chapter": 25,
+  "summary": "Jesus tells of ten virgins awaiting the bridegroom and servants entrusted with talents, then describes the Son of Man judging the nations by how they treated the least.",
+  "sections": [
+    {
+      "verses": "1-13",
+      "about": "Five wise virgins bring oil and five foolish do not; when the bridegroom comes at midnight, the ready go in and the door is shut. Keep awake.",
+      "themes": [
+        "a parable",
+        "the kingdom of heaven",
+        "the bridegroom",
+        "readiness",
+        "wise and foolish",
+        "the shut door",
+        "keep awake",
+        "no one knows the hour",
+        "I do not know you"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": [
+        "the parable of the ten virgins"
+      ]
+    },
+    {
+      "verses": "14-30",
+      "about": "A master entrusts talents to servants; two double them and are praised, but the one who hid his in fear is called wicked and lazy and cast out.",
+      "themes": [
+        "a parable",
+        "faithful servant",
+        "stewardship",
+        "reward for faithfulness",
+        "laziness",
+        "fear",
+        "the joy of the master",
+        "more given to those who have",
+        "outer darkness"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": [
+        "the parable of the talents"
+      ]
+    },
+    {
+      "verses": "31-46",
+      "about": "The Son of Man on his throne separates the nations like sheep and goats; what was done or not done to the least of his brothers was done to him.",
+      "themes": [
+        "final judgment",
+        "sheep and goats",
+        "the Son of Man as king",
+        "feeding the hungry",
+        "hospitality",
+        "visiting the sick and prisoners",
+        "the least of these",
+        "eternal fire",
+        "eternal life",
+        "care for the poor"
+      ],
+      "people": [
+        "Jesus",
+        "the Son of Man",
+        "the Father",
+        "the devil"
+      ],
+      "events": [
+        "the judgment of the nations"
+      ]
+    }
+  ]
+}

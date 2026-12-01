@@ -1,0 +1,35 @@
+{
+  "book": "Psalms",
+  "chapter": 71,
+  "summary": "An aging psalmist who has trusted God from birth asks not to be cast off in old age, and promises to tell God's righteousness to the next generation.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "In Yahweh he takes refuge: be my rock and fortress, rescue me from the wicked; you have been my hope from youth and my support from birth.",
+      "themes": ["God is a refuge", "God is a rock", "God delivers", "trust in God", "hope in God", "God from birth", "a sign to many", "praise all day"],
+      "people": ["Yahweh", "God"],
+      "events": []
+    },
+    {
+      "verses": "9-13",
+      "about": "Do not cast me off in old age when strength fails; enemies say God has forsaken him; God, do not be far; let accusers be shamed.",
+      "themes": ["old age", "fear of being forsaken", "failing strength", "enemies conspire", "God seems far", "a call for haste", "shame on enemies"],
+      "people": ["God"],
+      "events": []
+    },
+    {
+      "verses": "14-21",
+      "about": "He will keep hoping and tell God's righteous deeds; taught from youth, he asks to live to declare God's might to the next generation; God will revive him.",
+      "themes": ["hope in God", "telling God's righteousness", "God taught me from youth", "old age", "telling the next generation", "none like God", "troubles from God", "God revives", "comfort", "the depths of the earth"],
+      "people": ["God", "the Lord Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "22-24",
+      "about": "He will praise God's faithfulness with harp and lyre, the Holy One of Israel; his redeemed soul sings, for those seeking his harm are shamed.",
+      "themes": ["praise", "music in worship", "faithfulness of God", "the Holy One of Israel", "redemption", "joy", "shame on enemies"],
+      "people": ["God"],
+      "events": []
+    }
+  ]
+}

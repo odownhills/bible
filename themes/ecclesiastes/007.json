@@ -1,0 +1,35 @@
+{
+  "book": "Ecclesiastes",
+  "chapter": 7,
+  "summary": "Better sayings prefer mourning to feasting and patience to pride; God makes good and bad days alike; the righteous perish while the wicked live long; no one is righteous; wisdom stays far off.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "A good name is better than oil, and the day of death than birth; better the house of mourning than feasting; the rebuke of the wise beats fools' song.",
+      "themes": ["a good name", "the day of death", "house of mourning", "sorrow better than laughter", "rebuke of the wise", "laughter of fools", "everything is fleeting"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "7-14",
+      "about": "Oppression maddens the wise and a bribe corrupts; patience beats pride; do not long for former days; wisdom preserves life; God makes the good day and the bad.",
+      "themes": ["oppression", "bribery", "the end better than the beginning", "patience over pride", "anger of fools", "longing for the old days", "wisdom protects life", "God sends good and bad days", "what is crooked cannot be straightened"],
+      "people": ["God"],
+      "events": []
+    },
+    {
+      "verses": "15-22",
+      "about": "The righteous perish in their righteousness and the wicked live long; do not be overly righteous or wicked; fear God; no one on earth is righteous and never sins.",
+      "themes": ["the righteous suffer", "the wicked prosper", "God seems unjust", "overly righteous", "fear of God", "wisdom over strength", "no one is righteous", "ignoring what others say", "cursing others"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "23-29",
+      "about": "Qoheleth sought wisdom but it stayed far off; he found the snaring woman bitterer than death, found scarcely one man in a thousand, and that God made humans upright.",
+      "themes": ["wisdom out of reach", "the limits of human knowledge", "searching out the reason", "a snaring woman", "rare uprightness", "God made humans upright", "human schemes", "sayings that seem to conflict"],
+      "people": ["Qoheleth", "God"],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "book": "Psalms",
+  "chapter": 4,
+  "summary": "A psalm of David for the leader, with strings: he asks God to answer, rebukes those who love emptiness, and lies down in peace because Yahweh keeps him safe.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "In a psalm of David for the leader, he asks God to answer, asks men how long they will love emptiness, and tells them not to sin but trust Yahweh.",
+      "themes": [
+        "crying out to God",
+        "God of my righteousness",
+        "loving lies",
+        "shame",
+        "God sets apart the faithful",
+        "be angry and do not sin",
+        "right sacrifices",
+        "trust in God"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-8",
+      "about": "Many ask who will show them good; David asks for the light of Yahweh's face, has joy beyond a rich harvest, and sleeps in peace, kept safe by Yahweh.",
+      "themes": [
+        "the light of God's face",
+        "joy from God",
+        "joy greater than plenty",
+        "sleeping in safety",
+        "peace",
+        "God alone keeps safe"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

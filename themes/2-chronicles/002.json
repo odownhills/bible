@@ -1,0 +1,80 @@
+{
+  "book": "2 Chronicles",
+  "chapter": 2,
+  "summary": "Solomon prepares to build Yahweh's house, asks Huram king of Tyre for timber and a skilled worker, and Huram agrees, blessing Yahweh.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "Solomon resolves to build a house for Yahweh's name and a royal house, and counts out carriers, stonecutters and overseers.",
+      "themes": [
+        "building the temple",
+        "the name of God",
+        "forced labor",
+        "preparation"
+      ],
+      "people": [
+        "Solomon"
+      ],
+      "events": []
+    },
+    {
+      "verses": "3-10",
+      "about": "Solomon writes Huram: the house is great because God is great, though heaven cannot contain him; he asks for a craftsman and timber, offering grain, wine and oil.",
+      "themes": [
+        "building the temple",
+        "greatness of God",
+        "heaven cannot contain God",
+        "incense",
+        "continual offering",
+        "skilled workers",
+        "humility",
+        "covenant between peoples"
+      ],
+      "people": [
+        "Solomon",
+        "Huram"
+      ],
+      "events": [
+        "Solomon asks Huram for help"
+      ]
+    },
+    {
+      "verses": "11-16",
+      "about": "Huram answers in writing, blessing Yahweh who made heaven and earth for giving David a wise son, and sends Huram-abi, son of a Danite woman, with timber by sea.",
+      "themes": [
+        "a true word from an outsider",
+        "blessing God",
+        "God the creator",
+        "wisdom",
+        "skill as God's gift",
+        "craftsmanship",
+        "love of God for his people"
+      ],
+      "people": [
+        "Huram",
+        "Huram-abi",
+        "Solomon",
+        "David"
+      ],
+      "events": [
+        "Huram sends a skilled worker"
+      ]
+    },
+    {
+      "verses": "17-18",
+      "about": "Solomon counts the strangers in the land and sets them as carriers, stonecutters and overseers.",
+      "themes": [
+        "the stranger",
+        "forced labor",
+        "counting the people",
+        "a census"
+      ],
+      "people": [
+        "Solomon"
+      ],
+      "events": [
+        "Solomon counts the strangers"
+      ]
+    }
+  ]
+}

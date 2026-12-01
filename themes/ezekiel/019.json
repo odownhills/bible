@@ -1,0 +1,44 @@
+{
+  "book": "Ezekiel",
+  "chapter": 19,
+  "summary": "A lament for the princes of Israel: a lioness's cubs are caught and taken to Egypt and Babylon, and a fruitful vine is uprooted, burned and replanted in the desert.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "A lament: a lioness raised a cub who learned to devour people and was led in hooks to Egypt; a second cub was brought to Babylon's king.",
+      "themes": [
+        "lament",
+        "a lion",
+        "kings of Judah",
+        "exile to Babylon",
+        "captivity in Egypt",
+        "violent rulers",
+        "a net and hooks",
+        "fall of a king"
+      ],
+      "people": [
+        "Ezekiel",
+        "the king of Babylon"
+      ],
+      "events": [
+        "a king of Judah taken to Egypt",
+        "a king of Judah taken to Babylon"
+      ]
+    },
+    {
+      "verses": "10-14",
+      "about": "Your mother was a fruitful vine with strong branches for scepters; torn up in fury, dried by the east wind and burned, she is now planted in the wilderness.",
+      "themes": [
+        "lament",
+        "the vine",
+        "the east wind",
+        "fire",
+        "exile",
+        "no scepter to rule",
+        "glory brought low"
+      ],
+      "people": [],
+      "events": []
+    }
+  ]
+}

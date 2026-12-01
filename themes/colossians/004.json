@@ -1,0 +1,19 @@
+{
+  "book": "Colossians",
+  "chapter": 4,
+  "summary": "Paul tells masters to treat slaves justly, asks for prayer that God open a door for the word, urges wise and gracious speech toward outsiders, and sends Tychicus and Onesimus with greetings from his coworkers.",
+  "sections": [
+    {"verses": "1", "about": "Masters, give your slaves what is just and fair, knowing you also have a Master in heaven.",
+     "themes": ["slaves and masters", "fairness", "justice", "a master in heaven"],
+     "people": ["the Lord"],
+     "events": []},
+    {"verses": "2-6", "about": "Devote yourselves to prayer with thanksgiving; pray God opens a door for the word; walk wisely toward outsiders, with speech always gracious and seasoned with salt.",
+     "themes": ["prayer", "watchfulness", "thanksgiving", "an open door for the word", "the mystery of Christ", "imprisonment", "walking wisely", "redeeming the time", "gracious speech", "salt"],
+     "people": ["Paul", "God", "Christ"],
+     "events": []},
+    {"verses": "7-18", "about": "Tychicus and Onesimus bring news; Aristarchus, Mark, Jesus Justus, Epaphras, Luke and Demas greet them; exchange letters with Laodicea; Archippus must fulfill his ministry; Paul signs.",
+     "themes": ["sending a messenger", "greetings", "fellow workers", "prayer for believers", "a church in a house", "reading a letter aloud", "fulfilling a ministry", "remember my chains", "grace"],
+     "people": ["Paul", "Tychicus", "Onesimus", "Aristarchus", "Mark", "Barnabas", "Jesus called Justus", "Epaphras", "Luke", "Demas", "Nympha", "Archippus"],
+     "events": ["Paul sends Tychicus", "Paul writes with his own hand"]}
+  ]
+}

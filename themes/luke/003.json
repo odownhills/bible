@@ -1,0 +1,158 @@
+{
+  "book": "Luke",
+  "chapter": 3,
+  "summary": "John preaches a baptism of repentance, tells crowds, tax collectors and soldiers how to live, points to one mightier, and is imprisoned by Herod; Jesus is baptized, and his genealogy runs to Adam.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "In Tiberius' fifteenth year God's word comes to John son of Zechariah, who preaches a baptism of repentance for forgiveness, as Isaiah wrote of a voice in the wilderness.",
+      "themes": [
+        "the word of God comes",
+        "baptism of repentance",
+        "forgiveness of sins",
+        "a voice in the wilderness",
+        "preparing the way of the Lord",
+        "all flesh sees God's salvation",
+        "Scripture fulfilled",
+        "rulers of the time"
+      ],
+      "people": [
+        "John",
+        "Zechariah",
+        "Tiberius Caesar",
+        "Pontius Pilate",
+        "Herod",
+        "Philip",
+        "Lysanias",
+        "Annas",
+        "Caiaphas",
+        "Isaiah"
+      ],
+      "events": [
+        "John begins to preach"
+      ]
+    },
+    {
+      "verses": "7-9",
+      "about": "John calls the crowds a brood of vipers: bear fruit worthy of repentance, do not trust in having Abraham as father, for the axe is at the root.",
+      "themes": [
+        "brood of vipers",
+        "the coming wrath",
+        "fruit worthy of repentance",
+        "false security",
+        "children of Abraham",
+        "the axe at the root",
+        "warning before judgment",
+        "fire"
+      ],
+      "people": [
+        "John",
+        "the crowds"
+      ],
+      "events": []
+    },
+    {
+      "verses": "10-14",
+      "about": "Asked what to do, John tells the crowds to share coats and food, tax collectors to take no more than ordered, and soldiers not to extort but be content.",
+      "themes": [
+        "what shall we do",
+        "sharing with the needy",
+        "generosity",
+        "honest dealing",
+        "tax collectors",
+        "soldiers",
+        "no extortion",
+        "contentment with wages",
+        "repentance"
+      ],
+      "people": [
+        "John",
+        "the crowds",
+        "tax collectors",
+        "soldiers"
+      ],
+      "events": []
+    },
+    {
+      "verses": "15-18",
+      "about": "People wonder if John is the Christ; he says one mightier comes who will baptize with the holy spirit and fire and burn the chaff with unquenchable fire.",
+      "themes": [
+        "is this the Christ",
+        "one mightier is coming",
+        "unworthy to untie his sandals",
+        "baptism with the holy spirit",
+        "baptism with fire",
+        "wheat and chaff",
+        "unquenchable fire",
+        "good news preached"
+      ],
+      "people": [
+        "John",
+        "the people"
+      ],
+      "events": []
+    },
+    {
+      "verses": "19-20",
+      "about": "Rebuked by John over Herodias, his brother's wife, and all his evils, Herod adds this to them all: he shuts John in prison.",
+      "themes": [
+        "a prophet confronts a king",
+        "rebuke",
+        "John imprisoned",
+        "unlawful marriage",
+        "adding sin to sin"
+      ],
+      "people": [
+        "Herod the tetrarch",
+        "Herodias",
+        "John"
+      ],
+      "events": [
+        "Herod imprisons John"
+      ]
+    },
+    {
+      "verses": "21-22",
+      "about": "When Jesus has been baptized and is praying, heaven opens, the holy spirit descends on him like a dove, and a voice says, You are my beloved Son.",
+      "themes": [
+        "the baptism of Jesus",
+        "heaven opened",
+        "the spirit like a dove",
+        "a voice from heaven",
+        "my beloved Son",
+        "God is pleased",
+        "prayer"
+      ],
+      "people": [
+        "Jesus",
+        "the holy spirit",
+        "the voice from heaven"
+      ],
+      "events": [
+        "Jesus is baptized"
+      ]
+    },
+    {
+      "verses": "23-38",
+      "about": "Jesus, about thirty, son as was thought of Joseph, is traced back through David, Judah, Abraham and Noah to Adam, son of God.",
+      "themes": [
+        "genealogy",
+        "family list",
+        "the line of David",
+        "son of Abraham",
+        "son of Adam",
+        "son of God",
+        "supposed son of Joseph"
+      ],
+      "people": [
+        "Jesus",
+        "Joseph",
+        "David",
+        "Abraham",
+        "Noah",
+        "Adam"
+      ],
+      "events": []
+    }
+  ]
+}

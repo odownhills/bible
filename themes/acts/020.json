@@ -1,0 +1,135 @@
+{
+  "book": "Acts",
+  "chapter": 20,
+  "summary": "Paul travels through Macedonia and Greece, raises Eutychus at Troas, and at Miletus bids farewell to the Ephesian elders, warning of wolves and telling them to shepherd God's church.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "After the uproar Paul goes through Macedonia to Greece; a Jewish plot turns him back through Macedonia; they sail from Philippi after Unleavened Bread to Troas.",
+      "themes": [
+        "encouragement",
+        "a plot to kill",
+        "travel companions",
+        "journey",
+        "unleavened bread"
+      ],
+      "people": [
+        "Paul",
+        "Sopater",
+        "Aristarchus",
+        "Secundus",
+        "Gaius of Derbe",
+        "Timothy",
+        "Tychicus",
+        "Trophimus"
+      ],
+      "events": [
+        "Paul travels through Macedonia and Greece"
+      ]
+    },
+    {
+      "verses": "7-12",
+      "about": "On the first day of the week they gather to break bread; Paul talks until midnight, and Eutychus falls asleep and drops dead; Paul embraces him and he lives.",
+      "themes": [
+        "the first day of the week",
+        "breaking bread",
+        "a long sermon",
+        "falling asleep",
+        "raised from the dead",
+        "comfort"
+      ],
+      "people": [
+        "Paul",
+        "Eutychus"
+      ],
+      "events": [
+        "Eutychus falls from the window",
+        "Paul raises Eutychus"
+      ]
+    },
+    {
+      "verses": "13-16",
+      "about": "They sail by Assos, Mitylene, Chios and Samos to Miletus; Paul bypasses Ephesus, hurrying to be in Jerusalem by Pentecost.",
+      "themes": [
+        "journey",
+        "haste",
+        "Pentecost"
+      ],
+      "people": [
+        "Paul"
+      ],
+      "events": [
+        "the voyage to Miletus"
+      ]
+    },
+    {
+      "verses": "17-27",
+      "about": "Paul reminds the Ephesian elders how he served with humility and tears; bound by the spirit he goes to Jerusalem facing chains, innocent of everyone's blood.",
+      "themes": [
+        "serving with humility",
+        "tears",
+        "repentance and faith",
+        "led by the spirit",
+        "chains foretold",
+        "finishing the course",
+        "the gospel of grace",
+        "the kingdom of God",
+        "innocent of their blood",
+        "the whole counsel of God",
+        "a farewell speech"
+      ],
+      "people": [
+        "Paul",
+        "the elders of Ephesus",
+        "the holy spirit",
+        "the Lord Jesus"
+      ],
+      "events": [
+        "Paul's farewell to the Ephesian elders"
+      ]
+    },
+    {
+      "verses": "28-35",
+      "about": "He charges them to shepherd God's church bought with his own blood, warns of savage wolves, and recalls working to help the weak: it is more blessed to give.",
+      "themes": [
+        "shepherds of the church",
+        "God as shepherd",
+        "the church bought with blood",
+        "savage wolves",
+        "false teachers",
+        "be watchful",
+        "the word of his grace",
+        "not coveting silver",
+        "working with one's hands",
+        "help the weak",
+        "more blessed to give"
+      ],
+      "people": [
+        "Paul",
+        "the elders of Ephesus",
+        "the holy spirit",
+        "God",
+        "the Lord Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "36-38",
+      "about": "Paul kneels and prays with them all; they weep and kiss him, grieving most that they will not see his face again, and take him to the ship.",
+      "themes": [
+        "prayer",
+        "weeping",
+        "farewell",
+        "grief",
+        "never to see again"
+      ],
+      "people": [
+        "Paul",
+        "the elders of Ephesus"
+      ],
+      "events": [
+        "Paul parts from the elders at Miletus"
+      ]
+    }
+  ]
+}

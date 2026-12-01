@@ -1,0 +1,219 @@
+{
+  "book": "Luke",
+  "chapter": 9,
+  "summary": "Jesus sends out the twelve, feeds five thousand, is confessed by Peter as God's Christ, foretells his death, is transfigured, heals a boy, teaches about greatness, is refused by Samaritans, and tests would-be followers.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Jesus gives the twelve power over demons and disease and sends them to preach the kingdom and heal, taking nothing for the journey.",
+      "themes": [
+        "sending out the twelve",
+        "authority over demons",
+        "healing",
+        "preaching the kingdom of God",
+        "taking nothing for the road",
+        "shaking off the dust",
+        "hospitality"
+      ],
+      "people": [
+        "Jesus",
+        "the twelve"
+      ],
+      "events": [
+        "Jesus sends out the twelve"
+      ]
+    },
+    {
+      "verses": "7-9",
+      "about": "Herod is perplexed as some say John is raised, others Elijah or a prophet; he beheaded John, so who is this, and he seeks to see him.",
+      "themes": [
+        "who is Jesus",
+        "Herod perplexed",
+        "John beheaded",
+        "Elijah",
+        "a prophet risen"
+      ],
+      "people": [
+        "Herod the tetrarch",
+        "John",
+        "Elijah"
+      ],
+      "events": []
+    },
+    {
+      "verses": "10-17",
+      "about": "At Bethsaida Jesus welcomes the crowds, then blesses five loaves and two fish; five thousand men eat and are filled, and twelve baskets are left.",
+      "themes": [
+        "feeding the five thousand",
+        "you give them something to eat",
+        "five loaves and two fish",
+        "God provides",
+        "abundance",
+        "blessing the bread",
+        "compassion for the crowds"
+      ],
+      "people": [
+        "Jesus",
+        "the apostles",
+        "the twelve",
+        "the crowds"
+      ],
+      "events": [
+        "Jesus feeds five thousand"
+      ]
+    },
+    {
+      "verses": "18-22",
+      "about": "After praying, Jesus asks who they say he is; Peter says the Christ of God, and Jesus orders silence: the Son of Man must suffer, die and be raised.",
+      "themes": [
+        "who is Jesus",
+        "the Christ of God",
+        "keeping the messiah secret",
+        "death foretold",
+        "rising on the third day",
+        "suffering of the messiah",
+        "rejected by the elders"
+      ],
+      "people": [
+        "Jesus",
+        "Peter",
+        "the disciples"
+      ],
+      "events": [
+        "Peter confesses Jesus as the Christ",
+        "Jesus foretells his death"
+      ]
+    },
+    {
+      "verses": "23-27",
+      "about": "Followers must deny themselves and take up the cross daily; losing life for him saves it, and the Son of Man will be ashamed of those ashamed of him.",
+      "themes": [
+        "take up the cross",
+        "denying oneself",
+        "losing life to find it",
+        "the worth of a soul",
+        "ashamed of Jesus",
+        "the coming of the Son",
+        "seeing the kingdom of God",
+        "following Jesus"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "28-36",
+      "about": "Praying on a mountain, Jesus shines; Moses and Elijah speak of his departure in Jerusalem, and a voice says, This is my chosen Son, listen to him.",
+      "themes": [
+        "the transfiguration",
+        "glory of Jesus",
+        "Moses and Elijah",
+        "his departure in Jerusalem",
+        "a voice from the cloud",
+        "my chosen Son",
+        "listen to him",
+        "prayer",
+        "the cloud",
+        "fear"
+      ],
+      "people": [
+        "Jesus",
+        "Peter",
+        "John",
+        "James",
+        "Moses",
+        "Elijah",
+        "the voice from the cloud"
+      ],
+      "events": [
+        "Jesus is transfigured"
+      ]
+    },
+    {
+      "verses": "37-45",
+      "about": "A father begs for his only son seized by a spirit the disciples could not cast out; Jesus rebukes the faithless generation, heals the boy, and again foretells his betrayal.",
+      "themes": [
+        "casting out demons",
+        "an only son",
+        "a faithless generation",
+        "disciples fail",
+        "the majesty of God",
+        "betrayal foretold",
+        "disciples fail to understand",
+        "healing"
+      ],
+      "people": [
+        "Jesus",
+        "a father",
+        "his son",
+        "the disciples",
+        "the crowd"
+      ],
+      "events": [
+        "Jesus heals a boy with a spirit"
+      ]
+    },
+    {
+      "verses": "46-50",
+      "about": "The disciples argue who is greatest; Jesus sets a child beside him: whoever welcomes this child welcomes him, and the least is great; one not against you is for you.",
+      "themes": [
+        "who is the greatest",
+        "welcoming a child",
+        "the least is great",
+        "humility",
+        "in my name",
+        "rivalry",
+        "whoever is not against you"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "John",
+        "a child"
+      ],
+      "events": [
+        "the disciples argue who is greatest"
+      ]
+    },
+    {
+      "verses": "51-56",
+      "about": "Jesus sets his face to go to Jerusalem; a Samaritan village will not receive him, and when James and John want fire from heaven, he rebukes them.",
+      "themes": [
+        "setting his face to Jerusalem",
+        "the time of his taking up",
+        "Samaritans reject Jesus",
+        "fire from heaven",
+        "rebuke",
+        "revenge refused"
+      ],
+      "people": [
+        "Jesus",
+        "James",
+        "John",
+        "Samaritans"
+      ],
+      "events": [
+        "a Samaritan village rejects Jesus"
+      ]
+    },
+    {
+      "verses": "57-62",
+      "about": "To would-be followers Jesus says the Son of Man has nowhere to lay his head, let the dead bury their dead, and none who look back are fit.",
+      "themes": [
+        "the cost of following Jesus",
+        "nowhere to lay his head",
+        "let the dead bury the dead",
+        "no looking back",
+        "fit for the kingdom of God",
+        "following Jesus",
+        "proclaiming the kingdom"
+      ],
+      "people": [
+        "Jesus",
+        "would-be followers"
+      ],
+      "events": []
+    }
+  ]
+}

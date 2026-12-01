@@ -1,0 +1,80 @@
+{
+  "book": "2 Samuel",
+  "chapter": 21,
+  "summary": "A famine for Saul's bloodguilt toward the Gibeonites ends after seven of Saul's descendants are hanged and the bones of Saul and Jonathan buried; David's men kill four Philistine giants.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "Yahweh says a three-year famine is for Saul's killing of the Gibeonites, sworn to be spared; David hands over seven of Saul's sons, sparing Mephibosheth, to be hanged.",
+      "themes": [
+        "famine",
+        "bloodguilt",
+        "a broken oath",
+        "seeking God's face",
+        "atonement",
+        "sins of fathers on children",
+        "keeping one's word",
+        "death of sons"
+      ],
+      "people": [
+        "Yahweh",
+        "David",
+        "the Gibeonites",
+        "Saul",
+        "Mephibosheth"
+      ],
+      "events": [
+        "Saul's sons are handed to the Gibeonites"
+      ]
+    },
+    {
+      "verses": "10-14",
+      "about": "Rizpah guards the bodies from birds and beasts until rain; David buries them with the bones of Saul and Jonathan, and God answers prayer for the land.",
+      "themes": [
+        "a mother's vigil",
+        "mourning",
+        "faithfulness",
+        "burial",
+        "honoring the dead",
+        "God answers prayer for the land",
+        "rain"
+      ],
+      "people": [
+        "Rizpah",
+        "David",
+        "the men of Jabesh-gilead",
+        "God"
+      ],
+      "events": [
+        "Rizpah guards the bodies",
+        "David buries Saul's bones"
+      ]
+    },
+    {
+      "verses": "15-22",
+      "about": "In wars with the Philistines, David grows weary and Abishai saves him; his men swear he will not go out again; four descendants of the giants fall to David's servants.",
+      "themes": [
+        "the Philistines",
+        "giants",
+        "a weary king",
+        "the lamp of Israel",
+        "rescue in battle",
+        "defying Israel",
+        "war"
+      ],
+      "people": [
+        "David",
+        "Abishai",
+        "Ishbi-benob",
+        "Sibbecai",
+        "Elhanan",
+        "Jonathan son of Shimei",
+        "Goliath"
+      ],
+      "events": [
+        "Abishai saves David",
+        "four giants are killed"
+      ]
+    }
+  ]
+}

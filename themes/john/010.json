@@ -1,0 +1,121 @@
+{
+  "book": "John",
+  "chapter": 10,
+  "summary": "Jesus says he is the door and the good shepherd who lays down his life for the sheep; at the Dedication he says he and the Father are one, and the Jews try to stone him.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "The shepherd enters by the door, calls his own sheep by name and leads them out; they know his voice and flee from strangers; the hearers do not understand.",
+      "themes": [
+        "sheep and shepherd",
+        "thieves and robbers",
+        "the door",
+        "knowing his voice",
+        "called by name",
+        "following the shepherd",
+        "a figure of speech",
+        "not understanding"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "7-18",
+      "about": "Jesus is the door and the good shepherd who lays down his life for the sheep, unlike the hired man; he lays it down to take it again.",
+      "themes": [
+        "I am the door",
+        "I am the good shepherd",
+        "God as shepherd",
+        "abundant life",
+        "laying down his life",
+        "the hired man",
+        "knowing his own",
+        "other sheep",
+        "one flock, one shepherd",
+        "taking life up again",
+        "the Father loves the Son"
+      ],
+      "people": [
+        "Jesus",
+        "the Father"
+      ],
+      "events": []
+    },
+    {
+      "verses": "19-21",
+      "about": "The Jews are divided again; some say he has a demon and is mad, others that a demon cannot open the eyes of the blind.",
+      "themes": [
+        "division over Jesus",
+        "accused of a demon",
+        "healing the blind"
+      ],
+      "people": [
+        "the Jews"
+      ],
+      "events": []
+    },
+    {
+      "verses": "22-30",
+      "about": "At the Dedication they demand to know plainly if he is the Christ; his works testify, no one snatches his sheep, and he and the Father are one.",
+      "themes": [
+        "are you the Christ",
+        "works that testify",
+        "unbelief",
+        "my sheep hear my voice",
+        "eternal life",
+        "no one can snatch them",
+        "the hand of the Father",
+        "I and the Father are one",
+        "feast of Dedication"
+      ],
+      "people": [
+        "Jesus",
+        "the Jews",
+        "the Father"
+      ],
+      "events": []
+    },
+    {
+      "verses": "31-39",
+      "about": "They take up stones for blasphemy, a man making himself God; he cites 'You are gods,' Scripture cannot be broken, and says believe the works; they try to seize him.",
+      "themes": [
+        "attempted stoning",
+        "charge of blasphemy",
+        "making himself God",
+        "you are gods",
+        "Scripture cannot be broken",
+        "Son of God",
+        "consecrated and sent",
+        "believe the works",
+        "the Father in me",
+        "Jesus escapes"
+      ],
+      "people": [
+        "Jesus",
+        "the Jews",
+        "the Father"
+      ],
+      "events": [
+        "the Jews try to stone Jesus"
+      ]
+    },
+    {
+      "verses": "40-42",
+      "about": "Jesus goes back across the Jordan where John baptized; many say John did no sign but all he said about him was true, and many believe.",
+      "themes": [
+        "John's testimony true",
+        "John did no sign",
+        "many believe",
+        "withdrawal"
+      ],
+      "people": [
+        "Jesus",
+        "John",
+        "the crowds"
+      ],
+      "events": []
+    }
+  ]
+}

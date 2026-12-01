@@ -1,0 +1,74 @@
+{
+  "book": "2 Samuel",
+  "chapter": 1,
+  "summary": "An Amalekite brings David news of Saul's death and claims he killed him; David has him put to death and laments Saul and Jonathan.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "An Amalekite from Saul's camp reports that Saul and Jonathan are dead and says he killed Saul at his request, bringing David his crown.",
+      "themes": [
+        "news of defeat",
+        "death of a king",
+        "death of Jonathan",
+        "Amalek",
+        "a messenger's report",
+        "a self-serving story",
+        "a crown",
+        "torn clothes and dust"
+      ],
+      "people": [
+        "David",
+        "the Amalekite",
+        "Saul"
+      ],
+      "events": [
+        "an Amalekite brings news of Saul's death"
+      ]
+    },
+    {
+      "verses": "11-16",
+      "about": "David and his men tear their clothes, mourn and fast; David asks why the man was not afraid to strike Yahweh's anointed and has him killed.",
+      "themes": [
+        "mourning",
+        "weeping",
+        "fasting",
+        "Yahweh's anointed",
+        "not touching the anointed",
+        "his blood on his own head",
+        "condemned by his own words",
+        "death penalty"
+      ],
+      "people": [
+        "David",
+        "the Amalekite",
+        "David's men"
+      ],
+      "events": [
+        "David executes the Amalekite"
+      ]
+    },
+    {
+      "verses": "17-27",
+      "about": "David's lament over Saul and Jonathan, written in the book of Jashar: how the mighty have fallen; do not tell it in Gath; Jonathan's love was wonderful to him.",
+      "themes": [
+        "lament",
+        "how the mighty have fallen",
+        "death of a king",
+        "death of Jonathan",
+        "love between friends",
+        "the book of Jashar",
+        "joy of enemies",
+        "a curse on the land",
+        "the daughters of Israel"
+      ],
+      "people": [
+        "David",
+        "Saul",
+        "Jonathan"
+      ],
+      "events": [
+        "David laments Saul and Jonathan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "book": "Job",
+  "chapter": 1,
+  "summary": "Blameless Job is rich and devout; the adversary claims Job fears God only for gain, and Yahweh lets him strike all Job has, yet Job blesses Yahweh's name.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Job of Uz is blameless and upright, fears God, has seven sons, three daughters and great wealth, and offers burnt offerings in case his children cursed God.",
+      "themes": ["a blameless man", "fear of God", "wealth", "a faithful outsider", "burnt offering", "a father's care", "sin in the heart"],
+      "people": ["Job", "Job's sons", "Job's daughters"],
+      "events": ["Job offers for his children"]
+    },
+    {
+      "verses": "6-12",
+      "about": "The sons of God come before Yahweh; the adversary asks whether Job fears God for nothing, and Yahweh puts all Job has in his hand but not Job himself.",
+      "themes": ["the heavenly court", "the adversary", "serving God for gain", "testing a person", "God's hedge of protection", "God permits suffering", "is it for nothing"],
+      "people": ["Yahweh", "the adversary", "the sons of God", "Job"],
+      "events": ["the adversary challenges Yahweh over Job"]
+    },
+    {
+      "verses": "13-19",
+      "about": "In one day messengers report Job's oxen and donkeys taken by Sabeans, sheep burned by fire of God, camels taken by Chaldeans, and his children killed by a wind.",
+      "themes": ["sudden disaster", "loss of wealth", "death of children", "raiders", "fire from God", "a great wind", "messengers of bad news", "innocent suffering"],
+      "people": ["Job", "the messengers", "the Sabeans", "the Chaldeans"],
+      "events": ["Job loses his children and wealth"]
+    },
+    {
+      "verses": "20-22",
+      "about": "Job tears his robe, shaves his head and worships: naked I came and naked I return; Yahweh gave, Yahweh took, blessed be his name. He does not sin.",
+      "themes": ["mourning", "worship in suffering", "Yahweh gives and takes", "blessing God", "accepting God's will", "integrity", "naked we come and go"],
+      "people": ["Job", "Yahweh"],
+      "events": ["Job blesses Yahweh in his loss"]
+    }
+  ]
+}

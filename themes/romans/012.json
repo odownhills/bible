@@ -1,0 +1,23 @@
+{
+  "book": "Romans",
+  "chapter": 12,
+  "summary": "Paul urges believers to offer themselves as living sacrifices, use their different gifts as one body, love sincerely, bless persecutors, and overcome evil with good instead of taking revenge.",
+  "sections": [
+    {"verses": "1-2", "about": "By God's mercies, present your bodies as a living sacrifice, holy and pleasing; do not be conformed to this age but transformed by renewing the mind to discern God's will.",
+     "themes": ["a living sacrifice", "worship", "presenting oneself to God", "not conformed to this age", "a renewed mind", "the will of God", "God's mercy"],
+     "people": ["God", "the brothers"],
+     "events": []},
+    {"verses": "3-8", "about": "Do not think too highly of yourself; as one body has many members, so we are one body in Christ with differing gifts: prophecy, service, teaching, encouragement, giving, leading, mercy.",
+     "themes": ["humility", "measure of faith", "one body many members", "the body of Christ", "spiritual gifts", "prophecy", "serving others", "teaching", "generosity", "mercy"],
+     "people": ["Paul", "God", "Christ"],
+     "events": []},
+    {"verses": "9-13", "about": "Let love be genuine; hate evil, cling to good, love one another as family, be zealous in spirit, rejoice in hope, endure affliction, pray, share with saints, pursue hospitality.",
+     "themes": ["love without hypocrisy", "hating evil", "brotherly love", "honoring one another", "laziness", "serving the Lord", "joy in hope", "endurance", "prayer", "hospitality"],
+     "people": ["the Lord", "the saints"],
+     "events": []},
+    {"verses": "14-21", "about": "Bless persecutors; rejoice and weep with others; live in harmony and humility; repay no one evil for evil; leave vengeance to God; feed your enemy; overcome evil with good.",
+     "themes": ["blessing persecutors", "weeping with those who weep", "humility", "not repaying evil for evil", "peace with all", "revenge", "vengeance belongs to God", "kindness to an enemy", "overcoming evil with good"],
+     "people": ["the Lord"],
+     "events": []}
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "book": "Psalms",
+  "chapter": 24,
+  "summary": "A psalm of David: the earth is Yahweh's; only the clean of hands and pure of heart may ascend his mountain; the gates are told to open for the King of glory.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "The earth is Yahweh's; who may ascend his holy mountain? One with clean hands and a pure heart, who does not swear deceitfully; he receives blessing.",
+      "themes": [
+        "the earth is the Lord's",
+        "God the creator",
+        "who may approach God",
+        "clean hands and pure heart",
+        "swearing falsely",
+        "blessing",
+        "seeking God's face"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "7-10",
+      "about": "Lift up your heads, you gates, that the King of glory may come in; who is the King of glory? Yahweh, strong and mighty in battle, Yahweh of hosts.",
+      "themes": [
+        "Yahweh is king",
+        "glory of God",
+        "gates open",
+        "Yahweh fights for his people",
+        "Yahweh of hosts",
+        "God enters his city"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

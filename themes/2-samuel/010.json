@@ -1,0 +1,72 @@
+{
+  "book": "2 Samuel",
+  "chapter": 10,
+  "summary": "Hanun of Ammon humiliates David's envoys; the Ammonites hire Arameans, and Joab and Abishai, then David himself, defeat them until Aram makes peace with Israel.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "David sends comforters to Hanun, but his officials call them spies, and he shaves half their beards and cuts their garments; David lets them wait in Jericho.",
+      "themes": [
+        "kindness rejected",
+        "suspicion",
+        "humiliation of envoys",
+        "shame",
+        "comfort in mourning",
+        "kindness remembered"
+      ],
+      "people": [
+        "David",
+        "Hanun",
+        "the officials of Ammon",
+        "David's servants"
+      ],
+      "events": [
+        "Hanun humiliates David's envoys"
+      ]
+    },
+    {
+      "verses": "6-14",
+      "about": "The Ammonites hire Arameans; facing battle on two sides, Joab splits the army with Abishai, urges courage for their people and the cities of God, and both enemies flee.",
+      "themes": [
+        "war",
+        "Ammon",
+        "Aram",
+        "mercenaries",
+        "be strong and courageous",
+        "God does what seems good",
+        "brothers helping each other",
+        "victory"
+      ],
+      "people": [
+        "Joab",
+        "Abishai",
+        "the Ammonites",
+        "the Arameans"
+      ],
+      "events": [
+        "Joab defeats the Ammonites and Arameans"
+      ]
+    },
+    {
+      "verses": "15-19",
+      "about": "Hadadezer gathers Arameans from beyond the River; David crosses the Jordan to Helam, defeats them and kills Shobach, and Hadadezer's vassals make peace and serve Israel.",
+      "themes": [
+        "war",
+        "Aram",
+        "victory",
+        "death of a commander",
+        "suing for peace",
+        "the nations subdued"
+      ],
+      "people": [
+        "Hadadezer",
+        "Shobach",
+        "David",
+        "the Arameans"
+      ],
+      "events": [
+        "David defeats Aram at Helam"
+      ]
+    }
+  ]
+}

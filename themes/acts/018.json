@@ -1,0 +1,116 @@
+{
+  "book": "Acts",
+  "chapter": 18,
+  "summary": "In Corinth Paul works with Aquila and Priscilla, turns to the Gentiles, is encouraged by the Lord in a vision, and Gallio dismisses the Jews' charge; Paul returns to Antioch, and Priscilla and Aquila teach Apollos.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "In Corinth Paul stays with Aquila and Priscilla, Jews expelled from Rome by Claudius, working with them as tentmakers and reasoning in the synagogue every sabbath.",
+      "themes": [
+        "tentmaking",
+        "working with one's hands",
+        "Jews expelled from Rome",
+        "hospitality",
+        "reasoning in the synagogue"
+      ],
+      "people": [
+        "Paul",
+        "Aquila",
+        "Priscilla",
+        "Claudius"
+      ],
+      "events": [
+        "Paul meets Aquila and Priscilla"
+      ]
+    },
+    {
+      "verses": "5-11",
+      "about": "Opposed by the Jews, Paul says their blood is on their heads and turns to the Gentiles; Crispus believes; the Lord in a vision tells him not to fear.",
+      "themes": [
+        "testifying that Jesus is the Christ",
+        "opposition to the message",
+        "your blood on your heads",
+        "turning to the Gentiles",
+        "household faith",
+        "a night vision",
+        "do not be afraid",
+        "God is with a person",
+        "teaching"
+      ],
+      "people": [
+        "Paul",
+        "Silas",
+        "Timothy",
+        "Titius Justus",
+        "Crispus",
+        "the Lord"
+      ],
+      "events": [
+        "Paul leaves the synagogue at Corinth",
+        "the Lord speaks to Paul in a vision"
+      ]
+    },
+    {
+      "verses": "12-17",
+      "about": "The Jews bring Paul before the proconsul Gallio for persuading people against the law, but Gallio refuses to judge questions of words, names and their law; Sosthenes is beaten.",
+      "themes": [
+        "a ruler refuses to judge",
+        "accused against the law",
+        "Roman justice",
+        "questions of words and names",
+        "violence",
+        "indifference"
+      ],
+      "people": [
+        "Paul",
+        "Gallio",
+        "the Jews of Corinth",
+        "Sosthenes"
+      ],
+      "events": [
+        "Gallio dismisses the charge against Paul"
+      ]
+    },
+    {
+      "verses": "18-23",
+      "about": "Paul cuts his hair for a vow, sails to Ephesus, promises to return if God wills, goes to Antioch, then strengthens disciples in Galatia and Phrygia.",
+      "themes": [
+        "vows",
+        "if God wills",
+        "journey",
+        "strengthening disciples"
+      ],
+      "people": [
+        "Paul",
+        "Priscilla",
+        "Aquila",
+        "the Jews of Ephesus"
+      ],
+      "events": [
+        "Paul returns to Antioch"
+      ]
+    },
+    {
+      "verses": "24-28",
+      "about": "Apollos, eloquent and mighty in the Scriptures but knowing only John's baptism, is taught the way of God more accurately by Priscilla and Aquila and refutes the Jews.",
+      "themes": [
+        "an eloquent teacher",
+        "mighty in the Scriptures",
+        "John's baptism",
+        "the way of God",
+        "teaching more accurately",
+        "proving Jesus is the Christ",
+        "faithful women"
+      ],
+      "people": [
+        "Apollos",
+        "Priscilla",
+        "Aquila",
+        "the brothers"
+      ],
+      "events": [
+        "Priscilla and Aquila teach Apollos"
+      ]
+    }
+  ]
+}

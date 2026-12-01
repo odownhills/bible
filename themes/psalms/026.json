@@ -1,0 +1,45 @@
+{
+  "book": "Psalms",
+  "chapter": 26,
+  "summary": "A psalm of David: he asks Yahweh to judge him, for he has walked in integrity, kept away from the wicked, and loves the house where God's glory dwells.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "David asks Yahweh to test and vindicate him, for he walks in integrity; he avoids deceitful men and washes his hands in innocence at the altar.",
+      "themes": [
+        "a plea for justice",
+        "integrity",
+        "God tests the heart",
+        "avoiding the wicked",
+        "innocence",
+        "washing hands",
+        "thanksgiving",
+        "telling God's wonders"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "8-12",
+      "about": "David loves the house where Yahweh's glory dwells; he asks not to be swept away with sinners and bloodthirsty men who take bribes, and will bless Yahweh in the assemblies.",
+      "themes": [
+        "love for God's house",
+        "glory of God",
+        "separation from sinners",
+        "bloodshed",
+        "bribery",
+        "integrity",
+        "redemption",
+        "praise in the assembly"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

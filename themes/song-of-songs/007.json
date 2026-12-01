@@ -1,0 +1,28 @@
+{
+  "book": "Song of Songs",
+  "chapter": 7,
+  "summary": "The man praises the woman's body from feet to head and longs to climb the palm, and she gives herself to him and invites him into the fields.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Her feet in sandals, thighs, navel, belly, breasts, neck, eyes, nose and head are praised, daughter of a noble; a king is held captive by her tresses.",
+      "themes": ["praise of the beloved's beauty", "the body praised", "a noble's daughter", "a king held captive", "the tower of Lebanon", "Heshbon and Damascus"],
+      "people": ["the man", "the king"],
+      "events": []
+    },
+    {
+      "verses": "6-9",
+      "about": "How beautiful and pleasant is love with its delights; her stature is a palm; he will climb it and take hold; her mouth is like the best wine.",
+      "themes": ["delight of love", "desire", "a palm tree", "climbing the palm", "breasts like clusters", "love better than wine", "fragrance"],
+      "people": ["the man", "the woman"],
+      "events": []
+    },
+    {
+      "verses": "10-13",
+      "about": "She says I am my beloved's and his desire is for me; she invites him to the fields and vineyards, where she will give him her love, kept for him.",
+      "themes": ["belonging to each other", "his desire is for me", "invitation to the beloved", "vineyards in bloom", "giving oneself", "mandrakes", "love saved for the beloved"],
+      "people": ["the woman", "the man"],
+      "events": []
+    }
+  ]
+}

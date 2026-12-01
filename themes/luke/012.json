@@ -1,0 +1,157 @@
+{
+  "book": "Luke",
+  "chapter": 12,
+  "summary": "Jesus warns against hypocrisy and fear of people, tells of a rich fool, teaches not to worry but seek God's kingdom, calls for watchful, faithful servants, speaks of division, and urges reading the times.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "Beware the leaven of the Pharisees, which is hypocrisy; nothing covered will not be revealed, and what is whispered will be proclaimed from housetops.",
+      "themes": [
+        "leaven as hypocrisy",
+        "hypocrisy",
+        "hidden things revealed",
+        "warning against religious leaders"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "the crowds"
+      ],
+      "events": []
+    },
+    {
+      "verses": "4-12",
+      "about": "Fear not those who kill the body but the one who casts into Gehenna; God remembers sparrows; confess me before people, and the holy spirit will teach you.",
+      "themes": [
+        "fear of God",
+        "do not be afraid",
+        "Gehenna",
+        "God cares for sparrows",
+        "hairs all numbered",
+        "confessing Jesus before people",
+        "denying Jesus",
+        "blasphemy against the holy spirit",
+        "the holy spirit speaks for them",
+        "persecution of disciples"
+      ],
+      "people": [
+        "Jesus",
+        "the holy spirit"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-21",
+      "about": "Asked to divide an inheritance, Jesus warns against greed and tells of a rich man who builds bigger barns, but God says, Fool, tonight your life is required.",
+      "themes": [
+        "Jesus tells of a rich fool",
+        "a parable",
+        "greed",
+        "inheritance dispute",
+        "life is not possessions",
+        "bigger barns",
+        "sudden death",
+        "rich toward God",
+        "trust in wealth"
+      ],
+      "people": [
+        "Jesus",
+        "a man in the crowd",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "22-34",
+      "about": "Do not worry about food or clothes: God feeds the ravens and clothes the lilies; seek his kingdom, sell possessions, give alms, for where your treasure is, your heart is.",
+      "themes": [
+        "do not worry",
+        "God feeds the ravens",
+        "the lilies of the field",
+        "little faith",
+        "seek his kingdom",
+        "the Father knows your needs",
+        "little flock",
+        "sell possessions and give",
+        "treasure in heaven",
+        "where your heart is",
+        "God provides"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "the Father"
+      ],
+      "events": []
+    },
+    {
+      "verses": "35-40",
+      "about": "Be dressed with lamps lit, like servants awaiting their master; blessed are those he finds awake, for he will serve them; the Son of Man comes unexpectedly.",
+      "themes": [
+        "watchfulness",
+        "servants waiting for their master",
+        "the master serves",
+        "the thief in the night",
+        "be ready",
+        "the Son of Man comes",
+        "blessed is the one"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "41-48",
+      "about": "Jesus tells of a faithful steward set over all, and a servant who beats others while his master delays; much is required of those given much.",
+      "themes": [
+        "the faithful steward",
+        "a parable",
+        "the master delays",
+        "abuse of power",
+        "drunkenness",
+        "punishment by knowledge",
+        "much given, much required",
+        "faithfulness"
+      ],
+      "people": [
+        "Jesus",
+        "Peter"
+      ],
+      "events": []
+    },
+    {
+      "verses": "49-53",
+      "about": "Jesus came to cast fire on the earth and has a baptism to undergo; he brings not peace but division, even within households.",
+      "themes": [
+        "fire on the earth",
+        "a baptism to undergo",
+        "not peace but division",
+        "family division",
+        "distress of Jesus"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "54-59",
+      "about": "Hypocrites read the sky and wind but not this time; judge for yourselves what is right, and settle with your accuser before you are thrown in prison.",
+      "themes": [
+        "signs of the times",
+        "reading the weather",
+        "hypocrisy",
+        "judging what is right",
+        "settling with an accuser",
+        "prison",
+        "warning before judgment"
+      ],
+      "people": [
+        "Jesus",
+        "the crowds"
+      ],
+      "events": []
+    }
+  ]
+}

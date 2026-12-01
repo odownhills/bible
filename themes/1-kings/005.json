@@ -1,0 +1,50 @@
+{
+  "book": "1 Kings",
+  "chapter": 5,
+  "summary": "Solomon, at rest from enemies, asks Hiram of Tyre for cedar to build Yahweh's house; they make a treaty, and Solomon raises forced labor from Israel to cut timber and stone.",
+  "sections": [
+    {
+      "verses": "1-12",
+      "about": "Solomon tells Hiram that now, with rest from war, he will build Yahweh's house and asks for cedars; Hiram blesses Yahweh, trades timber for food, and they make a covenant.",
+      "themes": [
+        "a house for Yahweh's name",
+        "rest from war",
+        "God keeps his word",
+        "an outsider blesses Yahweh",
+        "trade",
+        "cedars of Lebanon",
+        "covenant between peoples",
+        "peace",
+        "wisdom as God's gift"
+      ],
+      "people": [
+        "Hiram",
+        "Solomon",
+        "David"
+      ],
+      "events": [
+        "Solomon's treaty with Hiram"
+      ]
+    },
+    {
+      "verses": "13-18",
+      "about": "Solomon raises a levy of thirty thousand men from Israel to work in Lebanon in shifts, with burden-bearers, stonecutters and overseers, and great costly stones are cut for the foundation.",
+      "themes": [
+        "forced labor",
+        "hard labor",
+        "building the temple",
+        "skilled workers",
+        "costly stones",
+        "overseers"
+      ],
+      "people": [
+        "Solomon",
+        "Adoniram",
+        "Hiram"
+      ],
+      "events": [
+        "preparing to build the temple"
+      ]
+    }
+  ]
+}

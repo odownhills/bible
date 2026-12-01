@@ -1,0 +1,28 @@
+{
+  "book": "Malachi",
+  "chapter": 1,
+  "summary": "Yahweh tells Israel through Malachi that he loved Jacob and hated Esau, then accuses the priests of despising his name by offering blind, lame and sick animals, while his name is great among the nations.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Yahweh says I have loved you; asked how, he answers that he loved Jacob and hated Esau, and Edom's ruins he will keep torn down.",
+      "themes": ["oracle", "God's love for his people", "God chooses", "Jacob and Esau", "Edom", "God seems unjust", "questioning God's love", "judgment on the nations"],
+      "people": ["Yahweh", "Malachi", "Jacob", "Esau"],
+      "events": []
+    },
+    {
+      "verses": "6-10",
+      "about": "A son honors a father; where is my honor? Priests despise his name by offering defiled food and blind, lame, sick animals, gifts they would not give their governor.",
+      "themes": ["honor due to God", "God as father", "priests despise God's name", "blemished sacrifices", "contempt for worship", "giving God the worst", "empty worship", "shut the temple doors"],
+      "people": ["Yahweh", "the priests"],
+      "events": []
+    },
+    {
+      "verses": "11-14",
+      "about": "From sunrise to sunset his name is great among the nations, with pure offerings everywhere, but the priests call his table contemptible and a weariness; cursed is the cheat.",
+      "themes": ["God's name among the nations", "pure offering", "worship as a burden", "blemished sacrifices", "curse", "cheating God", "vows", "God as great king"],
+      "people": ["Yahweh", "the priests"],
+      "events": []
+    }
+  ]
+}

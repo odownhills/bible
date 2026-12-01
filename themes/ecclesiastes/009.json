@@ -1,0 +1,77 @@
+{
+  "book": "Ecclesiastes",
+  "chapter": 9,
+  "summary": "One fate comes to righteous and wicked alike, so the speaker urges eating, drinking and loving while alive, and finds wisdom better than strength though the poor wise man is forgotten.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "The righteous and wise are in God's hand, yet one event comes to all; a living dog is better than a dead lion, for the dead know nothing.",
+      "themes": [
+        "death comes to all",
+        "one fate for righteous and wicked",
+        "human ignorance",
+        "the dead know nothing",
+        "the dead are forgotten",
+        "hope while alive",
+        "evil in the human heart",
+        "is righteousness in vain",
+        "no reward after death"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "7-10",
+      "about": "Eat your bread with joy and drink your wine, for God has accepted your deeds; enjoy life with the wife you love; work with might, for Sheol has none.",
+      "themes": [
+        "enjoying life",
+        "eat and drink with joy",
+        "God approves your works",
+        "marriage",
+        "life as a portion",
+        "work with all your strength",
+        "Sheol",
+        "no work in Sheol",
+        "the shortness of life"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "11-12",
+      "about": "The race is not to the swift nor the battle to the strong; time and chance happen to all, and evil times snare people like fish.",
+      "themes": [
+        "time and chance",
+        "success not guaranteed",
+        "human ignorance",
+        "sudden disaster",
+        "a snare",
+        "no one knows his time"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "13-18",
+      "about": "A poor wise man saved a small city besieged by a great king, yet no one remembered him; wisdom is better than weapons, but one sinner destroys much good.",
+      "themes": [
+        "wisdom better than strength",
+        "a poor wise man",
+        "the wise forgotten",
+        "siege",
+        "wisdom despised",
+        "quiet words of the wise",
+        "one sinner destroys much good",
+        "ingratitude"
+      ],
+      "people": [],
+      "events": [
+        "a poor wise man saves a city"
+      ]
+    }
+  ]
+}

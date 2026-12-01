@@ -1,0 +1,18 @@
+{"book": "John", "chapter": 13, "summary": "Before Passover Jesus washes his disciples' feet as an example, foretells that one will betray him, sends Judas out, gives a new command to love one another, and foretells Peter's denial.",
+"sections": [
+{"verses": "1-11", "about": "Knowing his hour had come, Jesus loves his own to the end; he washes the disciples' feet, and tells a protesting Peter that unwashed he has no part with him.",
+ "themes": ["washing feet", "love to the end", "the hour has come", "humility", "Jesus as one who serves", "having a part with Jesus", "clean but not all", "the devil", "betrayal foretold"],
+ "people": ["Jesus", "the disciples", "Simon Peter", "Judas Iscariot", "the devil", "the Father"], "events": ["Jesus washes the disciples' feet"]},
+{"verses": "12-20", "about": "As Lord and Teacher he has given an example: they must wash one another's feet; the Scripture about one eating his bread must be fulfilled.",
+ "themes": ["an example to follow", "serving one another", "servant not greater than master", "blessed if you do them", "Scripture fulfilled", "betrayal by a friend", "I am", "receiving the one sent"],
+ "people": ["Jesus", "the disciples"], "events": []},
+{"verses": "21-30", "about": "Troubled, Jesus says one will betray him; to the disciple he loved he points out Judas with a morsel; Satan enters Judas, who goes out into the night.",
+ "themes": ["betrayal foretold", "a troubled spirit", "the disciple Jesus loved", "the morsel of bread", "Satan enters Judas", "night", "disciples fail to understand"],
+ "people": ["Jesus", "the disciple Jesus loved", "Simon Peter", "Judas Iscariot", "Satan"], "events": ["Jesus identifies his betrayer", "Judas goes out"]},
+{"verses": "31-35", "about": "Now the Son of Man is glorified and God in him; he goes where they cannot come, and gives a new command: love one another as I loved you.",
+ "themes": ["the Son of Man glorified", "glory of God", "going away", "a new command", "love one another", "love as a mark of disciples"],
+ "people": ["Jesus", "God"], "events": ["Jesus gives the new command"]},
+{"verses": "36-38", "about": "Peter asks where he is going and vows to lay down his life for him; Jesus says the rooster will not crow before Peter denies him three times.",
+ "themes": ["following later", "overconfidence", "laying down his life", "Peter's denial foretold"],
+ "people": ["Jesus", "Simon Peter"], "events": ["Jesus foretells Peter's denial"]}
+]}

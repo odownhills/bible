@@ -1,0 +1,35 @@
+{
+  "book": "Proverbs",
+  "chapter": 26,
+  "summary": "Sayings on the fool, who should not be honored and must be answered with care; on the sluggard; and on meddlers, deceivers, gossips, and hatred hidden behind smooth lips.",
+  "sections": [
+    {
+      "verses": "1-12",
+      "about": "Honor does not suit a fool; answer a fool and do not answer him according to his folly; a fool repeats his folly like a dog its vomit.",
+      "themes": ["the fool", "honor given to a fool", "an undeserved curse", "answering a fool", "proverbs in a fool's mouth", "a fool repeats his folly", "wise in one's own eyes", "sayings that seem to conflict"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "13-16",
+      "about": "The sluggard says a lion is in the road, turns on his bed like a door, is too tired to lift food to his mouth, and thinks himself wise.",
+      "themes": ["laziness", "excuses", "love of sleep", "wise in one's own eyes"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "17-22",
+      "about": "Meddling in another's quarrel is grabbing a dog's ears; deceiving and calling it a joke is like shooting arrows; without a gossip strife dies down.",
+      "themes": ["meddling in quarrels", "deception", "a joke that harms", "gossip", "strife", "stirring up quarrels"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "23-28",
+      "about": "Burning lips with an evil heart are glazed clay; the hater disguises himself with speech, but his evil is exposed; whoever digs a pit falls into it.",
+      "themes": ["hypocrisy", "hidden hatred", "deceptive speech", "flattery", "evil exposed", "digging a pit", "a lying tongue"],
+      "people": [],
+      "events": []
+    }
+  ]
+}

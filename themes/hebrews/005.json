@@ -1,0 +1,63 @@
+{
+  "book": "Hebrews",
+  "chapter": 5,
+  "summary": "Every high priest is taken from among men and called by God, as Aaron was; Christ was appointed high priest after the order of Melchizedek and learned obedience through suffering, but the hearers have become dull.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Every high priest is chosen from among men to offer sacrifices for sins, deals gently since he too is weak, and is called by God.",
+      "themes": [
+        "the high priest",
+        "offering for sins",
+        "sacrifice",
+        "gentleness with the wayward",
+        "the priest atones for himself",
+        "called by God",
+        "Aaron"
+      ],
+      "people": [
+        "Aaron",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-10",
+      "about": "God appointed Christ a priest forever after Melchizedek; with cries and tears he prayed, learned obedience through suffering, and became the source of eternal salvation.",
+      "themes": [
+        "Christ as high priest",
+        "Psalms quoted",
+        "Son of God",
+        "order of Melchizedek",
+        "priest forever",
+        "prayer with tears",
+        "God hears prayer",
+        "learning obedience through suffering",
+        "made perfect through suffering",
+        "eternal salvation",
+        "obedience"
+      ],
+      "people": [
+        "Christ",
+        "God",
+        "Melchizedek"
+      ],
+      "events": []
+    },
+    {
+      "verses": "11-14",
+      "about": "The hearers have become dull; they should be teachers but need milk, not solid food; the mature have trained senses to distinguish good from evil.",
+      "themes": [
+        "dull of hearing",
+        "spiritual immaturity",
+        "milk and solid food",
+        "teachers needing teaching",
+        "maturity",
+        "discerning good and evil",
+        "training"
+      ],
+      "people": [],
+      "events": []
+    }
+  ]
+}

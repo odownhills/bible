@@ -1,0 +1,92 @@
+{
+  "book": "Matthew",
+  "chapter": 20,
+  "summary": "Jesus tells of vineyard workers paid alike, foretells his death a third time, teaches that the great must serve as he came to give his life a ransom, and heals two blind men.",
+  "sections": [
+    {
+      "verses": "1-16",
+      "about": "A landowner hires workers through the day and pays all a denarius; those hired first grumble, and he answers that he may be generous with what is his.",
+      "themes": [
+        "a parable",
+        "the kingdom of heaven",
+        "God's generosity",
+        "grumbling",
+        "envy",
+        "wages",
+        "first last and last first",
+        "God's freedom to give",
+        "fairness questioned"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": [
+        "the parable of the vineyard workers"
+      ]
+    },
+    {
+      "verses": "17-19",
+      "about": "Going up to Jerusalem, Jesus tells the twelve he will be condemned, handed to the nations, mocked, flogged, crucified, and raised on the third day.",
+      "themes": [
+        "death foretold",
+        "rising on the third day",
+        "crucifixion",
+        "mockery",
+        "handed over to the nations",
+        "going up to Jerusalem"
+      ],
+      "people": [
+        "Jesus",
+        "the twelve"
+      ],
+      "events": [
+        "Jesus foretells his death a third time"
+      ]
+    },
+    {
+      "verses": "20-28",
+      "about": "Zebedee's sons' mother asks seats at his right and left; they will drink his cup, and the great must serve, as he came to serve and ransom many.",
+      "themes": [
+        "ambition",
+        "the cup of suffering",
+        "who is greatest",
+        "servant leadership",
+        "rulers who lord it over",
+        "a ransom for many",
+        "the Son of Man serves",
+        "indignation",
+        "seats prepared by the Father"
+      ],
+      "people": [
+        "Jesus",
+        "the mother of Zebedee's sons",
+        "James",
+        "John",
+        "the ten disciples"
+      ],
+      "events": [
+        "James and John ask for places of honor"
+      ]
+    },
+    {
+      "verses": "29-34",
+      "about": "Two blind men near Jericho cry, Son of David, have mercy; hushed, they cry louder, and Jesus in compassion touches their eyes, and they follow.",
+      "themes": [
+        "healing the blind",
+        "Son of David",
+        "a cry for mercy",
+        "persistence",
+        "compassion of Jesus",
+        "following Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "two blind men",
+        "the crowd"
+      ],
+      "events": [
+        "Jesus heals two blind men at Jericho"
+      ]
+    }
+  ]
+}

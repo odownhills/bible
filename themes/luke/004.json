@@ -1,0 +1,138 @@
+{
+  "book": "Luke",
+  "chapter": 4,
+  "summary": "Jesus is tested by the devil in the wilderness, reads Isaiah in the Nazareth synagogue and is driven out, then drives out demons and heals in Capernaum and preaches the kingdom in other towns.",
+  "sections": [
+    {
+      "verses": "1-13",
+      "about": "Full of the spirit, Jesus is led into the wilderness forty days and tested by the devil with bread, the world's kingdoms and the temple; he answers each from Scripture.",
+      "themes": [
+        "the temptation of Jesus",
+        "the devil",
+        "forty days",
+        "fasting",
+        "not by bread alone",
+        "worship God alone",
+        "do not test God",
+        "Scripture quoted",
+        "Son of God",
+        "led by the spirit",
+        "kingdoms of the world"
+      ],
+      "people": [
+        "Jesus",
+        "the devil",
+        "the holy spirit"
+      ],
+      "events": [
+        "the devil tests Jesus"
+      ]
+    },
+    {
+      "verses": "14-15",
+      "about": "Jesus returns to Galilee in the power of the spirit; word of him spreads, and he teaches in their synagogues, praised by all.",
+      "themes": [
+        "the power of the spirit",
+        "teaching in synagogues",
+        "fame spreads",
+        "praised by all"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "16-30",
+      "about": "In Nazareth Jesus reads Isaiah, the spirit of the Lord is on me, and says it is fulfilled today; recalling Elijah and Elisha sent to outsiders, he enrages them.",
+      "themes": [
+        "Scripture fulfilled",
+        "good news to the poor",
+        "release to captives",
+        "sight for the blind",
+        "the year of the Lord's favor",
+        "a prophet rejected in his hometown",
+        "physician heal yourself",
+        "God's care for outsiders",
+        "the widow of Zarephath",
+        "Naaman the Syrian",
+        "anger",
+        "attempt to kill Jesus",
+        "the anointed one"
+      ],
+      "people": [
+        "Jesus",
+        "the synagogue in Nazareth",
+        "Isaiah",
+        "Elijah",
+        "Elisha",
+        "Naaman"
+      ],
+      "events": [
+        "Jesus reads in the Nazareth synagogue",
+        "Nazareth rejects Jesus"
+      ]
+    },
+    {
+      "verses": "31-37",
+      "about": "In Capernaum his word has authority; a man with an unclean demon cries that he is the Holy One of God, and Jesus silences it and drives it out.",
+      "themes": [
+        "the authority of Jesus",
+        "casting out demons",
+        "an unclean spirit",
+        "the Holy One of God",
+        "demons know who he is",
+        "silencing demons",
+        "crowds amazed at his teaching"
+      ],
+      "people": [
+        "Jesus",
+        "a man with an unclean demon",
+        "the people of Capernaum"
+      ],
+      "events": [
+        "Jesus drives out a demon in the synagogue"
+      ]
+    },
+    {
+      "verses": "38-41",
+      "about": "Jesus rebukes the fever of Simon's mother-in-law and she serves them; at sunset he lays hands on many sick and demons come out crying, You are the Son of God.",
+      "themes": [
+        "healing",
+        "a fever rebuked",
+        "serving others",
+        "laying on of hands",
+        "casting out demons",
+        "Son of God",
+        "keeping the messiah secret"
+      ],
+      "people": [
+        "Jesus",
+        "Simon",
+        "Simon's mother-in-law",
+        "the sick",
+        "demons"
+      ],
+      "events": [
+        "Jesus heals Simon's mother-in-law",
+        "Jesus heals many at sunset"
+      ]
+    },
+    {
+      "verses": "42-44",
+      "about": "At daybreak crowds try to keep him, but he says he must preach the kingdom of God to other towns, for this he was sent.",
+      "themes": [
+        "the kingdom of God",
+        "preaching the good news",
+        "sent for this purpose",
+        "a solitary place",
+        "crowds seek Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "the crowds"
+      ],
+      "events": []
+    }
+  ]
+}

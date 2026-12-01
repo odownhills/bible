@@ -1,0 +1,16 @@
+{
+  "book": "Psalms",
+  "chapter": 118,
+  "summary": "Thanks to Yahweh, whose steadfast love endures forever: surrounded by nations, the psalmist was helped by Yahweh, enters the gates of righteousness, and the rejected stone becomes the cornerstone.",
+  "sections": [
+    {"verses": "1-4", "about": "Give thanks to Yahweh for he is good; let Israel, the house of Aaron and those who fear Yahweh say his steadfast love endures forever.",
+     "themes": ["thanksgiving", "God is good", "steadfast love endures forever", "fear of God", "call to praise"],
+     "people": ["Yahweh"], "events": []},
+    {"verses": "5-18", "about": "From distress I called and Yahweh answered; better to take refuge in Yahweh than trust in princes; nations surrounded me but I cut them off in his name.",
+     "themes": ["crying out to God", "answered prayer", "do not be afraid", "God is with a person", "God is a refuge", "trust in God not people", "surrounded by enemies", "victory", "the right hand of God", "God disciplines", "rescue from death", "telling God's works"],
+     "people": ["Yahweh"], "events": []},
+    {"verses": "19-29", "about": "Open the gates of righteousness; the stone the builders rejected has become the cornerstone; this is the day Yahweh made; blessed is the one who comes in his name.",
+     "themes": ["gates of righteousness", "entering the temple", "the rejected stone", "cornerstone", "God's wonderful works", "the day God made", "joy", "save us", "blessed is the one who comes", "festival procession", "horns of the altar", "thanksgiving"],
+     "people": ["Yahweh"], "events": []}
+  ]
+}

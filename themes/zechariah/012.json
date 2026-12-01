@@ -1,0 +1,21 @@
+{
+  "book": "Zechariah",
+  "chapter": 12,
+  "summary": "Yahweh, maker of heaven, earth and the human spirit, makes Jerusalem a cup of reeling and a heavy stone to the nations, defends it, and pours a spirit of grace so they mourn the one they pierced.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "Yahweh makes Jerusalem a cup of reeling and a heavy stone for all nations; he strikes their horses, makes Judah's clans like fire, and shields Jerusalem's people.",
+      "themes": ["God as creator", "oracle", "nations gather against Jerusalem", "a cup of reeling", "a heavy stone", "Yahweh fights for his people", "God protects his people", "the line of David", "the weak made strong"],
+      "people": ["Yahweh", "the clans of Judah", "the house of David", "the angel of Yahweh"],
+      "events": ["the nations besiege Jerusalem"]
+    },
+    {
+      "verses": "10-14",
+      "about": "Yahweh pours on David's house a spirit of grace and pleading; they look to me whom they pierced and mourn as for an only son, each family apart.",
+      "themes": ["spirit of grace", "pleading", "one who was pierced", "mourning", "mourning for an only son", "the firstborn", "repentance", "each family apart", "the line of David"],
+      "people": ["Yahweh", "the house of David", "the house of Nathan", "the house of Levi", "the Shimeites"],
+      "events": ["Jerusalem mourns the one they pierced"]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "book": "2 Samuel",
+  "chapter": 8,
+  "summary": "David defeats the Philistines, Moab, Hadadezer, Aram and Edom, dedicates the spoil to Yahweh, who saves him wherever he goes, and rules Israel with justice and righteousness.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "David subdues the Philistines and Moab, defeats Hadadezer of Zobah and the Arameans of Damascus, puts garrisons there and brings gold shields and bronze to Jerusalem.",
+      "themes": [
+        "victory",
+        "conquest",
+        "Moab",
+        "Aram",
+        "tribute",
+        "the Philistines",
+        "hamstringing horses",
+        "God gives victory",
+        "plunder"
+      ],
+      "people": [
+        "David",
+        "Hadadezer"
+      ],
+      "events": [
+        "David defeats Hadadezer",
+        "David subdues Moab"
+      ]
+    },
+    {
+      "verses": "9-14",
+      "about": "Toi king of Hamath sends gifts; David dedicates them to Yahweh with the spoil of the nations, wins a name in the Valley of Salt, and garrisons Edom.",
+      "themes": [
+        "gifts from a foreign king",
+        "consecration",
+        "giving to God",
+        "Edom",
+        "a great name",
+        "God gives victory",
+        "the nations subdued"
+      ],
+      "people": [
+        "Toi",
+        "Joram",
+        "David"
+      ],
+      "events": [
+        "David dedicates the spoil to Yahweh",
+        "David garrisons Edom"
+      ]
+    },
+    {
+      "verses": "15-18",
+      "about": "David reigns over all Israel doing justice and righteousness for all his people; Joab, Jehoshaphat, Zadok, Ahimelech, Seraiah, Benaiah and David's sons hold office.",
+      "themes": [
+        "justice",
+        "righteousness",
+        "a king's officials",
+        "priests",
+        "government of a kingdom"
+      ],
+      "people": [
+        "David",
+        "Joab",
+        "Jehoshaphat",
+        "Zadok",
+        "Ahimelech",
+        "Seraiah",
+        "Benaiah"
+      ],
+      "events": []
+    }
+  ]
+}

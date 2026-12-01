@@ -1,0 +1,15 @@
+{
+  "book": "1 Thessalonians",
+  "chapter": 1,
+  "summary": "Paul, Silvanus and Timothy thank God for the Thessalonians, who received the word in affliction with joy, became an example to all believers, and turned from idols to serve the living God and await his Son.",
+  "sections": [
+    {"verses": "1-5", "about": "Paul, Silvanus and Timothy greet the church and thank God for their work of faith, labor of love and endurance of hope, knowing God chose them.",
+     "themes": ["greeting in a letter", "thanksgiving", "prayer for believers", "faith, hope and love", "endurance", "God chooses", "the gospel in power", "the holy spirit"],
+     "people": ["Paul", "Silvanus", "Timothy", "God the Father", "the Lord Jesus Christ", "the holy spirit"],
+     "events": []},
+    {"verses": "6-10", "about": "They received the word in much affliction with joy, became an example in Macedonia and Achaia, and turned from idols to serve the living God and wait for his Son.",
+     "themes": ["imitating a faithful example", "joy in suffering", "the word spreads", "turning from idols", "the living God", "waiting for Jesus", "God raised Jesus", "the coming wrath", "rescue"],
+     "people": ["the Thessalonians", "God", "Jesus", "the holy spirit"],
+     "events": ["the Thessalonians turn from idols"]}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "book": "Zechariah",
+  "chapter": 5,
+  "summary": "Zechariah sees a flying scroll, the curse that goes out against thieves and false swearers, and a woman called Wickedness shut in a basket and carried off to Shinar.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "A huge flying scroll is the curse going over the whole land; it enters the house of the thief and of one swearing falsely by God's name, and consumes it.",
+      "themes": ["a vision", "a scroll", "curse", "theft", "swearing falsely", "misusing God's name", "judgment on a household", "God purges his people"],
+      "people": ["Zechariah", "the angel who spoke with me", "Yahweh of hosts"],
+      "events": ["Zechariah's vision of the flying scroll"]
+    },
+    {
+      "verses": "5-11",
+      "about": "A measuring basket holds a woman, Wickedness, under a lead cover; two winged women carry it to Shinar, where a house is built for it.",
+      "themes": ["a vision", "wickedness personified", "a measuring basket", "removing sin from the land", "Babylon", "a house for wickedness", "a guide in a vision"],
+      "people": ["Zechariah", "the angel who spoke with me"],
+      "events": ["Zechariah's vision of the woman in the basket"]
+    }
+  ]
+}

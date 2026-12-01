@@ -1,0 +1,140 @@
+{
+  "book": "Acts",
+  "chapter": 9,
+  "summary": "Jesus confronts Saul on the Damascus road; blinded, Saul is healed and baptized through Ananias and preaches Jesus, escapes plots in Damascus and Jerusalem; Peter heals Aeneas and raises Tabitha.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "Saul goes to Damascus with letters to arrest those of the Way; a light from heaven flashes, Jesus asks why Saul persecutes him, and Saul is blind three days.",
+      "themes": [
+        "Saul the persecutor",
+        "the Way",
+        "a light from heaven",
+        "a voice from heaven",
+        "persecuting Jesus",
+        "blinding",
+        "fasting",
+        "appearance of the risen Jesus"
+      ],
+      "people": [
+        "Saul",
+        "the high priest",
+        "Jesus",
+        "the men traveling with Saul"
+      ],
+      "events": [
+        "Jesus appears to Saul on the Damascus road"
+      ]
+    },
+    {
+      "verses": "10-19",
+      "about": "The Lord sends Ananias in a vision; Ananias fears Saul, but Saul is the Lord's chosen instrument to the Gentiles; Ananias lays hands on him, and he sees.",
+      "themes": [
+        "a vision",
+        "fear of a former persecutor",
+        "a chosen instrument",
+        "to Gentiles and kings",
+        "suffering for his name",
+        "laying on of hands",
+        "healing the blind",
+        "filled with the holy spirit",
+        "baptism"
+      ],
+      "people": [
+        "Ananias of Damascus",
+        "the Lord",
+        "Saul",
+        "Judas of Straight Street"
+      ],
+      "events": [
+        "Ananias heals Saul's blindness",
+        "Saul is baptized"
+      ]
+    },
+    {
+      "verses": "20-25",
+      "about": "Saul at once proclaims in the synagogues that Jesus is the Son of God and the Christ; the Jews plot to kill him, and he escapes in a basket.",
+      "themes": [
+        "preaching Jesus as Son of God",
+        "a persecutor becomes a preacher",
+        "proving Jesus is the Christ",
+        "a plot to kill",
+        "escape by night",
+        "teaching in synagogues"
+      ],
+      "people": [
+        "Saul",
+        "the Jews of Damascus",
+        "the disciples"
+      ],
+      "events": [
+        "Saul preaches in Damascus",
+        "Saul escapes in a basket"
+      ]
+    },
+    {
+      "verses": "26-31",
+      "about": "In Jerusalem the disciples fear Saul until Barnabas vouches for him; the Hellenists seek to kill him, and he is sent to Tarsus; the church has peace.",
+      "themes": [
+        "fear of a former persecutor",
+        "a sponsor vouches",
+        "boldness",
+        "a plot to kill",
+        "peace for the church",
+        "fear of the Lord",
+        "comfort of the holy spirit",
+        "the church grows"
+      ],
+      "people": [
+        "Saul",
+        "Barnabas",
+        "the apostles",
+        "the Hellenists",
+        "the brothers"
+      ],
+      "events": [
+        "Barnabas brings Saul to the apostles",
+        "Saul is sent to Tarsus"
+      ]
+    },
+    {
+      "verses": "32-35",
+      "about": "At Lydda Peter tells Aeneas, paralyzed eight years, that Jesus Christ heals him; he rises, and all in Lydda and Sharon turn to the Lord.",
+      "themes": [
+        "healing the paralyzed",
+        "Jesus Christ heals",
+        "turning to the Lord"
+      ],
+      "people": [
+        "Peter",
+        "Aeneas"
+      ],
+      "events": [
+        "Peter heals Aeneas at Lydda"
+      ]
+    },
+    {
+      "verses": "36-43",
+      "about": "Tabitha, a disciple at Joppa full of good works, dies; Peter is sent for, widows weep showing her garments, he prays, says Tabitha arise, and she lives; many believe.",
+      "themes": [
+        "raised from the dead",
+        "good works and alms",
+        "care for widows",
+        "weeping",
+        "prayer",
+        "many believe",
+        "faithful women"
+      ],
+      "people": [
+        "Tabitha",
+        "Peter",
+        "the widows",
+        "the disciples",
+        "Simon the tanner"
+      ],
+      "events": [
+        "Peter raises Tabitha at Joppa"
+      ]
+    }
+  ]
+}

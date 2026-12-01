@@ -1,0 +1,96 @@
+{
+  "book": "Matthew",
+  "chapter": 14,
+  "summary": "Herod thinks Jesus is John raised from the dead, John's beheading is told, Jesus feeds five thousand, walks on the sea with Peter, and heals the sick at Gennesaret.",
+  "sections": [
+    {
+      "verses": "1-12",
+      "about": "Herod hears of Jesus and says John has risen; Herod had imprisoned John over Herodias, then beheaded him to keep an oath made to her daughter.",
+      "themes": [
+        "a prophet confronts a king",
+        "rebuke of unlawful marriage",
+        "a rash oath",
+        "martyrdom of a prophet",
+        "fear of the crowd",
+        "guilty conscience",
+        "burial",
+        "who is Jesus"
+      ],
+      "people": [
+        "Herod the tetrarch",
+        "John the Baptist",
+        "Herodias",
+        "the daughter of Herodias",
+        "John's disciples",
+        "Jesus"
+      ],
+      "events": [
+        "Herod beheads John the Baptist"
+      ]
+    },
+    {
+      "verses": "13-21",
+      "about": "Jesus withdraws to a deserted place; moved with compassion he heals the sick, then blesses five loaves and two fish and feeds five thousand men besides women and children.",
+      "themes": [
+        "compassion of Jesus",
+        "healing",
+        "God provides",
+        "feeding the hungry",
+        "abundance",
+        "blessing food",
+        "twelve baskets left over",
+        "disciples serve the crowd"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "the crowds"
+      ],
+      "events": [
+        "Jesus feeds five thousand"
+      ]
+    },
+    {
+      "verses": "22-33",
+      "about": "Jesus prays alone, then walks on the sea; Peter walks on the water, fears and sinks, Jesus saves him, and they worship him as Son of God.",
+      "themes": [
+        "prayer alone",
+        "walking on water",
+        "do not be afraid",
+        "it is I",
+        "little faith",
+        "doubt",
+        "a cry for rescue",
+        "power over the sea",
+        "worship of Jesus",
+        "Son of God"
+      ],
+      "people": [
+        "Jesus",
+        "Peter",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus walks on the sea",
+        "Peter walks on the water"
+      ]
+    },
+    {
+      "verses": "34-36",
+      "about": "At Gennesaret people bring all the sick to Jesus, begging to touch the fringe of his garment, and all who touch it are made well.",
+      "themes": [
+        "healing",
+        "touching his garment",
+        "faith of the sick",
+        "crowds seek Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "the men of Gennesaret"
+      ],
+      "events": [
+        "healings at Gennesaret"
+      ]
+    }
+  ]
+}

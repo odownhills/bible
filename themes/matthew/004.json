@@ -1,0 +1,35 @@
+{
+  "book": "Matthew",
+  "chapter": 4,
+  "summary": "Jesus is tested by the devil in the wilderness and answers from Scripture, moves to Capernaum to fulfill Isaiah, preaches repentance, calls four fishermen, and teaches and heals throughout Galilee.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "Led by the spirit, Jesus fasts forty days; the devil tests him with bread, the temple's height and the world's kingdoms, and Jesus answers each with Scripture; angels serve him.",
+      "themes": ["temptation of Jesus", "the devil", "fasting", "forty days", "answering with Scripture", "Scripture misused", "testing God", "worship God alone", "son of God", "angels serve"],
+      "people": ["Jesus", "the spirit", "the devil", "angels"],
+      "events": ["the devil tempts Jesus in the wilderness"]
+    },
+    {
+      "verses": "12-17",
+      "about": "When John is handed over, Jesus moves to Capernaum, fulfilling Isaiah: a people sitting in darkness saw a great light; he begins preaching, repent, the kingdom has come near.",
+      "themes": ["Scripture fulfilled", "light in darkness", "Galilee of the nations", "repentance", "the kingdom of heaven", "John arrested", "beginning of Jesus' preaching"],
+      "people": ["Jesus", "John the Baptist", "Isaiah"],
+      "events": ["Jesus moves to Capernaum", "Jesus begins to preach"]
+    },
+    {
+      "verses": "18-22",
+      "about": "By the Sea of Galilee Jesus calls Simon Peter and Andrew, then James and John, to follow him; they at once leave nets, boat and father and follow.",
+      "themes": ["calling of disciples", "follow me", "fishers of people", "leaving everything", "immediate obedience", "leaving family"],
+      "people": ["Jesus", "Simon Peter", "Andrew", "James", "John", "Zebedee"],
+      "events": ["Jesus calls the first disciples"]
+    },
+    {
+      "verses": "23-25",
+      "about": "Jesus goes through Galilee teaching in synagogues, proclaiming the good news of the kingdom and healing every disease; the sick and demonized are brought, and crowds follow.",
+      "themes": ["teaching in synagogues", "good news of the kingdom", "healing", "demons cast out", "crowds follow Jesus", "fame spreads"],
+      "people": ["Jesus", "the crowds"],
+      "events": ["Jesus heals throughout Galilee"]
+    }
+  ]
+}

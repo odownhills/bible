@@ -1,0 +1,113 @@
+{
+  "book": "John",
+  "chapter": 20,
+  "summary": "Mary Magdalene finds the tomb empty and meets the risen Jesus; he appears to the disciples, gives them the holy spirit, and shows Thomas his wounds; these signs are written so readers may believe.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "Mary Magdalene finds the stone taken away; Peter and the other disciple run to the tomb, see the linen cloths, and the other disciple sees and believes.",
+      "themes": [
+        "the empty tomb",
+        "the linen cloths",
+        "running to the tomb",
+        "seeing and believing",
+        "not yet understanding Scripture",
+        "resurrection of Jesus"
+      ],
+      "people": [
+        "Mary Magdalene",
+        "Simon Peter",
+        "the disciple Jesus loved"
+      ],
+      "events": [
+        "Peter and the other disciple run to the tomb"
+      ]
+    },
+    {
+      "verses": "11-18",
+      "about": "Weeping Mary sees two angels, then Jesus, whom she takes for the gardener; he calls her by name and sends her to the disciples: 'I have seen the Lord.'",
+      "themes": [
+        "weeping",
+        "angels at the tomb",
+        "resurrection appearances",
+        "called by name",
+        "do not hold on",
+        "ascending to the Father",
+        "my God and your God",
+        "women as witnesses",
+        "I have seen the Lord"
+      ],
+      "people": [
+        "Mary Magdalene",
+        "two angels",
+        "Jesus",
+        "the Father"
+      ],
+      "events": [
+        "Jesus appears to Mary Magdalene"
+      ]
+    },
+    {
+      "verses": "19-23",
+      "about": "Behind locked doors Jesus stands among the disciples, says 'Peace to you,' shows hands and side, sends them as the Father sent him, and breathes the holy spirit on them.",
+      "themes": [
+        "resurrection appearances",
+        "fear of the Jews",
+        "peace",
+        "his wounds",
+        "joy",
+        "sent as the Father sent",
+        "receiving the holy spirit",
+        "forgiveness of sins",
+        "the risen body"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "the Father",
+        "the holy spirit"
+      ],
+      "events": [
+        "Jesus appears to the disciples",
+        "Jesus breathes the holy spirit"
+      ]
+    },
+    {
+      "verses": "24-29",
+      "about": "Thomas will not believe without touching his wounds; eight days later Jesus invites him to touch; Thomas says 'My Lord and my God'; blessed are those who believe without seeing.",
+      "themes": [
+        "doubt",
+        "demanding proof",
+        "his wounds",
+        "my Lord and my God",
+        "a confession of faith",
+        "believing without seeing",
+        "faith"
+      ],
+      "people": [
+        "Thomas",
+        "the disciples",
+        "Jesus"
+      ],
+      "events": [
+        "Jesus appears to Thomas"
+      ]
+    },
+    {
+      "verses": "30-31",
+      "about": "Jesus did many other signs not written in this book; these are written so readers believe Jesus is the Christ, the Son of God, and have life.",
+      "themes": [
+        "the signs of Jesus",
+        "purpose of the book",
+        "believing in Jesus",
+        "the Christ",
+        "Son of God",
+        "life in his name"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    }
+  ]
+}

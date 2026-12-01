@@ -1,0 +1,28 @@
+{
+  "book": "Psalms",
+  "chapter": 65,
+  "summary": "A song of David: praise awaits God in Zion, who hears prayer and covers sins, stills the seas and crowns the year with rain and harvest.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "A psalm of David: praise and vows are due to God in Zion; he hears prayer, covers transgressions, and blesses the one he brings near to his courts.",
+      "themes": ["song of praise", "vows", "God hears prayer", "atonement", "forgiveness", "God chooses", "drawing near to God", "the house of God", "Zion", "all people come to God"],
+      "people": ["David", "God"],
+      "events": []
+    },
+    {
+      "verses": "5-8",
+      "about": "God answers with awesome deeds; he is the trust of the ends of the earth, sets the mountains, stills the roaring seas and the tumult of peoples.",
+      "themes": ["God's awesome deeds", "trust in God", "the ends of the earth", "God as creator", "God stills the sea", "God rules the nations", "fear of God", "joy"],
+      "people": ["God"],
+      "events": []
+    },
+    {
+      "verses": "9-13",
+      "about": "God visits the land and waters it, softens it with showers and blesses its growth; he crowns the year, and pastures, hills and valleys shout for joy.",
+      "themes": ["rain", "God provides", "harvest", "abundance of the land", "God's goodness", "creation praises God", "joy", "flocks and grain"],
+      "people": ["God"],
+      "events": []
+    }
+  ]
+}

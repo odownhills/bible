@@ -1,0 +1,90 @@
+{
+  "book": "Ezekiel",
+  "chapter": 41,
+  "summary": "The man measures the temple's main hall, the most holy place, the side rooms and the building to the west, and Ezekiel describes carved cherubim and palm trees, a wooden altar and the doors.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "The man brings Ezekiel into the main hall and measures its pillars, entrance and length, then goes inside and measures the inner room, calling it the most holy place.",
+      "themes": [
+        "temple vision",
+        "measurements",
+        "the most holy place",
+        "the main hall of the temple",
+        "a guide in a vision",
+        "holiness"
+      ],
+      "people": [
+        "Ezekiel",
+        "the man measuring"
+      ],
+      "events": [
+        "the man measures the temple hall"
+      ]
+    },
+    {
+      "verses": "5-12",
+      "about": "The temple wall is measured, with three stories of side rooms around it, thirty-three each, widening upward, a raised base, an open space, and the western building.",
+      "themes": [
+        "temple vision",
+        "measurements",
+        "side rooms of the temple",
+        "the building to the west",
+        "temple walls"
+      ],
+      "people": [
+        "Ezekiel",
+        "the man measuring"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-15",
+      "about": "The man measures the house, the yard and the western building each a hundred cubits long, and the front a hundred cubits wide.",
+      "themes": [
+        "temple vision",
+        "measurements",
+        "a square plan",
+        "the temple area"
+      ],
+      "people": [
+        "the man measuring"
+      ],
+      "events": []
+    },
+    {
+      "verses": "16-20",
+      "about": "Thresholds, narrowed windows and galleries are paneled in wood, and the walls are carved with cherubim and palm trees, each cherub with a human face and a lion's face.",
+      "themes": [
+        "temple vision",
+        "cherubim",
+        "palm trees",
+        "carved wood",
+        "faces of man and lion",
+        "craftsmanship"
+      ],
+      "people": [
+        "Ezekiel"
+      ],
+      "events": []
+    },
+    {
+      "verses": "21-26",
+      "about": "The hall's doorposts are square; a wooden altar stands as the table before Yahweh; double folding doors carved with cherubim and palms close the hall and holy place.",
+      "themes": [
+        "temple vision",
+        "a wooden altar",
+        "the table before Yahweh",
+        "temple doors",
+        "cherubim",
+        "palm trees",
+        "measurements"
+      ],
+      "people": [
+        "Ezekiel",
+        "the man measuring"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "book": "Psalms",
+  "chapter": 148,
+  "summary": "A call to all creation, from the angels and heavens to sea creatures, weather, animals, kings and every age of people, to praise Yahweh's name, who exalted his people.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Praise Yahweh from the heavens: his angels and hosts, sun, moon and stars, the waters above the heavens; he commanded and they were created, fixed forever by a decree.",
+      "themes": [
+        "creation praises God",
+        "angels",
+        "the host of heaven",
+        "sun, moon and stars",
+        "the waters above the heavens",
+        "creation by God's command",
+        "order of creation"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "7-14",
+      "about": "Praise Yahweh from the earth: sea monsters, fire, hail, snow, wind, mountains, trees, animals, kings and peoples, young and old; he raised a horn for his people.",
+      "themes": [
+        "creation praises God",
+        "sea monsters",
+        "storm and wind",
+        "animals praise God",
+        "kings of the earth",
+        "young and old",
+        "the name of Yahweh",
+        "God exalted",
+        "a horn raised for his people",
+        "a people near to God"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

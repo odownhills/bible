@@ -1,0 +1,42 @@
+{
+  "book": "Psalms",
+  "chapter": 36,
+  "summary": "A psalm of David, servant of Yahweh: the wicked have no fear of God, but Yahweh's steadfast love reaches the heavens and with him is the fountain of life.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Transgression speaks in the heart of the wicked, who has no fear of God; he flatters himself, speaks deceit and plots evil on his bed.",
+      "themes": [
+        "no fear of God",
+        "the wicked",
+        "self-deception",
+        "deception",
+        "plotting evil",
+        "pride"
+      ],
+      "people": [
+        "David"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-12",
+      "about": "Yahweh's steadfast love reaches the heavens; he saves man and beast; people shelter under his wings; with him is the fountain of life; evildoers fall.",
+      "themes": [
+        "steadfast love",
+        "God's faithfulness",
+        "righteousness of God",
+        "God saves man and beast",
+        "shadow of God's wings",
+        "the fountain of life",
+        "God is light",
+        "pride",
+        "the wicked fall"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "book": "1 Kings",
+  "chapter": 7,
+  "summary": "Solomon builds his own palace and halls over thirteen years, and Hiram the bronze-worker makes the pillars Jachin and Boaz, the sea, the stands and basins, while Solomon makes the gold furnishings.",
+  "sections": [
+    {
+      "verses": "1-12",
+      "about": "Over thirteen years Solomon builds his palace, the House of the Forest of Lebanon, the halls of pillars and judgment, and a house for Pharaoh's daughter.",
+      "themes": [
+        "building a palace",
+        "the hall of judgment",
+        "costly stones",
+        "royal splendor",
+        "a king's own house first",
+        "measurements"
+      ],
+      "people": [
+        "Solomon",
+        "Pharaoh's daughter"
+      ],
+      "events": [
+        "Solomon builds his palace"
+      ]
+    },
+    {
+      "verses": "13-22",
+      "about": "Hiram of Tyre, a widow's son of Naphtali, full of skill in bronze, casts two bronze pillars with capitals of lilies and pomegranates, named Jachin and Boaz.",
+      "themes": [
+        "skilled workers",
+        "skill as God's gift",
+        "bronze",
+        "pillars",
+        "names that carry meaning",
+        "craftsmanship"
+      ],
+      "people": [
+        "Solomon",
+        "Hiram"
+      ],
+      "events": [
+        "Hiram casts the pillars Jachin and Boaz"
+      ]
+    },
+    {
+      "verses": "23-39",
+      "about": "Hiram casts the sea standing on twelve oxen, and ten bronze stands with wheels and carvings, each holding a basin, set around the house.",
+      "themes": [
+        "the bronze sea",
+        "washing with water",
+        "oxen",
+        "cherubim",
+        "lions",
+        "craftsmanship",
+        "measurements"
+      ],
+      "people": [
+        "Hiram"
+      ],
+      "events": []
+    },
+    {
+      "verses": "40-47",
+      "about": "A list of all the bronze work Hiram finished, cast in the Jordan plain, so much that its bronze was never weighed.",
+      "themes": [
+        "work completed",
+        "bronze",
+        "abundance",
+        "beyond measure"
+      ],
+      "people": [
+        "Hiram",
+        "Solomon"
+      ],
+      "events": []
+    },
+    {
+      "verses": "48-51",
+      "about": "Solomon makes the gold altar, table for the bread of the presence, lampstands and utensils, finishes the work, and brings David's dedicated things into the treasuries.",
+      "themes": [
+        "gold",
+        "the lampstand",
+        "the table",
+        "bread of the presence",
+        "work completed",
+        "dedicated things",
+        "treasuries of the temple"
+      ],
+      "people": [
+        "Solomon",
+        "David"
+      ],
+      "events": []
+    }
+  ]
+}

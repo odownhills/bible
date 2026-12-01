@@ -1,0 +1,28 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 24,
+  "summary": "The priests descended from Eleazar and Ithamar are divided by lot into twenty-four divisions for service in Yahweh's house, and the remaining Levite families also cast lots.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Nadab and Abihu died childless before their father; David, Zadok and Ahimelech divide Eleazar's and Ithamar's descendants by lot, impartially, with a scribe recording them.",
+      "themes": ["priests", "Aaron and his sons", "death without sons", "casting lots", "serving in order", "fairness", "writing in a book"],
+      "people": ["Nadab", "Abihu", "Eleazar", "Ithamar", "David", "Zadok", "Ahimelech", "Shemaiah"],
+      "events": ["the priests are divided by lot"]
+    },
+    {
+      "verses": "7-19",
+      "about": "The twenty-four lots fall to Jehoiarib, Jedaiah and the rest in order, each to come into Yahweh's house as Aaron was commanded by Yahweh.",
+      "themes": ["priestly divisions", "casting lots", "list of names", "serving in order", "doing all God commanded"],
+      "people": ["Jehoiarib", "Jedaiah", "Harim", "Malchijah", "Abijah", "Jeshua", "Aaron", "Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "20-31",
+      "about": "The heads of the remaining Levite families, from Amram, Izhar, Hebron, Uzziel and Merari, cast lots like the priests, the chief family alongside the least.",
+      "themes": ["the Levites", "clans of the Levites", "casting lots", "rich and poor alike", "family list", "serving in order"],
+      "people": ["Shubael", "Rehabiah", "Shelomoth", "Micah", "Mahli", "Mushi", "Jaaziah", "Kish", "David", "Zadok", "Ahimelech"],
+      "events": ["the Levites cast lots"]
+    }
+  ]
+}

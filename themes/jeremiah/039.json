@@ -1,0 +1,71 @@
+{
+  "book": "Jeremiah",
+  "chapter": 39,
+  "summary": "Babylon breaks into Jerusalem; Zedekiah flees, sees his sons killed and is blinded; the city burns and the people are exiled, while Jeremiah is freed and Ebed-melech is promised his life.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "The city is breached; Zedekiah flees by night, is caught near Jericho, sees his sons killed at Riblah and is blinded; the city burns and the people are exiled.",
+      "themes": [
+        "fall of Jerusalem",
+        "siege",
+        "flight of a king",
+        "death of the king's sons",
+        "blinding",
+        "exile to Babylon",
+        "the poor left in the land",
+        "a prophet's word comes true"
+      ],
+      "people": [
+        "Nebuchadnezzar",
+        "Zedekiah",
+        "Nergal-sharezer",
+        "Nebuzaradan"
+      ],
+      "events": [
+        "the fall of Jerusalem",
+        "Zedekiah is blinded",
+        "Jerusalem is burned",
+        "the people are exiled to Babylon"
+      ]
+    },
+    {
+      "verses": "11-14",
+      "about": "Nebuchadnezzar orders Nebuzaradan to look after Jeremiah and do as he asks; they take him from the court of the guard and entrust him to Gedaliah son of Ahikam.",
+      "themes": [
+        "a prophet freed",
+        "kindness from an enemy",
+        "a foreign king protects",
+        "God protects his servant"
+      ],
+      "people": [
+        "Nebuchadnezzar",
+        "Nebuzaradan",
+        "Nebushazban",
+        "Nergal-sharezer",
+        "Jeremiah",
+        "Gedaliah son of Ahikam"
+      ],
+      "events": [
+        "Jeremiah is released"
+      ]
+    },
+    {
+      "verses": "15-18",
+      "about": "While still confined, Jeremiah is told to promise Ebed-melech that when the city falls God will rescue him, because he trusted in Yahweh.",
+      "themes": [
+        "reward for kindness",
+        "a foreigner who does right",
+        "trust in God",
+        "God delivers",
+        "life as a prize of war"
+      ],
+      "people": [
+        "Yahweh of hosts",
+        "Jeremiah",
+        "Ebed-melech the Cushite"
+      ],
+      "events": []
+    }
+  ]
+}

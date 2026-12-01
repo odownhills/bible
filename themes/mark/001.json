@@ -1,0 +1,165 @@
+{
+  "book": "Mark",
+  "chapter": 1,
+  "summary": "John baptizes as Isaiah foretold, Jesus is baptized and tested, calls fishermen, teaches with authority, casts out spirits, heals many, prays, and cleanses a leper.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "The good news begins as written in Isaiah: John preaches a baptism of repentance in the wilderness and says a stronger one will baptize with the holy spirit.",
+      "themes": [
+        "the good news",
+        "a prophecy fulfilled",
+        "a voice in the wilderness",
+        "preparing the way",
+        "baptism of repentance",
+        "forgiveness of sins",
+        "confession of wrong",
+        "the one who is coming",
+        "baptism with the holy spirit"
+      ],
+      "people": [
+        "John the Baptist",
+        "Isaiah the prophet",
+        "the people of Judea and Jerusalem"
+      ],
+      "events": [
+        "John baptizes in the Jordan"
+      ]
+    },
+    {
+      "verses": "9-13",
+      "about": "Jesus is baptized by John; the heavens split, the spirit descends like a dove, a voice says, You are my beloved Son; then he is tested by Satan forty days.",
+      "themes": [
+        "baptism of Jesus",
+        "the heavens opened",
+        "spirit of God",
+        "a voice from heaven",
+        "beloved Son",
+        "temptation",
+        "Satan",
+        "forty days",
+        "angels serve him",
+        "the wilderness"
+      ],
+      "people": [
+        "Jesus",
+        "John the Baptist",
+        "the spirit",
+        "God",
+        "Satan",
+        "the angels"
+      ],
+      "events": [
+        "Jesus is baptized",
+        "Jesus is tested in the wilderness"
+      ]
+    },
+    {
+      "verses": "14-20",
+      "about": "After John is handed over, Jesus preaches that the kingdom of God has come near; Simon, Andrew, James and John leave their nets and follow him.",
+      "themes": [
+        "the kingdom of God is near",
+        "repent and believe",
+        "the good news",
+        "calling of disciples",
+        "fishers of people",
+        "leaving everything",
+        "following Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "Simon",
+        "Andrew",
+        "James",
+        "John",
+        "Zebedee"
+      ],
+      "events": [
+        "Jesus calls the first disciples"
+      ]
+    },
+    {
+      "verses": "21-28",
+      "about": "In the Capernaum synagogue Jesus teaches with authority, not like the scribes; an unclean spirit calls him the Holy One of God, and he silences and expels it.",
+      "themes": [
+        "teaching with authority",
+        "casting out demons",
+        "unclean spirits",
+        "the Holy One of God",
+        "demons know him",
+        "amazement",
+        "fame spreads"
+      ],
+      "people": [
+        "Jesus",
+        "a man with an unclean spirit",
+        "the people in the synagogue"
+      ],
+      "events": [
+        "Jesus casts out a spirit in Capernaum"
+      ]
+    },
+    {
+      "verses": "29-34",
+      "about": "Jesus raises Simon's mother-in-law from fever and she serves them; at evening the whole town brings the sick and demonized, and he heals many, not letting demons speak.",
+      "themes": [
+        "healing",
+        "a fever healed",
+        "serving",
+        "casting out demons",
+        "demons silenced",
+        "crowds seek Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "Simon's mother-in-law",
+        "Simon",
+        "Andrew",
+        "James",
+        "John",
+        "the town"
+      ],
+      "events": [
+        "Jesus heals Simon's mother-in-law"
+      ]
+    },
+    {
+      "verses": "35-39",
+      "about": "Before dawn Jesus prays in a deserted place; when told everyone seeks him, he goes on to preach in other towns, for that is why he came.",
+      "themes": [
+        "prayer alone",
+        "the purpose of his coming",
+        "preaching",
+        "everyone seeks him",
+        "casting out demons"
+      ],
+      "people": [
+        "Jesus",
+        "Simon",
+        "his companions"
+      ],
+      "events": []
+    },
+    {
+      "verses": "40-45",
+      "about": "A leper begs, If you will, you can cleanse me; Jesus touches him, says I will, sends him to the priest, but the man spreads the news everywhere.",
+      "themes": [
+        "skin disease",
+        "cleansing a leper",
+        "touching the unclean",
+        "the will of Jesus",
+        "the law of Moses",
+        "keeping the messiah secret",
+        "disobeying a command",
+        "fame spreads"
+      ],
+      "people": [
+        "Jesus",
+        "a leper"
+      ],
+      "events": [
+        "Jesus cleanses a leper"
+      ]
+    }
+  ]
+}

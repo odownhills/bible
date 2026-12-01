@@ -1,0 +1,35 @@
+{
+  "book": "Isaiah",
+  "chapter": 3,
+  "summary": "Yahweh will remove Judah's supports and leaders, leaving children to rule, will judge the elders who crush the poor, and will strip the proud daughters of Zion.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Yahweh takes away bread, water, warrior, judge, prophet, diviner and elder; youths will rule, people oppress each other, and no one will agree to lead.",
+      "themes": ["supply cut off", "leaders removed", "a child king", "youths rule", "oppression", "anarchy", "refusing to lead", "famine"],
+      "people": ["the Lord Yahweh of hosts"],
+      "events": []
+    },
+    {
+      "verses": "8-12",
+      "about": "Jerusalem stumbles because tongue and deeds defy Yahweh; they flaunt sin like Sodom; the righteous will eat their fruit, the wicked receive what their hands did; misleaders rule.",
+      "themes": ["rebellion against God", "sin openly displayed", "Sodom", "the righteous are rewarded", "God repays", "reaping what one sows", "leaders who mislead", "women rule"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "13-15",
+      "about": "Yahweh stands to judge, entering judgment with the elders and princes who devoured the vineyard and crush the faces of the poor.",
+      "themes": ["God as judge", "a lawsuit with God", "corrupt leaders", "oppression of the poor", "plunder of the poor", "the vineyard"],
+      "people": ["Yahweh", "the Lord Yahweh of hosts"],
+      "events": []
+    },
+    {
+      "verses": "16-26",
+      "about": "Because Zion's daughters walk haughtily, the Lord will strike them, strip their finery, give stench, rope and sackcloth for beauty; her men fall by the sword and her gates mourn.",
+      "themes": ["pride", "the daughters of Zion", "finery stripped away", "vanity", "beauty to shame", "sackcloth", "death in battle", "mourning"],
+      "people": ["Yahweh", "the Lord"],
+      "events": []
+    }
+  ]
+}

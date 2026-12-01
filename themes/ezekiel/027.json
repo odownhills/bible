@@ -1,0 +1,61 @@
+{
+  "book": "Ezekiel",
+  "chapter": 27,
+  "summary": "A lament over Tyre pictured as a splendid merchant ship built and manned from many lands, trading with nations far and wide, which sinks in the heart of the seas while sailors and kings mourn.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "Tyre said, I am perfect in beauty; she is a ship of fir, cedar and Egyptian linen, rowed by Sidon and Arvad, guarded by soldiers of Persia, Lud and Put.",
+      "themes": [
+        "lament",
+        "Tyre",
+        "pride in beauty",
+        "a ship",
+        "craftsmanship",
+        "hired soldiers",
+        "the sea"
+      ],
+      "people": [
+        "Yahweh",
+        "Ezekiel"
+      ],
+      "events": []
+    },
+    {
+      "verses": "12-25",
+      "about": "A list of Tyre's trading partners and goods: Tarshish, Javan, Tubal, Meshech, Judah, Damascus, Arabia, Sheba and others traded metals, slaves, horses, grain, spices and gems.",
+      "themes": [
+        "trade",
+        "wealth",
+        "list of nations",
+        "slave trade",
+        "precious stones",
+        "ships of Tarshish",
+        "Judah and Israel as traders"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "26-36",
+      "about": "The east wind breaks the ship in the heart of the seas; sailors wail, throw dust on their heads and lament who was like Tyre; kings shudder and merchants hiss.",
+      "themes": [
+        "lament",
+        "shipwreck",
+        "the east wind",
+        "sudden disaster",
+        "mourning",
+        "sackcloth",
+        "fall of a wealthy city",
+        "gone forever"
+      ],
+      "people": [
+        "the sailors",
+        "the kings of the coastlands"
+      ],
+      "events": [
+        "the fall of Tyre foretold"
+      ]
+    }
+  ]
+}

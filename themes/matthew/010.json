@@ -1,0 +1,49 @@
+{
+  "book": "Matthew",
+  "chapter": 10,
+  "summary": "Jesus gives the twelve apostles authority over unclean spirits and sends them to the lost sheep of Israel, warning of persecution, telling them not to fear, and promising reward to those who receive them.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Jesus gives his twelve disciples authority to cast out unclean spirits and heal; the names of the twelve apostles, ending with Judas Iscariot who betrayed him.",
+      "themes": ["the twelve apostles", "authority over spirits", "healing", "list of names", "the betrayer named"],
+      "people": ["Jesus", "Simon Peter", "Andrew", "James son of Zebedee", "John", "Philip", "Bartholomew", "Thomas", "Matthew", "James son of Alphaeus", "Thaddaeus", "Simon the Cananaean", "Judas Iscariot"],
+      "events": ["Jesus names the twelve apostles"]
+    },
+    {
+      "verses": "5-15",
+      "about": "He sends them only to Israel's lost sheep to proclaim the kingdom, heal and raise the dead, freely giving, taking no money, and shaking off dust where unwelcome.",
+      "themes": ["sending out the twelve", "the lost sheep of Israel", "the kingdom of heaven", "freely give", "no money for the road", "hospitality", "shaking off the dust", "worse than Sodom"],
+      "people": ["Jesus", "the twelve"],
+      "events": ["Jesus sends out the twelve"]
+    },
+    {
+      "verses": "16-25",
+      "about": "Sheep among wolves: they will be flogged, brought before rulers, betrayed by family, and hated for his name; the spirit will speak through them; whoever endures will be saved.",
+      "themes": ["persecution", "sheep among wolves", "wise as serpents", "testimony before rulers", "the spirit speaks through them", "family betrayal", "hated for his name", "endurance", "a disciple like his teacher"],
+      "people": ["Jesus", "the spirit of your Father", "Beelzebul"],
+      "events": []
+    },
+    {
+      "verses": "26-33",
+      "about": "Do not fear those who kill only the body; fear him who can destroy soul and body; the Father counts every hair; whoever confesses Jesus he will confess.",
+      "themes": ["do not be afraid", "fear of God", "hidden things revealed", "proclaim from the rooftops", "Gehenna", "God's care for sparrows", "confessing Jesus", "denying Jesus"],
+      "people": ["Jesus", "the Father"],
+      "events": []
+    },
+    {
+      "verses": "34-39",
+      "about": "He came to bring not peace but a sword, setting family members against each other; whoever loves family more, or will not take up his cross, is not worthy.",
+      "themes": ["not peace but a sword", "division in families", "loving Jesus above family", "take up the cross", "losing life to find it", "the cost of following"],
+      "people": ["Jesus"],
+      "events": []
+    },
+    {
+      "verses": "40-42",
+      "about": "Whoever receives them receives Jesus and the one who sent him; even a cup of cold water to a little one will not lose its reward.",
+      "themes": ["receiving God's messengers", "hospitality", "a prophet's reward", "a cup of cold water", "reward from God", "little ones"],
+      "people": ["Jesus"],
+      "events": []
+    }
+  ]
+}

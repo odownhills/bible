@@ -1,0 +1,80 @@
+{
+  "book": "Jeremiah",
+  "chapter": 34,
+  "summary": "During Babylon's siege Jeremiah tells Zedekiah he will be captured but die in peace; the people free their Hebrew slaves by covenant, then take them back, and God hands them to the sword.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "As Nebuchadnezzar fights Jerusalem, Lachish and Azekah, Jeremiah tells Zedekiah the city will burn and he will see Babylon's king, yet die in peace and be mourned.",
+      "themes": [
+        "siege",
+        "fall of Jerusalem",
+        "a prophet confronts a king",
+        "dying in peace",
+        "mourning a king",
+        "Babylon"
+      ],
+      "people": [
+        "Yahweh",
+        "Jeremiah",
+        "Zedekiah",
+        "Nebuchadnezzar"
+      ],
+      "events": [
+        "Jeremiah warns Zedekiah"
+      ]
+    },
+    {
+      "verses": "8-11",
+      "about": "Zedekiah makes a covenant with the people to free their Hebrew slaves; they free them, then turn and force them back into slavery.",
+      "themes": [
+        "release of slaves",
+        "a covenant broken",
+        "breaking a promise",
+        "slavery",
+        "Hebrew brothers",
+        "going back on one's word"
+      ],
+      "people": [
+        "Zedekiah"
+      ],
+      "events": [
+        "the people free their slaves",
+        "the people take back their slaves"
+      ]
+    },
+    {
+      "verses": "12-16",
+      "about": "God reminds them of the covenant from Egypt to free Hebrew slaves after six years; they did right briefly, then profaned his name by taking them back.",
+      "themes": [
+        "release of slaves",
+        "remembering slavery in Egypt",
+        "the seventh year",
+        "doing what is right",
+        "profaning God's name",
+        "refusing to listen"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "17-22",
+      "about": "Since they proclaimed no liberty, God proclaims their liberty to sword, plague and famine; those who passed between the cut calf die, and Babylon returns to burn the city.",
+      "themes": [
+        "God repays in kind",
+        "sword famine and plague",
+        "covenant between the pieces",
+        "breaking the covenant",
+        "bodies left unburied",
+        "fall of Jerusalem"
+      ],
+      "people": [
+        "Yahweh",
+        "Zedekiah"
+      ],
+      "events": []
+    }
+  ]
+}

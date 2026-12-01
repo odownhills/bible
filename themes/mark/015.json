@@ -1,0 +1,174 @@
+{
+  "book": "Mark",
+  "chapter": 15,
+  "summary": "Pilate hands Jesus over to be crucified in place of Barabbas; soldiers mock him, he is crucified as King of the Jews, cries out to God and dies, and Joseph of Arimathea buries him.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "The council binds Jesus and hands him to Pilate, who asks if he is King of the Jews; he says You say so, then answers nothing, and Pilate wonders.",
+      "themes": [
+        "trial before Pilate",
+        "King of the Jews",
+        "silence before accusers",
+        "accusation",
+        "a ruler amazed"
+      ],
+      "people": [
+        "Jesus",
+        "Pilate",
+        "the chief priests",
+        "the elders",
+        "the scribes",
+        "the council"
+      ],
+      "events": [
+        "Jesus is handed over to Pilate"
+      ]
+    },
+    {
+      "verses": "6-15",
+      "about": "Pilate offers to release the King of the Jews, knowing the priests acted from envy; stirred up, the crowd asks for Barabbas and shouts crucify him, and Pilate gives in.",
+      "themes": [
+        "Barabbas released",
+        "envy",
+        "a crowd stirred up",
+        "crucify him",
+        "what evil has he done",
+        "the innocent condemned",
+        "pleasing the crowd",
+        "flogging",
+        "unjust judgment"
+      ],
+      "people": [
+        "Pilate",
+        "Jesus",
+        "Barabbas",
+        "the crowd",
+        "the chief priests"
+      ],
+      "events": [
+        "Pilate releases Barabbas",
+        "Jesus is sentenced to be crucified"
+      ]
+    },
+    {
+      "verses": "16-20",
+      "about": "Soldiers dress him in purple with a crown of thorns, hail him as King of the Jews, strike him, spit on him and kneel in mockery.",
+      "themes": [
+        "mocked by soldiers",
+        "crown of thorns",
+        "a purple robe",
+        "mock worship",
+        "King of the Jews",
+        "mockery",
+        "violence"
+      ],
+      "people": [
+        "Jesus",
+        "the soldiers"
+      ],
+      "events": [
+        "the soldiers mock Jesus"
+      ]
+    },
+    {
+      "verses": "21-28",
+      "about": "Simon of Cyrene carries the cross to Golgotha; they crucify Jesus between two robbers, cast lots for his clothes, and write the charge, The King of the Jews.",
+      "themes": [
+        "the crucifixion",
+        "carrying the cross",
+        "Golgotha",
+        "casting lots",
+        "dividing his clothes",
+        "the charge written above",
+        "crucified with robbers",
+        "refusing drugged wine"
+      ],
+      "people": [
+        "Jesus",
+        "Simon of Cyrene",
+        "Alexander",
+        "Rufus",
+        "the soldiers",
+        "two robbers"
+      ],
+      "events": [
+        "Jesus is crucified"
+      ]
+    },
+    {
+      "verses": "29-32",
+      "about": "Passers-by mock him as the temple destroyer; the chief priests say he saved others but cannot save himself; let the Christ come down so we may believe.",
+      "themes": [
+        "mocked by others",
+        "save yourself",
+        "he saved others",
+        "come down from the cross",
+        "the Christ, the King of Israel",
+        "seeing to believe",
+        "insults"
+      ],
+      "people": [
+        "passers-by",
+        "the chief priests",
+        "the scribes",
+        "the crucified robbers",
+        "Jesus"
+      ],
+      "events": [
+        "Jesus is mocked on the cross"
+      ]
+    },
+    {
+      "verses": "33-41",
+      "about": "Darkness covers the land; Jesus cries, My God, why have you forsaken me, and dies; the temple curtain tears, a centurion calls him Son of God, and women watch.",
+      "themes": [
+        "darkness over the land",
+        "forsaken by God",
+        "crying out to God",
+        "the death of Jesus",
+        "the temple curtain torn",
+        "Son of God",
+        "a true word from an outsider",
+        "Elijah",
+        "women who followed Jesus",
+        "sour wine"
+      ],
+      "people": [
+        "Jesus",
+        "bystanders",
+        "the centurion",
+        "Mary Magdalene",
+        "Mary the mother of James and Joses",
+        "Salome"
+      ],
+      "events": [
+        "Jesus dies",
+        "the temple curtain is torn"
+      ]
+    },
+    {
+      "verses": "42-47",
+      "about": "Joseph of Arimathea, a council member awaiting God's kingdom, boldly asks for the body; Pilate confirms the death, and Joseph wraps him and lays him in a rock tomb.",
+      "themes": [
+        "burial",
+        "courage",
+        "waiting for the kingdom of God",
+        "confirmation of death",
+        "a stone rolled against the tomb",
+        "women as witnesses",
+        "day before the sabbath"
+      ],
+      "people": [
+        "Joseph of Arimathea",
+        "Pilate",
+        "the centurion",
+        "Mary Magdalene",
+        "Mary the mother of Joses"
+      ],
+      "events": [
+        "Joseph buries Jesus"
+      ]
+    }
+  ]
+}

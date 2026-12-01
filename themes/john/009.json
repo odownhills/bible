@@ -1,0 +1,15 @@
+{"book": "John", "chapter": 9, "summary": "Jesus gives sight to a man born blind on the sabbath; the Pharisees question him and his parents and throw him out, and he believes in the Son of Man and worships him.",
+"sections": [
+{"verses": "1-12", "about": "Asked whose sin made a man born blind, Jesus says neither, but that God's works be shown; he puts mud on his eyes, sends him to Siloam, and he sees.",
+ "themes": ["healing the blind", "born blind", "who sinned", "suffering not from sin", "the works of God shown", "the light of the world", "washing with water", "the signs of Jesus", "neighbors in doubt"],
+ "people": ["Jesus", "the disciples", "the blind man", "the neighbors"], "events": ["Jesus heals a man born blind"]},
+{"verses": "13-23", "about": "The Pharisees, divided over a sabbath healer, question the man, who calls Jesus a prophet; his parents, fearing expulsion from the synagogue, send them back to him.",
+ "themes": ["healing on the sabbath", "division over Jesus", "can a sinner do such signs", "a prophet", "fear of the Jews", "put out of the synagogue", "confessing Jesus as Christ", "parents afraid"],
+ "people": ["the healed man", "the Pharisees", "his parents", "the Jews"], "events": []},
+{"verses": "24-34", "about": "Told Jesus is a sinner, the man says, 'I was blind, now I see'; he argues God hears those who do his will, and they throw him out.",
+ "themes": ["give glory to God", "I was blind, now I see", "disciples of Moses", "where he comes from", "God does not hear sinners", "a man from God", "courage", "a true word from an outsider", "thrown out"],
+ "people": ["the healed man", "the Pharisees"], "events": ["the healed man is thrown out"]},
+{"verses": "35-41", "about": "Jesus finds the man, who believes in the Son of Man and worships him; Jesus came so the blind may see and those who see become blind.",
+ "themes": ["believing in the Son of Man", "worship of Jesus", "a confession of faith", "judgment", "spiritual blindness", "the blind see", "claiming to see", "sin remains"],
+ "people": ["Jesus", "the healed man", "the Pharisees"], "events": ["the healed man worships Jesus"]}
+]}

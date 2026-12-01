@@ -1,0 +1,28 @@
+{
+  "book": "Job",
+  "chapter": 5,
+  "summary": "Eliphaz urges Job to seek God, who lifts the lowly and frustrates the crafty, and says the one God disciplines is happy and will be restored to safety and prosperity.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Eliphaz says no holy one will answer Job; resentment kills the fool, whose home and children are cursed and ruined; humans are born to trouble as sparks fly upward.",
+      "themes": ["the fool's ruin", "resentment", "children suffer for a parent", "born to trouble", "suffering as punishment", "angels"],
+      "people": ["Eliphaz", "Job"],
+      "events": []
+    },
+    {
+      "verses": "8-16",
+      "about": "Eliphaz says he would seek God, who does wonders, gives rain, lifts the lowly, catches the wise in their craftiness, and saves the needy so the poor have hope.",
+      "themes": ["seeking God", "wonders", "God gives rain", "God lifts the lowly", "the wise caught in their craftiness", "God saves the needy", "hope for the poor", "justice"],
+      "people": ["Eliphaz", "God"],
+      "events": []
+    },
+    {
+      "verses": "17-27",
+      "about": "Eliphaz says happy is the one God corrects; he wounds and heals, rescues from famine and war, and grants peace, many descendants and a full old age.",
+      "themes": ["discipline", "God wounds and heals", "God protects from harm", "peace with wild animals", "many descendants", "old age", "blessing for the righteous", "a claim the book disputes"],
+      "people": ["Eliphaz", "God", "the Almighty"],
+      "events": []
+    }
+  ]
+}

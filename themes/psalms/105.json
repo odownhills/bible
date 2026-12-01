@@ -1,0 +1,115 @@
+{
+  "book": "Psalms",
+  "chapter": 105,
+  "summary": "A call to thank Yahweh and remember his wonders: he kept his covenant with Abraham, protected the patriarchs, sent Joseph ahead, struck Egypt with plagues, and led Israel out into the land.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "Give thanks to Yahweh, make his deeds known among the peoples, seek his face, remember his wonders; he remembers forever the covenant with Abraham, Isaac and Jacob to give Canaan.",
+      "themes": [
+        "thanksgiving",
+        "calling on the name of Yahweh",
+        "seeking God's face",
+        "remembering God's works",
+        "wonders",
+        "God remembers",
+        "everlasting covenant",
+        "promise of the land",
+        "oath of God"
+      ],
+      "people": [
+        "Yahweh",
+        "Abraham",
+        "Isaac",
+        "Jacob"
+      ],
+      "events": []
+    },
+    {
+      "verses": "12-15",
+      "about": "When they were few, strangers wandering among nations, he let no one oppress them and rebuked kings: do not touch my anointed, harm not my prophets.",
+      "themes": [
+        "the stranger",
+        "wandering",
+        "God protects his people",
+        "God rebukes kings",
+        "God's anointed",
+        "prophets"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "16-22",
+      "about": "He called a famine and sent Joseph ahead, sold as a slave and fettered until Yahweh's word tested him; the king freed him and made him ruler.",
+      "themes": [
+        "famine",
+        "God sends ahead",
+        "sold into slavery",
+        "prison",
+        "testing a person",
+        "a word comes true",
+        "raised from prison to power",
+        "wisdom"
+      ],
+      "people": [
+        "Joseph",
+        "Yahweh"
+      ],
+      "events": [
+        "Joseph sold into Egypt",
+        "Joseph made ruler in Egypt"
+      ]
+    },
+    {
+      "verses": "23-36",
+      "about": "Israel grew strong in Egypt; God turned the Egyptians to hate them and sent Moses and Aaron with signs: darkness, blood, frogs, hail, locusts, the firstborn struck.",
+      "themes": [
+        "Israel in Egypt",
+        "God turns hearts",
+        "oppression",
+        "God sends a servant",
+        "signs and wonders",
+        "the plagues of Egypt",
+        "death of the firstborn"
+      ],
+      "people": [
+        "Israel",
+        "Jacob",
+        "Moses",
+        "Aaron",
+        "God"
+      ],
+      "events": [
+        "the plagues of Egypt"
+      ]
+    },
+    {
+      "verses": "37-45",
+      "about": "He brought them out with silver and gold, gave cloud and fire, quail, bread from heaven and water from a rock, remembering Abraham, and gave them the land.",
+      "themes": [
+        "out of Egypt",
+        "the cloud",
+        "fire by night",
+        "manna",
+        "quail",
+        "water from the rock",
+        "God keeps his word",
+        "God gives the land",
+        "keeping God's laws",
+        "joy"
+      ],
+      "people": [
+        "Yahweh",
+        "Abraham"
+      ],
+      "events": [
+        "the exodus",
+        "quail and manna in the wilderness",
+        "water from the rock"
+      ]
+    }
+  ]
+}

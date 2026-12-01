@@ -1,0 +1,46 @@
+{
+  "book": "Psalms",
+  "chapter": 30,
+  "summary": "A psalm of David for the dedication of the house: he exalts Yahweh, who healed him, raised him from Sheol, and turned his mourning into dancing.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "A song for the dedication of the house: Yahweh lifted David up, healed him and brought him up from Sheol; his anger lasts a moment, his favor a lifetime.",
+      "themes": [
+        "dedication of the house",
+        "praise",
+        "healing",
+        "Sheol",
+        "rescue from death",
+        "anger of God",
+        "God's favor",
+        "weeping",
+        "joy"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-12",
+      "about": "In ease David said he would never be shaken; when God hid his face he was terrified and pleaded that the dust cannot praise; God turned his mourning into dancing.",
+      "themes": [
+        "pride",
+        "never shaken",
+        "God hides his face",
+        "fear",
+        "crying out to God",
+        "the dead cannot praise",
+        "mourning turned to joy",
+        "thanksgiving"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

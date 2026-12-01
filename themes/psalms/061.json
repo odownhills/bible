@@ -1,0 +1,47 @@
+{
+  "book": "Psalms",
+  "chapter": 61,
+  "summary": "A psalm of David: from the end of the earth he calls God to lead him to the rock, asks to dwell in God's tent forever, and prays long life for the king.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "From the end of the earth, his heart faint, David asks God to lead him to a high rock; God is his refuge; he would dwell in his tent forever.",
+      "themes": [
+        "crying out to God",
+        "far from home",
+        "a fainting heart",
+        "God as rock",
+        "God as refuge",
+        "a strong tower",
+        "dwelling with God",
+        "shadow of God's wings"
+      ],
+      "people": [
+        "David",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-8",
+      "about": "God has heard his vows and given the heritage of those who fear him; may the king live many generations, kept by love and truth; David will pay vows daily.",
+      "themes": [
+        "vows",
+        "God hears",
+        "inheritance",
+        "fear of God",
+        "long life of the king",
+        "steadfast love",
+        "faithfulness",
+        "praise",
+        "keeping vows"
+      ],
+      "people": [
+        "David",
+        "God",
+        "the king"
+      ],
+      "events": []
+    }
+  ]
+}

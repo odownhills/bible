@@ -1,0 +1,72 @@
+{
+  "book": "2 Samuel",
+  "chapter": 4,
+  "summary": "Two captains murder Ish-bosheth in his bed and bring his head to David, who has them executed for killing a righteous man.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Ish-bosheth loses heart at Abner's death; Baanah and Rechab of Beeroth are introduced, and Jonathan's son Mephibosheth, lamed as a child of five when his nurse fled.",
+      "themes": [
+        "losing heart",
+        "fear",
+        "a disabled child",
+        "a nurse's flight",
+        "preparing for a later story"
+      ],
+      "people": [
+        "Ish-bosheth",
+        "Baanah",
+        "Rechab",
+        "Mephibosheth",
+        "Mephibosheth's nurse"
+      ],
+      "events": [
+        "Mephibosheth is lamed"
+      ]
+    },
+    {
+      "verses": "5-8",
+      "about": "Rechab and Baanah enter Ish-bosheth's house at midday, kill him on his bed, cut off his head and bring it to David as Yahweh's vengeance on Saul.",
+      "themes": [
+        "murder",
+        "treachery",
+        "beheading",
+        "killing a sleeping man",
+        "claiming God's vengeance",
+        "seeking a reward"
+      ],
+      "people": [
+        "Rechab",
+        "Baanah",
+        "Ish-bosheth",
+        "David"
+      ],
+      "events": [
+        "Ish-bosheth is murdered"
+      ]
+    },
+    {
+      "verses": "9-12",
+      "about": "Swearing by Yahweh who redeemed him, David recalls the bringer of Saul's death news, has the murderers killed and hung by the pool, and buries Ish-bosheth's head.",
+      "themes": [
+        "God delivers",
+        "justice",
+        "murder of the righteous",
+        "requiring blood",
+        "purging evil from among you",
+        "death penalty",
+        "a body displayed",
+        "burial"
+      ],
+      "people": [
+        "David",
+        "Rechab",
+        "Baanah",
+        "David's young men"
+      ],
+      "events": [
+        "David executes Ish-bosheth's murderers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "book": "Acts",
+  "chapter": 26,
+  "summary": "Before Agrippa Paul tells his life as a Pharisee, his persecution of the saints and the risen Jesus sending him to the nations; Festus calls him mad, and the rulers find him innocent.",
+  "sections": [
+    {"verses": "1-8", "about": "Paul begins his defense before Agrippa: he lived as a Pharisee, and he is on trial for the hope of God's promise to the fathers, that God raises the dead.",
+     "themes": ["defense before a king", "a Pharisee", "the hope of Israel", "promise to the fathers", "the twelve tribes", "resurrection of the dead", "unbelief"],
+     "people": ["Agrippa", "Paul", "God", "the Jews"],
+     "events": ["Paul's defense before Agrippa"]},
+    {"verses": "9-11", "about": "Paul opposed the name of Jesus: he jailed many saints in Jerusalem, voted for their deaths, tried to force them to blaspheme, and pursued them to foreign cities.",
+     "themes": ["persecution", "a persecutor", "rage against believers", "forcing blasphemy", "the name of Jesus", "the saints"],
+     "people": ["Paul", "Jesus", "the saints", "the chief priests"],
+     "events": ["Saul persecutes the believers"]},
+    {"verses": "12-18", "about": "On the road to Damascus a light brighter than the sun shone; Jesus spoke in Hebrew and sent Paul to open eyes, turning people from darkness and Satan to God.",
+     "themes": ["a vision of heaven", "light from heaven", "kicking against the goads", "the risen Jesus appears", "a witness", "sent to the nations", "from darkness to light", "the power of Satan", "forgiveness of sins", "faith"],
+     "people": ["Paul", "Jesus", "the Lord", "Satan", "God"],
+     "events": ["Jesus appears to Saul", "the call of Paul"]},
+    {"verses": "19-23", "about": "Paul obeyed the heavenly vision, preaching repentance and deeds worthy of it; seized for this, he is helped by God and says only what Moses and the prophets foretold.",
+     "themes": ["obedience", "repentance", "turning to God", "deeds worthy of repentance", "help from God", "Scripture fulfilled", "the Christ must suffer", "first to rise from the dead", "light to the nations"],
+     "people": ["Paul", "God", "Moses", "the prophets", "the Christ", "the Jews"],
+     "events": []},
+    {"verses": "24-29", "about": "Festus says Paul's learning has made him mad; Paul says he speaks truth, this was not done in a corner, and prays that all become as he is.",
+     "themes": ["accused of madness", "words of truth", "speaking boldly", "not done in a corner", "believing the prophets", "almost persuaded", "praying for others"],
+     "people": ["Festus", "Paul", "Agrippa", "God"],
+     "events": []},
+    {"verses": "30-32", "about": "The rulers withdraw and agree Paul has done nothing deserving death or chains; Agrippa says he could have been released had he not appealed to Caesar.",
+     "themes": ["innocence", "nothing deserving death", "appeal to Caesar", "a verdict of rulers"],
+     "people": ["Agrippa", "Festus", "Bernice", "Paul"],
+     "events": []}
+  ]
+}

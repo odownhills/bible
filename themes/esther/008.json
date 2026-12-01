@@ -1,0 +1,35 @@
+{
+  "book": "Esther",
+  "chapter": 8,
+  "summary": "Esther receives Haman's house and Mordecai the king's ring; at Esther's plea a new decree lets the Jews defend themselves, and they rejoice while many become Jews.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "The king gives Esther Haman's house; Esther reveals her kinship to Mordecai, who receives the king's ring and is set over Haman's house.",
+      "themes": ["reversal", "a king's signet ring", "the humble lifted up", "an enemy's house given away", "promotion"],
+      "people": ["Ahasuerus", "Esther", "Mordecai"],
+      "events": ["Mordecai receives the king's ring"]
+    },
+    {
+      "verses": "3-8",
+      "about": "Esther falls weeping at the king's feet and pleads that Haman's letters be revoked; the king says no sealed decree can be revoked but they may write another.",
+      "themes": ["pleading for one's people", "weeping", "intercession", "the golden scepter", "a law that cannot be revoked", "love for one's people"],
+      "people": ["Esther", "Ahasuerus", "Mordecai", "Haman"],
+      "events": ["Esther pleads for her people"]
+    },
+    {
+      "verses": "9-14",
+      "about": "Mordecai's decree, in every script and language, lets the Jews in every city gather, defend their lives and destroy their attackers on the thirteenth of Adar.",
+      "themes": ["a royal decree", "self-defense", "letters to all provinces", "reversal", "revenge", "standing up for one's life"],
+      "people": ["Mordecai", "the king's scribes", "the couriers"],
+      "events": ["the counter-decree is sent"]
+    },
+    {
+      "verses": "15-17",
+      "about": "Mordecai goes out in royal robes and Susa rejoices; the Jews have light, gladness and honor, feasting everywhere, and many of the peoples become Jews from fear.",
+      "themes": ["joy", "honor", "royal robes", "a feast", "outsiders join God's people", "fear of the Jews", "mourning turned to joy"],
+      "people": ["Mordecai", "the Jews", "the peoples of the land"],
+      "events": ["the Jews rejoice", "many become Jews"]
+    }
+  ]
+}

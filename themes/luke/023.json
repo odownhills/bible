@@ -1,0 +1,159 @@
+{
+  "book": "Luke",
+  "chapter": 23,
+  "summary": "Pilate and Herod find no guilt in Jesus, yet Pilate hands him over at the crowd's demand; he is crucified between criminals, forgives, promises paradise to one, dies, and is buried by Joseph of Arimathea.",
+  "sections": [
+    {
+      "verses": "1-12",
+      "about": "Accused before Pilate of misleading the nation, forbidding tax to Caesar and claiming to be Christ a king, Jesus is found guiltless and sent to Herod, who mocks him.",
+      "themes": [
+        "trial of Jesus",
+        "false accusation",
+        "tax to Caesar",
+        "king of the Jews",
+        "no guilt found",
+        "silence before accusers",
+        "hoping to see a sign",
+        "mockery",
+        "enemies become friends"
+      ],
+      "people": [
+        "Jesus",
+        "Pilate",
+        "Herod",
+        "the chief priests",
+        "the scribes",
+        "the crowds"
+      ],
+      "events": [
+        "Jesus before Pilate",
+        "Jesus before Herod"
+      ]
+    },
+    {
+      "verses": "13-25",
+      "about": "Pilate three times finds nothing deserving death and offers release, but the crowd shouts 'Crucify him' and asks for Barabbas, a rebel and murderer; Pilate yields.",
+      "themes": [
+        "innocence",
+        "no guilt found",
+        "the crowd's demand",
+        "crucify him",
+        "Barabbas released",
+        "a murderer freed",
+        "unjust judgment",
+        "a weak ruler",
+        "innocent blood"
+      ],
+      "people": [
+        "Pilate",
+        "Jesus",
+        "the chief priests",
+        "the rulers",
+        "the people",
+        "Barabbas"
+      ],
+      "events": [
+        "Pilate hands Jesus over",
+        "Barabbas is released"
+      ]
+    },
+    {
+      "verses": "26-32",
+      "about": "Simon of Cyrene is made to carry the cross; Jesus tells the weeping daughters of Jerusalem to weep for themselves and their children for the days coming.",
+      "themes": [
+        "carrying the cross",
+        "mourning",
+        "daughters of Jerusalem",
+        "judgment foretold",
+        "blessed are the barren",
+        "green and dry wood",
+        "criminals led out"
+      ],
+      "people": [
+        "Jesus",
+        "Simon of Cyrene",
+        "the women of Jerusalem"
+      ],
+      "events": [
+        "Simon carries the cross"
+      ]
+    },
+    {
+      "verses": "33-43",
+      "about": "Crucified at the Skull between criminals, he asks the Father to forgive them; rulers, soldiers and one criminal mock, but the other asks to be remembered and is promised paradise.",
+      "themes": [
+        "the crucifixion",
+        "Father forgive them",
+        "forgiveness",
+        "casting lots",
+        "mockery",
+        "save yourself",
+        "king of the Jews",
+        "the Christ",
+        "fear of God",
+        "a confession of faith",
+        "remember me",
+        "paradise",
+        "innocence of Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "the Father",
+        "the rulers",
+        "the soldiers",
+        "the two criminals"
+      ],
+      "events": [
+        "the crucifixion of Jesus",
+        "the criminal asks to be remembered"
+      ]
+    },
+    {
+      "verses": "44-49",
+      "about": "Darkness covers the land, the sun fails, the temple curtain tears; Jesus commits his spirit to the Father and dies; the centurion praises God and calls him righteous.",
+      "themes": [
+        "darkness",
+        "the temple curtain torn",
+        "into your hands",
+        "death of Jesus",
+        "a true word from an outsider",
+        "glory of God",
+        "Jesus the righteous",
+        "mourning",
+        "faithful women"
+      ],
+      "people": [
+        "Jesus",
+        "the Father",
+        "the centurion",
+        "the crowds",
+        "the women from Galilee"
+      ],
+      "events": [
+        "the death of Jesus"
+      ]
+    },
+    {
+      "verses": "50-56",
+      "about": "Joseph of Arimathea, a good council member who had not consented, lays the body in a new rock tomb; the women prepare spices and rest on the sabbath.",
+      "themes": [
+        "burial",
+        "a righteous man",
+        "waiting for the kingdom of God",
+        "a new tomb",
+        "faithful women",
+        "spices for burial",
+        "sabbath",
+        "obedience"
+      ],
+      "people": [
+        "Joseph of Arimathea",
+        "Pilate",
+        "the women from Galilee"
+      ],
+      "events": [
+        "the burial of Jesus"
+      ]
+    }
+  ]
+}

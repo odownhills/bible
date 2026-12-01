@@ -1,0 +1,93 @@
+{
+  "book": "2 Samuel",
+  "chapter": 20,
+  "summary": "Sheba son of Bichri leads Israel away from David; Joab murders Amasa and besieges Sheba in Abel, where a wise woman has Sheba's head thrown over the wall.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "Sheba, a worthless man, blows the trumpet: no portion in David; Israel follows him while Judah clings to its king; David shuts away his ten concubines as living widows.",
+      "themes": [
+        "rebellion",
+        "worthless men",
+        "no portion in David",
+        "divided kingdom",
+        "living widowhood",
+        "a king's concubine"
+      ],
+      "people": [
+        "Sheba",
+        "David",
+        "the men of Israel",
+        "the men of Judah"
+      ],
+      "events": [
+        "Sheba rebels against David"
+      ]
+    },
+    {
+      "verses": "4-13",
+      "about": "Amasa is late gathering Judah; Abishai pursues Sheba; at Gibeon Joab greets Amasa as brother, takes his beard as if to kiss him, and stabs him.",
+      "themes": [
+        "murder",
+        "treachery",
+        "a kiss of betrayal",
+        "rivalry for command",
+        "a body in the road",
+        "following Joab"
+      ],
+      "people": [
+        "David",
+        "Amasa",
+        "Abishai",
+        "Joab",
+        "Joab's young man"
+      ],
+      "events": [
+        "Joab murders Amasa"
+      ]
+    },
+    {
+      "verses": "14-22",
+      "about": "Joab besieges Sheba in Abel of Beth-maacah; a wise woman asks why he would swallow up a mother city in Israel, and her people throw Sheba's head to Joab.",
+      "themes": [
+        "a wise woman",
+        "siege",
+        "a mother in Israel",
+        "the inheritance of Yahweh",
+        "peace",
+        "one life for a city",
+        "beheading"
+      ],
+      "people": [
+        "Joab",
+        "the wise woman of Abel",
+        "Sheba"
+      ],
+      "events": [
+        "Joab besieges Abel",
+        "Sheba is beheaded"
+      ]
+    },
+    {
+      "verses": "23-26",
+      "about": "David's officials: Joab over the army, Benaiah over the Cherethites and Pelethites, Adoram over forced labor, Jehoshaphat, Sheva, Zadok, Abiathar and Ira.",
+      "themes": [
+        "a king's officials",
+        "forced labor",
+        "priests",
+        "government of a kingdom"
+      ],
+      "people": [
+        "Joab",
+        "Benaiah",
+        "Adoram",
+        "Jehoshaphat",
+        "Sheva",
+        "Zadok",
+        "Abiathar",
+        "Ira"
+      ],
+      "events": []
+    }
+  ]
+}

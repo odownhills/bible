@@ -1,0 +1,95 @@
+{
+  "book": "Philemon",
+  "chapter": 1,
+  "summary": "Paul, a prisoner, thanks God for Philemon's love and appeals to him to receive back Onesimus, once useless but now a beloved brother, offering to repay any debt himself.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "Paul, a prisoner of Christ Jesus, and Timothy greet Philemon, Apphia, Archippus and the church in his house.",
+      "themes": [
+        "greeting",
+        "imprisonment",
+        "a fellow worker",
+        "a church in a house",
+        "grace and peace"
+      ],
+      "people": [
+        "Paul",
+        "Timothy",
+        "Philemon",
+        "Apphia",
+        "Archippus",
+        "God the Father",
+        "the Lord Jesus Christ"
+      ],
+      "events": []
+    },
+    {
+      "verses": "4-7",
+      "about": "Paul thanks God for Philemon's love and faith toward the Lord Jesus and all the saints, and rejoices that he refreshes the saints' hearts.",
+      "themes": [
+        "thanksgiving",
+        "prayer for believers",
+        "love for the saints",
+        "faith",
+        "fellowship in faith",
+        "joy",
+        "refreshing others' hearts"
+      ],
+      "people": [
+        "Paul",
+        "Philemon",
+        "God",
+        "the Lord Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "8-22",
+      "about": "Paul appeals in love for Onesimus, his child born in chains, now useful; receive him no longer as a slave but as a beloved brother; charge any debt to Paul.",
+      "themes": [
+        "appeal rather than command",
+        "love",
+        "a spiritual child",
+        "a runaway slave",
+        "useless made useful",
+        "slaves and masters",
+        "a brother, not a slave",
+        "welcome as a brother",
+        "paying another's debt",
+        "goodness freely given",
+        "God's providence",
+        "confidence in obedience",
+        "hospitality",
+        "answered prayer"
+      ],
+      "people": [
+        "Paul",
+        "Philemon",
+        "Onesimus"
+      ],
+      "events": [
+        "Paul sends Onesimus back"
+      ]
+    },
+    {
+      "verses": "23-25",
+      "about": "Epaphras, a fellow prisoner, sends greetings, with Mark, Aristarchus, Demas and Luke, Paul's fellow workers; the grace of the Lord Jesus Christ be with your spirit.",
+      "themes": [
+        "greetings",
+        "fellow prisoner",
+        "fellow workers",
+        "grace"
+      ],
+      "people": [
+        "Epaphras",
+        "Mark",
+        "Aristarchus",
+        "Demas",
+        "Luke",
+        "the Lord Jesus Christ"
+      ],
+      "events": []
+    }
+  ]
+}

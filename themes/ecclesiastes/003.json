@@ -1,0 +1,62 @@
+{
+  "book": "Ecclesiastes",
+  "chapter": 3,
+  "summary": "There is a time for everything; God has made all beautiful in its time but people cannot grasp his work; injustice is in the place of judgment; humans and beasts share one fate.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "There is a season for everything: a time to be born and to die, to weep and to laugh, to love and to hate, for war and peace.",
+      "themes": [
+        "a time for everything",
+        "birth and death",
+        "weeping and laughing",
+        "mourning and dancing",
+        "silence and speech",
+        "love and hate",
+        "war and peace",
+        "the seasons of life"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "9-15",
+      "about": "What gain has the worker? God made everything beautiful in its time and set eternity in hearts, yet no one can find out his work; enjoyment is God's gift.",
+      "themes": [
+        "what gain from toil",
+        "beautiful in its time",
+        "eternity in the heart",
+        "the limits of human knowledge",
+        "eat and drink and enjoy",
+        "enjoyment as God's gift",
+        "God's work endures",
+        "fear of God",
+        "nothing new under the sun"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "16-22",
+      "about": "Wickedness sits in the place of justice; God will judge; humans and beasts die alike, return to dust, and who knows where their spirit goes? So enjoy your work.",
+      "themes": [
+        "injustice",
+        "corrupt courts",
+        "God will judge",
+        "God tests people",
+        "humans and beasts alike",
+        "death comes to all",
+        "return to dust",
+        "who knows what follows death",
+        "everything is fleeting",
+        "enjoying one's work"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}

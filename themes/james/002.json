@@ -1,0 +1,79 @@
+{
+  "book": "James",
+  "chapter": 2,
+  "summary": "James forbids favoring the rich over the poor, calls the love command the royal law, and argues that faith without works is dead, citing Abraham and Rahab.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Do not hold the faith with favoritism: honoring a rich man in fine clothes and shaming the poor man, when God chose the poor and the rich oppress you.",
+      "themes": [
+        "favoritism",
+        "partiality",
+        "rich and poor",
+        "shaming the poor",
+        "God chooses the poor",
+        "rich in faith",
+        "heirs of the kingdom",
+        "oppression by the rich",
+        "dragged into court",
+        "blaspheming the name",
+        "the assembly"
+      ],
+      "people": [
+        "the Lord Jesus Christ",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "8-13",
+      "about": "Keeping the royal law, love your neighbor as yourself, is good, but favoritism is sin; whoever breaks one command is guilty of all; mercy triumphs over judgment.",
+      "themes": [
+        "love your neighbor as yourself",
+        "the royal law",
+        "favoritism is sin",
+        "guilty of the whole law",
+        "adultery",
+        "murder",
+        "the law of freedom",
+        "judged by your words",
+        "judgment without mercy",
+        "mercy triumphs over judgment",
+        "Leviticus quoted"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "14-26",
+      "about": "Faith without works is dead, like words to a hungry brother without food; demons believe God is one; Abraham offering Isaac and Rahab receiving the messengers were justified by works.",
+      "themes": [
+        "faith without works",
+        "faith is dead without works",
+        "care for the poor",
+        "empty words",
+        "God is one",
+        "demons believe and shudder",
+        "justified by works",
+        "Abraham offers Isaac",
+        "faith counted as righteousness",
+        "friend of God",
+        "a faithful outsider",
+        "Rahab and the messengers",
+        "Genesis quoted",
+        "body without spirit"
+      ],
+      "people": [
+        "Abraham",
+        "Isaac",
+        "Rahab",
+        "God",
+        "the demons"
+      ],
+      "events": [
+        "Abraham offers Isaac",
+        "Rahab hides the messengers"
+      ]
+    }
+  ]
+}

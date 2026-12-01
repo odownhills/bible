@@ -1,0 +1,116 @@
+{
+  "book": "2 Kings",
+  "chapter": 25,
+  "summary": "Babylon besieges and breaks into Jerusalem, blinds Zedekiah, burns the temple, exiles Judah, Gedaliah is murdered and the people flee to Egypt, and Jehoiachin is lifted up in Babylon.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Nebuchadnezzar besieges Jerusalem until famine; the wall is breached, Zedekiah flees, is caught near Jericho, sees his sons slaughtered, is blinded and taken in bronze chains to Babylon.",
+      "themes": [
+        "siege",
+        "famine",
+        "fall of Jerusalem",
+        "flight",
+        "a king judged",
+        "blindness",
+        "death of children",
+        "exile"
+      ],
+      "people": [
+        "Nebuchadnezzar",
+        "Zedekiah",
+        "Zedekiah's sons"
+      ],
+      "events": [
+        "the siege of Jerusalem",
+        "Zedekiah is blinded"
+      ]
+    },
+    {
+      "verses": "8-17",
+      "about": "Nebuzaradan burns Yahweh's house, the palace and great houses, breaks down the walls, exiles the rest but the poorest, and carries off the bronze pillars, stands, sea and vessels.",
+      "themes": [
+        "destruction of the temple",
+        "fire",
+        "exile",
+        "only the poor left",
+        "temple furnishings removed",
+        "end of the kingdom",
+        "bronze"
+      ],
+      "people": [
+        "Nebuzaradan"
+      ],
+      "events": [
+        "the burning of the temple",
+        "Jerusalem's walls are torn down",
+        "the bronze pillars are carried off"
+      ]
+    },
+    {
+      "verses": "18-21",
+      "about": "Nebuzaradan takes the chief priest Seraiah, the second priest, gatekeepers and officials to Riblah, where the king of Babylon kills them; so Judah is exiled from its land.",
+      "themes": [
+        "execution",
+        "priests killed",
+        "exile",
+        "Judah removed from its land",
+        "promise of the land lost"
+      ],
+      "people": [
+        "Nebuzaradan",
+        "Seraiah",
+        "Zephaniah",
+        "the king of Babylon"
+      ],
+      "events": [
+        "leaders executed at Riblah",
+        "Judah is exiled"
+      ]
+    },
+    {
+      "verses": "22-26",
+      "about": "Gedaliah, set over those left, tells the officers not to fear but to serve Babylon; Ishmael of royal descent kills him, and all the people flee to Egypt in fear.",
+      "themes": [
+        "a governor appointed",
+        "do not be afraid",
+        "serving a foreign king",
+        "murder",
+        "fear of enemies",
+        "return to Egypt",
+        "the remnant"
+      ],
+      "people": [
+        "Gedaliah",
+        "Ishmael son of Nethaniah",
+        "Johanan son of Kareah",
+        "Seraiah son of Tanhumeth",
+        "Jaazaniah",
+        "the people"
+      ],
+      "events": [
+        "Gedaliah is murdered",
+        "the people flee to Egypt"
+      ]
+    },
+    {
+      "verses": "27-30",
+      "about": "In the thirty-seventh year of exile Evil-merodach releases Jehoiachin from prison, speaks kindly to him, honors him above other kings, and feeds him at his table for life.",
+      "themes": [
+        "a king released from prison",
+        "kindness from a foreign king",
+        "the line of David",
+        "hope in exile",
+        "eating at the king's table",
+        "daily provision"
+      ],
+      "people": [
+        "Evil-merodach",
+        "Jehoiachin"
+      ],
+      "events": [
+        "Jehoiachin is released from prison"
+      ]
+    }
+  ]
+}

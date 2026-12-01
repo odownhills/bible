@@ -1,0 +1,28 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 10,
+  "summary": "Saul and his sons die on Mount Gilboa and the Philistines shame his body; Saul died for his unfaithfulness and for consulting a medium, so Yahweh turned the kingdom to David.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "The Philistines rout Israel on Mount Gilboa and kill Saul's sons; wounded, Saul falls on his own sword; all his house dies together and Israel abandons its cities.",
+      "themes": ["defeat", "death of a king", "suicide", "the uncircumcised", "fear of abuse", "death of sons", "the end of a house", "the Philistines"],
+      "people": ["the Philistines", "Saul", "Jonathan", "Abinadab", "Malchi-shua", "Saul's armor-bearer"],
+      "events": ["Saul dies on Mount Gilboa", "Saul's sons are killed"]
+    },
+    {
+      "verses": "8-12",
+      "about": "The Philistines strip Saul, take his head and armor, tell the news to their idols, fasten his skull in Dagon's house; the men of Jabesh bury the bodies and fast.",
+      "themes": ["humiliation of enemies", "a body displayed", "idols", "Dagon", "triumph of the enemy", "loyalty", "burial", "fasting", "seven days"],
+      "people": ["the Philistines", "Saul", "the men of Jabesh-gilead"],
+      "events": ["the Philistines fasten Saul's head in Dagon's house", "the men of Jabesh bury Saul"]
+    },
+    {
+      "verses": "13-14",
+      "about": "Saul died for his unfaithfulness to Yahweh, not keeping Yahweh's word and seeking a medium rather than Yahweh; so Yahweh put him to death and turned the kingdom to David.",
+      "themes": ["unfaithfulness to God", "not keeping God's word", "mediums and spirits", "seeking God", "a kingdom taken away", "God kills a king", "God chooses a king", "God's purpose in judgment"],
+      "people": ["Saul", "Yahweh", "David"],
+      "events": ["Yahweh turns the kingdom to David"]
+    }
+  ]
+}

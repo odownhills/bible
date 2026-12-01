@@ -1,0 +1,139 @@
+{
+  "book": "Mark",
+  "chapter": 6,
+  "summary": "Jesus is rejected in his hometown, sends out the twelve, Herod's beheading of John is told, Jesus feeds five thousand, walks on the sea, and heals at Gennesaret.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "His hometown takes offense at the carpenter, Mary's son; a prophet lacks honor only at home, and he does few works there, marveling at their unbelief.",
+      "themes": [
+        "rejected at home",
+        "a prophet without honor",
+        "offense at Jesus",
+        "unbelief",
+        "the carpenter",
+        "Jesus' family",
+        "wisdom of Jesus",
+        "limited by unbelief"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "the people of his hometown",
+        "Mary",
+        "James",
+        "Joses",
+        "Judas",
+        "Simon"
+      ],
+      "events": [
+        "Jesus is rejected at Nazareth"
+      ]
+    },
+    {
+      "verses": "7-13",
+      "about": "Jesus sends the twelve two by two with authority over spirits, taking nothing for the road; they preach repentance, cast out demons, and anoint and heal the sick.",
+      "themes": [
+        "sending out the twelve",
+        "authority over demons",
+        "traveling light",
+        "hospitality",
+        "shaking off the dust",
+        "repentance",
+        "anointing the sick",
+        "healing"
+      ],
+      "people": [
+        "Jesus",
+        "the twelve"
+      ],
+      "events": [
+        "Jesus sends out the twelve"
+      ]
+    },
+    {
+      "verses": "14-29",
+      "about": "Herod hears Jesus called John raised, Elijah, or a prophet; he had jailed John over Herodias, and, bound by an oath to her daughter, had him beheaded.",
+      "themes": [
+        "who is Jesus",
+        "a prophet confronts a king",
+        "rebuke of unlawful marriage",
+        "a rash oath",
+        "martyrdom of a prophet",
+        "hatred",
+        "fear of a righteous man",
+        "burial"
+      ],
+      "people": [
+        "Herod",
+        "John the Baptist",
+        "Herodias",
+        "the daughter of Herodias",
+        "John's disciples"
+      ],
+      "events": [
+        "Herod beheads John the Baptist"
+      ]
+    },
+    {
+      "verses": "30-44",
+      "about": "The apostles return; Jesus pities the crowd, sheep without a shepherd, teaches them, then blesses five loaves and two fish and feeds five thousand men.",
+      "themes": [
+        "rest",
+        "compassion of Jesus",
+        "sheep without a shepherd",
+        "teaching",
+        "feeding the hungry",
+        "God provides",
+        "blessing food",
+        "abundance",
+        "twelve baskets left over"
+      ],
+      "people": [
+        "Jesus",
+        "the apostles",
+        "the crowd"
+      ],
+      "events": [
+        "Jesus feeds five thousand"
+      ]
+    },
+    {
+      "verses": "45-52",
+      "about": "Jesus prays, then walks on the sea toward the struggling disciples; they think him a ghost, he says it is I, the wind stops, and their hearts are hardened.",
+      "themes": [
+        "prayer alone",
+        "walking on water",
+        "it is I",
+        "do not be afraid",
+        "power over the sea",
+        "hardening of the heart",
+        "disciples fail to understand"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus walks on the sea"
+      ]
+    },
+    {
+      "verses": "53-56",
+      "about": "At Gennesaret people carry the sick on mats wherever he goes, begging to touch even the fringe of his garment, and all who touch are made well.",
+      "themes": [
+        "healing",
+        "touching his garment",
+        "crowds seek Jesus",
+        "faith of the sick"
+      ],
+      "people": [
+        "Jesus",
+        "the people of the region"
+      ],
+      "events": [
+        "healings at Gennesaret"
+      ]
+    }
+  ]
+}

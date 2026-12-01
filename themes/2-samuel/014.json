@@ -1,0 +1,88 @@
+{
+  "book": "2 Samuel",
+  "chapter": 14,
+  "summary": "Joab sends a wise woman of Tekoa with a story that moves David to bring Absalom home; after two years without seeing the king, Absalom forces a meeting and David kisses him.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "Joab sends a wise woman of Tekoa posing as a widow whose clan would kill her son for killing his brother; David swears to protect him.",
+      "themes": [
+        "a wise woman",
+        "a parable",
+        "blood avenger",
+        "a widow's plea",
+        "preserving a family's name",
+        "oath",
+        "mercy over justice"
+      ],
+      "people": [
+        "Joab",
+        "the wise woman of Tekoa",
+        "David"
+      ],
+      "events": [
+        "the wise woman of Tekoa"
+      ]
+    },
+    {
+      "verses": "12-20",
+      "about": "She turns the story on the king: we die like spilled water, but God devises ways to bring back the banished; David sees Joab's hand.",
+      "themes": [
+        "the banished brought back",
+        "death",
+        "water spilled on the ground",
+        "God devises ways",
+        "a king like an angel",
+        "seeing through a scheme",
+        "rebuke"
+      ],
+      "people": [
+        "the wise woman of Tekoa",
+        "David",
+        "Joab"
+      ],
+      "events": []
+    },
+    {
+      "verses": "21-24",
+      "about": "David tells Joab to bring Absalom back; Joab fetches him from Geshur, but the king says he must go to his own house and not see his face.",
+      "themes": [
+        "return from exile",
+        "partial forgiveness",
+        "a father's distance",
+        "favor in the eyes of others"
+      ],
+      "people": [
+        "David",
+        "Joab",
+        "Absalom"
+      ],
+      "events": [
+        "Absalom returns to Jerusalem"
+      ]
+    },
+    {
+      "verses": "25-33",
+      "about": "Absalom is praised as Israel's most handsome man; after two years unseen he burns Joab's barley field to make him come, and goes before the king, who kisses him.",
+      "themes": [
+        "beauty",
+        "hair",
+        "a son kept away",
+        "burning a field",
+        "forcing a hearing",
+        "reconciliation",
+        "a father's kiss"
+      ],
+      "people": [
+        "Absalom",
+        "Joab",
+        "David",
+        "Tamar"
+      ],
+      "events": [
+        "Absalom burns Joab's field",
+        "David kisses Absalom"
+      ]
+    }
+  ]
+}

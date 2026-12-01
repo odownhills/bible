@@ -1,0 +1,73 @@
+{
+  "book": "Psalms",
+  "chapter": 77,
+  "summary": "Asaph, sleepless and refusing comfort, asks whether God has rejected forever, then remembers God's ancient wonders and how he led his people through the sea.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "A psalm of Asaph for Jeduthun: in distress he cries to God by night, refuses comfort, cannot sleep; has the Lord rejected forever, his steadfast love ceased, his mercy forgotten?",
+      "themes": [
+        "lament",
+        "crying out to God",
+        "sleepless nights",
+        "refusing comfort",
+        "remembering former days",
+        "rejected by God",
+        "has God forgotten",
+        "steadfast love",
+        "God's mercy",
+        "despair"
+      ],
+      "people": [
+        "Asaph",
+        "Jeduthun",
+        "God",
+        "the Lord"
+      ],
+      "events": []
+    },
+    {
+      "verses": "10-15",
+      "about": "He resolves to remember Yah's deeds and wonders of old; God's way is holy, none is great like him; with his arm he redeemed Jacob's and Joseph's sons.",
+      "themes": [
+        "remembering God's works",
+        "meditation",
+        "wonders",
+        "holiness of God",
+        "none like God",
+        "God's strength among the nations",
+        "redemption",
+        "a strong arm"
+      ],
+      "people": [
+        "Yah",
+        "God",
+        "Jacob",
+        "Joseph"
+      ],
+      "events": []
+    },
+    {
+      "verses": "16-20",
+      "about": "The waters saw God and trembled; thunder and lightning lit the world; his way went through the sea unseen; he led his people like a flock by Moses and Aaron.",
+      "themes": [
+        "God divides the sea",
+        "thunder and lightning",
+        "the earth shakes",
+        "God's hidden ways",
+        "God leads his people",
+        "a shepherd and his flock",
+        "remembering the exodus",
+        "crossing the sea"
+      ],
+      "people": [
+        "God",
+        "Moses",
+        "Aaron"
+      ],
+      "events": [
+        "crossing the sea"
+      ]
+    }
+  ]
+}

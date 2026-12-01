@@ -1,0 +1,84 @@
+{
+  "book": "Acts",
+  "chapter": 3,
+  "summary": "Peter heals a man lame from birth at the temple gate in the name of Jesus, then tells the people they killed the author of life whom God raised, and calls them to repent.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "A man lame from birth asks Peter and John for alms; Peter has no silver or gold but in Jesus' name tells him to walk, and he leaps, praising God.",
+      "themes": [
+        "healing the lame",
+        "in the name of Jesus",
+        "begging",
+        "no silver or gold",
+        "praise",
+        "amazement of the people",
+        "the temple"
+      ],
+      "people": [
+        "Peter",
+        "John",
+        "the lame man"
+      ],
+      "events": [
+        "Peter heals a lame man at the Beautiful Gate"
+      ]
+    },
+    {
+      "verses": "11-16",
+      "about": "In Solomon's portico Peter says the healing is not their power: the God of Abraham glorified his servant Jesus, whom they denied before Pilate, choosing a murderer; God raised him.",
+      "themes": [
+        "not by our own power",
+        "servant of God",
+        "denying Jesus",
+        "guilt for the crucifixion",
+        "a murderer released",
+        "the resurrection of Jesus",
+        "you are my witnesses",
+        "faith in his name",
+        "the God of the fathers"
+      ],
+      "people": [
+        "Peter",
+        "John",
+        "God",
+        "Jesus",
+        "Pilate",
+        "Abraham",
+        "Isaac",
+        "Jacob"
+      ],
+      "events": [
+        "Peter preaches in Solomon's portico"
+      ]
+    },
+    {
+      "verses": "17-26",
+      "about": "They acted in ignorance; God fulfilled the prophets' word that the Christ would suffer; repent so sins are wiped out; Moses foretold a prophet; Abraham's offspring will bless all.",
+      "themes": [
+        "acting in ignorance",
+        "the Christ must suffer",
+        "Scripture fulfilled",
+        "repentance",
+        "sins wiped out",
+        "times of refreshing",
+        "restoration of all things",
+        "a prophet like Moses",
+        "blessing to the nations",
+        "covenant with Abraham",
+        "turning from wickedness",
+        "Deuteronomy quoted",
+        "Genesis quoted"
+      ],
+      "people": [
+        "Peter",
+        "God",
+        "Jesus",
+        "Moses",
+        "Samuel",
+        "Abraham"
+      ],
+      "events": []
+    }
+  ]
+}

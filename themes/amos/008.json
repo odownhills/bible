@@ -1,0 +1,88 @@
+{
+  "book": "Amos",
+  "chapter": 8,
+  "summary": "Amos sees a basket of summer fruit: the end has come for Israel; Yahweh condemns merchants who cheat the poor and foretells darkness at noon, mourning, and a famine of hearing his word.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "A basket of summer fruit: the end has come for my people Israel; I will not pass by again; temple songs become wailing, corpses everywhere, silence.",
+      "themes": [
+        "visions",
+        "summer fruit and the end",
+        "wordplay",
+        "the end has come",
+        "no more sparing",
+        "wailing",
+        "corpses",
+        "silence"
+      ],
+      "people": [
+        "Amos",
+        "the Lord Yahweh",
+        "Yahweh"
+      ],
+      "events": [
+        "Amos sees a basket of summer fruit"
+      ]
+    },
+    {
+      "verses": "4-8",
+      "about": "You who trample the needy long for the sabbath to end to sell grain with false measures and buy the poor for sandals; Yahweh swears never to forget.",
+      "themes": [
+        "oppression of the poor",
+        "dishonest scales",
+        "greed",
+        "impatience with the sabbath",
+        "new moon",
+        "buying the poor",
+        "selling the needy for sandals",
+        "oath of God",
+        "God remembers sin",
+        "the earth shaken"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "9-10",
+      "about": "In that day the sun will set at noon; Yahweh will turn feasts into mourning, with sackcloth and shaved heads, like mourning an only son.",
+      "themes": [
+        "in that day",
+        "darkness at noon",
+        "the heavens darkened",
+        "feasts turned to mourning",
+        "sackcloth",
+        "shaved heads",
+        "mourning an only son",
+        "a bitter day"
+      ],
+      "people": [
+        "the Lord Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "11-14",
+      "about": "A famine is coming, not of bread but of hearing Yahweh's words; they will wander and not find it; those swearing by Samaria's guilt and Dan's god fall.",
+      "themes": [
+        "famine of God's word",
+        "God's silence",
+        "seeking but not finding",
+        "thirst",
+        "young people faint",
+        "oaths by false gods",
+        "Dan",
+        "Beersheba",
+        "Samaria",
+        "the guilt of Samaria",
+        "never rising again"
+      ],
+      "people": [
+        "the Lord Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

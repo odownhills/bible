@@ -1,0 +1,62 @@
+{
+  "book": "Psalms",
+  "chapter": 9,
+  "summary": "A psalm of David for the leader: he praises Yahweh for judging the nations and defeating his enemies, a stronghold for the oppressed, and asks him to rise and judge the nations.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "In a psalm of David for the leader, he praises Yahweh with all his heart, for his enemies stumble and perish; God rebuked the nations and blotted out their name.",
+      "themes": [
+        "praise",
+        "with all your heart",
+        "the wonders of God",
+        "victory",
+        "God as judge",
+        "God rebukes the nations",
+        "name blotted out"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "7-12",
+      "about": "Yahweh sits enthroned forever to judge the world in righteousness; he is a stronghold for the oppressed, never forsakes those who seek him, and remembers the cry of the afflicted.",
+      "themes": [
+        "God reigns forever",
+        "God judges the world",
+        "God as stronghold",
+        "oppression",
+        "trust in God",
+        "seeking God",
+        "God avenges blood",
+        "God hears the poor"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-20",
+      "about": "David asks for mercy from the gates of death; the nations fall into their own pit; the needy are not forgotten; Yahweh, rise and show nations they are mortal.",
+      "themes": [
+        "plea for mercy",
+        "the gates of death",
+        "falling into one's own pit",
+        "nations that forget God",
+        "the poor not forgotten",
+        "arise, Yahweh",
+        "human frailty",
+        "Sheol"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

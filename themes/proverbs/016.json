@@ -1,0 +1,42 @@
+{
+  "book": "Proverbs",
+  "chapter": 16,
+  "summary": "Humans plan but Yahweh directs the outcome; sayings on just kings, honest weights, pride before a fall, gracious speech, troublemakers, patience over might, and the lot.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "People arrange their plans, but the answer and the steps come from Yahweh; he weighs spirits, made everything for its purpose, and hates the proud.",
+      "themes": ["human plans and God's purpose", "God directs a person's steps", "committing one's work to God", "God weighs the heart", "pride", "atonement by steadfast love", "fear of God", "better a little with righteousness", "enemies at peace"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "10-15",
+      "about": "A king's lips speak judgment; honest scales belong to Yahweh; kings hate wickedness and love truthful lips; a king's anger is death, his favor life.",
+      "themes": ["the king", "a just king", "honest weights and measures", "throne established by righteousness", "truthful lips", "the king's anger", "the king's favor"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "16-24",
+      "about": "Wisdom is better than gold; pride goes before destruction; better lowly with the humble than sharing spoil with the proud; pleasant words are like honey.",
+      "themes": ["wisdom worth more than gold", "turning away from evil", "pride before a fall", "humility", "trust in God", "a wise heart", "gracious speech", "pleasant words", "fountain of life"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "25-30",
+      "about": "A way may seem right yet end in death; hunger drives the worker; the worthless man digs up evil, the perverse spreads strife, the violent entices his neighbor.",
+      "themes": ["a way that seems right", "hunger drives work", "a worthless man", "gossip", "strife", "separating close friends", "enticing a neighbor", "scheming evil"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "31-33",
+      "about": "Gray hair is a crown found in righteousness; the patient are better than the mighty, self-control better than taking a city; every decision of the lot is from Yahweh.",
+      "themes": ["old age", "gray hair as a crown", "slow to anger", "self-control", "casting lots", "God's control of outcomes"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

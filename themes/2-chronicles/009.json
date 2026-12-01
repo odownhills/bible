@@ -1,0 +1,13 @@
+{"book": "2 Chronicles", "chapter": 9,
+ "summary": "The queen of Sheba tests Solomon's wisdom and blesses Yahweh; Solomon's gold, throne, trade and fame surpass all kings, and after forty years he dies and Rehoboam reigns.",
+ "sections": [
+  {"verses": "1-12", "about": "The queen of Sheba comes with hard questions and gifts; seeing his wisdom and house she is breathless, says the report was not half, and blesses Yahweh who loves Israel.",
+   "themes": ["wisdom", "testing a person", "a riddle", "a true word from an outsider", "blessing God", "love of God for his people", "justice and righteousness", "gifts", "fame"],
+   "people": ["the queen of Sheba", "Solomon", "Huram"], "events": ["the queen of Sheba visits Solomon"]},
+  {"verses": "13-28", "about": "Solomon's yearly gold, gold shields, an ivory throne with lions, ships to Tarshish, and all the kings of the earth seeking his wisdom that God put in his heart.",
+   "themes": ["wealth", "gold", "a throne", "trade", "wisdom as God's gift", "fame", "horses from Egypt", "tribute", "silver like stones"],
+   "people": ["Solomon", "God"], "events": []},
+  {"verses": "29-31", "about": "Solomon's acts are written in the records of Nathan, Ahijah and Iddo; he reigns forty years over all Israel, dies and is buried, and Rehoboam reigns.",
+   "themes": ["written records", "prophets as historians", "death of a king", "succession", "forty years"],
+   "people": ["Solomon", "Nathan", "Ahijah", "Iddo", "Rehoboam"], "events": ["death of Solomon"]}
+ ]}

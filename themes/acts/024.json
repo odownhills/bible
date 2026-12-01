@@ -1,0 +1,98 @@
+{
+  "book": "Acts",
+  "chapter": 24,
+  "summary": "Tertullus accuses Paul before Felix of stirring riots and profaning the temple; Paul denies it and confesses the Way and the resurrection; Felix delays, hears Paul on righteousness and judgment, hopes for a bribe, and leaves him in prison.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "Ananias, elders and the orator Tertullus flatter Felix and accuse Paul of being a plague, stirring riots among Jews worldwide, leading the Nazarene sect, and trying to profane the temple.",
+      "themes": [
+        "false accusation",
+        "flattery",
+        "a plague of a man",
+        "stirring up riots",
+        "the sect of the Nazarenes",
+        "defiling the temple",
+        "trial before a governor"
+      ],
+      "people": [
+        "Ananias the high priest",
+        "the elders",
+        "Tertullus",
+        "Felix",
+        "Paul",
+        "the Jews"
+      ],
+      "events": [
+        "Tertullus accuses Paul before Felix"
+      ]
+    },
+    {
+      "verses": "10-21",
+      "about": "Paul answers that he caused no disturbance; he worships the God of the fathers by the Way, believing the law and prophets and hoping for the resurrection.",
+      "themes": [
+        "a defense speech",
+        "no charge proven",
+        "the Way",
+        "the God of the fathers",
+        "believing the law and the prophets",
+        "resurrection of the dead",
+        "the righteous and the unrighteous",
+        "a good conscience",
+        "alms for his nation",
+        "purification"
+      ],
+      "people": [
+        "Paul",
+        "Felix",
+        "Jews from Asia"
+      ],
+      "events": [
+        "Paul's defense before Felix"
+      ]
+    },
+    {
+      "verses": "22-23",
+      "about": "Felix, knowing the Way more accurately, adjourns until Lysias comes, and keeps Paul under guard with some freedom and access for his friends.",
+      "themes": [
+        "delayed justice",
+        "imprisonment",
+        "kindness of a guard"
+      ],
+      "people": [
+        "Felix",
+        "Lysias",
+        "the centurion",
+        "Paul"
+      ],
+      "events": [
+        "Felix adjourns the hearing"
+      ]
+    },
+    {
+      "verses": "24-27",
+      "about": "Felix and Drusilla hear Paul on faith in Christ; at talk of righteousness, self-control and judgment Felix is afraid; hoping for money, he keeps Paul two years.",
+      "themes": [
+        "faith in Christ Jesus",
+        "righteousness",
+        "self-control",
+        "a coming judgment",
+        "fear of judgment",
+        "putting off a decision",
+        "bribery",
+        "pleasing the crowd",
+        "unjust imprisonment"
+      ],
+      "people": [
+        "Felix",
+        "Drusilla",
+        "Paul",
+        "Porcius Festus"
+      ],
+      "events": [
+        "Paul speaks to Felix and Drusilla",
+        "Felix leaves Paul in prison"
+      ]
+    }
+  ]
+}

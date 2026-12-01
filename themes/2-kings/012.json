@@ -1,0 +1,75 @@
+{
+  "book": "2 Kings",
+  "chapter": 12,
+  "summary": "Jehoash does right while Jehoiada teaches him, sets up a chest to fund repairs of Yahweh's house, pays Hazael off with the holy treasures, and is killed by his servants.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "Jehoash reigns forty years in Jerusalem and does right in Yahweh's eyes all the days Jehoiada the priest instructs him, but the high places remain.",
+      "themes": [
+        "reign of a king",
+        "doing what is right",
+        "a priest teaches the king",
+        "high places",
+        "incomplete reform"
+      ],
+      "people": [
+        "Jehoash",
+        "Zibiah",
+        "Jehoiada"
+      ],
+      "events": [
+        "Jehoash reigns over Judah"
+      ]
+    },
+    {
+      "verses": "4-16",
+      "about": "The priests neglect the repairs, so Jehoiada sets a chest by the altar; the money pays faithful workmen, not vessels; guilt and sin money stays with the priests.",
+      "themes": [
+        "repairing the temple",
+        "giving to God",
+        "money for God's house",
+        "negligence of priests",
+        "honest workers",
+        "no accounting needed",
+        "the priests' portion",
+        "craftsmanship"
+      ],
+      "people": [
+        "Jehoash",
+        "Jehoiada",
+        "the priests",
+        "the king's scribe",
+        "the high priest",
+        "the workmen"
+      ],
+      "events": [
+        "the chest by the altar",
+        "the temple is repaired"
+      ]
+    },
+    {
+      "verses": "17-21",
+      "about": "Hazael takes Gath and turns toward Jerusalem; Jehoash sends him the holy gifts and gold of the temple and palace, and later his servants conspire and kill him.",
+      "themes": [
+        "buying off an enemy",
+        "holy things given away",
+        "temple treasures",
+        "conspiracy",
+        "murder of a king",
+        "death of a king"
+      ],
+      "people": [
+        "Hazael",
+        "Jehoash",
+        "Jozabad son of Shimeath",
+        "Jehozabad son of Shomer",
+        "Amaziah"
+      ],
+      "events": [
+        "Jehoash pays tribute to Hazael",
+        "Jehoash is assassinated"
+      ]
+    }
+  ]
+}

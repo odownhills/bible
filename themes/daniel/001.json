@@ -1,0 +1,101 @@
+{
+  "book": "Daniel",
+  "chapter": 1,
+  "summary": "Nebuchadnezzar takes Jerusalem and young men of Judah to Babylon; Daniel and his three friends refuse the king's food, thrive on vegetables and water, and God gives them wisdom beyond all the king's magicians.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "In Jehoiakim's third year Nebuchadnezzar king of Babylon besieges Jerusalem; the Lord gives Jehoiakim and some temple vessels into his hand, and he takes them to his god's house.",
+      "themes": [
+        "siege",
+        "exile to Babylon",
+        "God gives a king to enemies",
+        "temple vessels taken",
+        "kings of Judah",
+        "Babylon"
+      ],
+      "people": [
+        "Jehoiakim",
+        "Nebuchadnezzar",
+        "the Lord"
+      ],
+      "events": [
+        "Nebuchadnezzar besieges Jerusalem"
+      ]
+    },
+    {
+      "verses": "3-7",
+      "about": "The king orders Ashpenaz to train flawless, wise young nobles of Israel in Chaldean writing for three years on his food; Daniel, Hananiah, Mishael and Azariah receive Babylonian names.",
+      "themes": [
+        "exile",
+        "serving a foreign king",
+        "education in a foreign court",
+        "a new name",
+        "eating at the king's table",
+        "wisdom",
+        "youth"
+      ],
+      "people": [
+        "Nebuchadnezzar",
+        "Ashpenaz",
+        "Daniel",
+        "Hananiah",
+        "Mishael",
+        "Azariah"
+      ],
+      "events": [
+        "Daniel and his friends are renamed"
+      ]
+    },
+    {
+      "verses": "8-16",
+      "about": "Daniel resolves not to defile himself with the king's food and wine; God gives him favor with the official, and after ten days of vegetables and water they look healthier.",
+      "themes": [
+        "refusing to be defiled",
+        "food laws",
+        "faithfulness in exile",
+        "God's favor",
+        "testing a person",
+        "courage",
+        "a respectful request",
+        "fear of a king"
+      ],
+      "people": [
+        "Daniel",
+        "God",
+        "the chief official",
+        "the steward",
+        "Hananiah",
+        "Mishael",
+        "Azariah"
+      ],
+      "events": [
+        "the ten-day test of vegetables and water"
+      ]
+    },
+    {
+      "verses": "17-21",
+      "about": "God gives the four knowledge and skill, and Daniel understanding of visions and dreams; the king finds them ten times better than his magicians; Daniel remains until Cyrus's first year.",
+      "themes": [
+        "wisdom from God",
+        "understanding dreams and visions",
+        "magicians",
+        "God honors the faithful",
+        "serving a foreign king",
+        "Cyrus"
+      ],
+      "people": [
+        "God",
+        "Daniel",
+        "Nebuchadnezzar",
+        "Hananiah",
+        "Mishael",
+        "Azariah",
+        "Cyrus"
+      ],
+      "events": [
+        "the king examines the young men"
+      ]
+    }
+  ]
+}

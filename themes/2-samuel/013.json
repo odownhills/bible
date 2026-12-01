@@ -1,0 +1,97 @@
+{
+  "book": "2 Samuel",
+  "chapter": 13,
+  "summary": "Amnon rapes his half-sister Tamar and then hates her; David is angry but does nothing; two years later Absalom has Amnon killed and flees to Geshur.",
+  "sections": [
+    {
+      "verses": "1-14",
+      "about": "Amnon is sick with desire for Tamar; on Jonadab's advice he feigns illness, has David send her to cook for him, seizes her, and though she pleads, rapes her.",
+      "themes": [
+        "lust",
+        "rape",
+        "incest",
+        "a crafty counselor",
+        "feigned illness",
+        "a woman's plea",
+        "not done in Israel",
+        "folly",
+        "violence"
+      ],
+      "people": [
+        "Amnon",
+        "Tamar",
+        "Jonadab",
+        "David"
+      ],
+      "events": [
+        "Amnon rapes Tamar"
+      ]
+    },
+    {
+      "verses": "15-22",
+      "about": "Amnon hates her more than he loved her and throws her out; Tamar tears her robe and cries aloud; Absalom silences and shelters her; David is angry; Absalom hates Amnon.",
+      "themes": [
+        "love turned to hatred",
+        "shame",
+        "torn clothes and dust",
+        "a desolate woman",
+        "silencing a victim",
+        "anger",
+        "a father who does nothing",
+        "hatred"
+      ],
+      "people": [
+        "Amnon",
+        "Tamar",
+        "Absalom",
+        "David"
+      ],
+      "events": [
+        "Amnon throws Tamar out"
+      ]
+    },
+    {
+      "verses": "23-29",
+      "about": "Two years later Absalom invites the king's sons to his sheepshearing and has his servants kill Amnon when he is merry with wine.",
+      "themes": [
+        "revenge",
+        "a long-held grudge",
+        "murder",
+        "a feast as a trap",
+        "deception",
+        "brother kills brother"
+      ],
+      "people": [
+        "Absalom",
+        "David",
+        "Amnon",
+        "Absalom's servants"
+      ],
+      "events": [
+        "Absalom kills Amnon"
+      ]
+    },
+    {
+      "verses": "30-39",
+      "about": "A report says all the king's sons are dead; Jonadab says only Amnon; the sons return weeping; Absalom flees to Geshur, and David longs for him.",
+      "themes": [
+        "false report",
+        "weeping",
+        "grief",
+        "a son in exile",
+        "a father's longing",
+        "comfort after death"
+      ],
+      "people": [
+        "David",
+        "Jonadab",
+        "Absalom",
+        "Talmai",
+        "the king's sons"
+      ],
+      "events": [
+        "Absalom flees to Geshur"
+      ]
+    }
+  ]
+}

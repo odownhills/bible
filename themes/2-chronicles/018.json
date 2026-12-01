@@ -1,0 +1,19 @@
+{"book": "2 Chronicles", "chapter": 18,
+ "summary": "Jehoshaphat allies with Ahab, who heeds four hundred prophets over Micaiah's vision of a lying spirit; at Ramoth-gilead Jehoshaphat cries out and is spared, and Ahab dies in disguise.",
+ "sections": [
+  {"verses": "1-3", "about": "Rich and honored, Jehoshaphat allies by marriage with Ahab, who feasts him and persuades him to go up against Ramoth-gilead.",
+   "themes": ["alliance with the wicked", "marriage alliance", "persuasion", "war"],
+   "people": ["Jehoshaphat", "Ahab"], "events": ["Jehoshaphat allies with Ahab"]},
+  {"verses": "4-11", "about": "Jehoshaphat asks to seek Yahweh's word; four hundred prophets say go up, and Ahab hates Micaiah, who never prophesies good for him; Zedekiah makes iron horns.",
+   "themes": ["asking God", "false prophets", "telling kings what they want", "hatred of the truth", "a prophet hated", "a sign"],
+   "people": ["Jehoshaphat", "Ahab", "Zedekiah", "Micaiah", "the prophets"], "events": ["the four hundred prophets speak"]},
+  {"verses": "12-17", "about": "Pressed to agree, Micaiah swears to speak what God says; he mocks with yes, then sees Israel scattered like sheep without a shepherd.",
+   "themes": ["speaking only God's word", "pressure to conform", "sheep without a shepherd", "irony", "a true word", "judgment foretold"],
+   "people": ["the messenger", "Micaiah", "Ahab", "Yahweh"], "events": ["Micaiah prophesies"]},
+  {"verses": "18-27", "about": "Micaiah sees Yahweh on his throne sending a spirit to be a lying spirit in the prophets' mouths; Zedekiah strikes him and Ahab jails him until he returns in peace.",
+   "themes": ["vision of God's throne", "the heavenly council", "a lying spirit", "a prophet who lies", "God's purpose in judgment", "imprisonment of a prophet", "persecution of a prophet"],
+   "people": ["Micaiah", "Yahweh", "the spirit", "Zedekiah", "Ahab", "Amon", "Joash"], "events": ["Micaiah's vision of the heavenly council", "Micaiah is imprisoned"]},
+  {"verses": "28-34", "about": "Ahab disguises himself; chariots chase Jehoshaphat until he cries out and Yahweh helps him and God draws them off; a random arrow hits Ahab and he dies at sunset.",
+   "themes": ["disguise", "crying out to God", "God delivers", "a random arrow", "a prophet's word comes true", "death of a king", "no escape from God's word"],
+   "people": ["Ahab", "Jehoshaphat", "the king of Aram", "Yahweh", "God"], "events": ["battle at Ramoth-gilead", "death of Ahab"]}
+ ]}

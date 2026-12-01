@@ -1,0 +1,28 @@
+{
+  "book": "Micah",
+  "chapter": 6,
+  "summary": "Yahweh brings a case against his people, recalling the exodus; what he asks is justice, loving steadfast love and walking humbly with God; dishonest scales and violence will bring hunger and ruin.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Yahweh calls the mountains to hear his case against Israel: what has he done to weary them? He brought them from Egypt, sent Moses, Aaron and Miriam, and foiled Balak.",
+      "themes": ["God's case against his people", "mountains as witnesses", "the exodus", "remembering what God has done", "God's righteous acts", "Moses", "Balaam", "God asks his people why"],
+      "people": ["Yahweh", "Moses", "Aaron", "Miriam", "Balak", "Balaam"],
+      "events": []
+    },
+    {
+      "verses": "6-8",
+      "about": "With what shall I come before Yahweh: burnt offerings, thousands of rams, my firstborn? He has told you what is good: do justice, love steadfast love, walk humbly with God.",
+      "themes": ["what God requires", "sacrifice without obedience", "burnt offering", "child sacrifice", "justice", "steadfast love", "humility", "walking with God"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "9-16",
+      "about": "Yahweh cries to the city: wicked treasures, short measures and false weights, rich men full of violence and liars; they will eat and not be satisfied, sow and not reap.",
+      "themes": ["dishonest scales", "violence", "the rich oppress", "lying", "futility curses", "sowing without reaping", "hunger", "following the ways of Ahab", "a city made a ruin", "mockery"],
+      "people": ["Yahweh", "Omri", "Ahab"],
+      "events": []
+    }
+  ]
+}

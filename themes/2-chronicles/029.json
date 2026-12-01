@@ -1,0 +1,35 @@
+{
+  "book": "2 Chronicles",
+  "chapter": 29,
+  "summary": "Hezekiah opens the temple, has the Levites cleanse it, offers sin offerings for all Israel, and restores worship with song and offerings, and the people rejoice.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "Hezekiah opens the temple doors and tells the priests and Levites to consecrate it, since the fathers forsook Yahweh; he means to make a covenant so Yahweh's anger turns.",
+      "themes": ["reign of a king", "doing what is right", "the temple reopened", "consecration", "sins of the fathers", "anger of God", "covenant renewal", "chosen to serve God"],
+      "people": ["Hezekiah", "Abijah", "the priests", "the Levites"],
+      "events": ["Hezekiah opens the temple doors"]
+    },
+    {
+      "verses": "12-19",
+      "about": "Levites from each family consecrate themselves and cleanse the temple in sixteen days, carrying the uncleanness to the Kidron, and report the vessels Ahaz discarded restored.",
+      "themes": ["cleansing the temple", "uncleanness", "the Levites", "by the word of Yahweh", "work completed", "restoring what was defiled"],
+      "people": ["the Levites", "Mahath", "Joel", "Kish", "Azariah", "Joah", "Eden", "Shimri", "Jeiel", "Zechariah", "Mattaniah", "Jehiel", "Shimei", "Shemaiah", "Uzziel", "the priests", "Hezekiah"],
+      "events": ["the Levites cleanse the temple"]
+    },
+    {
+      "verses": "20-30",
+      "about": "Sevenfold sin offerings atone for the kingdom, sanctuary and all Israel; the Levites play David's instruments and sing as the burnt offering goes up, and all bow in worship.",
+      "themes": ["sin offering", "atonement", "laying on of hands", "burnt offering", "music in worship", "trumpets", "bowing down", "praise", "by the word of the prophets"],
+      "people": ["Hezekiah", "the priests", "the Levites", "the assembly", "David", "Gad", "Nathan", "Asaph"],
+      "events": ["atonement for all Israel", "worship restored in the temple"]
+    },
+    {
+      "verses": "31-36",
+      "about": "The assembly brings sacrifices, thank offerings and willing burnt offerings; the few priests are helped by the more upright Levites, and all rejoice that God prepared it so suddenly.",
+      "themes": ["thanksgiving", "freewill offering", "generosity", "too few priests", "the Levites", "a willing heart", "joy", "God prepares the way"],
+      "people": ["Hezekiah", "the assembly", "the priests", "the Levites", "God"],
+      "events": ["the people bring offerings"]
+    }
+  ]
+}

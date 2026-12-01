@@ -1,0 +1,47 @@
+{
+  "book": "Psalms",
+  "chapter": 3,
+  "summary": "A psalm of David when he fled from his son Absalom: many enemies say God will not save him, but Yahweh is his shield, answers him, and saves.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "David, fleeing his son Absalom, says many foes claim God will not save him, but Yahweh is his shield and answers him from his holy mountain.",
+      "themes": [
+        "fleeing from a son",
+        "many enemies",
+        "mockery of faith",
+        "God as shield",
+        "God lifts the head",
+        "crying out to God",
+        "answered prayer",
+        "rebellion of a son"
+      ],
+      "people": [
+        "David",
+        "Absalom",
+        "Yahweh"
+      ],
+      "events": [
+        "David flees from Absalom"
+      ]
+    },
+    {
+      "verses": "5-8",
+      "about": "He lies down and sleeps and wakes, for Yahweh sustains him; he will not fear thousands around him; he asks Yahweh to rise and save, for salvation belongs to Yahweh.",
+      "themes": [
+        "sleeping in safety",
+        "God sustains",
+        "do not be afraid",
+        "arise, Yahweh",
+        "breaking the teeth of the wicked",
+        "salvation belongs to Yahweh",
+        "blessing on God's people"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "book": "Lamentations",
+  "chapter": 4,
+  "summary": "A lament contrasting Zion's former glory with the siege's horrors: starving children, mothers cooking their own, prophets and priests who shed innocent blood, the captured anointed king, and a word against Edom.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "Gold has dimmed; Zion's precious children are treated like clay pots; infants beg for bread, the rich lie in ash heaps, and compassionate women cook their own children.",
+      "themes": ["lament", "an acrostic poem", "glory brought low", "famine", "suffering of children", "cannibalism in famine", "worse than Sodom", "the siege of Jerusalem"],
+      "people": ["the children of Zion"],
+      "events": ["the siege of Jerusalem"]
+    },
+    {
+      "verses": "11-16",
+      "about": "Yahweh poured out his anger and burned Zion; it came because of the sins of her prophets and priests, who shed righteous blood and now wander defiled and shunned.",
+      "themes": ["anger of God", "fire from God", "sinful prophets", "corrupt priests", "innocent blood", "defilement", "outcasts", "God turns away"],
+      "people": ["Yahweh", "the prophets", "the priests"],
+      "events": []
+    },
+    {
+      "verses": "17-20",
+      "about": "Our eyes failed watching for a nation that could not save; pursuers hunted us; Yahweh's anointed, our breath of life, was caught in their pits.",
+      "themes": ["false hope in allies", "trust in nations", "pursuit by enemies", "Yahweh's anointed", "a captured king", "the end has come"],
+      "people": ["Yahweh's anointed"],
+      "events": ["the capture of the king"]
+    },
+    {
+      "verses": "21-22",
+      "about": "Rejoice now, daughter Edom in Uz; the cup will pass to you too; Zion's punishment is complete and her exile will end, but Edom's sins will be exposed.",
+      "themes": ["Edom", "the cup of wrath", "punishment complete", "end of exile", "judgment on the nations", "sin exposed"],
+      "people": ["daughter Edom", "daughter Zion"],
+      "events": []
+    }
+  ]
+}

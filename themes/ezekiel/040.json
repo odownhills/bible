@@ -1,0 +1,107 @@
+{
+  "book": "Ezekiel",
+  "chapter": 40,
+  "summary": "In the twenty-fifth year of exile Ezekiel is brought in visions to a high mountain where a man like bronze measures the temple's outer wall, gates, courts, chambers, tables for sacrifice and the porch.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Fourteen years after the city fell, Yahweh's hand brings Ezekiel in visions to a high mountain, where a bronze-like man with a measuring rod tells him to declare all.",
+      "themes": [
+        "a vision",
+        "the hand of God",
+        "a heavenly guide",
+        "measuring rod",
+        "the holy mountain",
+        "a new temple",
+        "see and tell"
+      ],
+      "people": [
+        "Yahweh",
+        "Ezekiel",
+        "a man like bronze"
+      ],
+      "events": [
+        "Ezekiel's vision of the temple"
+      ]
+    },
+    {
+      "verses": "5-16",
+      "about": "The man measures the wall around the temple and the east gate: its steps, threshold, guard rooms, porch, posts, windows and palm decorations, fifty by twenty-five cubits.",
+      "themes": [
+        "measurements",
+        "the temple wall",
+        "the east gate",
+        "guard rooms",
+        "palm tree decorations",
+        "temple architecture"
+      ],
+      "people": [
+        "the man",
+        "Ezekiel"
+      ],
+      "events": []
+    },
+    {
+      "verses": "17-27",
+      "about": "The outer court has thirty chambers on a pavement; the north and south gates measure like the east gate, each with seven steps and an opposite inner gate.",
+      "themes": [
+        "measurements",
+        "the outer court",
+        "chambers",
+        "the north and south gates",
+        "temple architecture"
+      ],
+      "people": [
+        "the man"
+      ],
+      "events": []
+    },
+    {
+      "verses": "28-37",
+      "about": "The inner court's south, east and north gates are measured the same, with porches facing the outer court, palm decorations and eight steps.",
+      "themes": [
+        "measurements",
+        "the inner court",
+        "temple gates",
+        "palm tree decorations",
+        "temple architecture"
+      ],
+      "people": [
+        "the man"
+      ],
+      "events": []
+    },
+    {
+      "verses": "38-43",
+      "about": "A chamber for washing the burnt offering and eight tables at the gate for slaughtering burnt, sin and guilt offerings, with four hewn stone tables for the instruments.",
+      "themes": [
+        "burnt offering",
+        "sin offering",
+        "guilt offering",
+        "tables for sacrifice",
+        "washing with water",
+        "sacrifice"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "44-49",
+      "about": "Chambers for the priests keeping the house and the altar, the sons of Zadok who come near to Yahweh; the inner court is square; the porch is measured.",
+      "themes": [
+        "priests",
+        "the sons of Zadok",
+        "guarding the holy",
+        "the altar",
+        "the temple porch",
+        "measurements",
+        "pillars"
+      ],
+      "people": [
+        "the man",
+        "Zadok"
+      ],
+      "events": []
+    }
+  ]
+}

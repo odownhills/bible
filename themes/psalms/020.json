@@ -1,0 +1,44 @@
+{
+  "book": "Psalms",
+  "chapter": 20,
+  "summary": "A psalm of David: the people pray that Yahweh answer and help the king in the day of trouble, trusting in Yahweh's name and not in chariots and horses.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "May Yahweh answer you in trouble, send help from Zion, remember your offerings and fulfill your plans; we will shout for joy at your victory.",
+      "themes": [
+        "prayer for the king",
+        "day of trouble",
+        "help from Zion",
+        "remembering offerings",
+        "burnt offering",
+        "the name of God",
+        "joy at victory"
+      ],
+      "people": [
+        "David",
+        "Yahweh",
+        "the king"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-9",
+      "about": "Now I know Yahweh saves his anointed; some trust in chariots and horses, but we in Yahweh's name; they fall while we stand; Yahweh, save the king.",
+      "themes": [
+        "Yahweh's anointed",
+        "God saves",
+        "trust in God",
+        "not trusting in horses",
+        "victory",
+        "the name of God",
+        "prayer for the king"
+      ],
+      "people": [
+        "Yahweh",
+        "the king"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "book": "Ecclesiastes",
+  "chapter": 10,
+  "summary": "Proverbs on how a little folly spoils wisdom, the disorder of fools raised high, the risks of work, the fool's many words, and the fortune of a land by its king.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "Dead flies make perfume stink, so a little folly outweighs wisdom and honor; the fool's heart goes left, and on the road he shows everyone he is a fool.",
+      "themes": [
+        "folly",
+        "the fool",
+        "a little folly spoils much",
+        "wisdom",
+        "the heart of the wise"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "4-7",
+      "about": "If a ruler's anger rises, do not leave your place, for calm quiets great offenses; a ruler's error sets fools high and princes walking like slaves.",
+      "themes": [
+        "calm before a ruler",
+        "anger of a ruler",
+        "an error from a ruler",
+        "fools in high places",
+        "reversal",
+        "slaves on horses",
+        "the world upside down"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "8-11",
+      "about": "Whoever digs a pit may fall in it, and work with stones and wood has its dangers; wisdom gives an edge, but a snake bites before the charm.",
+      "themes": [
+        "dangers of work",
+        "falling into one's own pit",
+        "wisdom gives an advantage",
+        "a dull axe",
+        "skill too late",
+        "snakes"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "12-15",
+      "about": "The wise speak grace, but the fool's lips swallow him; he multiplies words though no one knows what will be, and wearies himself not knowing the way to town.",
+      "themes": [
+        "the tongue",
+        "words of the wise",
+        "the fool's many words",
+        "human ignorance",
+        "the future unknown",
+        "folly"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "16-20",
+      "about": "Woe to a land whose king is a boy and whose princes feast at morning; laziness sags the roof; money answers everything; never curse the king, even privately.",
+      "themes": [
+        "a child king",
+        "drunkenness",
+        "leaders who feast",
+        "laziness",
+        "money answers everything",
+        "wine gladdens life",
+        "cursing the king",
+        "a bird carries the word",
+        "secret speech revealed"
+      ],
+      "people": [],
+      "events": []
+    }
+  ]
+}

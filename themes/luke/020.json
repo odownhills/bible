@@ -1,0 +1,138 @@
+{
+  "book": "Luke",
+  "chapter": 20,
+  "summary": "In the temple Jesus answers challenges to his authority, tells the parable of the tenants, answers questions on tax to Caesar and the resurrection, asks how the Christ is David's son, and warns against the scribes.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "The chief priests, scribes and elders ask by what authority he acts; he asks whether John's baptism was from heaven or from men, and they will not answer.",
+      "themes": [
+        "authority of Jesus",
+        "testing Jesus",
+        "John's baptism",
+        "from heaven or from men",
+        "fear of the people",
+        "refusing to answer",
+        "unbelief"
+      ],
+      "people": [
+        "Jesus",
+        "the chief priests",
+        "the scribes",
+        "the elders"
+      ],
+      "events": [
+        "the leaders question Jesus' authority"
+      ]
+    },
+    {
+      "verses": "9-19",
+      "about": "A vineyard owner's servants are beaten by tenants, who kill his beloved son; the owner will destroy them, and the rejected stone becomes the head of the corner.",
+      "themes": [
+        "a parable",
+        "the vineyard",
+        "rejecting God's messengers",
+        "the beloved son",
+        "the son killed",
+        "the heir",
+        "a kingdom taken away",
+        "the rejected stone",
+        "Scripture quoted",
+        "leaders plot against Jesus",
+        "fear of the people"
+      ],
+      "people": [
+        "Jesus",
+        "the people",
+        "the scribes",
+        "the chief priests"
+      ],
+      "events": [
+        "the parable of the tenants"
+      ]
+    },
+    {
+      "verses": "20-26",
+      "about": "Spies feigning righteousness ask if paying tax to Caesar is lawful; seeing their cunning, he says give Caesar's things to Caesar and God's to God.",
+      "themes": [
+        "testing Jesus",
+        "hypocrisy",
+        "a trap with words",
+        "tax to Caesar",
+        "giving to God",
+        "government authority",
+        "wisdom of Jesus",
+        "amazement at Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "the spies"
+      ],
+      "events": [
+        "the question about tax to Caesar"
+      ]
+    },
+    {
+      "verses": "27-40",
+      "about": "Sadducees who deny resurrection ask whose wife a woman of seven brothers will be; he says the risen do not marry or die, and God is God of the living.",
+      "themes": [
+        "resurrection of the dead",
+        "denial of resurrection",
+        "levirate marriage",
+        "marriage",
+        "the age to come",
+        "like the angels",
+        "children of God",
+        "God of Abraham, Isaac and Jacob",
+        "the burning bush",
+        "God of the living"
+      ],
+      "people": [
+        "Jesus",
+        "the Sadducees",
+        "the scribes",
+        "Moses"
+      ],
+      "events": [
+        "the Sadducees question Jesus about resurrection"
+      ]
+    },
+    {
+      "verses": "41-44",
+      "about": "Jesus asks how the Christ is David's son when David in the Psalms calls him Lord, seated at God's right hand.",
+      "themes": [
+        "the Christ",
+        "son of David",
+        "David calls him Lord",
+        "the right hand of God",
+        "enemies as a footstool",
+        "Scripture quoted",
+        "who is Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "David"
+      ],
+      "events": []
+    },
+    {
+      "verses": "45-47",
+      "about": "Before all the people he warns the disciples against scribes who love honor, devour widows' houses and pray long for show; they will receive greater judgment.",
+      "themes": [
+        "warning against religious leaders",
+        "love of honor",
+        "devouring widows' houses",
+        "prayer for show",
+        "hypocrisy",
+        "oppression of widows",
+        "greater judgment"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "the scribes"
+      ],
+      "events": []
+    }
+  ]
+}

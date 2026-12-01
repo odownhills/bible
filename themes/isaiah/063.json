@@ -1,0 +1,28 @@
+{
+  "book": "Isaiah",
+  "chapter": 63,
+  "summary": "Yahweh comes from Edom in garments stained from treading the peoples in his wrath, and the speaker recalls his love in the days of Moses and pleads with him as Father to return and look down from heaven.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "One comes from Edom and Bozrah in red-stained garments; he trod the winepress alone, with no helper, trampling peoples in his anger on the day of vengeance.",
+      "themes": ["Edom", "Bozrah", "treading the winepress", "day of vengeance", "anger of God", "no one to help", "the arm of Yahweh", "judgment on the nations", "the year of redemption"],
+      "people": ["Yahweh", "the speaker"],
+      "events": []
+    },
+    {
+      "verses": "7-14",
+      "about": "I will recount Yahweh's steadfast love: he saved Israel and carried them, but they rebelled and grieved his holy spirit; then they remembered Moses and the parting of the waters.",
+      "themes": ["remembering God's works", "steadfast love", "God's compassion", "the angel of his presence", "God carries his people", "rebellion against God", "grieving the holy spirit", "God becomes an enemy", "the way through the sea", "for the sake of God's name"],
+      "people": ["Yahweh", "Moses", "the angel of his presence", "the holy spirit"],
+      "events": ["remembering the crossing of the sea"]
+    },
+    {
+      "verses": "15-19",
+      "about": "Look down from heaven: where are your zeal and compassion? You are our Father, though Abraham does not know us; why do you let us stray and harden our hearts?",
+      "themes": ["look down from heaven", "God as father", "plea for mercy", "God hardens a heart", "the sanctuary trampled", "the tribes of God's inheritance", "God seems far away", "God as redeemer"],
+      "people": ["Yahweh", "Abraham", "Israel"],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 7,
+  "summary": "Family lists and fighting men of Issachar, Benjamin, Naphtali, Manasseh, Ephraim and Asher, with Ephraim's grief over sons killed by the men of Gath and his line to Joshua.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "The sons of Issachar and their heads of families, mighty warriors counted in David's days, who multiplied because they had many wives and sons.",
+      "themes": [
+        "family list",
+        "descendants",
+        "mighty warriors",
+        "counting fighting men",
+        "many wives"
+      ],
+      "people": [
+        "Issachar",
+        "Tola",
+        "Puah",
+        "Jashub",
+        "Shimron",
+        "Uzzi",
+        "Izrahiah",
+        "David"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-12",
+      "about": "The sons of Benjamin through Bela, Becher and Jediael, heads of families and mighty warriors enrolled by genealogy.",
+      "themes": [
+        "family list",
+        "descendants",
+        "mighty warriors",
+        "enrollment by genealogy"
+      ],
+      "people": [
+        "Benjamin",
+        "Bela",
+        "Becher",
+        "Jediael",
+        "Bilhan",
+        "Ehud"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13",
+      "about": "The sons of Naphtali, descended from Bilhah.",
+      "themes": [
+        "family list",
+        "descendants",
+        "sons of a concubine"
+      ],
+      "people": [
+        "Naphtali",
+        "Jahziel",
+        "Guni",
+        "Jezer",
+        "Shallum",
+        "Bilhah"
+      ],
+      "events": []
+    },
+    {
+      "verses": "14-19",
+      "about": "The sons of Manasseh, through an Aramean concubine, including Machir father of Gilead, Zelophehad who had daughters, and Hammolecheth.",
+      "themes": [
+        "family list",
+        "descendants",
+        "concubine",
+        "daughters without sons",
+        "women in a genealogy"
+      ],
+      "people": [
+        "Manasseh",
+        "Asriel",
+        "Machir",
+        "Maacah",
+        "Zelophehad",
+        "Gilead",
+        "Hammolecheth",
+        "Shemida"
+      ],
+      "events": []
+    },
+    {
+      "verses": "20-29",
+      "about": "The sons of Ephraim; men of Gath kill some who came for their cattle; Ephraim mourns and names a new son Beriah; Sheerah builds towns; the line reaches Joshua.",
+      "themes": [
+        "family list",
+        "death of sons",
+        "mourning",
+        "comfort from brothers",
+        "names that remember events",
+        "a woman builds cities",
+        "cattle raid",
+        "list of towns"
+      ],
+      "people": [
+        "Ephraim",
+        "the men of Gath",
+        "Beriah",
+        "Sheerah",
+        "Nun",
+        "Joshua"
+      ],
+      "events": [
+        "the men of Gath kill Ephraim's sons",
+        "Ephraim mourns his sons",
+        "Sheerah builds Beth-horon"
+      ]
+    },
+    {
+      "verses": "30-40",
+      "about": "The sons of Asher, heads of families, choice mighty warriors and chief princes, numbered for war at twenty-six thousand.",
+      "themes": [
+        "family list",
+        "descendants",
+        "mighty warriors",
+        "counting fighting men"
+      ],
+      "people": [
+        "Asher",
+        "Imnah",
+        "Ishvah",
+        "Ishvi",
+        "Beriah",
+        "Serah",
+        "Heber",
+        "Malchiel"
+      ],
+      "events": []
+    }
+  ]
+}

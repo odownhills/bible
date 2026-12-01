@@ -1,0 +1,35 @@
+{
+  "book": "Ezekiel",
+  "chapter": 34,
+  "summary": "Yahweh condemns Israel's shepherds who fed themselves and let the flock scatter; he himself will seek and shepherd his sheep, judge between sheep, set his servant David over them, and make a covenant of peace.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "Woe to Israel's shepherds who feed themselves, eat the fat and wear the wool, but do not heal, bind or seek the lost; Yahweh will rescue his sheep from them.",
+      "themes": ["bad shepherds", "leaders who exploit the people", "sheep without a shepherd", "scattered sheep", "woe oracle", "God as shepherd", "abuse of power"],
+      "people": ["Yahweh", "Ezekiel", "the shepherds of Israel"],
+      "events": []
+    },
+    {
+      "verses": "11-16",
+      "about": "Yahweh himself will search for his sheep, gather them from the nations to Israel's mountains, feed them in good pasture, seek the lost and bind the injured.",
+      "themes": ["God as shepherd", "God seeks the lost", "gathering the scattered", "return to the land", "healing", "God's care for the weak", "good pasture"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "17-22",
+      "about": "Yahweh will judge between sheep and sheep, fat and lean, because the strong trampled the pasture, muddied the water and butted the weak until they scattered.",
+      "themes": ["God as judge", "the strong oppress the weak", "judgment among the people", "selfishness", "God saves his flock"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "23-31",
+      "about": "He will set one shepherd, his servant David, over them; a covenant of peace will remove wild beasts, send showers of blessing, break their yoke, and they will dwell secure.",
+      "themes": ["the line of David", "one shepherd", "covenant of peace", "living in safety", "showers of blessing", "the yoke broken", "abundance of the land", "I will be their God", "no more shame among nations"],
+      "people": ["Yahweh", "David"],
+      "events": []
+    }
+  ]
+}

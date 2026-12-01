@@ -1,0 +1,35 @@
+{
+  "book": "Isaiah",
+  "chapter": 9,
+  "summary": "Galilee's people in darkness see a great light as a child is born to reign on David's throne forever, while Yahweh's anger strikes proud Ephraim again and again.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Zebulun and Naphtali, once humbled, see a great light; the oppressor's yoke is broken as at Midian; a child is born, named Wonderful Counselor, Mighty God, ruling David's throne forever.",
+      "themes": ["light in darkness", "Galilee of the nations", "joy", "the yoke broken", "the day of Midian", "a child is born", "names of the king", "the throne of David", "endless peace", "zeal of Yahweh"],
+      "people": ["Yahweh of hosts", "the child"],
+      "events": ["a child is born to rule"]
+    },
+    {
+      "verses": "8-12",
+      "about": "The Lord's word falls on Israel; Ephraim and Samaria proudly boast they will rebuild with stone and cedar; Yahweh raises Rezin's foes, Aram and the Philistines devour Israel.",
+      "themes": ["pride", "boasting", "refusing correction", "Aram", "the Philistines", "anger of God", "his hand still stretched out"],
+      "people": ["the Lord", "Yahweh", "Rezin"],
+      "events": []
+    },
+    {
+      "verses": "13-17",
+      "about": "The people did not return to the one who struck them; Yahweh cuts off head and tail, elder and lying prophet; leaders mislead; he spares neither youths, orphans nor widows.",
+      "themes": ["refusing to repent", "leaders who mislead", "a prophet who lies", "no pity", "godlessness", "foolish speech", "his hand still stretched out"],
+      "people": ["Yahweh of hosts", "the Lord"],
+      "events": []
+    },
+    {
+      "verses": "18-21",
+      "about": "Wickedness burns like fire; by Yahweh's wrath the land is scorched; no one spares his brother; Manasseh devours Ephraim, Ephraim Manasseh, and both turn on Judah.",
+      "themes": ["wickedness like fire", "wrath of God", "civil war", "brother against brother", "hunger", "his hand still stretched out"],
+      "people": ["Yahweh of hosts"],
+      "events": []
+    }
+  ]
+}

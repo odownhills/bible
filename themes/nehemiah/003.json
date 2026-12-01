@@ -1,0 +1,105 @@
+{
+  "book": "Nehemiah",
+  "chapter": 3,
+  "summary": "A record of who rebuilt each gate and section of Jerusalem's wall, beginning with the high priest at the Sheep Gate and going round the city, each group beside the next.",
+  "sections": [
+    {
+      "verses": "1-14",
+      "about": "Eliashib and the priests build and consecrate the Sheep Gate; men of Jericho, Tekoa, Gibeon and others repair beside them, though Tekoa's nobles refuse the work.",
+      "themes": [
+        "rebuilding the wall",
+        "working together",
+        "consecration",
+        "priests at work",
+        "refusing to work",
+        "pride",
+        "daughters at work",
+        "gates"
+      ],
+      "people": [
+        "Eliashib the high priest",
+        "the priests",
+        "the men of Jericho",
+        "Zaccur",
+        "Meremoth",
+        "Meshullam",
+        "Zadok",
+        "the Tekoites",
+        "the nobles of Tekoa",
+        "Joiada",
+        "Melatiah",
+        "Uzziel",
+        "Hananiah",
+        "Rephaiah",
+        "Jedaiah",
+        "Hattush",
+        "Malchijah",
+        "Hasshub",
+        "Shallum and his daughters",
+        "Hanun"
+      ],
+      "events": [
+        "the rebuilding of the wall"
+      ]
+    },
+    {
+      "verses": "15-27",
+      "about": "District rulers, Levites and priests repair from the Fountain Gate past David's tombs and the high priest's house to the Ophel, many working opposite their own houses.",
+      "themes": [
+        "rebuilding the wall",
+        "working together",
+        "the Levites",
+        "each opposite his house",
+        "temple servants",
+        "gates"
+      ],
+      "people": [
+        "Shallun",
+        "Nehemiah son of Azbuk",
+        "Rehum",
+        "Hashabiah",
+        "Bavvai",
+        "Ezer",
+        "Baruch",
+        "Meremoth",
+        "the priests",
+        "Benjamin",
+        "Hasshub",
+        "Azariah",
+        "Binnui",
+        "Palal",
+        "Pedaiah",
+        "the temple servants",
+        "the Tekoites"
+      ],
+      "events": [
+        "the rebuilding of the wall"
+      ]
+    },
+    {
+      "verses": "28-32",
+      "about": "Priests repair above the Horse Gate, each before his house, and others, with goldsmiths and merchants, finish the circuit back to the Sheep Gate.",
+      "themes": [
+        "rebuilding the wall",
+        "each opposite his house",
+        "craftsmen",
+        "merchants",
+        "work completed"
+      ],
+      "people": [
+        "the priests",
+        "Zadok son of Immer",
+        "Shemaiah",
+        "Hananiah",
+        "Hanun",
+        "Meshullam",
+        "Malchijah",
+        "the goldsmiths",
+        "the merchants"
+      ],
+      "events": [
+        "the rebuilding of the wall"
+      ]
+    }
+  ]
+}

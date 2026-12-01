@@ -1,0 +1,28 @@
+{
+  "book": "Psalms",
+  "chapter": 140,
+  "summary": "David asks Yahweh to rescue him from violent, slandering men who set traps for him, prays their own mischief will fall on them, and trusts Yahweh to defend the poor.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "A psalm of David: rescue me, Yahweh, from evil and violent men who plan wars, with tongues sharp as a serpent's, who hide snares for my steps.",
+      "themes": ["asking for rescue", "violence", "plotting evil", "the tongue", "poison of the tongue", "a snare", "the proud", "enemies"],
+      "people": ["David", "Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "6-11",
+      "about": "You are my God, my strength and helmet in battle; do not grant the wicked their desire; let their own lips' mischief cover them, burning coals fall on them.",
+      "themes": ["God as shield", "strength from God", "God's help", "evil returns on the wicked", "the wicked fall", "slander", "violence", "prayer against enemies"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "12-13",
+      "about": "I know Yahweh will uphold the cause of the poor and justice for the needy; the righteous will give thanks and dwell before him.",
+      "themes": ["the poor and needy", "justice", "God is judge", "thanksgiving", "the righteous", "dwelling with God"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

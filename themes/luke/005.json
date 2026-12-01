@@ -1,0 +1,124 @@
+{
+  "book": "Luke",
+  "chapter": 5,
+  "summary": "Jesus gives Simon a great catch and calls him to catch people, cleanses a leper, forgives and heals a paralyzed man, calls Levi and eats with sinners, and answers a question about fasting with sayings on the new.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "Jesus teaches from Simon's boat, then tells him to let down the nets; the catch nearly sinks two boats, Simon confesses he is a sinful man, and they leave everything.",
+      "themes": [
+        "the call of the disciples",
+        "a miraculous catch of fish",
+        "at your word",
+        "I am a sinful man",
+        "fishers of people",
+        "leaving everything",
+        "following Jesus",
+        "do not be afraid",
+        "awe"
+      ],
+      "people": [
+        "Jesus",
+        "Simon Peter",
+        "James",
+        "John",
+        "the crowd"
+      ],
+      "events": [
+        "the great catch of fish",
+        "Jesus calls Simon, James and John"
+      ]
+    },
+    {
+      "verses": "12-16",
+      "about": "A man full of leprosy says, if you are willing you can cleanse me; Jesus touches him, he is cleansed, and is sent to the priest as Moses commanded.",
+      "themes": [
+        "skin disease",
+        "cleansing a leper",
+        "if you are willing",
+        "Jesus touches the unclean",
+        "showing oneself to the priest",
+        "fame spreads",
+        "withdrawing to pray"
+      ],
+      "people": [
+        "Jesus",
+        "a man with leprosy"
+      ],
+      "events": [
+        "Jesus cleanses a leper"
+      ]
+    },
+    {
+      "verses": "17-26",
+      "about": "Friends lower a paralyzed man through the roof; seeing their faith, Jesus forgives his sins, and to show the Son of Man's authority to forgive, tells him to walk.",
+      "themes": [
+        "faith of friends",
+        "healing the paralyzed",
+        "authority to forgive sins",
+        "who can forgive sins but God",
+        "charged with blasphemy",
+        "Jesus knows their thoughts",
+        "the Son of Man",
+        "glorifying God",
+        "awe"
+      ],
+      "people": [
+        "Jesus",
+        "a paralyzed man",
+        "his friends",
+        "Pharisees",
+        "teachers of the law"
+      ],
+      "events": [
+        "Jesus heals a paralyzed man"
+      ]
+    },
+    {
+      "verses": "27-32",
+      "about": "Jesus calls the tax collector Levi, who leaves everything and holds a feast; Pharisees grumble, and Jesus says the sick need a doctor: he calls sinners to repentance.",
+      "themes": [
+        "the call of a tax collector",
+        "leaving everything",
+        "eating with sinners",
+        "grumbling",
+        "a physician for the sick",
+        "calling sinners to repentance",
+        "a shared meal"
+      ],
+      "people": [
+        "Jesus",
+        "Levi",
+        "tax collectors",
+        "the Pharisees",
+        "the scribes",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus calls Levi",
+        "Levi's feast"
+      ]
+    },
+    {
+      "verses": "33-39",
+      "about": "Asked why his disciples do not fast, Jesus says wedding guests cannot fast while the bridegroom is with them, and speaks of new patches and new wine in new skins.",
+      "themes": [
+        "fasting",
+        "the bridegroom",
+        "the bridegroom taken away",
+        "new wine in new wineskins",
+        "a new patch on old cloth",
+        "a parable",
+        "the old is good"
+      ],
+      "people": [
+        "Jesus",
+        "the Pharisees",
+        "the scribes"
+      ],
+      "events": [
+        "the question about fasting"
+      ]
+    }
+  ]
+}

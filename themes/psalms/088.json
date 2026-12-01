@@ -1,0 +1,28 @@
+{
+  "book": "Psalms",
+  "chapter": 88,
+  "summary": "Heman the Ezrahite cries day and night to Yahweh from the edge of death, feeling God's wrath and abandonment, and ends with darkness as his only companion.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "A maskil of Heman the Ezrahite: I cry day and night; my life nears Sheol; you put me in the deepest pit; your wrath presses me; friends shun me.",
+      "themes": ["lament", "crying out to God", "near death", "Sheol", "the pit", "anger of God", "abandoned by friends", "loneliness", "darkness", "trapped"],
+      "people": ["Heman the Ezrahite", "the sons of Korah", "Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "10-12",
+      "about": "Do you work wonders for the dead; is your steadfast love told in the grave, your faithfulness in Abaddon, your righteousness in the land of forgetting?",
+      "themes": ["the dead cannot praise", "the grave", "Abaddon", "steadfast love", "faithfulness of God", "the land of forgetting", "questions to God"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "13-18",
+      "about": "Each morning I pray; why do you reject me and hide your face; afflicted from youth, your terrors destroy me; darkness is my closest friend.",
+      "themes": ["prayer", "rejected by God", "God hides his face", "suffering from youth", "terrors from God", "despair", "loneliness", "darkness", "God's silence"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

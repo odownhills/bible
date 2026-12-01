@@ -1,0 +1,81 @@
+{
+  "book": "Acts",
+  "chapter": 11,
+  "summary": "Peter answers critics in Jerusalem by telling how God gave the spirit to Gentiles; the gospel reaches Greeks at Antioch, where Barnabas and Saul teach and disciples are first called Christians, and they send famine relief to Judea.",
+  "sections": [
+    {
+      "verses": "1-18",
+      "about": "The circumcised criticize Peter for eating with uncircumcised men; he retells his vision and the spirit falling on them, asking who he was to hinder God, and they praise God.",
+      "themes": [
+        "eating with Gentiles",
+        "the uncircumcised",
+        "a vision retold",
+        "clean and unclean animals",
+        "the spirit given to Gentiles",
+        "baptism with the holy spirit",
+        "who can hinder God",
+        "repentance to life",
+        "glory of God"
+      ],
+      "people": [
+        "Peter",
+        "the circumcised believers",
+        "the apostles",
+        "the holy spirit",
+        "six brothers",
+        "Cornelius"
+      ],
+      "events": [
+        "Peter explains himself in Jerusalem"
+      ]
+    },
+    {
+      "verses": "19-26",
+      "about": "Those scattered after Stephen preach to Jews, but some speak to Greeks at Antioch and many turn to the Lord; Barnabas brings Saul; disciples are first called Christians.",
+      "themes": [
+        "the church scattered",
+        "the gospel to the Gentiles",
+        "the hand of the Lord",
+        "turning to the Lord",
+        "encouragement",
+        "full of the spirit and faith",
+        "teaching",
+        "the name Christian"
+      ],
+      "people": [
+        "Barnabas",
+        "Saul",
+        "men of Cyprus and Cyrene",
+        "the Hellenists"
+      ],
+      "events": [
+        "the church at Antioch begins",
+        "disciples first called Christians"
+      ]
+    },
+    {
+      "verses": "27-30",
+      "about": "Agabus, a prophet from Jerusalem, foretells by the spirit a great famine, which came under Claudius; the disciples send relief to Judea's elders by Barnabas and Saul.",
+      "themes": [
+        "prophecy",
+        "famine",
+        "a prophet's word comes true",
+        "generosity",
+        "relief for the needy",
+        "elders"
+      ],
+      "people": [
+        "Agabus",
+        "the prophets",
+        "Claudius",
+        "Barnabas",
+        "Saul",
+        "the elders"
+      ],
+      "events": [
+        "Agabus foretells a famine",
+        "relief sent to Judea"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "book": "2 Samuel",
+  "chapter": 3,
+  "summary": "As David's house grows stronger, Abner quarrels with Ish-bosheth and brings Israel over to David, but Joab murders Abner, and David mourns him and declares himself innocent.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "The war between Saul's house and David's goes on, David growing stronger; six sons are born to David in Hebron by six wives.",
+      "themes": [
+        "civil war",
+        "growing stronger",
+        "family list",
+        "sons of David",
+        "many wives"
+      ],
+      "people": [
+        "David",
+        "Amnon",
+        "Chileab",
+        "Absalom",
+        "Adonijah",
+        "Shephatiah",
+        "Ithream"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-11",
+      "about": "Ish-bosheth accuses Abner of going in to Saul's concubine; Abner, furious, swears to transfer the kingdom to David as Yahweh swore, and Ish-bosheth is afraid to answer.",
+      "themes": [
+        "a king's concubine",
+        "accusation",
+        "anger",
+        "oath of God",
+        "transfer of the kingdom",
+        "a weak king",
+        "fear"
+      ],
+      "people": [
+        "Ish-bosheth",
+        "Abner",
+        "Rizpah"
+      ],
+      "events": [
+        "Abner quarrels with Ish-bosheth"
+      ]
+    },
+    {
+      "verses": "12-21",
+      "about": "Abner offers David a covenant; David first demands Michal back, who is taken from her weeping husband; Abner wins over Israel's elders and Benjamin and is feasted by David.",
+      "themes": [
+        "covenant",
+        "a wife returned",
+        "a weeping husband",
+        "Yahweh chose David",
+        "persuading the elders",
+        "a shared meal",
+        "sent away in peace"
+      ],
+      "people": [
+        "Abner",
+        "David",
+        "Ish-bosheth",
+        "Michal",
+        "Paltiel",
+        "the elders of Israel"
+      ],
+      "events": [
+        "Michal is returned to David",
+        "Abner makes a covenant with David"
+      ]
+    },
+    {
+      "verses": "22-30",
+      "about": "Joab returns, accuses Abner of spying, brings him back without David's knowledge and stabs him in the gate to avenge Asahel; David declares his innocence and curses Joab's house.",
+      "themes": [
+        "revenge",
+        "blood feud",
+        "murder",
+        "treachery",
+        "false accusation",
+        "innocent blood",
+        "a curse on a house",
+        "innocence"
+      ],
+      "people": [
+        "Joab",
+        "David",
+        "Abner",
+        "Abishai"
+      ],
+      "events": [
+        "Joab murders Abner"
+      ]
+    },
+    {
+      "verses": "31-39",
+      "about": "David orders mourning, walks behind the bier, laments Abner and fasts; the people see he had no part in it, and he leaves the sons of Zeruiah to Yahweh.",
+      "themes": [
+        "mourning",
+        "lament",
+        "fasting",
+        "a king's grief",
+        "public innocence",
+        "the sons of Zeruiah",
+        "God repays",
+        "a weak king"
+      ],
+      "people": [
+        "David",
+        "Joab",
+        "the people"
+      ],
+      "events": [
+        "David mourns Abner"
+      ]
+    }
+  ]
+}

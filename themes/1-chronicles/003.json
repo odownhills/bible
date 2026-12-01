@@ -1,0 +1,100 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 3,
+  "summary": "The sons of David born in Hebron and Jerusalem, the kings of Judah from Solomon to Josiah, and David's line through Jeconiah and Zerubbabel after the exile.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "David's six sons born in Hebron by different wives, where he reigned seven and a half years, and those born in Jerusalem, including Solomon, besides concubines' sons and Tamar.",
+      "themes": [
+        "family list",
+        "sons of David",
+        "many wives",
+        "reign of a king",
+        "the line of David"
+      ],
+      "people": [
+        "David",
+        "Amnon",
+        "Ahinoam",
+        "Daniel",
+        "Abigail",
+        "Absalom",
+        "Maacah",
+        "Adonijah",
+        "Haggith",
+        "Shephatiah",
+        "Abital",
+        "Ithream",
+        "Eglah",
+        "Shimea",
+        "Shobab",
+        "Nathan",
+        "Solomon",
+        "Bath-shua",
+        "Tamar"
+      ],
+      "events": []
+    },
+    {
+      "verses": "10-16",
+      "about": "The kings descended from Solomon, father to son, from Rehoboam to Josiah, and Josiah's sons and grandsons.",
+      "themes": [
+        "family list",
+        "kings of Judah",
+        "the line of David",
+        "succession of kings",
+        "a lamp for David"
+      ],
+      "people": [
+        "Solomon",
+        "Rehoboam",
+        "Abijah",
+        "Asa",
+        "Jehoshaphat",
+        "Joram",
+        "Ahaziah",
+        "Joash",
+        "Amaziah",
+        "Azariah",
+        "Jotham",
+        "Ahaz",
+        "Hezekiah",
+        "Manasseh",
+        "Amon",
+        "Josiah",
+        "Johanan",
+        "Jehoiakim",
+        "Zedekiah",
+        "Shallum",
+        "Jeconiah"
+      ],
+      "events": []
+    },
+    {
+      "verses": "17-24",
+      "about": "The sons of Jeconiah the captive, including Shealtiel and Pedaiah, and the descendants of Zerubbabel for several generations.",
+      "themes": [
+        "family list",
+        "the line of David",
+        "exile",
+        "the line continues after exile",
+        "hope in exile"
+      ],
+      "people": [
+        "Jeconiah",
+        "Shealtiel",
+        "Pedaiah",
+        "Zerubbabel",
+        "Meshullam",
+        "Hananiah",
+        "Shelomith",
+        "Shecaniah",
+        "Shemaiah",
+        "Neariah",
+        "Elioenai"
+      ],
+      "events": []
+    }
+  ]
+}

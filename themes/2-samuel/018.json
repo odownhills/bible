@@ -1,0 +1,92 @@
+{
+  "book": "2 Samuel",
+  "chapter": 18,
+  "summary": "David's army defeats Israel in the forest of Ephraim; Absalom, caught by his head in an oak, is killed by Joab against David's order, and David weeps for his son.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "David divides his army under Joab, Abishai and Ittai; the people will not let him go out, and he orders all the commanders to deal gently with young Absalom.",
+      "themes": [
+        "preparing for battle",
+        "a king kept from battle",
+        "a father's love",
+        "deal gently with my son",
+        "a rebellious son"
+      ],
+      "people": [
+        "David",
+        "Joab",
+        "Abishai",
+        "Ittai",
+        "the people"
+      ],
+      "events": [
+        "David orders gentleness to Absalom"
+      ]
+    },
+    {
+      "verses": "6-8",
+      "about": "Israel is defeated by David's servants in the forest of Ephraim with twenty thousand dead; the forest devours more than the sword.",
+      "themes": [
+        "civil war",
+        "defeat",
+        "the forest devours",
+        "victory"
+      ],
+      "people": [
+        "David's servants",
+        "the men of Israel"
+      ],
+      "events": [
+        "the battle in the forest of Ephraim"
+      ]
+    },
+    {
+      "verses": "9-18",
+      "about": "Absalom's head catches in an oak; a soldier refuses to touch the king's son, but Joab thrusts spears into him, Absalom is buried under stones, and his pillar is recalled.",
+      "themes": [
+        "death of a rebel",
+        "disobeying the king",
+        "refusing a bribe",
+        "killing a helpless man",
+        "a heap of stones",
+        "a monument to oneself",
+        "no son to remember a name"
+      ],
+      "people": [
+        "Absalom",
+        "Joab",
+        "the soldier",
+        "Joab's armor-bearers"
+      ],
+      "events": [
+        "Absalom is caught in an oak",
+        "Joab kills Absalom"
+      ]
+    },
+    {
+      "verses": "19-33",
+      "about": "Ahimaaz and a Cushite run with the news; David asks only about Absalom, and learning he is dead, weeps: my son, would I had died instead of you.",
+      "themes": [
+        "messengers",
+        "good news and bad news",
+        "a father's grief",
+        "weeping",
+        "lament",
+        "would I had died for you",
+        "death of a son"
+      ],
+      "people": [
+        "Ahimaaz",
+        "Joab",
+        "the Cushite",
+        "David",
+        "the watchman"
+      ],
+      "events": [
+        "the news reaches David",
+        "David weeps for Absalom"
+      ]
+    }
+  ]
+}

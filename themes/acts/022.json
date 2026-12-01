@@ -1,0 +1,112 @@
+{
+  "book": "Acts",
+  "chapter": 22,
+  "summary": "Paul tells the Jerusalem crowd in Hebrew of his zeal as a persecutor, Jesus appearing to him, and his sending to the Gentiles; the crowd demands his death, and his Roman citizenship spares him a flogging.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Paul, speaking in Hebrew, says he is a Jew of Tarsus taught by Gamaliel, zealous for God, who persecuted the Way to death with letters from the high priest.",
+      "themes": [
+        "a defense speech",
+        "speaking in Hebrew",
+        "zeal for God",
+        "trained in the law",
+        "Saul the persecutor",
+        "the Way"
+      ],
+      "people": [
+        "Paul",
+        "Gamaliel",
+        "the high priest",
+        "the council of elders"
+      ],
+      "events": [
+        "Paul's defense before the crowd"
+      ]
+    },
+    {
+      "verses": "6-16",
+      "about": "Near Damascus a light shone and Jesus of Nazareth asked why Saul persecuted him; blinded, he was healed by Ananias, who told him to be a witness and be baptized.",
+      "themes": [
+        "a light from heaven",
+        "persecuting Jesus",
+        "appearance of the risen Jesus",
+        "blinding",
+        "healing the blind",
+        "the Righteous One",
+        "a chosen witness",
+        "baptism",
+        "sins washed away",
+        "calling on his name"
+      ],
+      "people": [
+        "Paul",
+        "Jesus of Nazareth",
+        "Ananias of Damascus",
+        "the men with Paul",
+        "God"
+      ],
+      "events": [
+        "Paul retells his calling"
+      ]
+    },
+    {
+      "verses": "17-21",
+      "about": "Praying in the temple in a trance, Paul saw the Lord tell him to leave Jerusalem, recalled Stephen's blood, and was sent far away to the Gentiles.",
+      "themes": [
+        "a trance in the temple",
+        "testimony rejected",
+        "remembering Stephen",
+        "guilt of a former persecutor",
+        "sent to the Gentiles"
+      ],
+      "people": [
+        "Paul",
+        "the Lord",
+        "Stephen"
+      ],
+      "events": [
+        "Paul's vision in the temple"
+      ]
+    },
+    {
+      "verses": "22-29",
+      "about": "At the word Gentiles the crowd shouts he should not live; the commander orders him flogged, but Paul asks if it is lawful to flog an uncondemned Roman.",
+      "themes": [
+        "rage of the hearers",
+        "away with him",
+        "flogging",
+        "Roman citizenship",
+        "unjust punishment",
+        "fear of rulers",
+        "born a citizen"
+      ],
+      "people": [
+        "Paul",
+        "the crowd",
+        "the commander",
+        "the centurion"
+      ],
+      "events": [
+        "the crowd demands Paul's death",
+        "Paul claims Roman citizenship"
+      ]
+    },
+    {
+      "verses": "30",
+      "about": "Wanting to know the charge, the commander releases Paul and sets him before the chief priests and the whole council.",
+      "themes": [
+        "trial before the council",
+        "seeking the charge",
+        "Roman justice"
+      ],
+      "people": [
+        "the commander",
+        "Paul",
+        "the chief priests",
+        "the council"
+      ],
+      "events": []
+    }
+  ]
+}

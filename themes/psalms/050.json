@@ -1,0 +1,68 @@
+{
+  "book": "Psalms",
+  "chapter": 50,
+  "summary": "A psalm of Asaph: God summons heaven and earth to judge his people, refuses to need their sacrifices, calls for thanksgiving, and rebukes the wicked who recite his covenant.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "God, Yahweh, speaks and summons the earth; he shines from Zion, comes with fire and storm, and calls heaven and earth to judge his people who made covenant by sacrifice.",
+      "themes": [
+        "God comes to judge",
+        "God as judge",
+        "Zion",
+        "fire from God",
+        "heaven and earth as witnesses",
+        "covenant",
+        "sacrifice",
+        "righteousness"
+      ],
+      "people": [
+        "Asaph",
+        "God",
+        "Yahweh"
+      ],
+      "events": [
+        "God summons his people to judgment"
+      ]
+    },
+    {
+      "verses": "7-15",
+      "about": "God does not rebuke Israel for sacrifices, but he needs no bull: every beast and the world are his; offer thanksgiving, pay vows, and call on him in trouble.",
+      "themes": [
+        "God needs nothing",
+        "sacrifice not what God desires",
+        "creation belongs to God",
+        "thanksgiving",
+        "vows",
+        "calling on God in trouble",
+        "God delivers",
+        "honoring God"
+      ],
+      "people": [
+        "God",
+        "Israel"
+      ],
+      "events": []
+    },
+    {
+      "verses": "16-23",
+      "about": "To the wicked who recite his statutes yet hate discipline, join thieves and adulterers, and slander a brother, God says his silence was not approval; he will rebuke them.",
+      "themes": [
+        "hypocrisy",
+        "hating discipline",
+        "theft",
+        "adultery",
+        "slander",
+        "God's silence",
+        "rebuke",
+        "forgetting God",
+        "warning before judgment",
+        "thanksgiving"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}

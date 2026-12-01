@@ -1,0 +1,71 @@
+{
+  "book": "Esther",
+  "chapter": 4,
+  "summary": "The Jews mourn the decree; Mordecai urges Esther to plead with the king, warning that deliverance may come from elsewhere, and she calls a three-day fast before going in unbidden.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "Mordecai tears his clothes, puts on sackcloth and ashes and cries out bitterly in the city; in every province the Jews mourn, fast, weep and wail.",
+      "themes": [
+        "mourning",
+        "tearing clothes",
+        "sackcloth",
+        "fasting",
+        "weeping",
+        "a great cry",
+        "lament"
+      ],
+      "people": [
+        "Mordecai",
+        "the Jews"
+      ],
+      "events": [
+        "the Jews mourn the decree"
+      ]
+    },
+    {
+      "verses": "4-12",
+      "about": "Esther sends clothes and then Hathach; Mordecai gives him the decree and charges Esther to plead with the king, but she answers that anyone entering unsummoned dies.",
+      "themes": [
+        "messengers",
+        "pleading for one's people",
+        "fear",
+        "danger of death",
+        "a law that kills",
+        "a reluctant deliverer",
+        "intercession"
+      ],
+      "people": [
+        "Esther",
+        "Hathach",
+        "Mordecai"
+      ],
+      "events": [
+        "Mordecai asks Esther to go to the king"
+      ]
+    },
+    {
+      "verses": "13-17",
+      "about": "Mordecai warns that silence will not save her, relief will come from elsewhere, and who knows if she came for such a time; she calls a fast and will go.",
+      "themes": [
+        "who knows",
+        "for such a time as this",
+        "deliverance from another place",
+        "courage",
+        "fasting",
+        "risking one's life",
+        "God's silence",
+        "providence unnamed",
+        "solidarity with one's people"
+      ],
+      "people": [
+        "Mordecai",
+        "Esther",
+        "the Jews in Susa"
+      ],
+      "events": [
+        "Esther calls a three-day fast"
+      ]
+    }
+  ]
+}

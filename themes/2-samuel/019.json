@@ -1,0 +1,133 @@
+{
+  "book": "2 Samuel",
+  "chapter": 19,
+  "summary": "Joab rebukes David's mourning; David returns to Jerusalem, pardons Shimei, hears Mephibosheth, honors Barzillai, and Judah and Israel quarrel over the king.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "The victory becomes mourning as David cries for Absalom; Joab rebukes him for loving those who hate him and shaming his servants, so David sits in the gate.",
+      "themes": [
+        "grief",
+        "rebuke",
+        "loving enemies and hating friends",
+        "shame",
+        "victory turned to mourning",
+        "a king's duty"
+      ],
+      "people": [
+        "Joab",
+        "David",
+        "the people"
+      ],
+      "events": [
+        "Joab rebukes David's grief"
+      ]
+    },
+    {
+      "verses": "9-15",
+      "about": "Israel's tribes argue about bringing the king back; David asks Judah's elders, his bone and flesh, why they are last, and promises Amasa Joab's command; Judah calls him back.",
+      "themes": [
+        "bringing back the king",
+        "bone and flesh",
+        "political appeal",
+        "replacing a commander",
+        "tribal rivalry",
+        "restoration"
+      ],
+      "people": [
+        "the tribes of Israel",
+        "David",
+        "Zadok",
+        "Abiathar",
+        "the elders of Judah",
+        "Amasa"
+      ],
+      "events": [
+        "Judah calls David back"
+      ]
+    },
+    {
+      "verses": "16-23",
+      "about": "Shimei hurries to meet David at the Jordan, confesses his sin and begs pardon; David refuses Abishai's call to kill him and swears Shimei will not die.",
+      "themes": [
+        "confession of wrong",
+        "asking forgiveness",
+        "mercy",
+        "not this day",
+        "the sons of Zeruiah",
+        "a king's oath",
+        "Yahweh's anointed"
+      ],
+      "people": [
+        "Shimei",
+        "Ziba",
+        "Abishai",
+        "David"
+      ],
+      "events": [
+        "David pardons Shimei"
+      ]
+    },
+    {
+      "verses": "24-30",
+      "about": "Mephibosheth, unwashed since David left, says Ziba deceived and slandered him; David divides the land between them, and Mephibosheth says Ziba may take all.",
+      "themes": [
+        "mourning",
+        "slander",
+        "loyalty",
+        "a disabled man",
+        "a divided judgment",
+        "contentment",
+        "gratitude"
+      ],
+      "people": [
+        "Mephibosheth",
+        "David",
+        "Ziba"
+      ],
+      "events": [
+        "Mephibosheth meets David"
+      ]
+    },
+    {
+      "verses": "31-39",
+      "about": "Barzillai, eighty years old, escorts David over the Jordan but declines to live at court, asking that Chimham go instead; David kisses and blesses him.",
+      "themes": [
+        "old age",
+        "gratitude",
+        "declining honor",
+        "hospitality",
+        "a king's reward",
+        "blessing",
+        "dying in one's own town"
+      ],
+      "people": [
+        "Barzillai",
+        "David",
+        "Chimham"
+      ],
+      "events": [
+        "David honors Barzillai"
+      ]
+    },
+    {
+      "verses": "40-43",
+      "about": "The men of Israel complain that Judah stole the king away; Judah answers the king is their kin, Israel claims ten shares, and Judah's words are harsher.",
+      "themes": [
+        "tribal rivalry",
+        "jealousy",
+        "quarreling",
+        "harsh words",
+        "divided kingdom"
+      ],
+      "people": [
+        "the men of Israel",
+        "the men of Judah",
+        "David"
+      ],
+      "events": [
+        "Israel and Judah quarrel over the king"
+      ]
+    }
+  ]
+}

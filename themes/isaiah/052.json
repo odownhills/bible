@@ -1,0 +1,35 @@
+{
+  "book": "Isaiah",
+  "chapter": 52,
+  "summary": "Zion is told to wake and shake off the dust, a messenger announces that her God reigns, the exiles are told to depart clean, and Yahweh's servant, disfigured beyond human likeness, will be lifted high.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Zion must wake and put on strength, free from the uncircumcised and unclean; sold for nothing, she is redeemed without money, for Yahweh's name is despised continually.",
+      "themes": ["awake, Zion", "Jerusalem the holy city", "the uncircumcised", "sold for nothing", "redeemed without money", "out of Egypt", "Assyria", "the name of God despised"],
+      "people": ["Zion", "Jerusalem", "Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "7-10",
+      "about": "How lovely the feet of the messenger announcing peace and saying to Zion, your God reigns; watchmen sing as Yahweh returns, and all the earth sees his salvation.",
+      "themes": ["good news", "your God reigns", "Yahweh is king", "watchmen", "Yahweh returns to Zion", "comfort", "the arm of Yahweh", "the ends of the earth"],
+      "people": ["the messenger", "the watchmen", "Yahweh", "Zion"],
+      "events": ["Yahweh returns to Zion"]
+    },
+    {
+      "verses": "11-12",
+      "about": "Depart, touch nothing unclean, purify yourselves, bearers of Yahweh's vessels; you will not go in haste, for Yahweh goes before you and behind you.",
+      "themes": ["going out from Babylon", "touching the unclean", "purification", "vessels of the temple", "not in haste", "God goes before his people", "God as rear guard"],
+      "people": ["Yahweh"],
+      "events": ["the exiles leave Babylon"]
+    },
+    {
+      "verses": "13-15",
+      "about": "Yahweh's servant will act wisely and be lifted very high; many were appalled at his disfigured appearance, and kings will shut their mouths at what they see.",
+      "themes": ["servant of Yahweh", "the servant exalted", "a disfigured appearance", "kings silenced", "sprinkling the nations", "seeing what was never told"],
+      "people": ["Yahweh", "the servant", "kings"],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 16,
+  "summary": "The ark is set in David's tent with offerings and gifts; David appoints Levites to thank and praise Yahweh, gives them a song of thanks, and arranges continual worship at Jerusalem and Gibeon.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "The ark is set in the tent with burnt and peace offerings; David blesses the people, gives bread to all, and appoints Levites to thank and praise Yahweh.",
+      "themes": [
+        "the ark in Jerusalem",
+        "burnt offering",
+        "peace offering",
+        "blessing the people",
+        "generosity",
+        "music in worship",
+        "thanksgiving",
+        "trumpets"
+      ],
+      "people": [
+        "David",
+        "Asaph",
+        "Zechariah",
+        "Jeiel",
+        "Benaiah",
+        "Jahaziel",
+        "Yahweh"
+      ],
+      "events": [
+        "the ark is placed in David's tent",
+        "David appoints Levites to praise Yahweh"
+      ]
+    },
+    {
+      "verses": "7-22",
+      "about": "David's song of thanks: make known Yahweh's deeds, seek his face, remember his covenant with Abraham, Isaac and Jacob to give Canaan, and his care for wanderers.",
+      "themes": [
+        "song of praise",
+        "thanksgiving",
+        "seeking God",
+        "remembering God's works",
+        "everlasting covenant",
+        "promise of the land",
+        "God protects his people",
+        "the anointed of Yahweh",
+        "news of God's works"
+      ],
+      "people": [
+        "David",
+        "Asaph",
+        "Abraham",
+        "Isaac",
+        "Jacob",
+        "Yahweh"
+      ],
+      "events": [
+        "David gives Asaph a song of thanks"
+      ]
+    },
+    {
+      "verses": "23-36",
+      "about": "All the earth is to sing to Yahweh, above all gods, the nations' idols; creation rejoices that he comes to judge; thank him for his steadfast love.",
+      "themes": [
+        "song of praise",
+        "none like Yahweh",
+        "idols",
+        "God as creator",
+        "Yahweh reigns",
+        "creation rejoices",
+        "God judges the earth",
+        "steadfast love",
+        "blessing to the nations",
+        "salvation"
+      ],
+      "people": [
+        "Yahweh",
+        "all the people"
+      ],
+      "events": [
+        "the people say amen"
+      ]
+    },
+    {
+      "verses": "37-43",
+      "about": "David leaves Asaph serving before the ark daily, and Zadok and the priests at the tabernacle in Gibeon for continual burnt offerings by the law; all go home.",
+      "themes": [
+        "continual offering",
+        "morning and evening",
+        "the tabernacle",
+        "high places",
+        "the law",
+        "priests",
+        "singers",
+        "gatekeepers",
+        "steadfast love",
+        "blessing a household"
+      ],
+      "people": [
+        "David",
+        "Asaph",
+        "Obed-edom",
+        "Hosah",
+        "Zadok",
+        "Heman",
+        "Jeduthun"
+      ],
+      "events": [
+        "David arranges worship at Jerusalem and Gibeon"
+      ]
+    }
+  ]
+}

@@ -594,6 +594,14 @@ def theme_check(path):
     if not isinstance(d.get("summary"), str) or not 5 <= len(d.get("summary", "").split()) <= 40:
         errs.append('"summary" is one sentence of 5 to 40 words')
     last, want = 0, b["verses"][c - 1]
+    # Verses the source text does not have (John 7:53-8:11, for one) may be left out of the sections.
+    have = {v for cc, v, _ in verses_of(b) if cc == c}
+    absent = {v for v in range(1, want + 1) if v not in have} if have else set()
+
+    def skip(n):
+        while n in absent:
+            n += 1
+        return n
     for k, sec in enumerate(d.get("sections") or []):
         where = "section %d" % (k + 1)
         if set(sec) != SECTION_KEYS:
@@ -603,8 +611,8 @@ def theme_check(path):
         if not sp:
             errs.append('%s: "verses" is like "1-12" or "7"' % where)
             continue
-        if sp[0] != last + 1 or sp[1] < sp[0]:
-            errs.append("%s: verses %s should start at %d (sections cover the chapter in order, with no gaps)" % (where, sec["verses"], last + 1))
+        if sp[0] not in (last + 1, skip(last + 1)) or sp[1] < sp[0]:
+            errs.append("%s: verses %s should start at %d (sections cover the chapter in order, with no gaps)" % (where, sec["verses"], skip(last + 1)))
         last = sp[1]
         if not isinstance(sec["about"], str) or not 3 <= len(sec["about"].split()) <= 30:
             errs.append('%s: "about" is one line of 3 to 30 words' % where)
@@ -618,7 +626,7 @@ def theme_check(path):
                 errs.append('%s: a theme is a short phrase of at most 6 words' % where)
     if not d.get("sections"):
         errs.append('no "sections"')
-    elif last != want:
+    elif last != want and skip(last + 1) != want + 1:
         errs.append("the sections end at verse %d; %s %d has %d verses" % (last, b["name"], c, want))
     if re.search(SCRIPT, open(path, encoding="utf-8").read()):
         errs.append("contains Hebrew, Greek or Arabic script")
@@ -747,6 +755,75 @@ def entry_html(e, kind, group, tagnames, k):
         "".join("<p>%s</p>" % esc(p) for p in e["paras"]))
 
 
+def build_theme_search(d):
+    """Write topics/themes.json, the theme index in short form for the search box; return the chapters in it."""
+    books, rows, seen = [], [], set()
+    for b, c, t in theme_entries():
+        if b["name"] not in books:
+            books.append(b["name"])
+        pub = 1 if os.path.exists(bible_path(b, c)) else 0
+        seen.add((b["name"], c))
+        for sec in t["sections"]:
+            rows.append([books.index(b["name"]), c, sec["verses"], sec["about"], "|".join(sec["themes"]),
+                         "|".join(sec["people"]), "|".join(sec["events"]), pub])
+    slugs = [BY_NAME[n]["slug"] for n in books]
+    data = {"books": books, "slugs": slugs, "bible": BIBLE_URL, "s": rows}
+    with open(os.path.join(d, "themes.json"), "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+    return len(seen)
+
+
+THEME_BOX = """<h3 class="group">Search by theme</h3>
+<form class="tsearch" id="tform" role="search"><input id="tq" type="search" autocomplete="off" placeholder="A theme, person or event: forgiveness, Elijah, a prophet who lies"
+ aria-label="Search the themes of every chapter"><button type="submit">Search</button></form>
+<div id="tsug" class="tsug"></div>
+<p class="sub" id="tnote">%s a short record of what each part is about. Type a theme to list
+every passage where it comes up, even where the words differ. The one-line descriptions only help you find a passage; read the passage itself.</p>
+<div id="tres"></div>
+<script>
+(function(){var D=null,F=null,q=document.getElementById('tq'),res=document.getElementById('tres'),sug=document.getElementById('tsug'),shown=0,hits=[];
+function load(cb){if(D)return cb();res.textContent='Loading the themes...';fetch('themes.json').then(function(r){return r.json()}).then(function(j){D=j;F={};
+D.s.forEach(function(r){r[4].split('|').concat(r[6]?r[6].split('|'):[]).forEach(function(t){if(t)F[t]=(F[t]||0)+1})});res.textContent='';cb()}).catch(function(){res.textContent='The themes could not be loaded. Check your connection and try again.'})}
+function norm(x){return x.toLowerCase().replace(/[\\u2019']/g,"'").replace(/[^a-z0-9' ]+/g,' ').replace(/\\s+/g,' ').trim()}
+function toks(x){return norm(x).split(' ')}
+function has(tk,w){for(var i=0;i<tk.length;i++){var t=tk[i];if(t===w||(w.length>2&&t.indexOf(w)===0&&t.length-w.length<=3))return true}return false}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function search(text){var p=norm(text),ws=p.split(' ').filter(function(w){return w&&['a','an','the','of','to','and','in'].indexOf(w)<0});
+if(!ws.length)return;hits=[];D.s.forEach(function(r,i){var th=r[4].split('|'),pe=r[5]?r[5].split('|'):[],ev=r[6]?r[6].split('|'):[],tags=th.concat(pe,ev),
+all=toks(tags.join(' ')+' '+r[3]),tt=toks(tags.join(' '));if(!ws.every(function(w){return has(all,w)}))return;
+var sc=1,m=[],full=0;tags.forEach(function(t){var n=norm(t),tk=toks(t);if(n===p||n===p+'s'||n+'s'===p)sc=Math.max(sc,10);
+else if(ws.every(function(w){return has(tk,w)})){sc=Math.max(sc,6);full++}if(m.indexOf(t)<0&&ws.some(function(w){return has(tk,w)}))m.push(t)});
+if(sc<3&&ws.every(function(w){return has(tt,w)}))sc=3;hits.push([sc+Math.min(full,4)*.5+Math.min(m.length,6)*.1,i,m])});
+hits.sort(function(a,b){return b[0]-a[0]||a[1]-b[1]});shown=0;render(text)}
+function render(text){res.innerHTML='';sug.innerHTML='';var ch={};hits.forEach(function(h){var r=D.s[h[1]];ch[r[0]+':'+r[1]]=1});
+var head=el('p','sub');head.textContent=hits.length?hits.length+' passage'+(hits.length>1?'s':'')+' in '+Object.keys(ch).length+' chapter'+(Object.keys(ch).length>1?'s':'')+', closest matches first.':'Nothing found for \\u201c'+text+'\\u201d. Try another word, or a shorter one.';
+res.appendChild(head);more()}
+function more(){var end=Math.min(hits.length,shown+60);for(;shown<end;shown++){var h=hits[shown],r=D.s[h[1]],b=D.books[r[0]],ref=b+' '+r[1]+':'+r[2],
+box=el('div','thit'),top=el('p','ref');if(r[7]){var a=el('a',null,ref);a.href=D.bible+'/'+D.slugs[r[0]]+'/'+r[1]+'.html#v'+parseInt(r[2],10);top.appendChild(a)}else top.appendChild(el('span',null,ref));
+box.appendChild(top);box.appendChild(el('p','one',r[3]));if(h[2].length){var tg=el('div','legend');h[2].slice(0,4).forEach(function(t){tg.appendChild(el('span','tag',t))});box.appendChild(tg)}
+res.appendChild(box)}var old=document.getElementById('tmore');if(old)old.remove();if(shown<hits.length){var bt=el('button','tmore','Show more ('+(hits.length-shown)+' left)');bt.id='tmore';bt.onclick=more;res.appendChild(bt)}}
+function suggest(){var p=norm(q.value);sug.innerHTML='';if(!D||p.length<3)return;var out=[];for(var t in F){if((' '+norm(t)).indexOf(' '+p)>=0)out.push(t)}
+out.sort(function(a,b){return F[b]-F[a]});out.slice(0,8).forEach(function(t){var b=el('button',null,t);b.type='button';b.onclick=function(){q.value=t;go()};sug.appendChild(b)})}
+function go(){var v=q.value.trim();if(!v)return;try{history.replaceState(null,'','#q='+encodeURIComponent(v))}catch(e){}load(function(){search(v)})}
+document.getElementById('tform').addEventListener('submit',function(e){e.preventDefault();q.blur();go()});
+q.addEventListener('focus',function(){load(function(){})});q.addEventListener('input',function(){load(suggest)});
+var m=location.hash.match(/^#q=(.+)$/);if(m){q.value=decodeURIComponent(m[1]);go()}})();
+</script>"""
+
+THEME_CSS = """
+.tsearch{display:flex;gap:.5rem;margin:.4rem 0 .5rem}
+.tsearch input{flex:1;min-width:0;font:inherit;font-size:1rem;color:var(--text);background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:.55rem .75rem}
+.tsearch button,.tmore{font:inherit;font-family:var(--sans);font-size:.85rem;color:var(--bg);background:var(--accent);border:0;border-radius:8px;padding:.5rem .9rem;cursor:pointer}
+.tmore{display:block;margin:.6rem auto 1rem}
+.tsug{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .4rem}
+.tsug button{font:inherit;font-family:var(--sans);font-size:.78rem;color:var(--accent);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.25rem .7rem;cursor:pointer}
+.thit{background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:8px;padding:.65rem 1rem;margin:0 0 .6rem}
+.thit .ref{font-family:var(--sans);font-size:.8rem;letter-spacing:.04em;color:var(--accent);margin:0 0 .2rem}
+.thit .one{margin:0;line-height:1.55;font-size:.95em}
+.thit .legend{margin-top:.4rem}
+"""
+
+
 def build(out, page):
     """Write site-study/topics/: a list of the studies, and one page for each. page(title, body, depth, css)."""
     d = os.path.join(out, "topics")
@@ -792,6 +869,8 @@ def build(out, page):
         os.makedirs(os.path.dirname(target), exist_ok=True)
         open(target, "w", encoding="utf-8").write(page(meta["title"], body, 1 if kind == "bible" else 2, CSS))
 
+    n_themes = build_theme_search(d)
+
     def cards(kind):
         return "".join('<a href="%s%s.html">%s<small>%s</small></a>' % (
             "" if kind == "bible" else "quran/", slug, esc(meta["title"]), "%d passages" % n)
@@ -799,9 +878,11 @@ def build(out, page):
     body = ('<h1>Topics</h1><p class="sub">Where an idea comes up across Scripture, found in the Hebrew, Greek and '
             'Arabic, not by English words alone. Each study lists the passages that speak to it, the ones that '
             'challenge it, and the ones related to it, and ends with what Scripture says overall.</p>'
-            '<h3 class="group">The Bible</h3><div class="grid">%s</div>'
-            '<h3 class="group">The Quran</h3><div class="grid">%s</div>') % (cards("bible"), cards("quran"))
-    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page("Topics", body, 1, CSS))
+            '%s'
+            '<h3 class="group">Topic studies: the Bible</h3><div class="grid">%s</div>'
+            '<h3 class="group">Topic studies: the Quran</h3><div class="grid">%s</div>') % (
+        THEME_BOX % ("Every chapter of the Bible has" if n_themes >= len(all_chapters()) else "{:,} of the Bible's {:,} chapters have".format(n_themes, len(all_chapters()))) if n_themes else "", cards("bible"), cards("quran"))
+    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page("Topics", body, 1, CSS + THEME_CSS))
     return len(all_)
 
 

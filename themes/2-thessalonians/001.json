@@ -1,0 +1,19 @@
+{
+  "book": "2 Thessalonians",
+  "chapter": 1,
+  "summary": "Paul, Silvanus and Timothy thank God for the Thessalonians' growing faith and endurance under persecution, and say God will justly repay their afflicters when the Lord Jesus is revealed from heaven.",
+  "sections": [
+    {"verses": "1-4", "about": "Paul, Silvanus and Timothy greet the church and thank God that their faith grows and love increases; they boast of their endurance in all persecutions and afflictions.",
+     "themes": ["greeting in a letter", "grace and peace", "thanksgiving", "growing faith", "love for one another", "endurance", "persecution", "boasting in others"],
+     "people": ["Paul", "Silvanus", "Timothy", "God the Father", "the Lord Jesus Christ"],
+     "events": []},
+    {"verses": "5-10", "about": "God's judgment is just: he will repay affliction to the afflicters and give rest to the afflicted when the Lord Jesus is revealed in flaming fire with his angels.",
+     "themes": ["God is just", "worthy of the kingdom of God", "suffering for the kingdom", "God repays", "rest for the afflicted", "the revealing of Jesus", "flaming fire", "vengeance of God", "eternal destruction", "disobeying the gospel", "the coming of Jesus", "glorified in his saints"],
+     "people": ["God", "the Lord Jesus", "angels"],
+     "events": []},
+    {"verses": "11-12", "about": "Paul prays that God make them worthy of his calling and fulfill every good purpose by power, so the name of the Lord Jesus is glorified in them.",
+     "themes": ["prayer for believers", "worthy of the calling", "work of faith", "power of God", "glorifying the name of Jesus", "grace"],
+     "people": ["Paul", "God", "the Lord Jesus Christ"],
+     "events": []}
+  ]
+}

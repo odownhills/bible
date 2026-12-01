@@ -1,0 +1,132 @@
+{
+  "book": "Matthew",
+  "chapter": 8,
+  "summary": "Coming down from the mountain, Jesus cleanses a leper, heals a centurion's servant by a word, heals many to fulfill Isaiah, stills a storm, and drives demons from two men into pigs.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "A leper kneels and says, if you are willing you can cleanse me; Jesus touches him, says I am willing, and tells him to show himself to the priest.",
+      "themes": [
+        "healing",
+        "skin disease",
+        "touching the unclean",
+        "Jesus is willing",
+        "offering commanded by Moses",
+        "telling no one"
+      ],
+      "people": [
+        "Jesus",
+        "a leper"
+      ],
+      "events": [
+        "Jesus cleanses a leper"
+      ]
+    },
+    {
+      "verses": "5-13",
+      "about": "A centurion asks Jesus only to say the word to heal his servant; Jesus marvels at faith not found in Israel, says many will come from east and west.",
+      "themes": [
+        "faith",
+        "a faithful outsider",
+        "authority of Jesus",
+        "healing by a word",
+        "unworthiness",
+        "nations in the kingdom",
+        "outer darkness",
+        "weeping and gnashing of teeth"
+      ],
+      "people": [
+        "Jesus",
+        "a centurion",
+        "the centurion's servant",
+        "Abraham",
+        "Isaac",
+        "Jacob"
+      ],
+      "events": [
+        "Jesus heals the centurion's servant"
+      ]
+    },
+    {
+      "verses": "14-17",
+      "about": "Jesus heals Peter's mother-in-law of fever, then casts out spirits with a word and heals all the sick, fulfilling Isaiah: he took our weaknesses and bore our diseases.",
+      "themes": [
+        "healing",
+        "a fever healed",
+        "serving Jesus",
+        "demons cast out",
+        "Scripture fulfilled",
+        "bearing our diseases"
+      ],
+      "people": [
+        "Jesus",
+        "Peter's mother-in-law",
+        "Isaiah"
+      ],
+      "events": [
+        "Jesus heals Peter's mother-in-law"
+      ]
+    },
+    {
+      "verses": "18-22",
+      "about": "A scribe offers to follow Jesus anywhere; the Son of Man has nowhere to lay his head. To a disciple: follow me, let the dead bury their dead.",
+      "themes": [
+        "the cost of following",
+        "follow me",
+        "the Son of Man",
+        "homelessness",
+        "let the dead bury their dead",
+        "discipleship"
+      ],
+      "people": [
+        "Jesus",
+        "a scribe",
+        "a disciple"
+      ],
+      "events": []
+    },
+    {
+      "verses": "23-27",
+      "about": "A great storm swamps the boat while Jesus sleeps; the disciples cry, Lord, save us; he rebukes their little faith, rebukes wind and sea, and there is calm.",
+      "themes": [
+        "a storm",
+        "fear",
+        "little faith",
+        "authority over nature",
+        "Lord, save us",
+        "amazement",
+        "who is this"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus calms the storm"
+      ]
+    },
+    {
+      "verses": "28-34",
+      "about": "Two fierce demonized men from the tombs cry, Son of God, have you come to torment us? The demons enter pigs that drown; the town begs Jesus to leave.",
+      "themes": [
+        "demons cast out",
+        "son of God",
+        "demons recognize Jesus",
+        "the tombs",
+        "pigs drowned",
+        "asked to leave",
+        "fear of the power of Jesus"
+      ],
+      "people": [
+        "Jesus",
+        "two demonized men",
+        "the demons",
+        "the herdsmen",
+        "the townspeople"
+      ],
+      "events": [
+        "Jesus drives demons into pigs"
+      ]
+    }
+  ]
+}

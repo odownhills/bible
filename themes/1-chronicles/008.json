@@ -1,0 +1,67 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 8,
+  "summary": "A fuller family list of Benjamin: its clans, some exiled and some living in Jerusalem, and the family of Gibeon from which came Saul and his descendants through Jonathan.",
+  "sections": [
+    {
+      "verses": "1-28",
+      "about": "Benjamin's clans: Ehud's family is carried off to Manahath, Shaharaim fathers sons in Moab after sending away wives, Beriah and Shema drive out Gath's people, and heads live in Jerusalem.",
+      "themes": [
+        "family list",
+        "descendants",
+        "exile",
+        "sending away wives",
+        "many wives",
+        "building a city",
+        "driving out inhabitants",
+        "Jerusalem"
+      ],
+      "people": [
+        "Benjamin",
+        "Bela",
+        "Ehud",
+        "Gera",
+        "Shaharaim",
+        "Hushim",
+        "Baara",
+        "Elpaal",
+        "Beriah",
+        "Shema",
+        "Shashak",
+        "Jeroham"
+      ],
+      "events": [
+        "Beriah and Shema drive out the people of Gath"
+      ]
+    },
+    {
+      "verses": "29-40",
+      "about": "The father of Gibeon and his sons; from Ner come Kish, Saul, Jonathan and Merib-baal and their line down many generations; Ulam's sons are archers with many sons and grandsons.",
+      "themes": [
+        "family list",
+        "descendants",
+        "the family of Saul",
+        "Saul's descendants",
+        "mighty warriors",
+        "archers"
+      ],
+      "people": [
+        "Jeiel",
+        "Maacah",
+        "Ner",
+        "Kish",
+        "Saul",
+        "Jonathan",
+        "Malchi-shua",
+        "Abinadab",
+        "Eshbaal",
+        "Merib-baal",
+        "Micah",
+        "Azel",
+        "Eshek",
+        "Ulam"
+      ],
+      "events": []
+    }
+  ]
+}

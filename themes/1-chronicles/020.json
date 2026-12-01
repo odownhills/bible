@@ -1,0 +1,55 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 20,
+  "summary": "Joab takes Rabbah while David stays in Jerusalem, and David takes the Ammonite king's crown; David's men kill Philistine giants descended from Rapha in Gath.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "In spring Joab ravages Ammon and destroys Rabbah while David stays in Jerusalem, nothing told of him there; David takes the king's crown and the spoil.",
+      "themes": [
+        "war",
+        "the time kings go to war",
+        "a king stays home",
+        "a crown taken",
+        "plunder",
+        "forced labor",
+        "Ammon",
+        "what is left untold"
+      ],
+      "people": [
+        "Joab",
+        "David",
+        "the Ammonites"
+      ],
+      "events": [
+        "Joab takes Rabbah",
+        "David takes the crown of the Ammonite king"
+      ]
+    },
+    {
+      "verses": "4-8",
+      "about": "In wars with the Philistines, Sibbecai kills Sippai, Elhanan kills Lahmi brother of Goliath, and Jonathan kills a six-fingered giant who defied Israel; all fall by David's men.",
+      "themes": [
+        "giants",
+        "the Philistines",
+        "David's mighty men",
+        "defying Israel",
+        "the weak defeat the strong",
+        "victory"
+      ],
+      "people": [
+        "Sibbecai",
+        "Sippai",
+        "Elhanan",
+        "Lahmi",
+        "Goliath",
+        "Jonathan son of Shimea",
+        "David"
+      ],
+      "events": [
+        "David's men kill the giants of Gath",
+        "Elhanan kills Lahmi"
+      ]
+    }
+  ]
+}

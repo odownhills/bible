@@ -1,0 +1,66 @@
+{
+  "book": "Psalms",
+  "chapter": 35,
+  "summary": "A psalm of David: he asks Yahweh to fight those who fight him without cause, repaying evil for good and gloating over his fall, and to vindicate him.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "David asks Yahweh to take up shield and spear against his pursuers and the angel of Yahweh to drive them like chaff into their own hidden pit.",
+      "themes": [
+        "Yahweh fights for his people",
+        "hated without cause",
+        "the angel of Yahweh",
+        "trap set by enemies",
+        "caught in their own trap",
+        "none like Yahweh",
+        "God rescues the poor",
+        "joy"
+      ],
+      "people": [
+        "David",
+        "Yahweh",
+        "the angel of Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "11-18",
+      "about": "False witnesses repay David evil for good: he fasted and mourned when they were sick, but when he stumbled they gathered and mocked him.",
+      "themes": [
+        "false witnesses",
+        "evil for good",
+        "fasting",
+        "mourning for others",
+        "betrayal by friends",
+        "mockery",
+        "how long, O Lord",
+        "praise in the assembly"
+      ],
+      "people": [
+        "David",
+        "the Lord"
+      ],
+      "events": []
+    },
+    {
+      "verses": "19-28",
+      "about": "David asks that those who hate him without cause and gloat not rejoice over him; he asks God to wake and judge him by his righteousness.",
+      "themes": [
+        "hated without cause",
+        "deception",
+        "gloating over others",
+        "God's silence",
+        "God arise",
+        "a plea for justice",
+        "shame",
+        "righteousness of God",
+        "praise"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

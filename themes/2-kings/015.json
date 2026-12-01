@@ -1,0 +1,42 @@
+{
+  "book": "2 Kings",
+  "chapter": 15,
+  "summary": "Azariah and Jotham do right in Judah though the high places remain, while in Israel Zechariah, Shallum, Menahem, Pekahiah and Pekah follow one another through conspiracy and Assyria takes land and captives.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Azariah reigns fifty-two years and does right, but the high places remain; Yahweh strikes him with skin disease till death and his son Jotham governs.",
+      "themes": ["reign of a king", "doing what is right", "high places", "skin disease", "God strikes a king", "a son rules for his father"],
+      "people": ["Azariah", "Jecoliah", "Yahweh", "Jotham"],
+      "events": ["Azariah is struck with skin disease"]
+    },
+    {
+      "verses": "8-16",
+      "about": "Zechariah reigns six months and is killed by Shallum, ending Jehu's line as Yahweh said; Shallum reigns a month and is killed by Menahem, who savagely strikes Tiphsah.",
+      "themes": ["doing evil in God's eyes", "the sin of Jeroboam", "conspiracy", "murder of a king", "a prophet's word comes true", "end of a dynasty", "violence", "cruelty in war"],
+      "people": ["Zechariah", "Shallum son of Jabesh", "Menahem son of Gadi"],
+      "events": ["Shallum kills Zechariah", "Menahem kills Shallum", "Menahem strikes Tiphsah"]
+    },
+    {
+      "verses": "17-26",
+      "about": "Menahem does evil and pays Pul king of Assyria a thousand talents, taxing Israel's wealthy men; his son Pekahiah reigns two years and is killed by his officer Pekah.",
+      "themes": ["doing evil in God's eyes", "the sin of Jeroboam", "tribute to Assyria", "buying off an enemy", "taxing the people", "conspiracy", "murder of a king"],
+      "people": ["Menahem son of Gadi", "Pul", "Pekahiah", "Pekah son of Remaliah", "Argob", "Arieh"],
+      "events": ["Menahem pays tribute to Pul", "Pekah kills Pekahiah"]
+    },
+    {
+      "verses": "27-31",
+      "about": "Pekah does evil; Tiglath-pileser takes Galilee, Gilead and Naphtali and carries the people to Assyria, and Hoshea conspires and kills Pekah.",
+      "themes": ["doing evil in God's eyes", "the sin of Jeroboam", "Assyria", "exile", "land lost to enemies", "conspiracy", "murder of a king"],
+      "people": ["Pekah son of Remaliah", "Tiglath-pileser", "Hoshea son of Elah"],
+      "events": ["Tiglath-pileser takes Galilee and exiles its people", "Hoshea kills Pekah"]
+    },
+    {
+      "verses": "32-38",
+      "about": "Jotham reigns sixteen years and does right, building the upper gate of Yahweh's house, while the high places remain and Yahweh begins sending Rezin and Pekah against Judah.",
+      "themes": ["reign of a king", "doing what is right", "high places", "building for God's house", "God sends enemies", "death of a king"],
+      "people": ["Jotham", "Jerusha", "Yahweh", "Rezin", "Pekah son of Remaliah", "Ahaz"],
+      "events": ["Jotham reigns over Judah"]
+    }
+  ]
+}

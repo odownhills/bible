@@ -1,0 +1,90 @@
+{
+  "book": "Mark",
+  "chapter": 7,
+  "summary": "Jesus rebukes the tradition that sets aside God's command, teaches that defilement comes from within, frees a Syrophoenician woman's daughter, and heals a deaf man.",
+  "sections": [
+    {
+      "verses": "1-13",
+      "about": "Pharisees ask why his disciples eat with unwashed hands; Jesus quotes Isaiah on lip worship and says their Corban tradition voids God's command to honor parents.",
+      "themes": [
+        "tradition of the elders",
+        "human commands over God's word",
+        "hand washing",
+        "hypocrisy",
+        "worship with lips only",
+        "honor father and mother",
+        "Corban",
+        "a prophecy fulfilled"
+      ],
+      "people": [
+        "Jesus",
+        "the Pharisees",
+        "the scribes from Jerusalem",
+        "Isaiah",
+        "Moses"
+      ],
+      "events": [
+        "dispute over unwashed hands"
+      ]
+    },
+    {
+      "verses": "14-23",
+      "about": "Nothing entering a person from outside defiles him, for it goes to the stomach, declaring all foods clean; evil thoughts and deeds from the heart defile.",
+      "themes": [
+        "what defiles a person",
+        "clean and unclean",
+        "all foods clean",
+        "evil from the heart",
+        "disciples fail to understand",
+        "sins listed",
+        "pride"
+      ],
+      "people": [
+        "Jesus",
+        "the crowd",
+        "the disciples"
+      ],
+      "events": []
+    },
+    {
+      "verses": "24-30",
+      "about": "Near Tyre a Greek Syrophoenician woman begs him to cast a demon from her daughter; he speaks of the children's bread, she answers about crumbs, and the demon leaves.",
+      "themes": [
+        "a foreign woman's faith",
+        "casting out demons",
+        "children first",
+        "crumbs from the table",
+        "a wise answer",
+        "persistence in asking"
+      ],
+      "people": [
+        "Jesus",
+        "the Syrophoenician woman",
+        "her daughter"
+      ],
+      "events": [
+        "Jesus frees the Syrophoenician woman's daughter"
+      ]
+    },
+    {
+      "verses": "31-37",
+      "about": "In the Decapolis Jesus touches a deaf man's ears and tongue, sighs, says Ephphatha, and he hears and speaks; told to keep quiet, they proclaim it more.",
+      "themes": [
+        "healing the deaf",
+        "the mute speak",
+        "touch in healing",
+        "keeping the messiah secret",
+        "amazement",
+        "he does all things well"
+      ],
+      "people": [
+        "Jesus",
+        "a deaf man",
+        "the people"
+      ],
+      "events": [
+        "Jesus heals a deaf man"
+      ]
+    }
+  ]
+}

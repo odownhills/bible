@@ -1,0 +1,84 @@
+{
+  "book": "Romans",
+  "chapter": 10,
+  "summary": "Paul prays for Israel's salvation, says the word of faith is near and everyone who calls on the Lord's name will be saved, and shows from Scripture that Israel heard but did not obey.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Paul prays for Israel's salvation; they have zeal for God without knowledge, seeking their own righteousness, not submitting to God's; Christ is the end of the law for righteousness.",
+      "themes": [
+        "prayer for Israel",
+        "zeal without knowledge",
+        "one's own righteousness",
+        "righteousness of God",
+        "Christ the end of the law"
+      ],
+      "people": [
+        "Paul",
+        "God",
+        "Christ"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-13",
+      "about": "The word of faith is near: confess Jesus as Lord and believe God raised him, and you will be saved; with no distinction, all who call will be saved.",
+      "themes": [
+        "the word is near",
+        "confessing Jesus as Lord",
+        "believing in the heart",
+        "God raised Jesus",
+        "salvation",
+        "no distinction between Jew and Greek",
+        "calling on the Lord's name",
+        "Deuteronomy quoted",
+        "Joel quoted"
+      ],
+      "people": [
+        "Moses",
+        "Christ",
+        "Jesus",
+        "God",
+        "the Lord"
+      ],
+      "events": []
+    },
+    {
+      "verses": "14-17",
+      "about": "How will they call without believing, believe without hearing, hear without a preacher, preach unless sent? Beautiful are the feet of messengers; faith comes from hearing.",
+      "themes": [
+        "preaching the gospel",
+        "being sent",
+        "beautiful feet",
+        "faith comes from hearing",
+        "not all obeyed",
+        "Isaiah quoted"
+      ],
+      "people": [
+        "Isaiah",
+        "the Lord",
+        "Christ"
+      ],
+      "events": []
+    },
+    {
+      "verses": "18-21",
+      "about": "Israel did hear, for the voice went to all the earth; Moses and Isaiah foretold God found by those not seeking him, holding out his hands to a disobedient people.",
+      "themes": [
+        "the message to all the earth",
+        "provoking to jealousy",
+        "found by those not seeking",
+        "a disobedient people",
+        "God holds out his hands",
+        "Psalms quoted",
+        "Isaiah quoted"
+      ],
+      "people": [
+        "Israel",
+        "Moses",
+        "Isaiah"
+      ],
+      "events": []
+    }
+  ]
+}

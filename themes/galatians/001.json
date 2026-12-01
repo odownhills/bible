@@ -1,0 +1,102 @@
+{
+  "book": "Galatians",
+  "chapter": 1,
+  "summary": "Paul, an apostle sent by Jesus Christ and God, curses any other gospel than the one he preached, and shows that he received it by revelation, not from people or from Jerusalem.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Paul, an apostle not from men but through Jesus Christ and God the Father who raised him, greets the Galatian churches; Christ gave himself for our sins to rescue us.",
+      "themes": [
+        "greeting",
+        "apostleship from God, not people",
+        "God raised Jesus",
+        "grace and peace",
+        "Christ gave himself for sins",
+        "rescue from the present evil age",
+        "will of God",
+        "glory of God"
+      ],
+      "people": [
+        "Paul",
+        "Jesus Christ",
+        "God the Father",
+        "the brothers with Paul",
+        "the churches of Galatia"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-10",
+      "about": "Paul is astonished they turn so quickly to another gospel; some trouble them and distort Christ's gospel; anyone, even an angel, preaching otherwise is accursed.",
+      "themes": [
+        "turning from the gospel",
+        "another gospel",
+        "false teachers",
+        "distorting the gospel",
+        "troublemakers",
+        "curse",
+        "even an angel from heaven",
+        "pleasing people",
+        "servant of Christ"
+      ],
+      "people": [
+        "Paul",
+        "Christ",
+        "those who trouble you",
+        "an angel from heaven",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "11-17",
+      "about": "Paul's gospel came by revelation of Jesus Christ, not from people; once a zealous persecutor in Judaism, he was set apart from birth to preach God's Son to Gentiles.",
+      "themes": [
+        "the gospel by revelation",
+        "not taught by people",
+        "Paul's former life",
+        "persecuting the church",
+        "zeal for ancestral traditions",
+        "set apart from the womb",
+        "called by grace",
+        "God reveals his Son",
+        "mission to the Gentiles",
+        "not consulting flesh and blood"
+      ],
+      "people": [
+        "Paul",
+        "Jesus Christ",
+        "God",
+        "the apostles before Paul"
+      ],
+      "events": [
+        "Paul persecutes the church",
+        "God reveals his Son to Paul",
+        "Paul goes to Arabia and returns to Damascus"
+      ]
+    },
+    {
+      "verses": "18-24",
+      "about": "After three years Paul visited Cephas in Jerusalem for fifteen days, seeing only James the Lord's brother; then he went to Syria and Cilicia, and Judea's churches glorified God.",
+      "themes": [
+        "Paul visits Jerusalem",
+        "independence from Jerusalem",
+        "I do not lie",
+        "the persecutor now preaches",
+        "glorifying God",
+        "churches in Judea"
+      ],
+      "people": [
+        "Paul",
+        "Cephas",
+        "James the brother of the Lord",
+        "God",
+        "the churches of Judea"
+      ],
+      "events": [
+        "Paul stays fifteen days with Cephas",
+        "Paul goes to Syria and Cilicia"
+      ]
+    }
+  ]
+}

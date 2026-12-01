@@ -1,0 +1,61 @@
+{
+  "book": "Psalms",
+  "chapter": 46,
+  "summary": "A song of the sons of Korah: God is refuge and strength, present in his city, so his people will not fear though the earth shakes and nations rage.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "God is refuge and strength, a very present help in trouble, so they will not fear though the earth changes and mountains fall into the sea.",
+      "themes": [
+        "God as refuge",
+        "strength from God",
+        "do not be afraid",
+        "God's help",
+        "the earth shaken",
+        "the raging sea"
+      ],
+      "people": [
+        "the sons of Korah",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "4-7",
+      "about": "A river gladdens the city of God; God is in her and she will not be moved; nations rage, he speaks, the earth melts; Yahweh is with us.",
+      "themes": [
+        "the city of God",
+        "a river of gladness",
+        "God dwells among his people",
+        "God is with us",
+        "nations rage",
+        "the voice of God",
+        "God as fortress"
+      ],
+      "people": [
+        "God",
+        "Yahweh of hosts"
+      ],
+      "events": []
+    },
+    {
+      "verses": "8-11",
+      "about": "Come see Yahweh's works: he ends wars, breaks bow and spear, burns chariots; be still and know he is God, exalted among the nations.",
+      "themes": [
+        "God ends war",
+        "remembering God's works",
+        "breaking weapons",
+        "be still",
+        "knowing God",
+        "God exalted among the nations",
+        "God is with us",
+        "God as fortress"
+      ],
+      "people": [
+        "Yahweh",
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}

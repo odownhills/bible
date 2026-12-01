@@ -1,0 +1,109 @@
+{
+  "book": "Jeremiah",
+  "chapter": 52,
+  "summary": "Zedekiah rebels and Nebuchadnezzar besieges Jerusalem; the city falls, the king is blinded, the temple burned and its bronze carried off, Judah exiled, and Jehoiachin later released in Babylon.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "Zedekiah reigns eleven years in Jerusalem and does evil like Jehoiakim; through Yahweh's anger Judah is cast from his presence, and Zedekiah rebels against Babylon's king.",
+      "themes": [
+        "reign of a king",
+        "doing evil in God's eyes",
+        "anger of God",
+        "cast out of God's presence",
+        "rebellion against a king"
+      ],
+      "people": [
+        "Zedekiah",
+        "Hamutal daughter of Jeremiah of Libnah",
+        "Jehoiakim",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "4-11",
+      "about": "Nebuchadnezzar besieges Jerusalem; famine grips it, the wall is breached, Zedekiah flees but is caught at Jericho; at Riblah his sons are killed before him and he is blinded.",
+      "themes": [
+        "siege",
+        "famine",
+        "fall of Jerusalem",
+        "flight of a king",
+        "a captured king",
+        "blinding",
+        "death of sons",
+        "imprisonment"
+      ],
+      "people": [
+        "Nebuchadnezzar king of Babylon",
+        "Zedekiah",
+        "the princes of Judah"
+      ],
+      "events": [
+        "the siege of Jerusalem",
+        "the fall of Jerusalem",
+        "Zedekiah is blinded at Riblah"
+      ]
+    },
+    {
+      "verses": "12-23",
+      "about": "Nebuzaradan burns Yahweh's house, the palace and the city, exiles the people but leaves the poor; the Chaldeans carry off the temple's bronze pillars, sea and vessels.",
+      "themes": [
+        "destruction of the temple",
+        "Jerusalem burned",
+        "exile to Babylon",
+        "the poor left in the land",
+        "temple treasures",
+        "bronze",
+        "Solomon's temple"
+      ],
+      "people": [
+        "Nebuzaradan captain of the guard",
+        "Solomon"
+      ],
+      "events": [
+        "the burning of the temple",
+        "the temple vessels carried to Babylon"
+      ]
+    },
+    {
+      "verses": "24-30",
+      "about": "The chief priest Seraiah, Zephaniah and other leaders are executed at Riblah; Judah goes into exile; the numbers taken by Nebuchadnezzar in three deportations total 4,600.",
+      "themes": [
+        "execution of leaders",
+        "priests",
+        "exile",
+        "counting the people",
+        "Judah removed from its land"
+      ],
+      "people": [
+        "Nebuzaradan captain of the guard",
+        "Seraiah the chief priest",
+        "Zephaniah the second priest",
+        "Nebuchadnezzar"
+      ],
+      "events": [
+        "the exile of Judah"
+      ]
+    },
+    {
+      "verses": "31-34",
+      "about": "In the thirty-seventh year of exile Evil-merodach releases Jehoiachin from prison, speaks kindly to him, seats him above other kings, and feeds him at his table daily until death.",
+      "themes": [
+        "release from prison",
+        "kindness to a captive",
+        "the line of David",
+        "a king in exile",
+        "eating at the king's table",
+        "hope in exile"
+      ],
+      "people": [
+        "Evil-merodach king of Babylon",
+        "Jehoiachin king of Judah"
+      ],
+      "events": [
+        "Jehoiachin released from prison"
+      ]
+    }
+  ]
+}

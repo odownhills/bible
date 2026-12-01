@@ -1,0 +1,42 @@
+{
+  "book": "Isaiah",
+  "chapter": 44,
+  "summary": "Yahweh promises his spirit on Jacob's offspring, declares there is no God besides him, mocks the man who worships half a log, and names Cyrus as his shepherd to rebuild Jerusalem.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "Jacob his chosen servant need not fear: Yahweh pours water on the thirsty and his spirit on their offspring, and people will say, I belong to Yahweh.",
+      "themes": ["servant of Yahweh", "God chooses", "do not be afraid", "outpouring of the spirit", "blessing on descendants", "water on thirsty land", "belonging to God"],
+      "people": ["Yahweh", "Jacob", "Jeshurun"],
+      "events": []
+    },
+    {
+      "verses": "6-8",
+      "about": "Yahweh, king and redeemer of Israel, is first and last; besides him there is no God or Rock, and Israel are his witnesses.",
+      "themes": ["the first and the last", "no other god", "God is a rock", "you are my witnesses", "foretelling the future", "do not be afraid"],
+      "people": ["Yahweh of hosts"],
+      "events": []
+    },
+    {
+      "verses": "9-20",
+      "about": "Idol makers are nothing; a smith grows faint, a carpenter cuts a tree, burns half to roast meat and bows to the rest, a deceived heart feeding on ashes.",
+      "themes": ["idols made by hands", "mocking idols", "idols are nothing", "self-deception", "a lie in the right hand", "spiritual blindness", "shame of idol worshipers", "abomination"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "21-23",
+      "about": "Israel, remember: you are my servant, I will not forget you; I wiped out your sins like a cloud, return to me; heavens and mountains sing for Yahweh redeemed Jacob.",
+      "themes": ["servant of Yahweh", "God remembers", "God forgives", "return to God", "God as redeemer", "creation praises God"],
+      "people": ["Yahweh", "Jacob", "Israel"],
+      "events": []
+    },
+    {
+      "verses": "24-28",
+      "about": "Yahweh who made all things frustrates diviners, confirms his servant's word, says Jerusalem will be inhabited, and says of Cyrus: my shepherd, who will order the temple founded.",
+      "themes": ["God as creator", "divination", "God confounds the wise", "a prophet's word comes true", "rebuilding Jerusalem", "Cyrus", "a foreign king as God's servant", "rebuilding the temple", "God dries up the deep"],
+      "people": ["Yahweh", "Cyrus"],
+      "events": []
+    }
+  ]
+}

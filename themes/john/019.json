@@ -1,0 +1,125 @@
+{
+  "book": "John",
+  "chapter": 19,
+  "summary": "Jesus is flogged, crowned with thorns and handed over to be crucified; he entrusts his mother to the disciple he loved, says 'It is finished,' dies, and is buried by Joseph and Nicodemus, fulfilling Scripture.",
+  "sections": [
+    {
+      "verses": "1-16",
+      "about": "Pilate has him flogged and soldiers crown him with thorns; Pilate finds no guilt, but the Jews say he made himself Son of God, and claim no king but Caesar.",
+      "themes": [
+        "flogging",
+        "crown of thorns",
+        "mockery",
+        "king of the Jews",
+        "behold the man",
+        "no guilt found",
+        "Son of God",
+        "silence before accusers",
+        "authority given from above",
+        "greater sin",
+        "no king but Caesar",
+        "unjust judgment"
+      ],
+      "people": [
+        "Pilate",
+        "Jesus",
+        "the soldiers",
+        "the chief priests",
+        "the Jews"
+      ],
+      "events": [
+        "Jesus is flogged and crowned with thorns",
+        "Pilate hands Jesus over"
+      ]
+    },
+    {
+      "verses": "17-24",
+      "about": "Carrying his own cross to Golgotha, he is crucified between two; Pilate's sign reads King of the Jews; soldiers cast lots for his tunic, fulfilling Scripture.",
+      "themes": [
+        "carrying the cross",
+        "the crucifixion",
+        "king of the Jews",
+        "what I have written",
+        "casting lots",
+        "dividing his garments",
+        "Scripture fulfilled"
+      ],
+      "people": [
+        "Jesus",
+        "Pilate",
+        "the chief priests",
+        "the soldiers"
+      ],
+      "events": [
+        "the crucifixion of Jesus"
+      ]
+    },
+    {
+      "verses": "25-30",
+      "about": "Near the cross Jesus gives his mother to the disciple he loved; to fulfill Scripture he says 'I thirst,' then 'It is finished,' and gives up his spirit.",
+      "themes": [
+        "women at the cross",
+        "care for a mother",
+        "the disciple Jesus loved",
+        "I thirst",
+        "Scripture fulfilled",
+        "it is finished",
+        "death of Jesus",
+        "work completed"
+      ],
+      "people": [
+        "Jesus",
+        "his mother",
+        "Mary of Clopas",
+        "Mary Magdalene",
+        "the disciple Jesus loved"
+      ],
+      "events": [
+        "the death of Jesus"
+      ]
+    },
+    {
+      "verses": "31-37",
+      "about": "The legs of the others are broken, but Jesus is already dead; a soldier pierces his side, blood and water flow, and two Scriptures are fulfilled; the witness testifies.",
+      "themes": [
+        "sabbath",
+        "no bone broken",
+        "pierced side",
+        "blood and water",
+        "eyewitness testimony",
+        "so that you may believe",
+        "Scripture fulfilled",
+        "looking on the pierced one"
+      ],
+      "people": [
+        "the Jews",
+        "Pilate",
+        "the soldiers",
+        "the witness"
+      ],
+      "events": [
+        "a soldier pierces Jesus' side"
+      ]
+    },
+    {
+      "verses": "38-42",
+      "about": "Joseph of Arimathea, a secret disciple, and Nicodemus with a hundred pounds of myrrh and aloes wrap the body and lay it in a new tomb in a garden.",
+      "themes": [
+        "burial",
+        "secret disciples",
+        "fear of the Jews",
+        "spices for burial",
+        "a new tomb",
+        "the garden"
+      ],
+      "people": [
+        "Joseph of Arimathea",
+        "Nicodemus",
+        "Pilate"
+      ],
+      "events": [
+        "the burial of Jesus"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 2,
+  "summary": "The sons of Israel, then Judah's descendants: Er's death, Tamar's sons, Achan who troubled Israel, the line from Ram to David and his family, and the clans of Jerahmeel and Caleb.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "The twelve sons of Israel are named.",
+      "themes": ["family list", "the twelve tribes", "sons of Israel"],
+      "people": ["Reuben", "Simeon", "Levi", "Judah", "Issachar", "Zebulun", "Dan", "Joseph", "Benjamin", "Naphtali", "Gad", "Asher"],
+      "events": []
+    },
+    {
+      "verses": "3-8",
+      "about": "Judah's sons by Bath-shua the Canaanite, Er whom Yahweh put to death for evil, Perez and Zerah by Tamar, and Achar who broke faith over the devoted things.",
+      "themes": ["family list", "doing evil in God's eyes", "God puts a man to death", "marriage to foreign women", "devoted to destruction", "troubling Israel", "breaking faith"],
+      "people": ["Judah", "Er", "Onan", "Shelah", "Bath-shua", "Yahweh", "Tamar", "Perez", "Zerah", "Achar"],
+      "events": []
+    },
+    {
+      "verses": "9-17",
+      "about": "From Hezron through Ram, Amminadab, Nahshon the prince of Judah, Boaz, Obed and Jesse to David, the seventh son, with his sisters Zeruiah and Abigail and their sons.",
+      "themes": ["family list", "the line of David", "genealogy", "the youngest son chosen", "a foreign father"],
+      "people": ["Hezron", "Ram", "Amminadab", "Nahshon", "Salma", "Boaz", "Obed", "Jesse", "Eliab", "David", "Zeruiah", "Abigail", "Abishai", "Joab", "Asahel", "Amasa", "Jether the Ishmaelite"],
+      "events": []
+    },
+    {
+      "verses": "18-24",
+      "about": "The sons of Caleb son of Hezron, including Hur and Bezalel; Hezron's late marriage to Machir's daughter and Jair's towns in Gilead later taken by Geshur and Aram.",
+      "themes": ["family list", "descendants", "craftsmanship", "towns lost to enemies", "marriage in old age"],
+      "people": ["Caleb son of Hezron", "Azubah", "Ephrath", "Hur", "Uri", "Bezalel", "Hezron", "Segub", "Jair", "Abijah", "Ashhur"],
+      "events": []
+    },
+    {
+      "verses": "25-41",
+      "about": "The descendants of Jerahmeel, Hezron's firstborn, including men who died without sons, and Sheshan, who gave his daughter to his Egyptian servant Jarha, whose line runs to Elishama.",
+      "themes": ["family list", "dying without sons", "a servant married into the family", "an Egyptian in Israel", "a daughter carries the line"],
+      "people": ["Jerahmeel", "Atarah", "Onam", "Shammai", "Abishur", "Abihail", "Seled", "Jether", "Sheshan", "Jarha", "Attai", "Elishama"],
+      "events": ["Sheshan gives his daughter to Jarha"]
+    },
+    {
+      "verses": "42-55",
+      "about": "The descendants of Caleb, Jerahmeel's brother, by wives and concubines, fathers of towns like Ziph, Hebron, Bethlehem and Kiriath-jearim, with clans of scribes and the Kenites.",
+      "themes": ["family list", "fathers of towns", "concubines", "clans and territories", "scribes", "the Kenites"],
+      "people": ["Caleb", "Mesha", "Ephah", "Maacah", "Achsah", "Hur", "Shobal", "Salma", "Hareph"],
+      "events": []
+    }
+  ]
+}

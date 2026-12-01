@@ -1,0 +1,21 @@
+{
+  "book": "Proverbs",
+  "chapter": 31,
+  "summary": "King Lemuel's mother warns him against women and wine and charges him to speak for the poor; an alphabetic poem praises the capable wife who fears Yahweh.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "The words King Lemuel's mother taught him: do not give your strength to women, kings should not drink wine, open your mouth for the mute and judge the poor justly.",
+      "themes": ["a mother's teaching", "a king's conduct", "wine and strong drink", "drunkenness", "speaking for the voiceless", "justice for the poor", "a just king", "wine for the perishing"],
+      "people": ["Lemuel", "Lemuel's mother"],
+      "events": []
+    },
+    {
+      "verses": "10-31",
+      "about": "Who can find a capable wife? She works, trades, provides for her household, helps the poor, speaks wisdom, and is praised because she fears Yahweh.",
+      "themes": ["a capable wife", "a good wife", "diligence", "providing for a household", "trade and work", "care for the poor", "a woman's wisdom", "charm deceives, beauty is fleeting", "fear of God", "praise in the gates", "alphabetic poem"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

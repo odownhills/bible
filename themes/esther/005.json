@@ -1,0 +1,53 @@
+{
+  "book": "Esther",
+  "chapter": 5,
+  "summary": "The king receives Esther, who invites him and Haman to feasts; Haman boasts but is galled by Mordecai and, on his wife's advice, builds a tall gallows for him.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "Esther stands in the inner court and wins favor; the king holds out his scepter, offering up to half the kingdom, and she invites him and Haman to feasts.",
+      "themes": [
+        "courage",
+        "favor in the eyes of others",
+        "the golden scepter",
+        "up to half the kingdom",
+        "a request delayed",
+        "a shared meal",
+        "wisdom"
+      ],
+      "people": [
+        "Esther",
+        "Ahasuerus",
+        "Haman"
+      ],
+      "events": [
+        "Esther goes in to the king",
+        "Esther's first feast"
+      ]
+    },
+    {
+      "verses": "9-14",
+      "about": "Haman leaves glad, but Mordecai will not rise; at home he boasts of wealth, sons and honor yet says it is worth nothing, and Zeresh advises a fifty-cubit gallows.",
+      "themes": [
+        "pride",
+        "boasting",
+        "rage",
+        "wealth",
+        "envy",
+        "nothing satisfies",
+        "bad counsel",
+        "a plot to kill",
+        "pride before a fall"
+      ],
+      "people": [
+        "Haman",
+        "Mordecai",
+        "Zeresh",
+        "Haman's friends"
+      ],
+      "events": [
+        "Haman builds a gallows for Mordecai"
+      ]
+    }
+  ]
+}

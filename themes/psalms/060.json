@@ -1,0 +1,48 @@
+{
+  "book": "Psalms",
+  "chapter": 60,
+  "summary": "A miktam of David after battles with Aram and Edom: God has rejected his people, yet he has spoken in his holiness, and with God they will do valiantly.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "After Joab strikes Edom in the Valley of Salt, David laments that God rejected them, shook the land, made them drink staggering wine; he asks rescue.",
+      "themes": [
+        "feeling rejected by God",
+        "anger of God",
+        "the earth shaken",
+        "a cup of staggering",
+        "a banner",
+        "lament",
+        "salvation",
+        "war"
+      ],
+      "people": [
+        "David",
+        "God",
+        "Joab"
+      ],
+      "events": [
+        "Joab strikes Edom in the Valley of Salt"
+      ]
+    },
+    {
+      "verses": "6-12",
+      "about": "God has spoken: he will divide Shechem and claim Gilead, Ephraim and Judah, with Moab his washbasin and Edom his shoe; human help is vain, with God they will triumph.",
+      "themes": [
+        "God speaks in his holiness",
+        "God's claim on the land",
+        "God rules the nations",
+        "Moab",
+        "Edom",
+        "the Philistines",
+        "human help is worthless",
+        "victory by God, not weapons",
+        "God gives victory"
+      ],
+      "people": [
+        "God"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "book": "Esther",
+  "chapter": 6,
+  "summary": "On a sleepless night the king learns Mordecai was never rewarded; Haman, thinking the honor is for himself, must lead Mordecai through the city in royal robes, and his downfall is foretold.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "The king cannot sleep, has the chronicles read, finds Mordecai saved him and was never rewarded, just as Haman arrives to ask for Mordecai's hanging.",
+      "themes": [
+        "a sleepless night",
+        "a good deed recorded",
+        "a good deed rewarded",
+        "timing",
+        "providence unnamed",
+        "writing in a book",
+        "reversal"
+      ],
+      "people": [
+        "Ahasuerus",
+        "the king's servants",
+        "Haman",
+        "Mordecai"
+      ],
+      "events": [
+        "the king cannot sleep"
+      ]
+    },
+    {
+      "verses": "6-11",
+      "about": "Asked how to honor a man the king delights in, Haman, thinking of himself, proposes royal robes and horse; the king orders him to do it for Mordecai.",
+      "themes": [
+        "pride",
+        "honor",
+        "self-deception",
+        "reversal",
+        "humiliation of enemies",
+        "the proud brought low",
+        "the humble lifted up"
+      ],
+      "people": [
+        "Ahasuerus",
+        "Haman",
+        "Mordecai"
+      ],
+      "events": [
+        "Haman leads Mordecai through the city"
+      ]
+    },
+    {
+      "verses": "12-14",
+      "about": "Haman hurries home mourning; his wise men and Zeresh say that if Mordecai is a Jew he will surely fall before him, and eunuchs hurry him to the feast.",
+      "themes": [
+        "shame",
+        "mourning",
+        "a true word from an outsider",
+        "downfall foretold",
+        "the Jews cannot be overcome",
+        "pride before a fall"
+      ],
+      "people": [
+        "Haman",
+        "Zeresh",
+        "Haman's wise men",
+        "the king's eunuchs"
+      ],
+      "events": [
+        "Haman's fall is foretold"
+      ]
+    }
+  ]
+}

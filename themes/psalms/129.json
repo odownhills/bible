@@ -1,0 +1,13 @@
+{
+  "book": "Psalms",
+  "chapter": 129,
+  "summary": "A song of ascents: Israel has been afflicted since its youth but never overcome, for righteous Yahweh cut the cords of the wicked; may Zion's haters wither.",
+  "sections": [
+    {"verses": "1-4", "about": "A song of ascents: they have often afflicted me from my youth, let Israel say, yet not prevailed; plowers plowed my back, but Yahweh cut the cords of the wicked.",
+     "themes": ["song of ascents", "oppression", "enemies did not prevail", "suffering since youth", "plowed on the back", "righteousness of God", "God delivers"],
+     "people": ["Yahweh"], "events": []},
+    {"verses": "5-8", "about": "May all who hate Zion be shamed and turned back, like grass on the roof that withers before it grows, with no one blessing them in Yahweh's name.",
+     "themes": ["Zion", "enemies put to shame", "withering grass", "an empty harvest", "no blessing", "prayer against enemies"],
+     "people": ["Yahweh"], "events": []}
+  ]
+}

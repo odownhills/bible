@@ -1,0 +1,35 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 27,
+  "summary": "David's monthly army divisions and their commanders, the leaders of the tribes, the unfinished census that brought wrath, and the overseers of the king's property and his counselors.",
+  "sections": [
+    {
+      "verses": "1-15",
+      "about": "Twelve divisions of twenty-four thousand serve the king in turn, one each month, each under a named commander, many of them David's mighty men.",
+      "themes": ["army divisions", "serving in order", "twelve months", "David's mighty men", "officials of a kingdom"],
+      "people": ["Jashobeam", "Dodai", "Benaiah", "Asahel", "Shamhuth", "Ira", "Helez", "Sibbecai", "Abiezer", "Maharai", "Heldai"],
+      "events": []
+    },
+    {
+      "verses": "16-24",
+      "about": "The leaders of Israel's tribes; David did not count those under twenty, since Yahweh promised Israel would be as many as the stars; Joab's census was unfinished and brought wrath.",
+      "themes": ["leaders of the tribes", "the twelve tribes", "counting the people", "promise of many descendants", "stars of heaven", "anger of God", "unfinished work", "royal records"],
+      "people": ["Eliezer", "Hashabiah", "Zadok", "Elihu", "Jaasiel", "David", "Yahweh", "Joab"],
+      "events": ["Joab's census is left unfinished"]
+    },
+    {
+      "verses": "25-31",
+      "about": "Overseers of the king's treasuries, fields, vineyards, wine, olive trees, oil, cattle, camels, donkeys and flocks, including an Ishmaelite and a Hagrite.",
+      "themes": ["royal property", "officials of a kingdom", "farming", "flocks and herds", "foreigners in Israel's service", "wealth"],
+      "people": ["Azmaveth", "Jonathan", "Ezri", "Shimei", "Zabdi", "Baal-hanan", "Joash", "Shitrai", "Obil", "Jaziz", "David"],
+      "events": []
+    },
+    {
+      "verses": "32-34",
+      "about": "David's counselors and companions: Jonathan his uncle, Jehiel with the king's sons, Ahithophel the counselor, Hushai the king's friend, and Joab commander of the army.",
+      "themes": ["counselors", "friendship", "wisdom", "officials of a kingdom", "a teacher of princes"],
+      "people": ["Jonathan", "Jehiel", "Ahithophel", "Hushai", "Jehoiada", "Abiathar", "Joab", "David"],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "book": "Psalms",
+  "chapter": 39,
+  "summary": "A psalm of David for Jeduthun: he kept silent before the wicked until he burst out asking Yahweh to show him how fleeting his life is, and pleads to be heard.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "For Jeduthun: David resolved to guard his tongue before the wicked, but his anguish burned until he spoke: Yahweh, let me know my end; every human life is a breath.",
+      "themes": [
+        "guarding the tongue",
+        "silence",
+        "anguish",
+        "the brevity of life",
+        "life is a breath",
+        "vanity of wealth",
+        "death"
+      ],
+      "people": [
+        "David",
+        "Yahweh",
+        "Jeduthun"
+      ],
+      "events": []
+    },
+    {
+      "verses": "7-13",
+      "about": "David's hope is in the Lord; he asks rescue from his transgressions and relief from God's blows; he is a sojourner with God and asks to be heard.",
+      "themes": [
+        "hope",
+        "asking for rescue",
+        "God disciplines",
+        "silence before God",
+        "the brevity of life",
+        "weeping",
+        "a stranger on earth",
+        "asking God to look away"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

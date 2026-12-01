@@ -1,0 +1,114 @@
+{
+  "book": "Matthew",
+  "chapter": 17,
+  "summary": "Jesus is transfigured before three disciples, says Elijah has come, casts out a demon the disciples could not, foretells his death again, and provides the temple tax from a fish.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "On a high mountain Jesus is transfigured; Moses and Elijah talk with him, and a voice from a bright cloud says, This is my beloved Son; listen to him.",
+      "themes": [
+        "transfiguration",
+        "glory of Jesus",
+        "Moses and Elijah",
+        "a voice from heaven",
+        "beloved Son",
+        "listen to him",
+        "the cloud",
+        "fear",
+        "do not be afraid",
+        "falling on one's face"
+      ],
+      "people": [
+        "Jesus",
+        "Peter",
+        "James",
+        "John",
+        "Moses",
+        "Elijah",
+        "God"
+      ],
+      "events": [
+        "the transfiguration"
+      ]
+    },
+    {
+      "verses": "9-13",
+      "about": "Coming down, Jesus orders silence until the Son of Man is raised; Elijah does come first, but has already come unrecognized, and the disciples understand he means John.",
+      "themes": [
+        "Elijah must come first",
+        "John the Baptist as Elijah",
+        "prophets rejected",
+        "suffering of the messiah",
+        "keeping the messiah secret",
+        "raised from the dead"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples",
+        "the scribes",
+        "John the Baptist"
+      ],
+      "events": []
+    },
+    {
+      "verses": "14-21",
+      "about": "The disciples could not heal a man's epileptic son; Jesus rebukes the faithless generation, drives out the demon, and says mustard-seed faith moves mountains.",
+      "themes": [
+        "casting out demons",
+        "healing a child",
+        "a faithless generation",
+        "little faith",
+        "faith like a mustard seed",
+        "nothing impossible",
+        "disciples fail",
+        "a father's plea",
+        "how long"
+      ],
+      "people": [
+        "Jesus",
+        "the boy's father",
+        "the boy",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus heals the epileptic boy"
+      ]
+    },
+    {
+      "verses": "22-23",
+      "about": "In Galilee Jesus says the Son of Man will be handed over, killed, and raised on the third day; the disciples are deeply grieved.",
+      "themes": [
+        "death foretold",
+        "rising on the third day",
+        "handed over to men",
+        "grief"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus foretells his death again"
+      ]
+    },
+    {
+      "verses": "24-27",
+      "about": "Asked whether their teacher pays the temple tax, Jesus says sons are free, but to avoid offense Peter finds a coin in a fish's mouth to pay for both.",
+      "themes": [
+        "the temple tax",
+        "sons are free",
+        "avoiding offense",
+        "God provides",
+        "a coin in a fish"
+      ],
+      "people": [
+        "Jesus",
+        "Peter",
+        "the tax collectors"
+      ],
+      "events": [
+        "the coin in the fish's mouth"
+      ]
+    }
+  ]
+}

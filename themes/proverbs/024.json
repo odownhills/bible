@@ -1,0 +1,35 @@
+{
+  "book": "Proverbs",
+  "chapter": 24,
+  "summary": "The words of the wise continue: do not envy evil men, rescue those led to death, do not gloat over an enemy, fear Yahweh and the king; further sayings warn against partiality and laziness.",
+  "sections": [
+    {
+      "verses": "1-12",
+      "about": "Do not envy evil men; by wisdom a house is built and wars won; rescue those taken to death, for the one who weighs hearts knows and repays.",
+      "themes": ["envying the wicked", "wisdom builds a house", "wisdom over strength", "many counselors", "the schemer", "fainting in adversity", "rescuing the condemned", "God weighs the heart", "God repays"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "13-22",
+      "about": "Wisdom is sweet like honey; the righteous fall seven times and rise; do not gloat when your enemy falls; fear Yahweh and the king.",
+      "themes": ["wisdom is sweet", "hope for the future", "the righteous rise again", "rejoicing at disaster", "love for enemies", "envying the wicked", "fear of God", "honor the king", "rebellion"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "23-29",
+      "about": "These also are sayings of the wise: partiality in judgment is wrong; an honest answer is like a kiss; prepare your field first; do not repay evil for evil.",
+      "themes": ["partiality in judgment", "calling the wicked righteous", "rebuke", "an honest answer", "work before building", "false witness", "revenge"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "30-34",
+      "about": "I passed the sluggard's field overgrown with thorns, its wall broken down; a little sleep, a little folding of hands, and poverty comes like a robber.",
+      "themes": ["laziness", "the sluggard's field", "learning by observation", "love of sleep", "poverty"],
+      "people": [],
+      "events": []
+    }
+  ]
+}

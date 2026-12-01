@@ -1,0 +1,153 @@
+{
+  "book": "Luke",
+  "chapter": 2,
+  "summary": "Jesus is born in Bethlehem and laid in a manger, angels tell shepherds, he is circumcised and presented in the temple where Simeon and Anna speak of him, and at twelve he stays in his Father's house.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "A decree of Caesar Augustus takes Joseph, of David's house, to Bethlehem with Mary, who gives birth to her firstborn son and lays him in a manger.",
+      "themes": [
+        "the birth of Jesus",
+        "a census",
+        "the city of David",
+        "the line of David",
+        "a manger",
+        "no room",
+        "the firstborn"
+      ],
+      "people": [
+        "Caesar Augustus",
+        "Quirinius",
+        "Joseph",
+        "Mary",
+        "Jesus"
+      ],
+      "events": [
+        "Jesus is born in Bethlehem"
+      ]
+    },
+    {
+      "verses": "8-20",
+      "about": "An angel brings shepherds good news of a savior, Christ the Lord, born in David's city; a heavenly host praises God, and the shepherds find the baby.",
+      "themes": [
+        "shepherds",
+        "good news of great joy",
+        "a savior is born",
+        "Christ the Lord",
+        "glory to God",
+        "peace on earth",
+        "angels praise God",
+        "do not be afraid",
+        "a sign from God",
+        "treasuring words in the heart",
+        "praise"
+      ],
+      "people": [
+        "the shepherds",
+        "the angel of the Lord",
+        "the heavenly host",
+        "Mary",
+        "Joseph"
+      ],
+      "events": [
+        "angels appear to the shepherds",
+        "the shepherds visit the baby"
+      ]
+    },
+    {
+      "verses": "21-24",
+      "about": "On the eighth day he is circumcised and named Jesus; after purification he is presented to the Lord, as written in the law, with an offering of birds.",
+      "themes": [
+        "circumcision",
+        "naming a child",
+        "purification",
+        "presenting the firstborn",
+        "doing all the law commands",
+        "the offering of the poor"
+      ],
+      "people": [
+        "Jesus",
+        "Mary",
+        "Joseph"
+      ],
+      "events": [
+        "Jesus is presented in the temple"
+      ]
+    },
+    {
+      "verses": "25-35",
+      "about": "Righteous Simeon, promised by the spirit to see the Lord's Christ, takes the child and blesses God for his salvation, a light to the nations; a sword will pierce Mary.",
+      "themes": [
+        "waiting for the consolation of Israel",
+        "led by the spirit",
+        "seeing God's salvation",
+        "departing in peace",
+        "a light for the nations",
+        "glory of Israel",
+        "the fall and rise of many",
+        "a sign opposed",
+        "a sword through the soul",
+        "God keeps his word"
+      ],
+      "people": [
+        "Simeon",
+        "the holy spirit",
+        "Mary",
+        "Joseph",
+        "Jesus"
+      ],
+      "events": [
+        "Simeon blesses the child"
+      ]
+    },
+    {
+      "verses": "36-40",
+      "about": "The aged prophetess Anna, a widow who served God with fasting and prayer, gives thanks and speaks of him; the family returns to Nazareth and the child grows in wisdom.",
+      "themes": [
+        "a prophetess",
+        "widows",
+        "fasting",
+        "prayer",
+        "waiting for redemption",
+        "thanksgiving",
+        "growing in wisdom",
+        "grace of God",
+        "old age"
+      ],
+      "people": [
+        "Anna",
+        "Jesus",
+        "Mary",
+        "Joseph"
+      ],
+      "events": [
+        "Anna speaks of the child"
+      ]
+    },
+    {
+      "verses": "41-52",
+      "about": "At twelve Jesus stays in the temple among the teachers, amazing them; found after three days, he asks why they sought him, since he must be in his Father's house.",
+      "themes": [
+        "the boy Jesus in the temple",
+        "Passover",
+        "lost and found",
+        "my Father's house",
+        "parents' anxiety",
+        "amazing understanding",
+        "obedience to parents",
+        "growing in wisdom",
+        "favor with God and people",
+        "disciples fail to understand"
+      ],
+      "people": [
+        "Jesus",
+        "Mary",
+        "Joseph",
+        "the teachers"
+      ],
+      "events": [
+        "the boy Jesus stays in the temple"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "book": "Mark",
+  "chapter": 4,
+  "summary": "Jesus teaches in parables of the sower, the lamp, the growing seed and the mustard seed, explains them to the disciples, and calms a storm on the sea.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "From a boat Jesus tells of seed falling on path, rocky ground, thorns and good soil, which bears thirty, sixty and a hundredfold. Whoever has ears, let him hear.",
+      "themes": [
+        "a parable",
+        "the sower",
+        "bearing fruit",
+        "hearing the word",
+        "ears to hear",
+        "abundance"
+      ],
+      "people": [
+        "Jesus",
+        "the crowd"
+      ],
+      "events": [
+        "the parable of the sower"
+      ]
+    },
+    {
+      "verses": "10-20",
+      "about": "The disciples are given the secret of the kingdom, but outsiders hear parables and do not perceive; he explains the soils as kinds of hearers.",
+      "themes": [
+        "the secret of the kingdom",
+        "seeing but not perceiving",
+        "outsiders",
+        "Satan takes the word",
+        "falling away under persecution",
+        "worries and deceitful riches",
+        "hearing and accepting the word",
+        "bearing fruit",
+        "disciples fail to understand"
+      ],
+      "people": [
+        "Jesus",
+        "the twelve",
+        "those around him",
+        "Satan"
+      ],
+      "events": []
+    },
+    {
+      "verses": "21-25",
+      "about": "A lamp is put on a stand, not hidden; nothing hidden will stay secret; the measure you use will be measured to you, and more given to those who have.",
+      "themes": [
+        "a lamp on a stand",
+        "hidden things revealed",
+        "ears to hear",
+        "the measure you use",
+        "more given to those who have",
+        "careful listening"
+      ],
+      "people": [
+        "Jesus"
+      ],
+      "events": []
+    },
+    {
+      "verses": "26-34",
+      "about": "The kingdom is like seed that grows while a man sleeps, and a mustard seed that becomes the greatest plant; he speaks in parables as they can hear.",
+      "themes": [
+        "the kingdom of God",
+        "seed growing secretly",
+        "harvest",
+        "the mustard seed",
+        "small beginnings",
+        "birds in its branches",
+        "teaching in parables"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples"
+      ],
+      "events": [
+        "the parable of the growing seed",
+        "the parable of the mustard seed"
+      ]
+    },
+    {
+      "verses": "35-41",
+      "about": "In a great storm Jesus sleeps; the disciples wake him, asking if he cares that they perish; he rebukes the wind and sea, and they fear: who is this?",
+      "themes": [
+        "power over the sea",
+        "calming the storm",
+        "fear",
+        "little faith",
+        "does God not care",
+        "who is Jesus",
+        "a cry for rescue"
+      ],
+      "people": [
+        "Jesus",
+        "the disciples"
+      ],
+      "events": [
+        "Jesus calms the storm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "book": "Proverbs",
+  "chapter": 18,
+  "summary": "Sayings on the isolated fool, the power of words for death and life, the name of Yahweh as a strong tower, wealth as imagined defense, hearing both sides, and true friends.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "The isolated man seeks his own desire; the fool only airs his opinions; his mouth is his ruin; gossip goes down deep.",
+      "themes": [
+        "isolation",
+        "the fool",
+        "airing one's own opinions",
+        "contempt and shame",
+        "deep words",
+        "partiality in judgment",
+        "a fool's mouth",
+        "gossip",
+        "the tongue"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "9-12",
+      "about": "The slack worker is brother to the destroyer; Yahweh's name is a strong tower for the righteous, while the rich imagine their wealth a high wall.",
+      "themes": [
+        "laziness",
+        "the name of God",
+        "God is a refuge",
+        "trust in wealth",
+        "pride before a fall",
+        "humility before honor"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-19",
+      "about": "Answering before hearing is folly; a spirit sustains in sickness; a gift opens the way; the first to plead seems right until examined; the lot ends quarrels.",
+      "themes": [
+        "answering before listening",
+        "a crushed spirit",
+        "seeking knowledge",
+        "gifts open doors",
+        "hearing both sides",
+        "casting lots",
+        "quarrels",
+        "an offended brother"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "20-24",
+      "about": "Death and life are in the tongue's power; finding a wife is good from Yahweh; the poor plead, the rich answer harshly; a friend can stick closer than a brother.",
+      "themes": [
+        "the tongue",
+        "death and life",
+        "words bear fruit",
+        "a good wife",
+        "favor from God",
+        "wealth and poverty",
+        "harsh words",
+        "friendship",
+        "a friend closer than a brother"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 23,
+  "summary": "The aged David makes Solomon king, counts the Levites and divides them by clans, and sets their new duties now that the tabernacle no longer needs carrying.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Old and full of days, David makes Solomon king, gathers the leaders, priests and Levites, counts the Levites, and assigns them as overseers, officers, judges, gatekeepers and musicians.",
+      "themes": [
+        "old age",
+        "succession",
+        "counting the Levites",
+        "the Levites",
+        "serving in order",
+        "judges",
+        "gatekeepers",
+        "music in worship"
+      ],
+      "people": [
+        "David",
+        "Solomon",
+        "the Levites"
+      ],
+      "events": [
+        "David makes Solomon king",
+        "David counts the Levites"
+      ]
+    },
+    {
+      "verses": "7-23",
+      "about": "The Levite families of Gershon, Kohath and Merari; Aaron and his sons are set apart forever to burn incense, serve and bless; Moses' sons are counted among the Levites.",
+      "themes": [
+        "family list",
+        "clans of the Levites",
+        "Aaron and his sons",
+        "set apart for service",
+        "most holy things",
+        "incense",
+        "blessing in God's name",
+        "daughters without sons"
+      ],
+      "people": [
+        "Gershon",
+        "Kohath",
+        "Merari",
+        "Aaron",
+        "Moses",
+        "Gershom",
+        "Eliezer",
+        "Rehabiah",
+        "Eleazar",
+        "Kish"
+      ],
+      "events": []
+    },
+    {
+      "verses": "24-32",
+      "about": "Since Yahweh has given rest and dwells in Jerusalem, the Levites no longer carry the tabernacle but help Aaron's sons with bread, cleansing, and morning and evening praise.",
+      "themes": [
+        "rest",
+        "God dwells among his people",
+        "the Levites",
+        "a change in duties",
+        "the showbread",
+        "purification",
+        "morning and evening",
+        "praise",
+        "feasts of Yahweh",
+        "guarding the holy"
+      ],
+      "people": [
+        "David",
+        "Yahweh",
+        "the sons of Aaron"
+      ],
+      "events": []
+    }
+  ]
+}

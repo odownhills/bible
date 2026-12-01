@@ -1,0 +1,28 @@
+{
+  "book": "Esther",
+  "chapter": 1,
+  "summary": "King Ahasuerus holds lavish feasts to show his wealth; Queen Vashti refuses to come at his command, and on his advisers' counsel she is removed and a decree sent out.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "Ahasuerus, ruling 127 provinces from Susa, shows his riches for 180 days, then holds a seven-day feast with lavish wine, while Queen Vashti holds a feast for the women.",
+      "themes": ["a king's feast", "wealth", "display of power", "pride", "drunkenness", "luxury", "the Persian empire"],
+      "people": ["Ahasuerus", "Vashti"],
+      "events": ["the king's feast in Susa"]
+    },
+    {
+      "verses": "10-12",
+      "about": "On the seventh day, merry with wine, the king orders Vashti brought in her crown to show her beauty; she refuses, and he burns with anger.",
+      "themes": ["a woman refuses a king", "beauty", "drunkenness", "anger", "a wife displayed", "honor and shame"],
+      "people": ["Ahasuerus", "Vashti", "the seven eunuchs"],
+      "events": ["Vashti refuses the king"]
+    },
+    {
+      "verses": "13-22",
+      "about": "Memucan advises that Vashti's refusal will teach all wives to despise husbands; she is barred from the king, and letters order every man to rule his house.",
+      "themes": ["counsel of advisers", "laws of Media and Persia", "a queen deposed", "husbands and wives", "fear of losing control", "a royal decree", "letters to all provinces"],
+      "people": ["Ahasuerus", "Memucan", "the wise men", "the seven officials of Persia and Media"],
+      "events": ["Vashti is removed as queen", "the decree on husbands"]
+    }
+  ]
+}

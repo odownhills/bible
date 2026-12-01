@@ -1,0 +1,35 @@
+{
+  "book": "Malachi",
+  "chapter": 3,
+  "summary": "Yahweh sends his messenger before the Lord who comes to his temple to refine and judge; he calls them to return and bring the whole tithe, and remembers in a book those who fear him.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "My messenger prepares the way; the Lord comes suddenly to his temple like refining fire, purifies Levi's sons, and testifies against sorcerers, adulterers, perjurers and oppressors.",
+      "themes": ["a messenger who prepares the way", "the messenger of the covenant", "the Lord comes to his temple", "who can endure his coming", "refining by fire", "purification of priests", "God as witness", "oppression of the poor", "the widow and the orphan"],
+      "people": ["Yahweh", "the messenger", "the Lord", "the sons of Levi"],
+      "events": ["the Lord comes to his temple"]
+    },
+    {
+      "verses": "6-12",
+      "about": "I Yahweh do not change; return to me and I will return to you. You rob God in tithes; bring the whole tithe, test me, and see overflowing blessing.",
+      "themes": ["God does not change", "return to God", "robbing God", "tithes", "curse", "testing God", "windows of heaven", "blessing for obedience", "nations call you blessed"],
+      "people": ["Yahweh", "the sons of Jacob"],
+      "events": []
+    },
+    {
+      "verses": "13-15",
+      "about": "They say it is useless to serve God; what profit in keeping his charge or mourning? The arrogant are blessed and evildoers test God and escape.",
+      "themes": ["serving God seems useless", "God seems unjust", "the wicked prosper", "harsh words against God", "testing God", "pride"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "16-18",
+      "about": "Those who feared Yahweh spoke together; he listened, a book of remembrance was written, and they will be his treasured possession, spared like a son who serves.",
+      "themes": ["fear of God", "a book of remembrance", "God hears", "God remembers", "treasured possession", "God spares", "the righteous and the wicked distinguished"],
+      "people": ["Yahweh", "those who fear Yahweh"],
+      "events": ["a book of remembrance written"]
+    }
+  ]
+}

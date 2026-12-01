@@ -1,0 +1,103 @@
+{
+  "book": "Mark",
+  "chapter": 5,
+  "summary": "Jesus frees a man possessed by Legion, heals a woman bleeding twelve years who touched his garment, and raises Jairus's daughter from death.",
+  "sections": [
+    {
+      "verses": "1-13",
+      "about": "Among the tombs of the Gerasenes a man no chains can hold meets Jesus; the spirits, named Legion, beg to enter pigs, and the herd rushes into the sea.",
+      "themes": [
+        "casting out demons",
+        "unclean spirits",
+        "Son of the Most High God",
+        "Legion",
+        "self-harm",
+        "living among the tombs",
+        "power over demons",
+        "demons know him",
+        "pigs drowned"
+      ],
+      "people": [
+        "Jesus",
+        "the man with Legion",
+        "the unclean spirits"
+      ],
+      "events": [
+        "Jesus frees the man with Legion"
+      ]
+    },
+    {
+      "verses": "14-20",
+      "about": "Finding the man clothed and sane, the frightened townspeople beg Jesus to leave; he sends the man home to tell what the Lord did, and he proclaims it.",
+      "themes": [
+        "fear",
+        "rejecting Jesus",
+        "a restored mind",
+        "telling what God has done",
+        "God's mercy",
+        "witness to others",
+        "amazement"
+      ],
+      "people": [
+        "Jesus",
+        "the healed man",
+        "the herdsmen",
+        "the people of the region"
+      ],
+      "events": [
+        "the Gerasenes ask Jesus to leave"
+      ]
+    },
+    {
+      "verses": "21-34",
+      "about": "On the way to Jairus's house a woman bleeding twelve years touches his garment and is healed; he feels power go out and says, Your faith has saved you.",
+      "themes": [
+        "touching his garment",
+        "healing",
+        "faith heals",
+        "power goes out from him",
+        "a woman's long suffering",
+        "go in peace",
+        "fear and trembling",
+        "telling the whole truth"
+      ],
+      "people": [
+        "Jesus",
+        "Jairus",
+        "the bleeding woman",
+        "the disciples",
+        "the crowd"
+      ],
+      "events": [
+        "Jesus heals the bleeding woman"
+      ]
+    },
+    {
+      "verses": "35-43",
+      "about": "News comes that Jairus's daughter has died; Jesus says do not fear, only believe, takes her hand, says Talitha koum, and the twelve-year-old girl rises and walks.",
+      "themes": [
+        "raising the dead",
+        "do not be afraid",
+        "only believe",
+        "mourning",
+        "mocked by others",
+        "not dead but sleeping",
+        "keeping the messiah secret",
+        "amazement"
+      ],
+      "people": [
+        "Jesus",
+        "Jairus",
+        "Jairus's daughter",
+        "her mother",
+        "Peter",
+        "James",
+        "John",
+        "the mourners"
+      ],
+      "events": [
+        "Jesus raises Jairus's daughter"
+      ]
+    }
+  ]
+}

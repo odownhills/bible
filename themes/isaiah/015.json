@@ -1,0 +1,48 @@
+{
+  "book": "Isaiah",
+  "chapter": 15,
+  "summary": "An oracle on Moab: its cities are ruined in a night, and the whole land wails in sackcloth as its people flee and its waters fail.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Ar and Kir of Moab are destroyed in a night; Moab weeps at its high places, shaves heads and beards, wears sackcloth, and cries out.",
+      "themes": [
+        "oracle against Moab",
+        "Moab",
+        "destruction of a city",
+        "sudden destruction",
+        "mourning",
+        "sackcloth",
+        "shaved heads",
+        "weeping",
+        "high places"
+      ],
+      "people": [
+        "Moab"
+      ],
+      "events": [
+        "Ar and Kir destroyed in a night"
+      ]
+    },
+    {
+      "verses": "5-9",
+      "about": "The speaker's heart cries out for Moab; fugitives flee to Zoar, the waters of Nimrim dry up, Dimon's waters are full of blood, and a lion awaits survivors.",
+      "themes": [
+        "the prophet grieves for an enemy",
+        "compassion for enemies",
+        "refugees",
+        "flight from danger",
+        "drought",
+        "waters of blood",
+        "a lion",
+        "no escape"
+      ],
+      "people": [
+        "Moab"
+      ],
+      "events": [
+        "Moab's people flee"
+      ]
+    }
+  ]
+}

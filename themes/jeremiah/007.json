@@ -1,0 +1,35 @@
+{
+  "book": "Jeremiah",
+  "chapter": 7,
+  "summary": "At the gate of Yahweh's house Jeremiah warns that trusting in the temple while stealing, murdering and serving Baal will bring the fate of Shiloh; Yahweh forbids him to pray and condemns child burning at Topheth.",
+  "sections": [
+    {
+      "verses": "1-15",
+      "about": "Stand at the temple gate: do not trust lying words, the temple of Yahweh; amend your ways; you steal, murder and serve Baal, then stand here; remember Shiloh.",
+      "themes": ["the temple sermon", "false security in the temple", "lying words", "amend your ways", "justice", "the stranger, orphan and widow", "innocent blood", "a den of robbers", "serving other gods", "the fate of Shiloh", "refusing to listen"],
+      "people": ["Yahweh of hosts", "Jeremiah"],
+      "events": ["Jeremiah speaks at the temple gate"]
+    },
+    {
+      "verses": "16-20",
+      "about": "Do not pray for this people, for I will not hear; families make cakes for the queen of heaven to provoke me; my wrath will pour on this place.",
+      "themes": ["do not pray for this people", "intercession refused", "the queen of heaven", "serving other gods", "provoking God", "anger of God", "whole families in idolatry"],
+      "people": ["Yahweh", "the Lord Yahweh", "Jeremiah"],
+      "events": []
+    },
+    {
+      "verses": "21-28",
+      "about": "I did not command burnt offerings when I brought your fathers out, but, Obey my voice; they did not listen though I sent prophets daily; truth has perished.",
+      "themes": ["obedience over sacrifice", "listening to God's voice", "God who brought them out", "covenant", "stubborn heart", "warning through prophets", "refusing to listen", "stiff-necked people", "truth perished"],
+      "people": ["Yahweh of hosts", "Jeremiah", "the prophets"],
+      "events": []
+    },
+    {
+      "verses": "29-34",
+      "about": "Cut off your hair and lament; Judah set abominations in the temple and built Topheth to burn their children; it will be the Valley of Slaughter, joy silenced.",
+      "themes": ["lament", "rejected by God", "abomination", "defiling the temple", "child sacrifice", "Topheth", "the Valley of Ben-hinnom", "unburied dead", "joy silenced", "never entered God's mind"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

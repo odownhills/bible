@@ -1,0 +1,28 @@
+{
+  "book": "Ezekiel",
+  "chapter": 17,
+  "summary": "A riddle of two eagles and a vine pictures the king of Judah breaking his oath to Babylon by turning to Egypt; he will die in Babylon, but Yahweh will plant a cedar shoot on Israel's mountain.",
+  "sections": [
+    {
+      "verses": "1-10",
+      "about": "A great eagle takes the top of a cedar to a city of merchants and plants a low vine, which turns its roots toward another eagle; it will wither.",
+      "themes": ["a riddle", "a parable", "eagles", "the vine", "cedar", "turning to a foreign power", "the east wind"],
+      "people": ["Yahweh", "Ezekiel"],
+      "events": []
+    },
+    {
+      "verses": "11-21",
+      "about": "Explained to the rebellious house: Babylon's king took Jerusalem's king and made an oath-bound covenant with one of the royal line, who rebelled by sending to Egypt for horses.",
+      "themes": ["breaking an oath", "breaking the covenant", "rebellion against a king", "trusting Egypt", "horses from Egypt", "exile to Babylon", "a rebellious house", "God's net", "Pharaoh cannot save"],
+      "people": ["Yahweh", "the king of Babylon", "Pharaoh"],
+      "events": ["the king of Judah taken to Babylon", "the king of Judah breaks his oath"]
+    },
+    {
+      "verses": "22-24",
+      "about": "Yahweh himself will take a tender shoot from the cedar's top and plant it on Israel's high mountain, a noble cedar sheltering every bird; he brings low the high tree.",
+      "themes": ["a tender shoot", "the holy mountain", "the line of David", "birds find shelter", "the humble lifted up", "pride brought low", "God keeps his word"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

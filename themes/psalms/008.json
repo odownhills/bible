@@ -1,0 +1,42 @@
+{
+  "book": "Psalms",
+  "chapter": 8,
+  "summary": "A psalm of David for the leader: Yahweh's name is majestic in all the earth; beside the heavens man is small, yet God made him little less than God and ruler of creation.",
+  "sections": [
+    {
+      "verses": "1-2",
+      "about": "In a psalm of David for the leader, Yahweh's name is majestic in all the earth; from the mouths of infants he founded strength to silence the enemy and avenger.",
+      "themes": [
+        "majesty of God's name",
+        "glory of God",
+        "praise from infants",
+        "strength from the weak",
+        "silencing the enemy"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "3-9",
+      "about": "Seeing the heavens and stars, David asks what man is that God remembers him; yet God made him little less than God and set all creatures under his feet.",
+      "themes": [
+        "the heavens",
+        "what is man",
+        "God remembers man",
+        "human dignity",
+        "humanity rules creation",
+        "made little less than God",
+        "creation",
+        "majesty of God's name"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

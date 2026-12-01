@@ -1,0 +1,42 @@
+{
+  "book": "Proverbs",
+  "chapter": 30,
+  "summary": "The words of Agur: he confesses he lacks wisdom, asks who has gone up to heaven, holds God's every word refined, prays for neither poverty nor riches, and lists sets of things that amaze.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Agur says he is too stupid to be human and has not learned wisdom; who has ascended to heaven and gathered the wind? Every word of God is refined.",
+      "themes": ["the limits of human knowledge", "confessing ignorance", "who has gone up to heaven", "God as creator", "the name of God", "God's word is refined", "God is a refuge", "adding to God's words"],
+      "people": ["Agur", "God"],
+      "events": []
+    },
+    {
+      "verses": "7-9",
+      "about": "Agur asks two things before he dies: keep falsehood far from him, and give him neither poverty nor riches, lest he deny Yahweh or steal.",
+      "themes": ["prayer", "neither poverty nor riches", "daily bread", "denying God", "stealing", "wealth and poverty", "contentment"],
+      "people": ["Agur", "Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "10-17",
+      "about": "Do not slander a servant; there is a generation that curses parents, is pure in its own eyes, haughty, and devours the poor; four things are never satisfied.",
+      "themes": ["slander", "cursing father and mother", "self-righteousness", "pride", "oppression of the poor", "never satisfied", "the leech", "Sheol", "mocking parents"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "18-23",
+      "about": "Four ways are too wonderful: an eagle, a serpent, a ship, a man with a young woman; the adulteress wipes her mouth; four things make the earth tremble.",
+      "themes": ["numerical sayings", "wonders of nature", "a man with a young woman", "adultery", "denying wrongdoing", "order overturned", "a servant who becomes king"],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "24-33",
+      "about": "Four small creatures are very wise: ants, rock badgers, locusts and lizards; four move with stately bearing; if you have exalted yourself, put your hand on your mouth.",
+      "themes": ["numerical sayings", "wisdom in small creatures", "the ant", "stately bearing", "self-exaltation", "anger produces strife"],
+      "people": [],
+      "events": []
+    }
+  ]
+}

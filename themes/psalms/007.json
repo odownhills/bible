@@ -1,0 +1,64 @@
+{
+  "book": "Psalms",
+  "chapter": 7,
+  "summary": "A song of David about Cush the Benjaminite: he takes refuge in Yahweh, swears his innocence, asks God the righteous judge to judge him, and says the wicked fall into their own pit.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "David, singing about the words of Cush the Benjaminite, seeks refuge from pursuers and swears that if he has done wrong or repaid evil, let the enemy trample him.",
+      "themes": [
+        "taking refuge in God",
+        "pursued by enemies",
+        "claiming innocence",
+        "an oath of self-curse",
+        "slander",
+        "lion tearing prey",
+        "not repaying evil"
+      ],
+      "people": [
+        "David",
+        "Cush the Benjaminite",
+        "Yahweh"
+      ],
+      "events": []
+    },
+    {
+      "verses": "6-11",
+      "about": "He asks Yahweh to rise in anger and judge the peoples, and to judge him by his righteousness; God tests hearts, is a righteous judge, and saves the upright.",
+      "themes": [
+        "arise, Yahweh",
+        "God as judge",
+        "judge me by my righteousness",
+        "God tests the heart",
+        "end the evil of the wicked",
+        "God as shield",
+        "integrity"
+      ],
+      "people": [
+        "David",
+        "Yahweh",
+        "God"
+      ],
+      "events": []
+    },
+    {
+      "verses": "12-17",
+      "about": "If a man does not turn, God sharpens his sword; the wicked digs a pit and falls in it, his violence on his own head; David praises Yahweh Most High.",
+      "themes": [
+        "repentance",
+        "God prepares judgment",
+        "falling into one's own pit",
+        "evil returns on the evildoer",
+        "punishment in kind",
+        "praise",
+        "God Most High"
+      ],
+      "people": [
+        "God",
+        "David",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

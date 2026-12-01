@@ -1,0 +1,42 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 1,
+  "summary": "A list of names from Adam through Noah's sons and the nations, Shem's line to Abraham, the sons of Ishmael, Keturah, Isaac and Esau, the people of Seir, and Edom's kings and chiefs.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "The line from Adam to Noah and his three sons, given as names only.",
+      "themes": ["family list", "genealogy", "from Adam to Noah", "the first generations"],
+      "people": ["Adam", "Seth", "Enosh", "Kenan", "Mahalalel", "Jared", "Enoch", "Methuselah", "Lamech", "Noah", "Shem", "Ham", "Japheth"],
+      "events": []
+    },
+    {
+      "verses": "5-23",
+      "about": "The sons of Japheth, Ham and Shem and the peoples descended from them, with Nimrod the first mighty man and Peleg, in whose days the earth was divided.",
+      "themes": ["family list", "the nations", "origin of a people", "a mighty man on earth", "the earth divided", "the Philistines"],
+      "people": ["Japheth", "Ham", "Shem", "Cush", "Nimrod", "Mizraim", "Canaan", "Arpachshad", "Eber", "Peleg", "Joktan"],
+      "events": []
+    },
+    {
+      "verses": "24-34",
+      "about": "Shem's line to Abram, who is Abraham, and the sons of Abraham by Ishmael, by Keturah, and Isaac's sons Esau and Israel.",
+      "themes": ["family list", "genealogy", "from Shem to Abraham", "a new name", "descendants of Abraham", "chosen line"],
+      "people": ["Shem", "Arpachshad", "Shelah", "Eber", "Peleg", "Reu", "Serug", "Nahor", "Terah", "Abraham", "Ishmael", "Keturah", "Isaac", "Esau", "Israel"],
+      "events": []
+    },
+    {
+      "verses": "35-42",
+      "about": "The sons of Esau, including Amalek, and the sons of Seir and their descendants.",
+      "themes": ["family list", "descendants", "Edom", "Amalek", "earlier inhabitants of a land"],
+      "people": ["Esau", "Eliphaz", "Reuel", "Amalek", "Timna", "Seir", "Lotan", "Shobal", "Zibeon", "Anah", "Dishon", "Ezer", "Dishan"],
+      "events": []
+    },
+    {
+      "verses": "43-54",
+      "about": "The kings who reigned in Edom before any king reigned over the Israelites, each succeeding at the other's death, then the chiefs of Edom.",
+      "themes": ["kings of Edom", "succession of kings", "kingship before Israel had a king", "death of kings", "chiefs of Edom", "list of rulers"],
+      "people": ["Bela", "Jobab", "Husham", "Hadad son of Bedad", "Samlah", "Shaul", "Baal-hanan", "Hadad", "Mehetabel"],
+      "events": ["Hadad defeats Midian in the field of Moab"]
+    }
+  ]
+}

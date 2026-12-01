@@ -1,0 +1,35 @@
+{
+  "book": "Isaiah",
+  "chapter": 51,
+  "summary": "Yahweh tells those who pursue righteousness to look to Abraham and Sarah, promises lasting salvation and comfort to Zion, and takes the cup of his wrath from Jerusalem to give it to her tormentors.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "Those who seek Yahweh should look to the rock they were cut from, Abraham and Sarah; Yahweh blessed one man and will comfort Zion, making her desert like Eden.",
+      "themes": ["seeking God", "Abraham and Sarah", "remembering the ancestors", "from one man many", "comfort", "Zion", "the desert like Eden", "joy and gladness"],
+      "people": ["Yahweh", "Abraham", "Sarah"],
+      "events": []
+    },
+    {
+      "verses": "4-8",
+      "about": "Teaching and justice go out from Yahweh as a light to peoples; heavens and earth wear out, but his salvation lasts forever, so fear no human reproach.",
+      "themes": ["justice for the nations", "the law goes out", "light to the nations", "heaven and earth pass away", "everlasting salvation", "do not fear reproach", "the law in the heart", "the coastlands wait"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "9-16",
+      "about": "Awake, arm of Yahweh, who cut Rahab and dried the sea; the ransomed return to Zion singing, and Yahweh asks why they fear mortals and forget their maker.",
+      "themes": ["awake, arm of Yahweh", "Rahab", "the way through the sea", "the ransomed return", "everlasting joy", "fear of mortals", "forgetting God", "God as creator", "God's words in a mouth"],
+      "people": ["Yahweh of hosts", "the arm of Yahweh", "Zion"],
+      "events": ["the ransomed return to Zion"]
+    },
+    {
+      "verses": "17-23",
+      "about": "Jerusalem has drunk Yahweh's cup of wrath with no son to guide her; Yahweh takes the cup from her hand and gives it to her tormentors.",
+      "themes": ["the cup of God's wrath", "Jerusalem", "drunk but not with wine", "ruin and famine and sword", "no one to comfort", "God pleads his people's cause", "judgment on oppressors", "reversal"],
+      "people": ["Jerusalem", "Yahweh"],
+      "events": []
+    }
+  ]
+}

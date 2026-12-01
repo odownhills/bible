@@ -1,0 +1,46 @@
+{
+  "book": "Psalms",
+  "chapter": 142,
+  "summary": "David, in the cave, cries out to Yahweh with no one caring for him, calls Yahweh his refuge and portion, and asks to be brought out of prison to give thanks.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "A maskil of David in the cave: I cry to Yahweh and pour out my complaint; when my spirit faints you know my way; no one cares for me.",
+      "themes": [
+        "crying out to God",
+        "pouring out complaint",
+        "a fainting spirit",
+        "God knows my way",
+        "a snare",
+        "loneliness",
+        "abandoned by friends",
+        "no refuge"
+      ],
+      "people": [
+        "David",
+        "Yahweh"
+      ],
+      "events": [
+        "David hides in the cave"
+      ]
+    },
+    {
+      "verses": "5-7",
+      "about": "You are my refuge and portion in the land of the living; rescue me from strong pursuers; bring me out of prison to thank you; the righteous will surround me.",
+      "themes": [
+        "God as refuge",
+        "God is my portion",
+        "the land of the living",
+        "asking for rescue",
+        "pursuit",
+        "brought out of prison",
+        "thanksgiving",
+        "the righteous gather around"
+      ],
+      "people": [
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "book": "Jonah",
+  "chapter": 2,
+  "summary": "Jonah prays to Yahweh from the fish's belly, thanking him for hearing him from the depths and bringing his life up from the pit; Yahweh speaks to the fish and it spits Jonah onto dry land.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "Jonah prays: I called from distress and you answered from Sheol's belly; waters closed over me, but you brought my life up from the pit; salvation belongs to Yahweh.",
+      "themes": [
+        "prayer",
+        "prayer from distress",
+        "answered prayer",
+        "Sheol",
+        "rescue from deep waters",
+        "the pit",
+        "cast out from God's sight",
+        "looking to the temple",
+        "remembering God",
+        "worthless idols",
+        "thanksgiving",
+        "vows",
+        "salvation belongs to Yahweh"
+      ],
+      "people": [
+        "Jonah",
+        "Yahweh"
+      ],
+      "events": [
+        "Jonah prays inside the fish"
+      ]
+    },
+    {
+      "verses": "10",
+      "about": "Yahweh speaks to the fish, and it vomits Jonah out onto dry land.",
+      "themes": [
+        "God commands creation",
+        "deliverance",
+        "a second chance"
+      ],
+      "people": [
+        "Yahweh",
+        "Jonah"
+      ],
+      "events": [
+        "the fish spits Jonah onto land"
+      ]
+    }
+  ]
+}

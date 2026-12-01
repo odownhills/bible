@@ -1,0 +1,28 @@
+{
+  "book": "Ezekiel",
+  "chapter": 30,
+  "summary": "The day of Yahweh is near for Egypt and its allies: Nebuchadnezzar will lay it waste city by city, and Yahweh breaks Pharaoh's arms while strengthening the arms of Babylon's king.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "Wail, the day of Yahweh is near, a day of cloud for the nations; the sword comes on Egypt, and Cush, Put, Lud and her allies fall with her.",
+      "themes": ["the day of Yahweh", "judgment on Egypt", "wailing", "the sword", "allies fall together", "messengers in ships", "terror"],
+      "people": ["Yahweh", "Ezekiel"],
+      "events": []
+    },
+    {
+      "verses": "10-19",
+      "about": "Yahweh will end Egypt's multitude by Nebuchadnezzar, dry up the Nile, destroy the idols of Memphis, and bring fire and judgment on Pathros, Zoan, Thebes, Pelusium and Tahpanhes.",
+      "themes": ["Nebuchadnezzar", "judgment on Egypt", "destroying idols", "the Nile dried up", "list of cities", "captivity", "God raises up a conqueror", "fire from God"],
+      "people": ["Yahweh", "Nebuchadnezzar"],
+      "events": []
+    },
+    {
+      "verses": "20-26",
+      "about": "In the eleventh year: Yahweh has broken Pharaoh's arm and will break both, put his sword in Babylon's king's hand, and scatter Egypt among the nations.",
+      "themes": ["broken arm", "Pharaoh", "strength from God", "God uses a foreign king", "scattered among the nations", "knowing that I am Yahweh"],
+      "people": ["Yahweh", "Pharaoh king of Egypt", "the king of Babylon"],
+      "events": []
+    }
+  ]
+}
