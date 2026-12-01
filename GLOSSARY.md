@@ -2696,3 +2696,70 @@ closed. Close calls go in the chapter's decision log instead.
 - tseva'ot of Israel (6:26; 7:4; 12:17, 41, 51) "armies": al-tsiv'otam "by their armies".
 - hu Aharon uMosheh asher (6:26) "This is the Aaron and Moses to whom"; hu Mosheh we'Aharon (6:27) "this Moses and Aaron".
 - Names: Libni, Shimei, Amram, Izhar, Hebron (the man; the same spelling as the city), Uzziel, Mahli, Mushi, Jochebed, Nepheg, Zichri, Mishael, Elzaphan, Sithri, Elisheba, Amminadab, Nahshon, Nadab, Abihu, Eleazar, Ithamar, Assir, Elkanah, Abiasaph, Putiel, Phinehas. Gershon (6:16), as at Gen 46:11, is not Gershom (2:22). Already published and spelled the same: Enoch, Pallu, Hezron, Carmi, Jemuel, Jamin, Ohad, Jachin, Zohar, Shaul, Kohath, Merari (Gen 46:9-11), Korah (Jude 11).
+
+## Settled in Exodus 7
+- navi (7:1) "prophet". natan with two objects (7:1) "make", as at Gen 17:5: netattikha elohim lefar'oh "I have made you God to Pharaoh", with no "as" (4:16 has one in the Hebrew).
+- hiqshah lev (7:3) "harden the heart", as the Exodus 4 line planned; hirbah of signs and portents (7:3) "multiply". natan yad be- (7:4) "put one's hand on"; natah yad al (7:5, 19) "stretch out one's hand over".
+- Mitsrayim with a plural suffix (7:5 mittokham) "Egypt ... their midst", as at 6:6; of the people with a plural verb (7:18, 21, 24) "Egypt", "all Egypt".
+- asah ken (7:6, 10, 11, 20, 22; 8:7, 18) "do so". natan mofet (7:9; Deut 13:1) "give a portent".
+- tannin of what the staff becomes (7:9, 10, 12) "serpent" [alt at 7:9: a sea monster] (decision log, call: clear), kept distinct from nachash "snake" (4:3; 7:15); "sea monster" stays at Gen 1:21 and Job 7:12.
+- mekhashshefim (7:11; 22:18; Deut 18:10) "sorcerers". lahatim (7:11) and latim (7:22; 8:7, 18) both "secret arts", read as two forms of one word (the root of ballat "secretly"); the first is also the spelling of "flame" (Gen 3:24), which is not noted.
+- bala (7:12) "swallow". chazaq lev (7:13, 22; 8:19; 9:35) "the heart was strong", as planned; kaved lev (7:14) "the heart is heavy".
+- nehpakh le- (7:15, 17, 20) "be turned into". hikkah of the water and the Nile (7:17, 20, 25) "strike", as at 2:11; herim be- of the staff (7:20) "raise".
+- dagah (7:18, 21) "fish" (a collective, plural in English). ba'ash (7:18, 21; 8:14; 16:20) "stink". nil'ah with an infinitive (7:18; Gen 19:11) "grow weary trying to".
+- ye'orim (7:19; 8:5) "Nile channels": the plural of ye'or "the Nile". agam (7:19; 8:5) "pool": it shares its English with kolymbethra. miqweh mayim (7:19) "gathering of waters", the word of Gen 1:10.
+- etsim wa'avanim (7:19) "the wood and the stone" [alt: the trees and the stones] (decision log, call: clear); "vessels" is not supplied.
+- shit lev le- (7:23) "take to heart". nimla of days (7:25) "be completed".
+
+## Settled in Exodus 8
+- tsefardea (8:2-13; Ps 78:45; 105:30) "frog"; the collective singular (8:6) "the frogs", as dagah "fish" at 7:18.
+- nagaf (8:2; 12:23, 27) "plague" (verb), so that it is not heard as hikkah "strike" (8:16, 17); it shares its English with nega (11:1), and maggefah (9:14) is for that chapter.
+- gevul of a whole country (8:2; 10:4, 14, 19) "territory".
+- chadar mishkav (8:3; 2 Sam 4:7; 2 Kgs 6:12) "bedroom", with mittah beside it "bed"; tannur "oven"; mish'eret (8:3; 12:34) "kneading bowl".
+- alah be- of the frogs (8:4) "come up on"; he'elah al (8:5, 7) "bring up onto".
+- he'tir el (8:8, 29, 30; 9:28; 10:17, 18) "plead with", as at Job 22:27; he'tir le- of those it is for (8:9) and he'tir be'ad (8:28) "plead for". hesir (8:8) "remove" and sur min (8:11, 29, 31) "depart from": the echo between the two is not shown.
+- hitpa'er al (8:9) "take the honor over": the verb is "glorify oneself over" (Judg 7:2; Isa 10:15), here Moses giving Pharaoh the choice of the time; "honor" as tif'eret at Judg 4:9. lematay, lemachar (8:9, 10) "for when", "For tomorrow"; lemachar of when a thing happens (8:23) "Tomorrow".
+- hikhrit min (8:9) "cut off from", karat as at 4:25. nish'ar (8:9, 11, 31) "be left". kidvar (8:10, 13, 31) "according to the word of": Moses acts on Pharaoh's word and Yahweh on Moses's.
+- chatserot (8:13) "courtyards": the plural used of courts (27:9; Ps 84:2); "village" stays for chatserim (Gen 25:16). met min (8:13) "die off from".
+- chomarim chomarim (8:14) "in heaps and heaps", with tsavar "heap up" as listed.
+- rewachah (8:15) "relief". hikhbid et-libbo (8:15, 32; 9:34) "make one's heart heavy", as the Exodus 4 line planned.
+- kinnim, kinnam (8:16, 17, 18; Ps 105:31) "gnats" [alt at 8:16: lice] (decision log, call: close). afar ha'arets (8:16, 17) "the dust of the earth", as at Gen 13:16, though erets is "land" in the rest of the chapter.
+- ba'adam uvabbehemah (8:17, 18; 9:9, 10, 19, 22, 25; 12:12) "on humans and on beasts", leaving "livestock" for miqneh (9:3).
+- etsba Elohim (8:19; 31:18; Deut 9:10) "the finger of God" [alt at 8:19: the finger of a god] (decision log, call: ask).
+- arov (8:21-31; Ps 78:45; 105:31) "the swarm": the word stands only of this plague and does not name the creature, and the English leaves it as open; it shares its English with sharats (8:3). arov kaved (8:24) "a heavy swarm", kaved as of the heart. hishliach be- (8:21) "send on", as shillach be- at Job 20:23, heard beside shillach "send out" in the same verse.
+- hiflah with an object (8:22) "set apart"; with ben (9:4; 11:7) it is to be "make a distinction between". amad al of a people and its land (8:22) "stand on". beqerev ha'arets (8:22) "in the midst of the land", as at Gen 45:6.
+- pedut (8:23; Ps 111:9; 130:7) "redemption" [alt at 8:23: a distinction] (decision log, call: close); it shares its English with ga'al "redeem" (6:6), and padah (13:13) is for that chapter.
+- nakhon (8:26) "right". to'avat Mitsrayim (8:26) "a detestable thing to Egypt", as at Gen 46:34. saqal (8:26; 17:4; 19:13) "stone" (verb).
+- harcheq lo tarchiqu lalekhet (8:28) "you must certainly not go far": hirchiq of travelers as at Gen 44:4. hetel with no object (8:29) "fool us", with "us" supplied; lo hosif with it "not ... again".
+
+## Settled in Exodus 9
+- hayah be- of the hand of Yahweh (9:3) "be on"; hoyah (the participle, only here) with hinneh "is going to be", as hinneh with a participle at 8:2.
+- baqar beside tson (9:3) "the cattle" and "the flocks"; miqneh stays "herds" all through the chapter (9:3-7, 19-21).
+- hiflah ben (9:4; 11:7) "make a distinction between", as the Exodus 8 line planned; davar (9:4) "a thing", heard with haddavar hazzeh "this thing" (9:5, 6).
+- sim mo'ed (9:5) "set a time".
+- lo met echad (9:6) "not one died"; lo met ad-echad (9:7) "not even one had died".
+- wayyikhbad lev (9:7) "the heart was heavy", as kaved lev at 7:14.
+- melo chofnayim (9:8; Lev 16:12) "both hands full": the word is the two cupped hands. piach (9:8, 10; only here) "soot"; piach kivshan "soot from a furnace", kivshan as at Gen 19:28.
+- hashamaymah, al-hashamayim of a thing thrown or a hand stretched upward (9:8, 10, 22, 23; 10:21, 22) "toward the sky".
+- avaq (9:9; Deut 28:24) "fine dust", kept distinct from afar "dust" (8:16).
+- shechin (9:9-11) "boils", as at Job 2:7; parach of a skin disease (9:9, 10; Lev 13:12) "break out" ("bud" stays of plants); ava'bu'ot (9:9, 10; only here) "blisters": shechin poreach ava'bu'ot "boils breaking out in blisters", shechin ava'bu'ot poreach "blistering boils breaking out".
+- maggefah (9:14) "plague" (noun), the noun of nagaf "plague" (8:2), as the Exodus 8 notes planned; it shares its English with nega (11:1).
+- ha'arets with no country named, of what Yahweh claims (9:14, 16, 29) "the earth", as at 19:5; of where the plague falls (9:5) "the land".
+- ki attah with a perfect of what could have happened (9:15) "For by now ... could have", as at Job 3:13. nikchad min (9:15) "be wiped out from", kept distinct from nikhrat "be cut off".
+- he'emid with a person as its object (9:16) "keep standing" [alt: raise up] (decision log, call: ask); her'ah with two objects (9:16) "show" [alt, the old Greek: show my power in you] (decision log, call: clear). koach "power". sapper shem (9:16) "recount the name", sipper as listed; an infinitive with no subject is put in the passive ("so that my name may be recounted").
+- histolel be- (9:17; only here) "set oneself up against".
+- barad (9:18-34; 10:5, 12, 15) "hail", as at Job 38:22; himtir barad "rain hail", himtir with an object as at Gen 19:24; barad kaved me'od "a very heavy hail".
+- he'ez (9:19; Isa 10:31; Jer 4:6; 6:1) "bring to safety". ne'esaf habbaytah (9:19) "be gathered into the house".
+- eved of the servants of Pharaoh's servants (9:20, 21) "servants", the same English as avde far'oh in the same verse. henis (9:20) "make flee".
+- sim lev el (9:21) "take to heart", the same English as shit lev le- (7:23).
+- esev hassadeh (9:22, 25; 10:15) "plant of the field"; ets hassadeh (9:25) "tree of the field".
+- qolot of a storm (9:23, 28, 29, 33, 34; 19:16; 20:18) "thunder": it shares its English with ra'am; natan qolot (9:23) "give thunder"; qolot Elohim (9:28) "God's thunder".
+- hitlaqqach of fire (9:24; Ezek 1:4) "flash".
+- me'adam we'ad-behemah (9:25; 12:12) "from humans to beasts". shibber (the piel; 9:25) "shatter", beside shavar "break".
+- hatstsaddiq set against haresha'im (9:27) "the one in the right", "the ones in the wrong", as the Exodus 2 line planned; tsaddiq stays "righteous" elsewhere.
+- rav min with an infinitive (9:28) "there has been enough of", rav as at Gen 45:28. lo hosif la'amod (9:28) "not stay any longer".
+- paras kappayim el (9:29, 33) "spread out one's palms to", as at Job 11:13.
+- terem with an imperfect (9:30; 10:7) "not yet"; yare mippene (9:30) "be afraid of", as at Deut 5:5, beside yare et "fear" (9:20).
+- pishtah "flax"; se'orah "barley"; chittah "wheat"; kussemet (9:32; Isa 28:25; Ezek 4:9) "spelt". aviv of grain (9:31; Lev 2:14) "in the ear": what the month of the same name is to be called (13:4) is for that chapter. giv'ol (9:31; only here) "in bud". afilot (9:32; only here) "late crops".
+- hosif lachato (9:34) "sin again".
+- dibber beyad (9:35; Lev 10:11; Num 16:40) "speak through": the idiom is translated by its meaning ("send by the hand of" stays at 4:13, where a thing is carried).
