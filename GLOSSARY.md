@@ -2645,3 +2645,54 @@ closed. Close calls go in the chapter's decision log instead.
 - wehayah ki (3:21) "and it will happen that when". reqam (3:21) "empty-handed", as at Gen 31:42.
 - sha'al min with an object (3:22; 11:2; 12:35) "ask ... for" (not "borrow"). shekhenah (3:22) "neighbor": it shares its English with rea. garat bayit (3:22) "the woman staying in her house", gur as listed. kele-kesef ukhle zahav (3:22; 11:2; 12:35) "articles of silver and articles of gold"; semalot "cloaks", as at Gen 9:23.
 - nitstsel (the piel of the verb of "rescue"; 3:22; 12:36) "strip", leaving "plunder" for bazaz and "spoil" for shalal.
+
+## Settled in Exodus 4
+- he'emin le- (4:1, 5, 8, 9, 31) "believe"; he'emin leqol ha'ot (4:8) "believe the voice of the sign"; harishon, ha'acharon of two signs (4:8) "the first", "the latter".
+- achaz be- (4:4) "seize", as at Job 21:6; hecheziq be- of the snake (4:4) "take hold of", as at Gen 19:16; kaf beside yad (4:4) "palm".
+- cheq (4:6, 7) "the fold of one's garment": where a hand or a thing is put into it (Prov 6:27; 16:33); "bosom" is not plain English, and "arms" stays where a person is given into it (Gen 16:5). hevi and heshiv of the hand "put into", "return to"; hotsi "bring out", as listed.
+- metsora, metsora'at (4:6; Num 12:10; 2 Kgs 5:27) "leprous": metsora'at kashaleg "leprous, like snow", with no "white" added. What tsara'at is to be called in Leviticus 13-14 (it is also in cloth and houses) is for those chapters.
+- yabbashah and yabbeshet (4:9) both "the dry land", two forms of one word, as at Gen 1:9.
+- bi Adonay (4:10, 13) "Please, Lord". ish devarim (4:10) "a man of words". gam mittemol gam mishshilshom (4:10) "neither in the past": the idiom ("yesterday and the day before") is translated by its meaning. kevad peh ukhevad lashon (4:10) "heavy of mouth and heavy of tongue": kaved "heavy" is kept, the word said of Pharaoh's heart (7:14; 8:15).
+- illem "mute"; cheresh "deaf"; piqqeach "seeing"; iwwer "blind" (4:11). sim of what God makes a person (4:11) "make".
+- shalach beyad (4:13) "send by the hand of". dabber yedabber (4:14) "can certainly speak". hayah le- ... lefeh, lelohim (4:16; compare 7:1) "be as a mouth for", "be as God for".
+- Yeter (4:18) "Jether", as the Hebrew spells it there, beside Yitro "Jethro", with one bracketed note at 4:18.
+- biqqesh nefesh (4:19) "seek the life of"; biqqesh with hemit (4:24) "seek to put to death", so that the two are heard together (2:15 has "tried to kill").
+- matteh ha'elohim (4:20; 17:9) "the staff of God".
+- mofet (4:21; 7:3, 9; 11:9, 10) "portent", kept distinct from ot "sign" and nifla'ot "wonders" (3:20).
+- chizzeq lev (4:21; 9:12; 10:20, 27; 11:10; 14:4, 8, 17) "strengthen the heart": chizzeq as at Job 4:3, heard with yad chazaqah "a strong hand" (3:19); chazaq lev (7:13) is to be "the heart was strong". "Harden" is left for hiqshah (7:3) and "heavy" for kaved, hikhbid (7:14; 8:15), so that the three stay distinct.
+- koh amar YHWH (4:22; 5:1 and onward) "This is what Yahweh says", as koh amar at Gen 32:4 and 45:9. beni vekhori (4:22) "my son, my firstborn". me'en (4:23; 7:14; 8:2) "refuse". hinneh anokhi horeg (4:23) "Look, I am going to kill", as at Gen 6:13.
+- malon (4:24) "lodging place", as at Gen 42:27. tsor (4:25) "flint". karat of a foreskin (4:25) "cut off", the word of Gen 17:14. higgia le- (4:25) "touch (it) to". chatan damim (4:25, 26) "a bridegroom of blood": chatan of a husband "bridegroom" (the same English as nymphios), beside "son-in-law" (Gen 19:12). rafah min (4:26) "let go of", as hirpah. mulot (4:26; only here) "circumcision".
+- qadad with hishtachawah (4:31; 12:27) "bow one's head and bow down", as at Gen 24:26.
+- Names: Aharon "Aaron"; hallewi (4:14) "the Levite".
+
+## Settled in Exodus 5
+- chagag (5:1) "hold a festival"; chag (10:9) "festival", leaving "feast" for mishteh.
+- paga with be- of the weapon (5:3) and paga et of people met on the way (5:20) both "come upon", so that the two are heard together.
+- dever (5:3; 9:3, 15) "pestilence", leaving "plague" for nega (11:1).
+- hifria min (5:4) "let loose from", the root of 32:25. hishbit min (5:5) "make cease from", shavat as listed.
+- shoter (5:6-19; Num 11:16; Deut 1:15; 16:18) "officer", leaving "official" and "chief" for sar and "taskmaster" for noges; shoterav (5:6, 10) "their officers", the people's.
+- kitmol shilshom, temol shilshom (5:7, 8, 14) "as before", "before": the idiom is translated by its meaning, as at 4:10.
+- qoshesh (5:7, 12) "gather"; qash "stubble" and teven "straw", as listed.
+- matkonet (5:8) "number"; token (5:18) "tally"; choq of work that is set (5:14) "quota". Three words, kept distinct.
+- gara (5:8, 11, 19) "reduce". nirpim (5:8, 17) "slack", the root of hirpah "let go of". sha'ah be- (5:9) "look to", sha'ah as at Gen 4:4. divre-sheqer (5:9) "lying words".
+- uts with no object (5:13) "press". devar-yom beyomo (5:13, 19; 16:4) "each day's amount on its day".
+- hukkah (5:14, 16) "be struck", hikkah as at 2:11.
+- ra'ah al (5:21) "look on". hiv'ish et-reach be'ene (5:21) "make (someone's) smell foul in the eyes of": the picture is kept. latet cherev beyad "give a sword into the hand of".
+- hera le- (5:22, 23) "do harm to", as at Gen 43:6. lammah zeh (5:22) "Why is it that". me'az with a perfect (5:23) "from the time". hatstsel lo hitstsalta (5:23) "you have certainly not rescued", the infinitive as at 3:7.
+
+## Settled in Exodus 6
+- noda (the niphal of yada; 6:3) "make oneself known": ushemi YHWH lo noda'ti lahem "but by my name Yahweh I did not make myself known to them" [alt: and by my name Yahweh did I not make myself known to them?] (decision log, call: ask). be'El Shadday "as God Almighty".
+- erets megurehem asher-garu bah (6:4) "the land of their stay, in which they stayed": megurim as at Gen 17:8 ("the land where you are staying"), reworded because the relative clause follows.
+- ga'al of Yahweh and Israel (6:6; 15:13) "redeem", as at Gen 48:16.
+- bizroa netuyah (6:6) "with an outstretched arm", natah as listed. shefatim (6:6; 7:4; 12:12; Num 33:4) "acts of judgment", kept distinct from mishpatim "judgments".
+- laqach li le'am (6:7) "take as my people", like laqach li le'ishah (Gen 12:19); hayah le- lelohim "be God to", as at Gen 17:8. hammotsi (6:7) "who brings you out".
+- nasa yad of an oath (6:8; Num 14:30; Deut 32:40; Ezek 20:5) "lift one's hand": nasa "lift", as with the face, the head and the voice; herim yad (Gen 14:22) stays "raise one's hand". The picture is kept.
+- morashah (6:8; Deut 33:4) "possession", beside yarash "take possession of"; achuzzah stays "holding".
+- qotser ruach (6:9; only here) "impatience" [alt: shortness of breath] (decision log, call: clear), as qatsar ruach (Job 21:4).
+- aral sefatayim (6:12, 30) "uncircumcised of lips": the picture is kept, like "heavy of mouth" (4:10). shama with a suffix (6:12) "hear", shama el (6:9, 12, 30) "listen to".
+- tsiwwah with el of those the command is for (6:13) "give a command for".
+- rashe bet-avotam (6:14) "the heads of their fathers' houses"; rashe avot (6:25) "the heads of the fathers", as short as the Hebrew. letoledotam "according to their generations"; lemishpechotam "according to their families". hallewi (6:19) and halwiyyim (6:25) both "the Levites"; haqqorchi "the Korahites".
+- dodah (6:20; Lev 18:14) "aunt": the word is a father's sister or an uncle's wife. yalad le- of a wife "bear (him)".
+- tseva'ot of Israel (6:26; 7:4; 12:17, 41, 51) "armies": al-tsiv'otam "by their armies".
+- hu Aharon uMosheh asher (6:26) "This is the Aaron and Moses to whom"; hu Mosheh we'Aharon (6:27) "this Moses and Aaron".
+- Names: Libni, Shimei, Amram, Izhar, Hebron (the man; the same spelling as the city), Uzziel, Mahli, Mushi, Jochebed, Nepheg, Zichri, Mishael, Elzaphan, Sithri, Elisheba, Amminadab, Nahshon, Nadab, Abihu, Eleazar, Ithamar, Assir, Elkanah, Abiasaph, Putiel, Phinehas. Gershon (6:16), as at Gen 46:11, is not Gershom (2:22). Already published and spelled the same: Enoch, Pallu, Hezron, Carmi, Jemuel, Jamin, Ohad, Jachin, Zohar, Shaul, Kohath, Merari (Gen 46:9-11), Korah (Jude 11).
