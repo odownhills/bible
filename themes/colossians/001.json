@@ -1,0 +1,23 @@
+{
+  "book": "Colossians",
+  "chapter": 1,
+  "summary": "Paul thanks God for the Colossians' faith, prays they walk worthy of the Lord, praises the Son as image of God, creator and reconciler of all things, and speaks of his own labor for the revealed mystery.",
+  "sections": [
+    {"verses": "1-8", "about": "Paul and Timothy greet the saints at Colossae and thank God for their faith and love, from the hope in heaven they heard in the gospel taught by Epaphras.",
+     "themes": ["greeting in a letter", "thanksgiving", "faith, hope and love", "hope laid up in heaven", "the gospel bears fruit", "a faithful coworker"],
+     "people": ["Paul", "Timothy", "Epaphras", "God the Father", "the Lord Jesus Christ"],
+     "events": []},
+    {"verses": "9-14", "about": "Paul prays they be filled with knowledge of God's will, walk worthy of the Lord, endure with joy, and thank the Father who rescued them into his Son's kingdom.",
+     "themes": ["prayer for believers", "knowledge of God's will", "walking worthy of the Lord", "bearing fruit", "endurance", "inheritance of the saints", "light and darkness", "rescued from darkness", "the kingdom of the Son", "forgiveness of sins"],
+     "people": ["Paul", "God the Father", "the Son"],
+     "events": []},
+    {"verses": "15-23", "about": "The Son is the image of the invisible God, firstborn of creation, in whom all things were made and hold together, head of the church, reconciling all through his cross.",
+     "themes": ["image of God", "firstborn of creation", "all things created through Christ", "Christ above all powers", "Christ the head of the church", "firstborn from the dead", "the fullness of God", "reconciliation", "peace through the cross", "holy and blameless", "continuing in the faith"],
+     "people": ["the Son", "God", "Paul"],
+     "events": []},
+    {"verses": "24-29", "about": "Paul rejoices in suffering for the church and serves the mystery hidden for ages, now revealed among the nations: Christ in you, the hope of glory.",
+     "themes": ["rejoicing in suffering", "suffering for the church", "the mystery revealed", "the nations included", "Christ in you", "hope of glory", "teaching", "maturity", "laboring by God's power"],
+     "people": ["Paul", "God", "Christ"],
+     "events": []}
+  ]
+}
