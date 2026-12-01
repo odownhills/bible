@@ -16,8 +16,8 @@
      self.addEventListener('install',function(){self.skipWaiting()});
      self.addEventListener('activate',function(e){e.waitUntil(self.registration.unregister())});
 */
-var VERSION = "b8db47c4";
-var PRECACHE = ["./", "offline.html", "history/", "offline.js?v=db99b678", "manifest.json", "genesis/", "exodus/", "deuteronomy/", "job/", "john/", "1-john/", "jude/", "read.js?v=0bfc7da0", "tv.js?v=5823c4b5", "history.js?v=5552b4f2"];   // the home page, the offline page and the current scripts
+var VERSION = "06647cd4";
+var PRECACHE = ["./", "offline.html", "history/", "offline.js?v=db99b678", "manifest.json", "genesis/", "exodus/", "deuteronomy/", "job/", "john/", "1-john/", "jude/", "read.js?v=4dea4530", "tv.js?v=37c49863", "history.js?v=5552b4f2"];   // the home page, the offline page and the current scripts
 var PAGES = 'pages', ASSETS = 'assets', SAVED = 'saved';
 var WAIT = 4000;   // how long a page waits for the site before its kept copy is used
 
@@ -141,7 +141,8 @@ function once(req) {   // a script or font that never changes under its address
 
 // A saved recording or picture, from the copy; the audio player asks for pieces of a recording.
 function saved(req) {
-  return caches.open(SAVED).then(function (c) { return c.match(req.url, { ignoreSearch: true }); }).then(function (r) {
+  // (a store that cannot be read is no reason to fail: the site is asked instead)
+  return caches.open(SAVED).then(function (c) { return c.match(req.url, { ignoreSearch: true }); }, function () { return null; }).then(function (r) {
     if (!r) return fetch(req);
     var range = req.headers.get('range');
     if (!range) return r;
