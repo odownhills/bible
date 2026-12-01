@@ -1,0 +1,75 @@
+{
+  "book": "1 Kings",
+  "chapter": 17,
+  "summary": "Elijah announces a drought to Ahab; ravens feed him at the brook Cherith, a widow of Zarephath's flour and oil do not run out, and he prays her dead son back to life.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "Elijah swears to Ahab there will be no dew or rain except at his word; Yahweh hides him by the brook Cherith, where ravens bring him food.",
+      "themes": [
+        "drought",
+        "a prophet confronts a king",
+        "God provides",
+        "ravens",
+        "hiding",
+        "obedience",
+        "by the word of Yahweh"
+      ],
+      "people": [
+        "Elijah",
+        "Ahab",
+        "Yahweh"
+      ],
+      "events": [
+        "Elijah announces the drought",
+        "ravens feed Elijah"
+      ]
+    },
+    {
+      "verses": "8-16",
+      "about": "Yahweh sends Elijah to a widow in Sidonian Zarephath with only a handful of flour; she feeds him first, and her flour and oil do not run out.",
+      "themes": [
+        "widows",
+        "famine",
+        "God provides",
+        "faith",
+        "do not be afraid",
+        "generosity",
+        "hospitality",
+        "a foreigner helped by God",
+        "a miracle of supply"
+      ],
+      "people": [
+        "Elijah",
+        "the widow of Zarephath",
+        "Yahweh"
+      ],
+      "events": [
+        "the widow's flour and oil do not run out"
+      ]
+    },
+    {
+      "verses": "17-24",
+      "about": "The widow's son dies and she blames Elijah; he cries to Yahweh and stretches over the boy, the child lives, and she knows Yahweh's word in him is true.",
+      "themes": [
+        "death of a child",
+        "raising the dead",
+        "crying out to God",
+        "answered prayer",
+        "guilt remembered",
+        "a man of God",
+        "the word of God is true",
+        "grief of a mother"
+      ],
+      "people": [
+        "Elijah",
+        "the widow of Zarephath",
+        "her son",
+        "Yahweh"
+      ],
+      "events": [
+        "Elijah raises the widow's son"
+      ]
+    }
+  ]
+}

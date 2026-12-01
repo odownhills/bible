@@ -1,0 +1,84 @@
+{
+  "book": "1 Kings",
+  "chapter": 4,
+  "summary": "A list of Solomon's officials and twelve district governors, the plenty and peace of Israel under his wide rule, his daily provisions and horses, and his wisdom greater than all men's.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "The names of Solomon's chief officials: priest, secretaries, recorder, commander of the army, priests, the officer over governors, the king's friend, the steward and the man over forced labor.",
+      "themes": [
+        "officials of the king",
+        "list of names",
+        "priests",
+        "forced labor",
+        "government"
+      ],
+      "people": [
+        "Solomon",
+        "Azariah",
+        "Jehoshaphat",
+        "Benaiah",
+        "Zadok",
+        "Abiathar",
+        "Adoniram"
+      ],
+      "events": []
+    },
+    {
+      "verses": "7-19",
+      "about": "Twelve governors over Israel, each providing for the king's household one month a year, with their districts named.",
+      "themes": [
+        "district governors",
+        "list of names",
+        "taxation",
+        "providing for the king",
+        "the twelve tribes"
+      ],
+      "people": [
+        "Solomon",
+        "Ben-hur",
+        "Baana",
+        "Ahimaaz",
+        "Geber"
+      ],
+      "events": []
+    },
+    {
+      "verses": "20-28",
+      "about": "Judah and Israel are as many as the sand, eating and rejoicing; Solomon rules from the River to Egypt in peace, with vast provisions and horses.",
+      "themes": [
+        "as many as the sand",
+        "joy",
+        "peace",
+        "safety",
+        "under his vine and fig tree",
+        "abundance",
+        "tribute from nations",
+        "horses and chariots",
+        "promise of many descendants"
+      ],
+      "people": [
+        "Solomon"
+      ],
+      "events": []
+    },
+    {
+      "verses": "29-34",
+      "about": "God gives Solomon wisdom beyond the people of the east and Egypt; he speaks proverbs and songs about trees and animals, and all nations come to hear.",
+      "themes": [
+        "wisdom",
+        "wisdom as God's gift",
+        "proverbs",
+        "songs",
+        "knowledge of nature",
+        "fame among the nations",
+        "kings come to hear"
+      ],
+      "people": [
+        "God",
+        "Solomon"
+      ],
+      "events": []
+    }
+  ]
+}
