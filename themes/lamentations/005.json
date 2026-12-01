@@ -1,0 +1,21 @@
+{
+  "book": "Lamentations",
+  "chapter": 5,
+  "summary": "The people pray for Yahweh to remember their disgrace under foreign rule, confess their sin, affirm that he reigns forever, and ask him to restore them, unless he has utterly rejected them.",
+  "sections": [
+    {
+      "verses": "1-18",
+      "about": "Remember, Yahweh, our disgrace: our inheritance went to strangers, we are orphans, buy our own water, bear our fathers' sins; women are raped, joy turned to mourning, foxes roam Zion.",
+      "themes": ["remember us", "communal lament", "loss of inheritance", "orphans and widows", "sins of the fathers", "slavery", "famine", "rape", "joy turned to mourning", "confession of wrong", "Zion desolate"],
+      "people": ["Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "19-22",
+      "about": "You, Yahweh, reign forever; why forget us so long; bring us back to you and renew our days as of old, unless you have utterly rejected us.",
+      "themes": ["Yahweh is king", "God's throne forever", "feeling forgotten by God", "restoration", "turn us back", "rejected by God", "how long"],
+      "people": ["Yahweh"],
+      "events": []
+    }
+  ]
+}

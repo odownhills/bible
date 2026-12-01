@@ -1,0 +1,28 @@
+{
+  "book": "Ezekiel",
+  "chapter": 10,
+  "summary": "The man in linen takes burning coals from among the cherubim to scatter over the city, and Yahweh's glory leaves the temple threshold, rises on the cherubim with their wheels, and stops at the east gate.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "Above the cherubim is a sapphire throne; the man in linen takes coals of fire from between the cherubim to scatter over the city; the glory fills the temple court.",
+      "themes": ["the throne of God", "cherubim", "coals of fire", "judgment by fire", "a man clothed in linen", "glory of God", "the cloud", "the voice of God"],
+      "people": ["the man clothed in linen", "a cherub", "God Almighty"],
+      "events": ["coals scattered over Jerusalem"]
+    },
+    {
+      "verses": "9-17",
+      "about": "Four wheels gleaming like beryl, a wheel within a wheel, stand beside the cherubim, full of eyes; each cherub has four faces; these are the creatures seen at Chebar.",
+      "themes": ["wheels within wheels", "cherubim", "four faces", "eyes all around", "the living creatures", "the spirit in the wheels"],
+      "people": ["the cherubim"],
+      "events": []
+    },
+    {
+      "verses": "18-22",
+      "about": "The glory of Yahweh leaves the temple threshold and stands over the cherubim; they rise with their wheels and stop at the east gate of Yahweh's house.",
+      "themes": ["the glory departs", "God leaves the temple", "cherubim", "the east gate", "the God of Israel"],
+      "people": ["the glory of Yahweh", "the cherubim", "Ezekiel"],
+      "events": ["the glory leaves the temple threshold"]
+    }
+  ]
+}

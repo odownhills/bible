@@ -1,0 +1,28 @@
+{
+  "book": "Lamentations",
+  "chapter": 1,
+  "summary": "An alphabetic lament over Jerusalem, sitting alone like a widow with no one to comfort her; the poet and Zion herself confess that Yahweh afflicted her for her rebellion and ask him to see.",
+  "sections": [
+    {
+      "verses": "1-11",
+      "about": "The city sits alone like a widow, weeping with no comforter; Judah is exiled, for Yahweh afflicted her for her many transgressions; nations entered her sanctuary.",
+      "themes": ["lament", "an acrostic poem", "Jerusalem as a widow", "no one to comfort", "weeping", "exile", "sin brings suffering", "the temple defiled", "famine", "shame", "betrayal by friends"],
+      "people": ["Yahweh", "daughter Zion", "Jerusalem"],
+      "events": ["the fall of Jerusalem"]
+    },
+    {
+      "verses": "12-17",
+      "about": "Zion speaks: is any pain like mine, inflicted by Yahweh in his fierce anger; he bound my sins as a yoke and trod Judah like a winepress.",
+      "themes": ["lament", "suffering", "anger of God", "God as enemy", "the yoke of sin", "the winepress", "no one to comfort", "tears"],
+      "people": ["Zion", "the Lord", "Yahweh"],
+      "events": []
+    },
+    {
+      "verses": "18-22",
+      "about": "Yahweh is righteous, for I rebelled against his word; my lovers deceived me; see my distress, Yahweh, and do to my gloating enemies as you did to me.",
+      "themes": ["God is righteous", "confession of wrong", "rebellion against God", "false allies", "crying out to God", "enemies rejoice", "a plea for justice", "grief"],
+      "people": ["Zion", "Yahweh"],
+      "events": []
+    }
+  ]
+}
