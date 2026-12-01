@@ -108,8 +108,9 @@ Addresses are `Book C:V-V` with book names from `data/books.json`, or `Surah S:V
 ## The theme index
 A one-time pass gives every chapter of the Bible a short record of what it is about, so that a topic study
 can find passages that never use the topic's words (Obay, 2026-11-28: "let's start doing this"). It is a
-finding aid, never evidence and never shown to readers: every passage it finds is still read in the original
-before it goes into a study. It is written by Opus at medium effort (Obay: "all the work for search can be
+finding aid, never evidence: every passage it finds is still read in the original before it goes into a study.
+Readers reach it through the search box on the Topics page (Obay, 2026-11-30), which lists each passage with its
+one-line `about` and tells them to read the passage itself (`topics/themes.json`, built by `scripts/study.py`). It is written by Opus at medium effort (Obay: "all the work for search can be
 opus").
 
 One file per chapter, `themes/<book-slug>/<NNN>.json`:
