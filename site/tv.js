@@ -375,8 +375,8 @@ function build(){
 
   // while casting, this audio stays silent and the TV's own state drives the screen (castPaused())
   audio.addEventListener('play',function(){ if(N.busy){ audio.pause(); return; } if(!S.ready||C.on)return; stage.classList.remove('tv-paused'); icons(); loop(); awake(true); poke(); });
-  audio.addEventListener('pause',function(){ if(!S.ready||C.on||N.busy)return; stage.classList.add('tv-paused'); icons(); awake(false); if(!audio.ended){ savePos(true); poke(); } });
-  audio.addEventListener('timeupdate',function(){ if(!S.ready||C.on)return; paint(); mark(); savePos(false); famCheck(); });
+  audio.addEventListener('pause',function(){ heard(); if(!S.ready||C.on||N.busy)return; stage.classList.add('tv-paused'); icons(); awake(false); if(!audio.ended){ savePos(true); poke(); } });
+  audio.addEventListener('timeupdate',function(){ if(!S.ready||C.on)return; paint(); mark(); savePos(false); famCheck(); heard(); });
   audio.addEventListener('seeked',function(){ if(!S.ready)return; paint(); mark(); if(RECV) poke(); famCheck(); });
   audio.addEventListener('ratechange',posState);
   audio.addEventListener('ended',ended);
@@ -504,7 +504,7 @@ function fail(why){ S.ready=false; cover(why==='unknown'||why==='noaudio'?why:'e
 function load(id,o){
   var mine=++S.serial; o=o||{};
   if(S.ready) savePos(true);
-  S.ready=false; S.id=id; S.drag=false; hush(); clearTimeout(S.famT); S.famNow=false; stage.classList.remove('tv-famplain');
+  S.ready=false; S.id=id; S.drag=false; S.castMax=0; hush(); clearTimeout(S.famT); S.famNow=false; stage.classList.remove('tv-famplain');
   if(!RECV){ try{ audio.pause(); }catch(e){} }   // on the TV's page the Cast framework runs the audio
   S.scene=S.card=S.word=-1; S.verse=-2; cap.classList.add('tv-out'); cover(null); toast(null); spin(true);
   stage.classList.add('tv-paused'); ui(false); stage.classList.remove('tv-idle');
@@ -810,9 +810,19 @@ function ended(){
   if(!S.ready)return; S.ended=true;
   if(RECV){   // the TV goes on to the next in its list by itself; at the end of the list, the closing card
     var mine=S.serial; setTimeout(function(){ if(mine===S.serial&&S.ended&&audio.paused) cover('end'); },5000); return; }
+  logged(false);
   var done=get('listenDone',{}),pos=get('listenPos',{}); done[S.me.id]=1; delete pos[S.me.id]; put('listenDone',done); put('listenPos',pos);
   if(S.next){ load(S.next.id,{play:true,auto:true}); return; }
   awake(false); cover('end');
+}
+/* the listening log (scripts/history.js): a chapter played to its end, with when and how */
+function heard(){ if(win.PlayLog&&S.ready&&S.me&&!RECV&&!C.on) win.PlayLog.tick(S.me.id,audio.currentTime,!audio.paused); }
+function logged(tv){
+  if(!win.PlayLog||!S.me||RECV)return;
+  var dur=isFinite(audio.duration)?audio.duration:(S.me.duration||0),f=famOf(),skipped=0;
+  if(f) f.forEach(function(r){ if(r.t) skipped+=Math.max(0,(r.t[1]==null?dur:r.t[1])-r.t[0]); });
+  // on a TV this phone does not hear it: the TV reaching the end of it is enough (castMedia())
+  win.PlayLog.done({id:S.me.id,label:name(S.me),url:S.me.url,how:'watch',dur:dur,skipped:skipped,tv:tv,force:tv});
 }
 function savePos(force){
   if(!S.ready||!S.me)return; var now=Date.now(); if(!force&&now-S.saved<4000)return; S.saved=now;
@@ -892,7 +902,7 @@ function castClick(){
   // Chrome's own list of the TVs on this Wi-Fi
   try{ var p=C.ctx.requestSession(); if(p&&p.then) p.then(noop,function(){ C.asked=0; }); }catch(e){ C.asked=0; }
 }
-function castTime(){ if(!C.player)return; C.t0=C.player.currentTime||0; C.at=Date.now(); }
+function castTime(){ if(!C.player)return; C.t0=C.player.currentTime||0; C.at=Date.now(); if(C.id&&C.id===S.id) S.castMax=Math.max(S.castMax||0,C.t0); }
 function castNow(){ var t=C.t0+(C.run?(Date.now()-C.at)/1000:0); return t<0?0:t; }
 function castId(){
   // which of this site's chapters the TV is playing: from the details sent with it, else from its address
@@ -942,6 +952,8 @@ function castMedia(){
   var id=castId();
   // just sent: the TV still names the one before until the new one has loaded
   if(C.want&&id){ if(id===C.want) C.want=null; else if(Date.now()-C.sent<6000)return; }
+  // the TV went on by itself from this one to the next after reaching its end: it was watched (the listening log)
+  if(S.open&&S.ready&&S.me&&id&&id!==S.id&&S.next&&id===S.next.id&&isFinite(audio.duration)&&(S.castMax||0)>=audio.duration-20) logged(true);
   C.id=id; castTime();
   if(!S.open)return;
   if(id&&id!==S.id) load(id,{follow:true});   // the TV went on to the next one

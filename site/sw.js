@@ -16,8 +16,8 @@
      self.addEventListener('install',function(){self.skipWaiting()});
      self.addEventListener('activate',function(e){e.waitUntil(self.registration.unregister())});
 */
-var VERSION = "dba722e6";
-var PRECACHE = ["./", "offline.html", "offline.js?v=db99b678", "manifest.json", "genesis/", "deuteronomy/", "job/", "john/", "1-john/", "jude/", "read.js?v=dde1f244", "tv.js?v=b332610d"];   // the home page, the offline page and the current scripts
+var VERSION = "35a54fce";
+var PRECACHE = ["./", "offline.html", "history/", "offline.js?v=db99b678", "manifest.json", "genesis/", "deuteronomy/", "job/", "john/", "1-john/", "jude/", "read.js?v=0bfc7da0", "tv.js?v=5823c4b5", "history.js?v=5552b4f2"];   // the home page, the offline page and the current scripts
 var PAGES = 'pages', ASSETS = 'assets', SAVED = 'saved';
 var WAIT = 4000;   // how long a page waits for the site before its kept copy is used
 

@@ -118,6 +118,16 @@ body.lr .toast{bottom:calc(10.5rem + env(safe-area-inset-bottom,0px))}
 .top span{display:flex;gap:1.4rem}
 .btn.tv{background:var(--shade);color:var(--heading);border-color:var(--accent)}
 .btn.tv svg{width:1.15em;height:1.15em;vertical-align:-.2em;margin-right:.4em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.heard-line{font-family:var(--sans);font-size:.8rem;color:var(--text-soft);margin:-1.1rem 0 1.6rem}
+.heard-line a{color:var(--accent)}
+.grid a.was-heard{position:relative;border-color:var(--accent)}
+.grid a span.heard{display:inline;padding:0;border:0;border-radius:0;background:none;color:var(--accent);font-family:var(--sans)}
+.grid.ch a.was-heard{background:var(--shade)}
+.grid.ch a span.heard{position:absolute;top:3px;right:6px;font-size:.6rem;line-height:1}
+.grid:not(.ch) a span.heard{display:block;margin-top:.25rem;font-size:.72rem}
+.tvh a .heard{font-size:.72rem;color:var(--accent);font-family:var(--sans)}
+.tvh a .heard{position:absolute;top:.4rem;left:.4rem;margin:0;padding:.1rem .45rem;border-radius:999px;background:rgba(23,18,35,.85);border:1px solid var(--accent);z-index:1}
+.tvh a.was-heard{position:relative}
 @font-face{font-family:"Quran Text";src:url(https://quran.odownhills.workers.dev/fonts/scheherazade-new-arabic.woff2) format("woff2");font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF}
 @font-face{font-family:"Arabic Text";src:url(https://quran.odownhills.workers.dev/fonts/noto-naskh-arabic-400.woff2) format("woff2");font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF}
 
@@ -159,7 +169,7 @@ h2.grp span{color:var(--text-soft);font-weight:400;letter-spacing:.06em}
 .snote{font-family:var(--sans);font-size:.82rem;color:var(--text-soft);background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:.55rem .8rem;margin:.8rem 0}
 </style></head>
 <body><div class="wrap">
-<nav class="top"><a href="../?home">Books</a><span><a href="../watch/">Watch</a><a href="../listen/">Listen</a><a class="find" href="../search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a></span></nav>
+<nav class="top"><a href="../?home">Books</a><span><a href="../watch/">Watch</a><a href="../listen/">Listen</a><a class="find" href="../search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a><a class="find" href="../history/" aria-label="History" title="History"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"/><path d="M3.5 3.5V7H7"/><path d="M12 7.6V12l3 2"/></svg></a></span></nav>
 <h1>Search</h1>
 <form class="sf" id="sf" role="search" action="./" method="get">
 <input id="q" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
@@ -178,4 +188,4 @@ Typing in Arabic searches the Quran's Arabic, every surah, with or without vowel
 <script id="search-config" type="application/json">{"home":"bible","sites":[{"base":"https://bible.odownhills.workers.dev","id":"bible","name":"Bible"},{"base":"https://quran.odownhills.workers.dev","id":"quran","name":"Quran"}]}</script>
 <script src="search.js?v=cc00a575" defer></script>
 <footer>An original translation from the Hebrew and Greek.</footer>
-</div><script src="../offline.js?v=db99b678" defer></script></body></html>
+</div><script src="../offline.js?v=db99b678" defer></script><script src="../history.js?v=5552b4f2" defer></script></body></html>

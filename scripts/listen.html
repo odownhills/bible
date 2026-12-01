@@ -17,6 +17,7 @@
 .rows button:active{background:var(--panel)}
 .rows .ix{width:1.6rem;color:var(--num);font-size:.85rem;text-align:right;font-variant-numeric:tabular-nums;flex:none}
 .rows .nm{flex:1;min-width:0}
+.rows .hd{color:var(--accent);font-size:.8rem;flex:none}
 .rows .du{color:var(--text-soft);font-size:.82rem;font-variant-numeric:tabular-nums;flex:none}
 .rows .cur .nm{color:var(--accent);font-weight:600}
 .rows .cur .ix{color:var(--accent)}
@@ -162,11 +163,12 @@ function posState(){
   try{navigator.mediaSession.setPositionState({duration:audio.duration,playbackRate:audio.playbackRate,position:Math.min(audio.currentTime,audio.duration)});}catch(e){}
 }
 function rows(){
-  var c=list[i],slug=$('book').value,h='';
+  var c=list[i],slug=$('book').value,h='',heard={};
+  get('playLog',[]).forEach(function(e){ heard[e.id]=(heard[e.id]||0)+1; });   // the listening log (scripts/history.js)
   list.forEach(function(x,k){ if(x.slug!==slug)return;
     var p=pos[x.id]&&x.duration?Math.min(100,pos[x.id]/x.duration*100):0;
     h+='<li><button data-k="'+k+'" class="'+(k===i?'cur':(done[x.id]?'done':''))+'"><span class="ix">'+x.chapter+'</span><span class="nm">'+name(x)+
-       (p&&k!==i?'<span class="bar"><i style="width:'+p+'%"></i></span>':'')+'</span><span class="du">'+(x.audio?(x.duration?fmt(x.duration):''):'phone voice')+'</span></button></li>';
+       (p&&k!==i?'<span class="bar"><i style="width:'+p+'%"></i></span>':'')+'</span>'+(heard[x.id]?'<span class="hd" title="Heard '+heard[x.id]+(heard[x.id]>1?' times':' time')+'">✓'+(heard[x.id]>1?heard[x.id]:'')+'</span>':'')+'<span class="du">'+(x.audio?(x.duration?fmt(x.duration):''):'phone voice')+'</span></button></li>';
   });
   $('rows').innerHTML=h;
 }
@@ -232,8 +234,16 @@ function whole(c){
     (function(q){ if(q) q.then(function(u){ if(u.indexOf('blob:')===0) URL.revokeObjectURL(u); }); })(blobs[old]); delete blobs[old]; }
   return pr;
 }
+function heard(){ var c=list[i]; if(window.PlayLog&&c&&!busy) PlayLog.tick(c.id,audio.currentTime,!audio.paused); }   // the listening log (scripts/history.js)
+function logged(c){
+  // a chapter played to its end goes in the listening log; what Story only skipped is not asked to be heard
+  if(!window.PlayLog||!c)return;
+  var dur=mode==='audio'&&isFinite(audio.duration)?audio.duration:0,f=famOf(c),skipped=0;
+  if(f&&dur) f.forEach(function(r){ if(r.t) skipped+=Math.max(0,(r.t[1]==null?dur:r.t[1])-r.t[0]); });
+  PlayLog.done({id:c.id,label:name(c),url:c.url,how:'listen',dur:dur,skipped:skipped});
+}
 function ended(){
-  var c=list[i]; done[c.id]=1; put('listenDone',done); delete pos[c.id]; put('listenPos',pos);
+  var c=list[i]; logged(c); done[c.id]=1; put('listenDone',done); delete pos[c.id]; put('listenPos',pos);
   if(stopAtEnd){ stopAtEnd=false; $('sleep').value='0'; want=false; setIcon(); rows(); return; }
   if(i+1<list.length) load(i+1,true); else { want=false; setIcon(); rows(); $('sub').textContent='You are all caught up'; }
 }
@@ -257,12 +267,12 @@ function prev(){
   var k=i-1; while(k>0&&wholeSkip(list[k])) k--;   // back past a chapter that is only a family list
   if(k>=0){ delete pos[list[k].id]; load(k,want||N.busy); }
 }
-audio.addEventListener('timeupdate',function(){ if(mode!=='audio')return; paint(audio.currentTime,audio.duration); savePos(false); famCheck(); });
+audio.addEventListener('timeupdate',function(){ if(mode!=='audio')return; paint(audio.currentTime,audio.duration); savePos(false); famCheck(); heard(); });
 audio.addEventListener('seeked',famCheck); audio.addEventListener('ratechange',famCheck);
 audio.addEventListener('durationchange',function(){ if(mode==='audio'){ paint(audio.currentTime,audio.duration); posState(); } });
 audio.addEventListener('ended',function(){ if(mode==='audio') ended(); });
 audio.addEventListener('play',function(){ if(N.busy){ audio.pause(); return; } want=true; setIcon(); posState(); famCheck(); });
-audio.addEventListener('pause',function(){ if(N.busy)return; if(!busy&&mode==='audio'&&!audio.ended&&audio.readyState>0&&!audio.seeking){ want=false; setIcon(); savePos(true); rows(); } });
+audio.addEventListener('pause',function(){ heard(); if(N.busy)return; if(!busy&&mode==='audio'&&!audio.ended&&audio.readyState>0&&!audio.seeking){ want=false; setIcon(); savePos(true); rows(); } });
 audio.addEventListener('ratechange',posState);
 audio.addEventListener('error',function(){ if(mode==='audio'&&audio.getAttribute('src')){ want=false; setIcon(); $('note').hidden=false; $('note').textContent='This recording could not be loaded. Check your connection and press play again.'; } });
 seek.addEventListener('input',function(){ dragging=true; paint(mode==='audio'?audio.currentTime:si,mode==='audio'?audio.duration:sents.length); });

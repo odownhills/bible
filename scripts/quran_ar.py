@@ -290,9 +290,9 @@ def pill(here, en_href, ar_href, attrs=""):
 
 
 def nav(here_en):
-    """The top bar of an Arabic page: Surahs, Watch, Listen, Search, and the switch."""
-    return ('<a href="./">Surahs</a><span><a href="watch.html">Watch</a><a href="listen.html">Listen</a>%s%s</span>'
-            % (search.nav_link("../"), here_en))
+    """The top bar of an Arabic page: Surahs, Watch, Listen, Search, History, and the switch."""
+    return ('<a href="./">Surahs</a><span><a href="watch.html">Watch</a><a href="listen.html">Listen</a>%s%s%s</span>'
+            % (search.nav_link("../"), search.history_link("../"), here_en))
 
 
 def sections(n, verses, named):

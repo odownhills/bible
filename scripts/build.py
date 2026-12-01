@@ -192,6 +192,64 @@ if WORK == "quran":   # the line above a part's title that names its surah; the 
     CSS += (".top span{gap:1rem}\n@media (max-width:400px){.top{letter-spacing:.02em}.top span{gap:.55rem!important}}\n"
             "@media (max-width:340px){.top{gap:.35rem;font-size:.7rem;letter-spacing:0}.top span{gap:.4rem!important}"
             ".top .lang a,.top .lang b{padding:.1rem .3rem!important}}\n")
+    # with the History button too (2026-11-30): smaller and closer still on a phone, so the switch is not cut off
+    CSS += ("@media (max-width:440px){.top{font-size:.7rem!important;letter-spacing:0!important;gap:.4rem!important}"
+            ".top span{gap:.5rem!important}.top .lang a,.top .lang b{padding:.1rem .35rem!important}"
+            ".top .find svg{width:1.1rem;height:1.1rem}}\n"
+            "@media (max-width:340px){.top span{gap:.35rem!important}.top{font-size:.66rem!important}"
+            ".top .find svg{width:1rem;height:1rem}}\n")
+
+# The listening log's marks (scripts/history.js): a check on the chapters already heard, and a line under a chapter's
+# buttons saying how many times and when last
+CSS += """.heard-line{font-family:var(--sans);font-size:.8rem;color:var(--text-soft);margin:-1.1rem 0 1.6rem}
+.heard-line a{color:var(--accent)}
+.grid a.was-heard{position:relative;border-color:var(--accent)}
+.grid a span.heard{display:inline;padding:0;border:0;border-radius:0;background:none;color:var(--accent);font-family:var(--sans)}
+.grid.ch a.was-heard{background:var(--shade)}
+.grid.ch a span.heard{position:absolute;top:3px;right:6px;font-size:.6rem;line-height:1}
+.grid:not(.ch) a span.heard{display:block;margin-top:.25rem;font-size:.72rem}
+.tvh a .heard{font-size:.72rem;color:var(--accent);font-family:var(--sans)}
+.tvh a .heard{position:absolute;top:.4rem;left:.4rem;margin:0;padding:.1rem .45rem;border-radius:999px;background:rgba(23,18,35,.85);border:1px solid var(--accent);z-index:1}
+.tvh a.was-heard{position:relative}
+"""
+# the History page (history/)
+HISTORY_CSS = """.hist .eyebrow{font-family:var(--sans);color:var(--text-soft);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;margin:0}
+.next-card{background:var(--shade);border:1px solid var(--rule);border-radius:14px;padding:1rem 1.1rem 1.1rem;margin:0 0 1rem}
+.next-card h2{font-family:var(--serif);color:var(--heading);font-weight:normal;font-size:1.6rem;line-height:1.25;margin:.2rem 0 .3rem}
+.next-card .sub{margin:0 0 .9rem}
+.btns{display:flex;flex-wrap:wrap;gap:.5rem;margin:0}
+.gap{font-family:var(--sans);font-size:.85rem;color:var(--text-soft);margin:1rem 0 0;padding-top:.8rem;border-top:1px solid var(--rule)}
+.bk{margin:0 0 1.4rem}
+.bk-h{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--sans);margin:0 0 .5rem}
+.bk-h b{color:var(--text);font-weight:600;font-size:.95rem}
+.bk-h small{color:var(--text-soft);font-size:.78rem}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.6rem,1fr));gap:.4rem}
+.chip-c{position:relative;font-family:var(--sans);font-size:.85rem;color:var(--num);background:transparent;border:1px solid var(--rule);border-radius:8px;padding:.55rem 0;cursor:pointer;min-height:40px}
+.chip-c.on{color:var(--bg);background:var(--accent);border-color:var(--accent);font-weight:600}
+.chip-c.quiet{opacity:.55}
+.chip-c.sel{outline:2px solid var(--heading);outline-offset:2px}
+.chip-c i{position:absolute;top:-6px;right:-5px;font-style:normal;font-size:.62rem;line-height:1;min-width:1rem;padding:.15rem .25rem;border-radius:999px;background:var(--heading);color:var(--bg)}
+.detail{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:.9rem 1rem 1rem;margin:.7rem 0 0;font-family:var(--sans)}
+.detail[hidden]{display:none}
+.det-h{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;margin:0 0 .5rem}
+.det-h b{font-family:var(--serif);color:var(--heading);font-weight:normal;font-size:1.25rem}
+.det-h span{color:var(--text-soft);font-size:.85rem}
+.ptimes{list-style:none;margin:0 0 .9rem;padding:0}
+.ptimes li{display:flex;align-items:center;gap:.6rem;padding:.5rem 0;border-bottom:1px solid var(--rule);font-size:.9rem}
+.ptimes li span{flex:1;color:var(--text)}
+.ptimes li small{color:var(--text-soft);font-size:.8rem}
+.ptimes .x{background:none;border:0;color:var(--num);font-size:.8rem;padding:.3rem .4rem;cursor:pointer}
+.hand{margin:.8rem 0 0}
+.linkish{background:none;border:0;padding:0;font:inherit;font-size:.8rem;color:var(--text-soft);text-decoration:underline;cursor:pointer}
+.day{font-family:var(--sans);color:var(--text-soft);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;margin:1.1rem 0 .3rem}
+.plays{list-style:none;margin:0;padding:0;font-family:var(--sans)}
+.plays li{display:flex;align-items:baseline;gap:.6rem;padding:.55rem 0;border-bottom:1px solid var(--rule);font-size:.92rem}
+.plays li a{flex:1;color:var(--text);text-decoration:none;min-width:0}
+.plays li span{color:var(--text-soft);font-size:.8rem}
+.plays li time{color:var(--num);font-size:.8rem;font-variant-numeric:tabular-nums;min-width:4.2rem;text-align:right}
+#h-more{margin-top:1rem}
+#h-msg{margin:.8rem 0 0;min-height:1.2em}
+"""
 
 
 def esc(s):
@@ -322,13 +380,14 @@ def parse(path):
 
 LANG_TAG = ""   # the language switch's script on the Quran site (scripts/lang.js), set in main()
 OFFLINE_TAG = ""   # offline reading on every page (scripts/offline.js and scripts/sw.js), set in main()
+HISTORY_TAG = ""   # the listening log on every page (scripts/history.js), set in main()
 
 
 def page(title, body, depth, tail="", css="", lang="", nav=None, footer=None):
     """A whole page. lang: the Quran site's English | Arabic switch for this page (quran_ar.pill()).
     nav, footer: the top bar's contents and the footer line in place of the usual ones (the Arabic pages have their own)."""
     up = "../" * depth
-    links = '<a href="%slisten/">Listen</a>%s' % (up, search.nav_link(up))
+    links = '<a href="%slisten/">Listen</a>%s%s' % (up, search.nav_link(up), search.history_link(up))
     if TV:
         links = '<span><a href="%swatch/">Watch</a>%s%s</span>' % (up, links, lang)
     if nav is None:
@@ -337,6 +396,8 @@ def page(title, body, depth, tail="", css="", lang="", nav=None, footer=None):
         tail += LANG_TAG % up
     if OFFLINE_TAG:
         tail += OFFLINE_TAG % up
+    if HISTORY_TAG:
+        tail += HISTORY_TAG % up
     return """<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -634,7 +695,13 @@ def main():
                 tv_js = tv_js.replace(a, z)
         open(os.path.join(OUT, "tv.js"), "w", encoding="utf-8").write(tv_js)
         tv_tag = '<script src="../tv.js?v=%s" defer></script>' % hashlib.sha1(tv_js.encode("utf-8")).hexdigest()[:8]
-    global LANG_TAG, OFFLINE_TAG
+    global LANG_TAG, OFFLINE_TAG, HISTORY_TAG
+    # The listening log (Obay, 2026-11-30): every chapter played to its end, with when and how (scripts/history.js).
+    # Loaded before the players, which write to it.
+    hist_js = open(os.path.join(ROOT, "scripts", "history.js"), encoding="utf-8").read()
+    open(os.path.join(OUT, "history.js"), "w", encoding="utf-8").write(hist_js)
+    hist_tag = "history.js?v=%s" % hashlib.sha1(hist_js.encode("utf-8")).hexdigest()[:8]
+    HISTORY_TAG = '<script src="%%s%s" defer></script>' % hist_tag
     # Offline reading (Obay, 2026-11-26): every page opened is kept on the reader's device and opens with no
     # connection; a chapter's recording and Watch pictures are kept when the reader presses "Save for offline".
     off_js = open(os.path.join(ROOT, "scripts", "offline.js"), encoding="utf-8").read()
@@ -920,8 +987,25 @@ if(s&&s.url&&(!nav||nav.type==='navigate')&&!inside&&!/[?&]home/.test(location.s
         "slots": quran_ar.slots if WORK == "quran" else None,
         "page": lambda body, css: page("Search", body, 1, "", css,
                                        lang=quran_ar.pill("en", "", "../ar/") if WORK == "quran" else "")})
-    offline(off_tag, [read_tag, tv_tag, LANG_TAG])
+    history_page()
+    offline(off_tag, [read_tag, tv_tag, LANG_TAG, HISTORY_TAG])
     print("Built %d %ss into %s/" % (len(chapters), UNIT, os.path.basename(OUT)))
+
+
+def history_page():
+    """history/: what was heard and when, what to play next, and saving the log to a file (scripts/history.js fills it)."""
+    if WORK == "quran":
+        lists, names = "manifest-en.json manifest-ar.json", {"en": "Surahs in English", "ar": "Surahs in Arabic"}
+    else:
+        lists, names = "manifest.json", {}
+    body = ('<div class="hist"><h1>History</h1><p class="sub">Every %s you play to the end in Watch, Listen or Listen + Read, '
+            'with the date and time. Kept on this device.</p><div id="hist" data-lists="%s" data-names="%s">'
+            '<p class="sub">Loading&hellip;</p></div></div>' % ("surah" if WORK == "quran" else "chapter", lists,
+                                                                    esc(json.dumps(names))))
+    os.makedirs(os.path.join(OUT, "history"), exist_ok=True)
+    open(os.path.join(OUT, "history", "index.html"), "w", encoding="utf-8").write(
+        page("History", body, 1, "", HISTORY_CSS,
+             lang=quran_ar.pill("en", "", "../ar/") if WORK == "quran" else ""))
 
 
 def offline(off_tag, tags):
@@ -935,7 +1019,7 @@ def offline(off_tag, tags):
     # It is given in place of a page at any address, so its links start from the top of the site.
     html_ = page("Offline", body, 0).replace("<head>", '<head><base href="/"><meta name="robots" content="noindex">', 1)
     open(os.path.join(OUT, "offline.html"), "w", encoding="utf-8").write(html_)
-    keep = ["./", "offline.html", off_tag] + lists.split()
+    keep = ["./", "offline.html", "history/", off_tag] + lists.split()
     if WORK == "bible":   # the books' lists of chapters, so the home page's books open with no connection
         keep += [b["slug"] + "/" for b in BOOKS if os.path.exists(os.path.join(OUT, b["slug"], "index.html"))]
     keep += [m.group(1) for t in tags if t for m in [re.search(r'src="(?:\.\./|%s)?([^"]+)"', t)] if m]
