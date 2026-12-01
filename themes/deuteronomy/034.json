@@ -1,0 +1,86 @@
+{
+  "book": "Deuteronomy",
+  "chapter": 34,
+  "summary": "Moses climbs Nebo, sees the whole land, and dies in Moab at Yahweh's word; Yahweh buries him in an unknown place; Joshua, full of wisdom, leads; no prophet arose like Moses.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Moses climbs Mount Nebo and Yahweh shows him all the land, saying, This is the land I swore to the fathers; you have seen it but will not cross.",
+      "themes": [
+        "Mount Nebo",
+        "seeing the land from afar",
+        "promise of the land",
+        "oath of God",
+        "a leader barred from the land",
+        "God keeps his word"
+      ],
+      "people": [
+        "Moses",
+        "Yahweh"
+      ],
+      "events": [
+        "Yahweh shows Moses the land"
+      ]
+    },
+    {
+      "verses": "5-8",
+      "about": "Moses the servant of Yahweh dies in Moab at Yahweh's word, aged 120, his eyes undimmed; no one knows his grave; Israel weeps thirty days.",
+      "themes": [
+        "death of Moses",
+        "servant of Yahweh",
+        "by the word of Yahweh",
+        "burial",
+        "an unknown grave",
+        "old age",
+        "strength in old age",
+        "mourning",
+        "thirty days"
+      ],
+      "people": [
+        "Moses",
+        "Yahweh",
+        "the Israelites"
+      ],
+      "events": [
+        "Moses dies",
+        "Israel mourns Moses"
+      ]
+    },
+    {
+      "verses": "9",
+      "about": "Joshua son of Nun is full of the spirit of wisdom because Moses laid hands on him, and Israel listens to him.",
+      "themes": [
+        "succession",
+        "spirit of wisdom",
+        "laying on of hands",
+        "obedience",
+        "doing all God commanded"
+      ],
+      "people": [
+        "Joshua",
+        "Moses",
+        "the Israelites"
+      ],
+      "events": [
+        "Joshua succeeds Moses"
+      ]
+    },
+    {
+      "verses": "10-12",
+      "about": "No prophet like Moses has arisen in Israel, whom Yahweh knew face to face, for all the signs and wonders and the mighty hand he showed in Egypt.",
+      "themes": [
+        "a prophet like Moses",
+        "face to face with God",
+        "signs and wonders",
+        "a strong hand",
+        "the plagues of Egypt",
+        "none like Moses"
+      ],
+      "people": [
+        "Moses",
+        "Yahweh"
+      ],
+      "events": []
+    }
+  ]
+}

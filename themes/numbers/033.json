@@ -1,0 +1,99 @@
+{
+  "book": "Numbers",
+  "chapter": 33,
+  "summary": "Moses writes down Israel's stages from Egypt to the plains of Moab; Yahweh commands them to drive out the land's people, destroy their images and divide the land by lot, or those left will trouble them.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "Moses writes the stages by Yahweh's word: Israel left Rameses with a high hand while Egypt buried its firstborn, for Yahweh judged their gods.",
+      "themes": [
+        "journey",
+        "writing down history",
+        "out of Egypt",
+        "a high hand",
+        "death of the firstborn",
+        "judgment on Egypt's gods",
+        "remembering the exodus",
+        "by the word of Yahweh"
+      ],
+      "people": [
+        "Moses",
+        "Aaron",
+        "Yahweh"
+      ],
+      "events": [
+        "Israel leaves Rameses"
+      ]
+    },
+    {
+      "verses": "5-37",
+      "about": "The list of camps from Rameses through the sea, Marah, Elim, Rephidim without water, Sinai, the graves of craving, and on to Kadesh and Mount Hor.",
+      "themes": [
+        "journey",
+        "wilderness wanderings",
+        "list of places",
+        "wells and water",
+        "thirst",
+        "Mount Sinai",
+        "God leads his people",
+        "craving"
+      ],
+      "people": [],
+      "events": [
+        "crossing through the sea"
+      ]
+    },
+    {
+      "verses": "38-40",
+      "about": "Aaron goes up Mount Hor at Yahweh's word and dies there at 123, in the fortieth year; the king of Arad hears Israel is coming.",
+      "themes": [
+        "death of Aaron",
+        "old age",
+        "by the word of Yahweh",
+        "the fortieth year"
+      ],
+      "people": [
+        "Aaron",
+        "Yahweh",
+        "the king of Arad"
+      ],
+      "events": [
+        "Aaron dies on Mount Hor"
+      ]
+    },
+    {
+      "verses": "41-49",
+      "about": "The last camps from Mount Hor around Edom and Moab to the plains of Moab by the Jordan near Jericho.",
+      "themes": [
+        "journey",
+        "list of places",
+        "the plains of Moab",
+        "near the end of the journey"
+      ],
+      "people": [],
+      "events": []
+    },
+    {
+      "verses": "50-56",
+      "about": "Yahweh tells Israel to drive out the land's people, destroy their images and high places, and divide it by lot; any left will be thorns in their eyes.",
+      "themes": [
+        "conquest",
+        "driving out the nations",
+        "destroying idols",
+        "high places",
+        "inheritance",
+        "dividing the land by lot",
+        "thorns in your sides",
+        "warning before judgment",
+        "God gives the land"
+      ],
+      "people": [
+        "Yahweh",
+        "Moses"
+      ],
+      "events": [
+        "the command to clear the land"
+      ]
+    }
+  ]
+}

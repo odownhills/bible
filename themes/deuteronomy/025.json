@@ -1,0 +1,104 @@
+{
+  "book": "Deuteronomy",
+  "chapter": 25,
+  "summary": "Beatings limited to forty; an ox treading grain is not muzzled; a brother raises a name for his dead brother or is shamed; honest weights; Israel must blot out the memory of Amalek.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "Judges declare the righteous righteous and the wicked guilty; a guilty man may be beaten, but not more than forty strokes, lest your brother be degraded.",
+      "themes": [
+        "justice",
+        "judges",
+        "punishment fits the crime",
+        "limits on punishment",
+        "dignity of the guilty",
+        "righteous and wicked"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "4",
+      "about": "Do not muzzle an ox while it treads grain.",
+      "themes": [
+        "care for animals",
+        "a worker deserves his food",
+        "kindness to working animals"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "5-10",
+      "about": "If a man dies without a son, his brother marries the widow to carry on his name; if he refuses, she pulls off his sandal and spits before the elders.",
+      "themes": [
+        "levirate marriage",
+        "raising a name for the dead",
+        "duty to a brother",
+        "a refusal to help",
+        "elders",
+        "shame",
+        "sandal removed",
+        "the widow",
+        "name not blotted out"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "11-12",
+      "about": "A wife who seizes the genitals of the man fighting her husband has her hand cut off, without pity.",
+      "themes": [
+        "fighting",
+        "modesty",
+        "no pity",
+        "punishment"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "13-16",
+      "about": "Keep no differing weights or measures, large and small, but full and just ones, so that your days are long; whoever deals unjustly is an abomination to Yahweh.",
+      "themes": [
+        "honest weights",
+        "honesty",
+        "dishonest trade",
+        "abomination",
+        "long lives",
+        "justice"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "17-19",
+      "about": "Remember what Amalek did on the way from Egypt, striking the weary stragglers without fearing God; when Yahweh gives rest, blot out the memory of Amalek.",
+      "themes": [
+        "Amalek",
+        "remember and do not forget",
+        "attacking the weak",
+        "fear of God",
+        "rest from enemies",
+        "blotting out a memory",
+        "war"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": [
+        "Amalek attacks Israel on the way"
+      ]
+    }
+  ]
+}

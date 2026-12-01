@@ -1,0 +1,64 @@
+{
+  "book": "Deuteronomy",
+  "chapter": 20,
+  "summary": "Laws of war: do not fear, for Yahweh fights for Israel; some men are sent home; distant cities are offered peace, the nearby nations devoted to destruction; fruit trees are spared in a siege.",
+  "sections": [
+    {
+      "verses": "1-9",
+      "about": "Do not fear a greater army, for Yahweh goes with you; the priest encourages the people, and officers send home the man with a new house, vineyard, bride, or fear.",
+      "themes": [
+        "war",
+        "do not be afraid",
+        "Yahweh fights for his people",
+        "God is with a person",
+        "God who brought them out",
+        "exemptions from war",
+        "a new house",
+        "an unmarried betrothed man",
+        "fear spreads to others",
+        "courage",
+        "officers"
+      ],
+      "people": [
+        "Moses",
+        "the priest",
+        "the officers"
+      ],
+      "events": []
+    },
+    {
+      "verses": "10-18",
+      "about": "Offer a distant city peace, else kill its males; but in the nations of the land leave nothing alive, lest they teach Israel their abominations.",
+      "themes": [
+        "war",
+        "offer of peace",
+        "forced labor",
+        "plunder",
+        "devoted to destruction",
+        "the nations of Canaan",
+        "abomination",
+        "learning the ways of the nations",
+        "no survivor left"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    },
+    {
+      "verses": "19-20",
+      "about": "In a long siege do not cut down fruit trees, for is the tree of the field a man? Only trees not for food may be cut for siege works.",
+      "themes": [
+        "siege",
+        "fruit trees",
+        "care for creation",
+        "limits in war",
+        "is the tree a man"
+      ],
+      "people": [
+        "Moses"
+      ],
+      "events": []
+    }
+  ]
+}
