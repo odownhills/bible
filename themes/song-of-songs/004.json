@@ -1,0 +1,28 @@
+{
+  "book": "Song of Songs",
+  "chapter": 4,
+  "summary": "The man praises his bride's beauty from head to breasts, calls her to come from Lebanon, and names her a locked garden, and she invites him into his garden.",
+  "sections": [
+    {
+      "verses": "1-7",
+      "about": "The man praises her eyes, hair, teeth, lips, temple, neck and breasts with images of flocks, pomegranates and David's tower; she is all beautiful, without flaw.",
+      "themes": ["praise of the beloved's beauty", "the body praised", "eyes like doves", "the tower of David", "without blemish", "the mountain of myrrh"],
+      "people": ["the man"],
+      "events": []
+    },
+    {
+      "verses": "8-15",
+      "about": "He calls his bride from Lebanon and the lions' dens; she has ravished his heart; her love is better than wine; she is a locked garden, a sealed spring.",
+      "themes": ["my sister, my bride", "a captured heart", "love better than wine", "fragrance", "a locked garden", "a sealed spring", "spices", "living water", "Lebanon"],
+      "people": ["the man", "the woman"],
+      "events": []
+    },
+    {
+      "verses": "16",
+      "about": "She calls the north and south winds to blow on her garden, and bids her beloved come into his garden and eat its choice fruit.",
+      "themes": ["invitation to the beloved", "the garden", "the wind", "fruit", "desire", "giving oneself"],
+      "people": ["the woman"],
+      "events": []
+    }
+  ]
+}

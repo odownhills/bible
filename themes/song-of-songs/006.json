@@ -1,0 +1,28 @@
+{
+  "book": "Song of Songs",
+  "chapter": 6,
+  "summary": "The woman says her beloved has gone to his garden and is hers, the man praises her as unique among queens, and the Shulammite is called to return.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "The daughters ask where her beloved has gone; she says he went down to his garden to graze and gather lilies; I am my beloved's and he is mine.",
+      "themes": ["searching for the beloved", "the garden", "belonging to each other", "my beloved is mine", "lilies"],
+      "people": ["the daughters of Jerusalem", "the woman"],
+      "events": []
+    },
+    {
+      "verses": "4-10",
+      "about": "The man calls her beautiful as Tirzah, awesome as bannered hosts; her eyes overwhelm him; among sixty queens she is the one, praised by queens and concubines.",
+      "themes": ["praise of the beloved's beauty", "awe at beauty", "the only one", "queens and concubines", "Tirzah and Jerusalem", "like the dawn, moon and sun", "praised by other women"],
+      "people": ["the man", "the queens", "the concubines", "the daughters"],
+      "events": []
+    },
+    {
+      "verses": "11-13",
+      "about": "A speaker went down to the nut garden to see if the vines bloomed and was set unawares among chariots; voices call the Shulammite to return, that they may look.",
+      "themes": ["the garden", "springtime", "carried away by desire", "return, return", "the Shulammite", "being looked at", "a dance"],
+      "people": ["the Shulammite"],
+      "events": []
+    }
+  ]
+}

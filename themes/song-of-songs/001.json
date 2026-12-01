@@ -1,0 +1,42 @@
+{
+  "book": "Song of Songs",
+  "chapter": 1,
+  "summary": "The woman longs for her lover's kisses and speaks of her sun-darkened skin, and she and the man trade praise of each other's beauty.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "The Song of Songs, Solomon's; the woman longs for his kisses, his love better than wine; the king brings her to his rooms, and the young women rejoice.",
+      "themes": ["love between a man and woman", "desire", "kisses", "love better than wine", "fragrance", "the king's chambers", "joy"],
+      "people": ["Solomon", "the woman", "the king", "the young women"],
+      "events": []
+    },
+    {
+      "verses": "5-6",
+      "about": "The woman tells the daughters of Jerusalem she is dark and lovely; the sun burned her while her angry brothers made her keep the vineyards.",
+      "themes": ["dark and lovely", "beauty", "being looked down on", "anger of brothers", "a woman's labor", "the vineyard", "her own vineyard neglected"],
+      "people": ["the woman", "the daughters of Jerusalem", "her mother's sons"],
+      "events": []
+    },
+    {
+      "verses": "7-8",
+      "about": "She asks the one she loves where he pastures his flock at noon; she is answered to follow the flock's tracks and graze her kids by the shepherds' tents.",
+      "themes": ["searching for the beloved", "a shepherd", "longing", "the one my soul loves", "fairest among women"],
+      "people": ["the woman", "the man"],
+      "events": []
+    },
+    {
+      "verses": "9-11",
+      "about": "The man compares her to a mare among Pharaoh's chariots, praises her cheeks and neck, and promises ornaments of gold with silver.",
+      "themes": ["praise of the beloved's beauty", "jewelry", "gold and silver", "a mare among chariots"],
+      "people": ["the man"],
+      "events": []
+    },
+    {
+      "verses": "12-17",
+      "about": "The woman says her beloved is a bag of myrrh between her breasts; each calls the other beautiful; their couch is green, their house beams cedar.",
+      "themes": ["fragrance", "myrrh", "mutual praise", "beauty", "eyes like doves", "the lovers' bed", "cedar"],
+      "people": ["the woman", "the man", "the king"],
+      "events": []
+    }
+  ]
+}

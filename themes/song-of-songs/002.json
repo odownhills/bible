@@ -1,0 +1,35 @@
+{
+  "book": "Song of Songs",
+  "chapter": 2,
+  "summary": "The lovers praise each other, the woman is lovesick and warns the daughters of Jerusalem not to stir up love, and her beloved calls her out into the spring.",
+  "sections": [
+    {
+      "verses": "1-3",
+      "about": "She calls herself a flower of Sharon, a lily of the valleys; he says she is a lily among thorns; she says he is an apple tree among the woods.",
+      "themes": ["mutual praise", "a lily among thorns", "an apple tree", "delight in the beloved", "his shade", "sweet fruit"],
+      "people": ["the woman", "the man"],
+      "events": []
+    },
+    {
+      "verses": "4-7",
+      "about": "He brought her to the house of wine, his banner over her love; she is sick with love; she makes the daughters of Jerusalem swear not to stir love early.",
+      "themes": ["lovesick", "the house of wine", "embrace", "do not awaken love", "an oath", "love has its time", "gazelles and does"],
+      "people": ["the woman", "the daughters of Jerusalem", "the man"],
+      "events": []
+    },
+    {
+      "verses": "8-14",
+      "about": "She hears her beloved leaping over the hills like a gazelle; he calls her to rise and come, for winter is past and flowers, figs and vines appear.",
+      "themes": ["the voice of the beloved", "a gazelle", "springtime", "winter is past", "arise and come away", "a dove in the rock", "let me hear your voice", "longing"],
+      "people": ["the woman", "the man"],
+      "events": ["the beloved calls her out in spring"]
+    },
+    {
+      "verses": "15-17",
+      "about": "Catch the little foxes that spoil the vineyards; she says my beloved is mine and I am his; she bids him turn like a gazelle till day breathes.",
+      "themes": ["little foxes", "vineyards in bloom", "belonging to each other", "my beloved is mine", "a gazelle", "until the day breaks"],
+      "people": ["the woman", "the man"],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "book": "Ecclesiastes",
+  "chapter": 12,
+  "summary": "Remember your Creator in youth before old age and death return dust to earth and spirit to God; the Teacher's words are goads, and the end is to fear God and keep his commands.",
+  "sections": [
+    {
+      "verses": "1-8",
+      "about": "Remember your Creator in youth, before the evil days when lights darken, the house's keepers tremble, the silver cord snaps, dust returns to earth and the spirit to God.",
+      "themes": ["remember your Creator", "youth", "old age", "the failing body", "approaching death", "return to dust", "the spirit returns to God", "mourning", "everything is vapor", "the eternal home"],
+      "people": ["God", "the Teacher"],
+      "events": []
+    },
+    {
+      "verses": "9-12",
+      "about": "The Teacher was wise, taught the people knowledge, weighed and arranged many proverbs, and wrote words of truth; the words of the wise are goads from one shepherd.",
+      "themes": ["teaching the people", "proverbs", "words of truth", "words of the wise", "goads and nails", "one shepherd", "too many books", "much study wearies"],
+      "people": ["the Teacher"],
+      "events": []
+    },
+    {
+      "verses": "13-14",
+      "about": "The end of the matter: fear God and keep his commands, for this is all of man; God will bring every deed to judgment, every hidden thing, good or evil.",
+      "themes": ["fear of God", "keeping God's commands", "the whole duty of man", "God will judge", "hidden sin", "judgment on every deed"],
+      "people": ["God"],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "book": "Song of Songs",
+  "chapter": 5,
+  "summary": "The man enters his garden; at night the woman is slow to open, her beloved is gone, the watchmen beat her, and she describes him to the daughters of Jerusalem.",
+  "sections": [
+    {
+      "verses": "1",
+      "about": "The man says he has come into his garden, his sister and bride, and gathered myrrh, eaten honey and drunk wine; friends are told to eat and drink.",
+      "themes": ["the garden", "my sister, my bride", "fulfilled desire", "wine and honey", "eat and drink", "a shared meal"],
+      "people": ["the man", "the friends"],
+      "events": []
+    },
+    {
+      "verses": "2-8",
+      "about": "She sleeps but her heart wakes; her beloved knocks; she delays, then opens, but he is gone; the watchmen strike her; she tells the daughters she is lovesick.",
+      "themes": ["the voice of the beloved", "hesitation", "a missed moment", "searching for the beloved", "no answer", "the watchmen", "violence against a woman", "lovesick", "night"],
+      "people": ["the woman", "the man", "the watchmen", "the daughters of Jerusalem"],
+      "events": ["the beloved knocks at night", "the watchmen beat the woman"]
+    },
+    {
+      "verses": "9-16",
+      "about": "The daughters ask what makes her beloved better than others; she praises his head, hair, eyes, cheeks, lips, arms, body and legs: he is altogether desirable.",
+      "themes": ["praise of the beloved's beauty", "the body praised", "gold and precious stones", "like the cedars of Lebanon", "altogether desirable", "my beloved and my friend", "outstanding among ten thousand"],
+      "people": ["the daughters of Jerusalem", "the woman"],
+      "events": []
+    }
+  ]
+}

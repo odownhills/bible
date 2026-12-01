@@ -1,0 +1,21 @@
+{
+  "book": "Song of Songs",
+  "chapter": 3,
+  "summary": "The woman seeks her beloved by night through the city until she finds him, and then Solomon's litter and guard come up from the wilderness on his wedding day.",
+  "sections": [
+    {
+      "verses": "1-5",
+      "about": "On her bed at night she sought the one her soul loves; she searched the city, asked the watchmen, found him, held him, and brought him to her mother's house.",
+      "themes": ["searching for the beloved", "the one my soul loves", "night", "the watchmen", "seeking and finding", "holding fast", "her mother's house", "do not awaken love"],
+      "people": ["the woman", "the watchmen", "the daughters of Jerusalem"],
+      "events": ["the woman searches the city at night"]
+    },
+    {
+      "verses": "6-11",
+      "about": "A voice asks who comes up from the wilderness perfumed with myrrh; it is Solomon's litter with sixty warriors; daughters of Zion, see the king crowned on his wedding day.",
+      "themes": ["a royal procession", "coming up from the wilderness", "myrrh and frankincense", "mighty warriors", "fear in the night", "craftsmanship", "a wedding", "a crown", "a mother crowns her son"],
+      "people": ["Solomon", "the daughters of Jerusalem", "the daughters of Zion", "Solomon's mother"],
+      "events": ["Solomon's wedding procession"]
+    }
+  ]
+}
