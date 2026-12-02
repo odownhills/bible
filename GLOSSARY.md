@@ -2882,3 +2882,27 @@ closed. Close calls go in the chapter's decision log instead.
 - horah with a thing as its object (15:25) "point out", leaving "show" for her'ah; ets of what is thrown into the water (15:25; 2 Kgs 6:6) "a piece of wood"; mataq of water "become sweet"; sim choq umishpat le- (15:25; Josh 24:25) "set a statute and a judgment for"; nissah "test".
 - shamoa tishma in a condition (15:26; 19:5; Deut 28:1) "truly listen"; shama leqol "listen to the voice of"; hayyashar be'enav "what is right in his eyes"; he'ezin le- (15:26) "pay attention to", beside shama; machalah (15:26; 23:25) "sickness"; rofe of Yahweh "healer", as at Job 13:4.
 - enot mayim (15:27) "springs of water"; temarim "palm trees"; chanah al-hammayim "camp by the water", as al-hayyam (14:2).
+
+## Settled in Exodus 16
+- Names: midbar Sin (16:1; 17:1; Num 33:11) "the wilderness of Sin"; Sinay (16:1; 19:1) "Sinai".
+- telunnot (16:7, 8, 9, 12; Num 14:27; 17:5, 10) "grumblings", the noun of lun "grumble against"; hillin al (16:8) "grumble against" as well.
+- mi yitten with an infinitive (16:3) "If only".
+- basar of food (16:3, 8, 12; Num 11:4) "meat"; sir habbasar (16:3) "the pot of meat", singular as in the Hebrew; "flesh" stays where it is not food on a table.
+- sova, sava of eating (16:3, 8, 12) "to the full", "be filled with"; ra'av of what kills in the wilderness (16:3) "hunger".
+- lechem min-hashamayim (16:4) "bread from the sky", shamayim as in the rest of Exodus; laqat (the qal; 16:4-27) "gather", the same English as liqqet; yom yom (16:5) "day by day"; babboqer babboqer (16:21) "morning by morning".
+- torah, torot of Yahweh's own (16:4, 28) "my law", "my laws", torah as at 12:49.
+- selaw (16:13; Num 11:31, 32; Ps 105:40) "the quail": a collective singular. shikhvat hattal (16:13, 14) "a layer of dew". kefor (16:14) "frost".
+- daq of the manna (16:14) "fine" ("thin" of cows and ears, Gen 41:3); mechuspas (16:14; only here) "flaky" [alt: like grains] (decision log, call: close).
+- man "manna", as in John 6; man hu (16:15) "What is it?" [alt: It is manna] (decision log, call: clear), with one bracketed note on the name at 16:31.
+- zeh haddavar asher tsiwwah YHWH (16:16, 32; 35:4; Lev 8:5; 17:2) "This is the thing that Yahweh has commanded".
+- omer, the measure (16:16-36) "omer" ("sheaves" at Job 24:10 is another word); melo ha'omer "a full omer"; efah (16:36) "ephah"; laggulgolet in a count (16:16; 38:26; Num 1:2) "a head".
+- he'dif (16:18) "have a surplus" and ha'odef (16:23) "the surplus"; hechsir (16:18) "have a lack"; hotir (16:19, 20) "leave over", as at 10:15.
+- tola'im (16:20) "worms", beside rimmah "maggots" (16:24); rum with it "breed". namas (16:21) "melt", beside namog "melt away".
+- nasi (16:22; 22:28; 34:31; 35:27) stays "chieftain", as at Gen 17:20 and 25:16, kept distinct from sar and rosh: nesi'e ha'edah "the chieftains of the community".
+- shabbaton (16:23; 31:15; 35:2; Lev 16:31; 23:3, 24, 39; 25:4, 5) "a day of rest", with "day" supplied where it is a day; shabbat-qodesh (16:23) "a holy Sabbath"; shavat of the people (16:30) "cease", with the sound note of Gen 2:2.
+- afah (16:23) "bake"; bishel "boil", as at 12:9.
+- hinniach with lemishmeret (16:23, 24, 33, 34) "set aside", "set down"; lemishmeret of the manna "to be kept", heard with shamar "keep" (16:28).
+- yashav tachtav (16:29) "stay where he is", beside maqom "place".
+- gad (16:31; Num 11:7) "coriander"; tsappichit (16:31; only here) "wafer". tsintsenet (16:33; only here) "jar". he'ekhil (16:32) "feed".
+- ha'edut (16:34; 25:16, 21; 27:21; 31:18) "the testimony", lowercase.
+- erets noshavet (16:35) "an inhabited land".
