@@ -21,10 +21,7 @@
         "Zerubbabel",
         "Jeshua",
         "the heads of the fathers' houses",
-        "the people of the land",
-        "Esarhaddon",
-        "Cyrus",
-        "Darius"
+        "the people of the land"
       ],
       "events": [
         "the offer to help build is refused"
@@ -35,7 +32,7 @@
       "about": "Accusations are written under Ahasuerus and Artaxerxes; in Aramaic Rehum and Shimshai warn the king that Jerusalem is a rebellious city that will stop paying tribute if rebuilt.",
       "themes": [
         "accusation",
-        "false accusation",
+        "loss to the king's revenue",
         "letters to a king",
         "a rebellious city",
         "tribute",
@@ -43,14 +40,12 @@
         "written records"
       ],
       "people": [
-        "Ahasuerus",
-        "Artaxerxes",
         "Bishlam",
         "Mithredath",
         "Tabeel",
         "Rehum",
         "Shimshai",
-        "Osnappar"
+        "the king's officials in Samaria"
       ],
       "events": [
         "Rehum's letter to Artaxerxes"
@@ -70,8 +65,7 @@
       "people": [
         "Artaxerxes",
         "Rehum",
-        "Shimshai",
-        "Darius"
+        "Shimshai"
       ],
       "events": [
         "the work is stopped by force"

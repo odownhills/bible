@@ -8,7 +8,7 @@
       "about": "Tola of Issachar saves and judges Israel twenty-three years; Jair of Gilead judges twenty-two years, with thirty sons riding thirty donkeys and thirty towns.",
       "themes": [
         "judges",
-        "minor judges",
+        "a judge saves Israel",
         "many sons",
         "burial",
         "names that remember events"
@@ -67,7 +67,9 @@
         "a reward offered",
         "preparing for a later story"
       ],
-      "people": [],
+      "people": [
+        "the leaders of Gilead"
+      ],
       "events": []
     }
   ]
