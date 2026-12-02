@@ -1,0 +1,18 @@
+{
+  "surah": 68,
+  "summary": "By the pen, the messenger is not mad and has great character; do not obey the swearing slanderer; the owners of a garden lost it through greed; patience, unlike the man of the fish.",
+  "sections": [
+    {"verses": "1-16", "about": "By the pen, the messenger is not mad but of great character; do not obey the oath-swearing slanderer, proud of wealth and sons, who calls the signs old tales.",
+     "themes": ["an oath", "the pen", "called a madman", "good character", "no compromise", "false oaths", "slander", "stinginess", "pride in wealth", "tales of the ancients"],
+     "people": ["God", "the messenger", "the deniers", "a slanderer"], "events": []},
+    {"verses": "17-33", "about": "The owners of a garden swore to harvest it at dawn without the poor; it was struck by night; they blamed one another and admitted their wrong.",
+     "themes": ["a parable", "greed", "care for the poor", "boasting about tomorrow", "punishment", "testing a person", "blaming others", "confession of wrong", "repentance", "the next life"],
+     "people": ["God", "the owners of the garden", "the middle one of them"], "events": ["the garden struck by night"]},
+    {"verses": "34-47", "about": "Gardens of delight await the mindful; shall God treat those who submit like the guilty? On the Day the shin is bared they cannot bow; God gives them respite.",
+     "themes": ["reward of the garden", "mindfulness of God", "God is not unjust", "false claims", "partners with God", "the Day of Judgment", "bowing down", "belief too late", "God gives time", "no wage asked"],
+     "people": ["God", "the messenger", "those mindful of God", "the guilty"], "events": []},
+    {"verses": "48-52", "about": "Be patient for your Lord's judgment, not like the man of the fish who cried out in distress; his Lord chose him; the deniers glare at you.",
+     "themes": ["patience", "impatience", "crying out to God", "God's favor", "God chooses", "called a madman", "envy", "a reminder"],
+     "people": ["God", "the messenger", "the man of the fish", "those who disbelieve"], "events": []}
+  ]
+}

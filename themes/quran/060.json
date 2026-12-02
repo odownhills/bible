@@ -1,0 +1,21 @@
+{
+  "surah": 60,
+  "summary": "Do not take God's enemies as close friends; Abraham is the example; be kind to those who do not fight you; test believing women who emigrate; the women's pledge.",
+  "sections": [
+    {"verses": "1-3", "about": "Do not secretly befriend God's enemies, who drove out the messenger and you; kin and children will not help on the Day.",
+     "themes": ["choosing allies", "enemies of God", "secret loyalty", "expulsion", "striving in the way of God", "family ties", "each answers for himself"],
+     "people": ["God", "the messenger", "the believers", "God's enemies"], "events": []},
+    {"verses": "4-7", "about": "Abraham and those with him are an example: they broke with their people and their idols, except his promise to ask forgiveness for his father.",
+     "themes": ["the example of Abraham", "breaking with idolaters", "praying for a father", "trust in God", "turning to God", "seeking forgiveness", "reconciliation", "God's mercy"],
+     "people": ["God", "Abraham", "those with Abraham", "Abraham's father", "Abraham's people"], "events": []},
+    {"verses": "8-9", "about": "God does not forbid kindness and fairness to those who did not fight or expel you, only friendship with those who did.",
+     "themes": ["justice", "kindness to outsiders", "peace with enemies", "choosing allies", "religious persecution"],
+     "people": ["God", "the believers"], "events": []},
+    {"verses": "10-11", "about": "Test believing women who emigrate; if they believe, do not return them to the disbelievers; repay what their husbands spent; do not hold on to disbelieving wives.",
+     "themes": ["emigration", "testing faith", "marriage", "rights of women", "dowry", "marriage between believers and unbelievers", "justice"],
+     "people": ["God", "believing women", "the disbelievers", "the believers"], "events": []},
+    {"verses": "12-13", "about": "The prophet takes the pledge of believing women: no partners with God, no stealing, adultery, killing children or slander, no disobedience in what is right.",
+     "themes": ["pledge", "no partner with God", "stealing", "adultery", "killing children", "slander", "obedience", "seeking forgiveness", "choosing allies"],
+     "people": ["God", "the prophet", "believing women"], "events": ["the women's pledge"]}
+  ]
+}

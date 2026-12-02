@@ -1,0 +1,15 @@
+{
+  "surah": 89,
+  "summary": "By the dawn and ten nights: Ad, Thamud and Pharaoh were whipped with punishment; man misreads ease and hardship and neglects the orphan; on the Day he regrets, and the soul at rest enters God's garden.",
+  "sections": [
+    {"verses": "1-14", "about": "By the dawn, ten nights, even and odd: see what your Lord did to Ad of Iram, Thamud who carved rock, and Pharaoh, who spread corruption; your Lord is watching.",
+     "themes": ["God swears an oath", "destroyed peoples", "lessons from destroyed peoples", "pride", "do not corrupt the earth", "Pharaoh punished", "God sees", "punishment"],
+     "people": ["God", "Ad", "Thamud", "Pharaoh"], "events": ["Ad destroyed", "Thamud destroyed", "Pharaoh punished"]},
+    {"verses": "15-20", "about": "Man says God honored him in plenty and despised him in scarcity; no, you do not honor the orphan or feed the poor, but devour inheritance and love wealth.",
+     "themes": ["testing a person", "wealth and poverty", "misreading God's favor", "orphans", "care for the poor", "greed", "inheritance", "love of wealth"],
+     "people": ["God", "man"], "events": []},
+    {"verses": "21-30", "about": "When the earth is crushed, your Lord comes with angels in rows and Hell is brought, man remembers too late; the soul at rest enters God's garden.",
+     "themes": ["the Day of Judgment", "the earth shaken", "angels", "Hell", "belief too late", "regret", "punishment", "a soul at rest", "return to God", "God's pleasure", "the garden"],
+     "people": ["God", "the angels", "man", "the soul at rest"], "events": []}
+  ]
+}

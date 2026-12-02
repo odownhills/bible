@@ -1,0 +1,24 @@
+{
+  "surah": 56,
+  "summary": "When the Event falls, people become three kinds: those brought near, those on the right and those on the left; God's works in birth, crops, water and fire point to the raising; a noble Quran.",
+  "sections": [
+    {"verses": "1-12", "about": "When the Event falls, lowering and raising, the earth is shaken and mountains crumble to dust; people are three kinds, and the foremost are those brought near.",
+     "themes": ["the Hour", "the earth shaken", "mountains moved", "reversal", "three groups on the Day", "those brought near", "the foremost"],
+     "people": ["God", "those on the right", "those on the left", "the foremost"], "events": []},
+    {"verses": "13-26", "about": "Many of the first and few of the later ones recline on couches, served by immortal youths, with fruit, bird meat and wide-eyed companions, hearing only peace.",
+     "themes": ["reward of the garden", "those brought near", "a pure drink", "companions in the garden", "no idle talk", "greeting of peace", "reward for good deeds"],
+     "people": ["those brought near", "immortal youths", "wide-eyed companions"], "events": []},
+    {"verses": "27-40", "about": "Those on the right have thornless lote trees, spread shade, poured water, endless fruit and companions made new, many of the first and many of the later ones.",
+     "themes": ["reward of the garden", "those on the right", "shade in the garden", "companions in the garden", "abundance"],
+     "people": ["God", "those on the right"], "events": []},
+    {"verses": "41-56", "about": "Those on the left are in scorching wind and black smoke; they lived in luxury and doubted the raising; they will eat from Zaqqum.",
+     "themes": ["the Fire", "those on the left", "luxury", "persisting in sin", "doubting the resurrection", "resurrection of the dead", "the tree of Zaqqum", "boiling water"],
+     "people": ["God", "those on the left", "the messenger"], "events": []},
+    {"verses": "57-74", "about": "God created you, decreed death, and can remake you; who makes the seed grow, the crops sprout, the rain fall sweet and the fire's tree? Glorify your Lord.",
+     "themes": ["God as creator", "creation of man", "life and death from God", "a new creation", "harvest", "rain", "fire", "thanksgiving", "glorifying God"],
+     "people": ["God", "those addressed"], "events": []},
+    {"verses": "75-96", "about": "By the setting of the stars, a noble Quran in a hidden book, touched only by the purified; when the soul reaches the throat none can turn it back.",
+     "themes": ["an oath", "the Quran", "a hidden book", "the purified", "revelation", "death", "God is near", "those brought near", "the Fire", "glorifying God"],
+     "people": ["God", "those addressed", "those brought near", "those on the right", "the deniers"], "events": []}
+  ]
+}

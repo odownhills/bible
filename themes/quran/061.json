@@ -1,0 +1,15 @@
+{
+  "surah": 61,
+  "summary": "Why say what you do not do? Moses' people hurt him; Jesus foretold a messenger named Ahmad; they want to put out God's light; a trade that saves; be God's helpers like Jesus' disciples.",
+  "sections": [
+    {"verses": "1-4", "about": "Why do you say what you do not do? It is hateful to God; he loves those who fight in his way in ranks like a solid building.",
+     "themes": ["all creation praises God", "saying and not doing", "hypocrisy", "keeping one's word", "striving in the way of God", "unity"],
+     "people": ["God", "those who believe"], "events": []},
+    {"verses": "5-9", "about": "Moses' people hurt him knowing he was God's messenger; Jesus son of Mary confirmed the Torah and foretold a messenger named Ahmad; they would put out God's light.",
+     "themes": ["rejecting God's messengers", "God leaves astray", "the Torah", "the Book confirms what came before", "a coming messenger", "accusation of magic", "lies against God", "God's light cannot be put out", "true religion prevails"],
+     "people": ["God", "Moses", "Moses' people", "Jesus, son of Mary", "the Children of Israel", "Ahmad"], "events": ["Jesus foretells Ahmad"]},
+    {"verses": "10-14", "about": "A trade that saves from punishment: believe and strive with wealth and selves; forgiveness, gardens and near victory; be God's helpers, as the disciples answered Jesus.",
+     "themes": ["a trade that saves", "faith", "striving in the way of God", "forgiveness of sins", "reward of the garden", "victory", "helpers of God", "division"],
+     "people": ["God", "the messenger", "those who believe", "Jesus, son of Mary", "the disciples", "the Children of Israel"], "events": ["the disciples answer Jesus"]}
+  ]
+}

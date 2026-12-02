@@ -1,0 +1,18 @@
+{
+  "surah": 83,
+  "summary": "Woe to those who give short measure; the record of the wicked is in Sijjin, of the righteous in Illiyyin; the scoffers laughed at believers, and on the Day the believers laugh.",
+  "sections": [
+    {"verses": "1-6", "about": "Woe to those who take full measure from others but give short; do they not think they will be raised for a great Day before the Lord of the worlds?",
+     "themes": ["honest weights", "cheating", "greed", "resurrection of the dead", "the Day of Judgment", "woe oracle"],
+     "people": ["God", "those who give short measure"], "events": []},
+    {"verses": "7-17", "about": "The record of the wicked is in Sijjin; woe to deniers who call the signs tales of the ancients; their deeds rusted their hearts; they are screened from their Lord.",
+     "themes": ["the book of deeds", "denying the Day of Judgment", "tales of the ancients", "transgression", "hearts sealed", "cut off from God", "the Fire", "woe to the deniers"],
+     "people": ["God", "the wicked", "the deniers"], "events": []},
+    {"verses": "18-28", "about": "The record of the righteous is in Illiyyin, witnessed by those brought near; they recline, faces bright, drinking sealed wine mixed from Tasnim; let strivers strive for this.",
+     "themes": ["the book of deeds", "the righteous", "those brought near", "reward of the garden", "drink of the garden", "joy", "striving for the reward"],
+     "people": ["God", "the righteous", "those brought near"], "events": []},
+    {"verses": "29-36", "about": "The guilty used to laugh at believers, wink, and call them astray, though not sent as their keepers; on the Day the believers laugh at the unbelievers.",
+     "themes": ["mockery", "persecution", "mocked by others", "reversal", "God repays", "the believers vindicated"],
+     "people": ["the guilty", "the believers", "the unbelievers"], "events": []}
+  ]
+}

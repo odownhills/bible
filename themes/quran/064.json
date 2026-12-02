@@ -1,0 +1,18 @@
+{
+  "surah": 64,
+  "summary": "All glorifies God, who created you, some believing and some not; deniers of the raising are answered; the Day of mutual loss; every disaster is by God's leave; wives and children can be a test.",
+  "sections": [
+    {"verses": "1-4", "about": "All glorifies God, who has the kingdom; he created you, some disbelieving and some believing, created heaven and earth in truth, shaped you well and knows what you hide.",
+     "themes": ["all creation praises God", "God's kingdom", "God as creator", "belief and unbelief", "God knows the secret", "God sees"],
+     "people": ["God"], "events": []},
+    {"verses": "5-10", "about": "Earlier deniers scorned human guides and were punished; deniers claim they will not be raised; believe in the light sent down before the Day of mutual loss.",
+     "themes": ["lessons from destroyed peoples", "the messenger is only human", "doubting the resurrection", "resurrection of the dead", "the light sent down", "the day of gathering", "reward of the garden", "the Fire"],
+     "people": ["God", "the messenger", "those who disbelieve", "those who believe"], "events": []},
+    {"verses": "11-13", "about": "No disaster strikes except by God's leave; whoever believes, God guides his heart; obey God and the messenger; let believers trust in God.",
+     "themes": ["suffering by God's leave", "God guides", "obedience", "delivering the message", "one God", "trust in God"],
+     "people": ["God", "the messenger", "the believers"], "events": []},
+    {"verses": "14-18", "about": "Some wives and children are enemies to you, but pardon and forgive; wealth and children are a test; be mindful of God and spend.",
+     "themes": ["family ties", "forgiveness", "wealth", "testing a person", "mindfulness of God", "giving to God", "greed", "a loan to God", "God knows the unseen"],
+     "people": ["God", "those who believe"], "events": []}
+  ]
+}

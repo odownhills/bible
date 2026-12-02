@@ -1,0 +1,15 @@
+{
+  "surah": 73,
+  "summary": "The one wrapped in garments is told to rise at night, recite the Quran slowly and trust his Lord; deniers are warned of the Day; God eases the night prayer.",
+  "sections": [
+    {"verses": "1-9", "about": "The one wrapped in garments is told to stand much of the night, recite the Quran slowly, remember his Lord's name and take him as guardian.",
+     "themes": ["prayer at night", "reciting the Quran", "a weighty word", "remembering God", "devotion to God", "one God", "trust in God"],
+     "people": ["God", "the one wrapped in garments"], "events": []},
+    {"verses": "10-19", "about": "Be patient with what they say; leave the comfortable deniers to God; a messenger is sent as to Pharaoh, who disobeyed; the Day turns children grey.",
+     "themes": ["patience", "leaving the scoffers alone", "wealth of the wicked", "the Fire", "the earth shaken", "a witness against you", "Pharaoh's disobedience", "the Day of Judgment", "a reminder"],
+     "people": ["God", "the messenger", "the deniers", "Pharaoh", "a messenger to Pharaoh"], "events": ["Pharaoh seized for disobeying"]},
+    {"verses": "20", "about": "God knows the messenger and some with him stand much of the night; he relents and lightens it: recite what is easy, pray, give alms, lend God a good loan.",
+     "themes": ["prayer at night", "God relents", "reciting the Quran", "sickness", "seeking God's bounty", "striving in the way of God", "prayer and alms", "a good loan to God", "seeking forgiveness"],
+     "people": ["God", "the messenger", "those with the messenger"], "events": []}
+  ]
+}

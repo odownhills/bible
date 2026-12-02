@@ -1,0 +1,18 @@
+{
+  "surah": 53,
+  "summary": "By the star, the companion speaks only revelation and saw a mighty one twice; al-Lat, al-Uzza and Manat are mere names; no soul bears another's load; God destroyed Ad, Thamud and the overturned towns; bow to God.",
+  "sections": [
+    {"verses": "1-18", "about": "The companion has not gone astray or spoken from desire; one mighty in power taught him, came near, and was seen again by the lote tree of the boundary.",
+     "themes": ["an oath", "the stars", "revelation", "the messenger is not misled", "a vision", "seeing a sign of God", "the lote tree of the boundary", "the garden"],
+     "people": ["God", "the messenger", "one mighty in power"], "events": ["the messenger sees the mighty one", "the vision by the lote tree"]},
+    {"verses": "19-32", "about": "Al-Lat, al-Uzza and Manat are names they made up, with daughters for God; angels intercede only by his leave; they follow guesswork.",
+     "themes": ["idols", "daughters for God", "false gods", "ancestors' ways", "guesswork", "following desires", "intercession", "angels", "love of this world", "God knows who is guided", "God repays", "God's wide forgiveness", "do not claim purity"],
+     "people": ["God", "the angels", "the messenger", "those who do not believe in the next life"], "events": []},
+    {"verses": "33-55", "about": "The scrolls of Moses and Abraham: no soul bears another's load, each has what he strove for; God makes laugh and weep, gives life and destroys.",
+     "themes": ["stinginess", "the book of Moses", "the scrolls of Abraham", "each answers for himself", "reward for good deeds", "return to God", "life and death from God", "creation of man", "lessons from destroyed peoples", "destroyed towns"],
+     "people": ["God", "the one who turned away", "Moses", "Abraham", "Ad", "Thamud", "Noah's people"], "events": ["the overturned towns destroyed"]},
+    {"verses": "56-62", "about": "A warner like those of old; the Approaching has drawn near and only God can lift it; do you laugh and not weep? Bow down to God.",
+     "themes": ["warning", "the Hour is near", "weeping", "mockery", "heedlessness", "bowing down", "worship God alone"],
+     "people": ["God", "the messenger", "those addressed"], "events": []}
+  ]
+}

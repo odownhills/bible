@@ -1,0 +1,21 @@
+{
+  "surah": 50,
+  "summary": "By the glorious Quran, the deniers wonder at being raised from dust; God made the earth and sky, knows every whisper, and the Day brings each soul to the garden or Hell.",
+  "sections": [
+    {"verses": "1-11", "about": "They wonder that a warner came from among them and doubt being raised once dust; God knows what the earth takes, built the sky and revives dead land with rain.",
+     "themes": ["an oath", "the Quran", "a warner from among them", "doubting the resurrection", "God knows all", "signs in creation", "rain", "the earth revived", "resurrection of the dead"],
+     "people": ["God", "those who disbelieve"], "events": []},
+    {"verses": "12-15", "about": "Noah's people, the people of the well, Thamud, Ad, Pharaoh, Lot's brothers, the people of the thicket and Tubba's people all denied the messengers and the warning came true.",
+     "themes": ["rejecting God's messengers", "lessons from destroyed peoples", "God keeps his word", "a new creation", "doubting the resurrection"],
+     "people": ["God", "Noah's people", "the people of the well", "Thamud", "Ad", "Pharaoh", "Lot's brothers", "the people of the thicket", "the people of Tubba"], "events": []},
+    {"verses": "16-29", "about": "God is nearer than the jugular vein; two recorders write every word; each soul comes with a driver and a witness; the stubborn are cast into Hell.",
+     "themes": ["God knows the heart", "God is near", "recording angels", "the book of deeds", "death", "the trumpet", "witnesses", "Hell", "a bad companion", "blaming others", "God is not unjust"],
+     "people": ["God", "the angels", "a companion"], "events": []},
+    {"verses": "30-35", "about": "Hell is asked if it is full and asks for more; the garden is brought near to the mindful who feared the All-Merciful unseen.",
+     "themes": ["Hell", "reward of the garden", "mindfulness of God", "fear of God", "a turning heart", "greeting of peace", "eternal life"],
+     "people": ["God", "those mindful of God"], "events": []},
+    {"verses": "36-45", "about": "Destroyed generations are a reminder; God made heaven and earth in six days without tiring; be patient, glorify him, and listen for the call on the Day.",
+     "themes": ["destroyed generations", "a reminder", "creation in six days", "God does not tire", "patience", "praise at set times", "the cry", "resurrection of the dead", "life and death from God", "the messenger is no tyrant"],
+     "people": ["God", "the messenger", "a caller"], "events": []}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "surah": 76,
+  "summary": "Man, made from a mingled drop and shown the way, is grateful or ungrateful; the righteous who feed the poor for God's sake are rewarded in the garden; be patient and remember your Lord.",
+  "sections": [
+    {"verses": "1-4", "about": "Man was once nothing; God made him from a mingled drop to test him, gave him hearing and sight, and showed him the way, grateful or ungrateful.",
+     "themes": ["creation of man", "testing a person", "hearing and sight", "guidance", "thanksgiving", "ingratitude", "free choice", "the Fire"],
+     "people": ["God", "man"], "events": []},
+    {"verses": "5-12", "about": "The righteous keep vows, fear the Day, and feed the poor, orphan and captive for God's face alone; God guards them and rewards their patience.",
+     "themes": ["the righteous", "keeping vows", "fear of the Day", "care for the poor", "orphans", "captives", "giving without seeking return", "doing good for God's sake", "patience", "reward of the garden"],
+     "people": ["God", "the righteous", "the servants of God"], "events": []},
+    {"verses": "13-22", "about": "In the garden they recline in shade, served from silver vessels a cup mixed with ginger by youths like scattered pearls, dressed in green silk; their striving is thanked.",
+     "themes": ["the garden", "reward of the garden", "drink of the garden", "rest", "silver and silk", "abundance", "God thanks the faithful", "reward for good deeds"],
+     "people": ["God", "the righteous", "eternal youths"], "events": []},
+    {"verses": "23-31", "about": "God sent down the Quran; be patient, obey no sinner, remember your Lord morning, evening and at night; whoever wills takes a way, but only as God wills.",
+     "themes": ["the Quran sent down", "patience", "do not obey the wicked", "remembering God", "prayer at night", "love of this world", "God replaces a people", "a reminder", "God's will", "God's mercy", "punishment"],
+     "people": ["God", "the messenger"], "events": []}
+  ]
+}

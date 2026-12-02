@@ -1,0 +1,24 @@
+{
+  "surah": 55,
+  "summary": "The All-Merciful taught the Quran and made humans and jinn, sun, sky, earth and seas; all on earth pass away but his face; the guilty face Hell; two pairs of gardens await those who fear him.",
+  "sections": [
+    {"verses": "1-13", "about": "The All-Merciful taught the Quran, created humans and taught speech; sun and moon run by reckoning; he set the balance, so do not cheat the weight.",
+     "themes": ["the Quran", "God as creator", "the gift of speech", "sun and moon", "the balance", "honest weights", "God provides", "signs in creation", "denying God's favors"],
+     "people": ["God", "humans", "the jinn"], "events": []},
+    {"verses": "14-25", "about": "Humans were made of clay like pottery and jinn of smokeless fire; two seas meet with a barrier, yielding pearls; ships sail like mountains.",
+     "themes": ["creation of man", "creation of the jinn", "Lord of the heavens and earth", "the two seas", "a barrier between waters", "ships at sea", "denying God's favors"],
+     "people": ["God", "humans", "the jinn"], "events": []},
+    {"verses": "26-36", "about": "All on earth passes and the face of the Lord remains; all ask of him; jinn and humans cannot escape the heavens' regions.",
+     "themes": ["death comes to all", "God remains", "asking God", "God is at work every day", "no escape from God", "judgment", "denying God's favors"],
+     "people": ["God", "humans", "the jinn"], "events": []},
+    {"verses": "37-45", "about": "When the sky splits red as oil, the guilty are known by their marks, seized by forelocks and feet, and go round between Hell and boiling water.",
+     "themes": ["the Day of Judgment", "the sky split", "known by their marks", "Hell", "boiling water", "denying God's favors"],
+     "people": ["God", "the guilty"], "events": []},
+    {"verses": "46-61", "about": "For whoever fears standing before his Lord are two gardens with branches, flowing springs, fruits in pairs, brocade couches and companions untouched; is the reward of good anything but good?",
+     "themes": ["reward of the garden", "fear of God", "springs in the garden", "companions in the garden", "the reward of good is good", "denying God's favors"],
+     "people": ["God", "those who fear their Lord", "companions of modest gaze"], "events": []},
+    {"verses": "62-78", "about": "Beside them are two more gardens, dark green, with gushing springs, palms and pomegranates, and good and beautiful ones in tents; blessed is the name of your Lord.",
+     "themes": ["reward of the garden", "springs in the garden", "companions in the garden", "the name of God", "blessing God", "denying God's favors"],
+     "people": ["God", "the dwellers of the gardens"], "events": []}
+  ]
+}
