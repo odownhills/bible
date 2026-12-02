@@ -65,8 +65,28 @@ SHAPES = {
 }
 
 
+# TEST (Genesis 22, 2026-12-02, asked for by Obay): a scene with "style": "story-then" or "story-today" is a
+# literal picture of one moment of the story, not a visual parable. Its prompt already carries the fixed
+# descriptions of the people, the place and the things (the cast sheet), pasted in by the plan's maker.
+_STORY = ("One moment from a story, shown exactly as described and nothing else. The people described are large in "
+          "the frame, with their faces and hands clearly visible, caught in the middle of what they are doing. Each "
+          "person looks exactly as described, with the same clothes and colours. %s"
+          "God and angels are never shown as figures: no figure in the sky, no wings, no halos, no glowing people. "
+          "No crosses or other religious symbols. No text, letters, numbers, captions, logos, borders or watermarks "
+          "anywhere. %s Bright enough to read clearly on a small phone screen.")
+_STORY_WORLD = {
+    "story-then": "The setting is the ancient Near East about four thousand years ago: plain handwoven clothing, "
+                  "tents and open country, with no modern object of any kind. ",
+    "story-today": "The people are ordinary people of today in plain everyday clothes, in open country with no cars, "
+                   "phones, roads or buildings. ",
+}
+
+
 def full_prompt(scene, shape):
     _, head, tail = SHAPES[shape]
+    if scene.get("style") in _STORY_WORLD:
+        world = _STORY_WORLD[scene["style"]] if scene.get("people", True) else _NOBODY
+        return scene["prompt"] + "\n\n" + head + _STORY % (world, tail)
     return scene["prompt"] + "\n\n" + head + _BASE % (_PEOPLE if scene.get("people", True) else _NOBODY, tail)
 
 
