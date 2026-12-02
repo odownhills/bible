@@ -2974,3 +2974,21 @@ closed. Close calls go in the chapter's decision log instead.
 - hizkir shem with Yahweh as its subject (20:24) "cause my name to be remembered" (2 Sam 18:18; Ps 45:17), heard with zakar "remember" (20:8); "mention" stays at Gen 40:14 and is the wording for 23:13. bekhol-hammaqom asher (20:24) "In every place where", as kol-hammaqom asher at Gen 20:13.
 - gazit (20:25; 1 Kgs 5:17; 6:36) "cut stone"; banah with the stones as its object "build them"; cherev of the stonecutter's tool (20:25) "blade" ("sword" stays elsewhere; Deut 27:5 and Josh 8:31 say "iron"); henif with it (20:25; Deut 27:5) "swing over"; chillel "desecrate", as at Gen 49:4.
 - ma'alot (20:26) "steps"; alah al with an altar "go up onto"; asher lo with an imperfect (20:26) "so that ... not"; niglah of nakedness "be uncovered", beside gillah "uncover".
+
+## Settled in Exodus 21
+- gaf (21:3, 4) begappo "by himself": the idiom is translated by its meaning; ba'al ishah (21:3) "a married man", ba'al ha'ishah (21:22) "the woman's husband", ba'al of an ox or a pit (21:28-36; 22:8-15) "owner".
+- yatsa lachofshi, yatsa chofshi (21:2, 5) "go out free"; shillach lachofshi (21:26, 27; Deut 15:12) "let go free", as at Job 39:5; chinnam (21:2, 11) "for nothing"; en kasef "with no silver".
+- amor yomar in a condition (21:5) "does say"; the other infinitives absolute of the chapter are "certainly" (21:12, 19, 20, 22, 28, 36).
+- higgish el (21:6) "bring close to", beside nagash "come close"; ratsa and martsea (21:6; Deut 15:17) "pierce", "awl"; ha'elohim of where a case is brought (21:6; 22:8, 9) "God" [alt at 21:6: the judges] (decision log, call: clear); the bracket is not repeated.
+- amah beside eved (21:7, 20, 26, 27, 32) "female slave", as at 20:10, 17 ("female servant" stays at 2:5); ha'avadim beside it (21:7) "the male slaves".
+- ya'ad (21:8, 9) "designate"; hefdah (21:8) "let be ransomed", padah as at 13:13; mashal with an infinitive (21:8) "have authority to"; bagad be- (21:8) "be treacherous with"; am nokhri "a foreign people". 21:8: the Ketiv lo "not" is followed and the Qere lo "for himself" is the alt (decision log, call: ask).
+- mishpat of what is due to someone (21:9; Deut 21:17) "right": mishpat habbanot "the right of daughters"; kammishpat hazzeh (21:31) "according to this judgment".
+- she'er (21:10) "food"; kesut (21:10) "clothing"; onah (21:10; only here) "marital rights" [alt: shelter] (decision log, call: close).
+- tsadah (21:13) "lie in wait"; innah leyado (21:13) "bring it to his hand", with "it" supplied; nus "flee"; be'ormah (21:14) "by cunning"; ganav ish (21:16) "steal a man", as at Gen 40:15; qillel (21:17; Lev 20:9) "curse".
+- nafal lemishkav (21:18) "take to one's bed": the idiom is translated by its meaning; egrof (21:18; Isa 58:4) "fist"; mish'enet (21:19) "staff": it shares its English with matteh; shivto (21:19) "his lost time"; rippe (21:19) "have healed"; niqqah, the niphal (21:19) "be held innocent".
+- niqqam and yuqqam (21:20, 21) "be avenged", as at Gen 4:15, 24; amad of one who lives on (21:21) "survive"; kaspo hu (21:21) "he is his silver": kesef stays "silver" all through the chapter (21:11, 21, 32, 34, 35).
+- nagaf of men and of an ox (21:22, 35) "hit", leaving "strike" for hikkah ("plague" stays of Yahweh, 8:2); ason (21:22, 23) "harm"; anash (21:22; Deut 22:19) "fine"; shit al of a payment (21:22, 30) "lay on"; pelilim (21:22; Deut 32:31) "judges": natan biflilim "pay through the judges".
+- tachat in like for like (21:23-27, 36) "for", as at Gen 44:4; kewiyyah "burn"; petsa "wound"; chabburah "bruise"; shichet of an eye (21:26) "ruin", as listed; hippil of a tooth (21:27) "knock out".
+- nagach (21:28-36) "gore"; shor naggach hu mittemol shilshom (21:29, 36) "it is an ox that has been goring in the past"; hu'ad be- (21:29) "be cautioned", he'id as at 19:21; shamar of an ox (21:29, 36) "keep watch on"; hemit of the ox (21:29) "put to death", heard with yumat.
+- kofer (21:30; 30:12; Num 35:31) "ransom"; pidyon (21:30; Ps 49:8) "redemption price", beside pedut "redemption", kept apart from kofer in the same verse.
+- shillem with no object or with an animal (21:34, 36; 22:1-15) "repay"; heshiv kesef (21:34) "give back silver"; hammet (21:34, 35, 36) "the dead animal", "the dead one"; kissah of a pit (21:33) "cover".
