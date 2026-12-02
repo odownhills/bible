@@ -1,0 +1,18 @@
+{
+  "surah": 58,
+  "summary": "God heard the woman arguing about her husband and forbids calling a wife one's mother; secret talks and making room in gatherings; those who befriend God's enemies are Satan's party, the believers God's party.",
+  "sections": [
+    {"verses": "1-4", "about": "God heard the woman who pleaded about her husband; calling a wife one's mother does not make her so; the husband must free a slave, fast or feed the poor.",
+     "themes": ["God hears", "rights of women", "husband and wife", "divorce", "false speech", "freeing slaves", "fasting", "care for the poor", "God's limits"],
+     "people": ["God", "the messenger", "a woman who pleaded", "her husband"], "events": ["a woman pleads about her husband"]},
+    {"verses": "5-10", "about": "God is the fourth of every three who talk secretly; some confer in sin and greet the messenger wrongly; secret talk of sin is from Satan.",
+     "themes": ["God knows the secret", "God is with a person", "secret talk", "disobeying the messenger", "greeting", "doing good", "following Satan", "trust in God"],
+     "people": ["God", "the messenger", "the believers", "those who talk in secret", "Satan"], "events": []},
+    {"verses": "11-13", "about": "When told to make room in gatherings, make room; when told to rise, rise; God raises believers and the learned; give charity before a private talk with the messenger.",
+     "themes": ["making room for others", "humility", "God raises believers", "knowledge", "giving alms", "prayer and alms", "obedience"],
+     "people": ["God", "the messenger", "the believers"], "events": []},
+    {"verses": "14-22", "about": "Some befriend a people God is angry with and hide behind false oaths; believers do not love God's opponents, even kin; they are God's party.",
+     "themes": ["choosing allies", "false oaths", "hypocrisy", "wealth cannot save", "Satan's party", "forgetting God", "God and his messengers prevail", "loyalty to God over family", "spirit from God", "God's party"],
+     "people": ["God", "the messenger", "the hypocrites", "Satan", "the believers"], "events": []}
+  ]
+}

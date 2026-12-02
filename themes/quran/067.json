@@ -1,0 +1,21 @@
+{
+  "surah": 67,
+  "summary": "Blessed is the one who holds the kingdom and made death and life to test who does best; Hell's keepers question the deniers; God knows the secret, holds the birds and gives water.",
+  "sections": [
+    {"verses": "1-5", "about": "Blessed is the one who holds the kingdom, who created death and life to test who does best, and seven flawless heavens adorned with lamps.",
+     "themes": ["blessing God", "God's kingdom", "life and death from God", "testing a person", "seven heavens", "no flaw in creation", "the stars", "devils driven away"],
+     "people": ["God", "devils"], "events": []},
+    {"verses": "6-11", "about": "Hell roars at those cast in; its keepers ask if no warner came; they admit a warner came, and say had they listened or reasoned they would not be there.",
+     "themes": ["Hell", "a warner came", "rejecting God's messengers", "regret", "confession of wrong", "listening and reasoning"],
+     "people": ["God", "those who disbelieve", "the keepers of Hell"], "events": []},
+    {"verses": "12-15", "about": "Those who fear their Lord unseen have forgiveness; God knows what is said secretly or aloud; he made the earth tame, so walk in it and eat of his provision.",
+     "themes": ["fear of God", "forgiveness", "God knows the secret", "God as creator", "God provides", "return to God"],
+     "people": ["God", "those who fear their Lord"], "events": []},
+    {"verses": "16-24", "about": "Do you feel safe from the one in heaven? Earlier deniers were punished; God holds the birds aloft; who else could help or provide? He gave hearing, sight and hearts.",
+     "themes": ["false security", "lessons from destroyed peoples", "birds", "no ally but God", "God provides", "pride", "guidance", "hearing and sight", "ingratitude", "the day of gathering"],
+     "people": ["God", "those who disbelieve", "the messenger"], "events": []},
+    {"verses": "25-30", "about": "They ask when the promise comes; knowledge is with God alone; say: we trust the All-Merciful; who could bring water if it sank away?",
+     "themes": ["mocking the promised punishment", "God knows the unseen", "the messenger is only a warner", "trust in God", "God's mercy", "water from God", "God provides"],
+     "people": ["God", "the messenger", "those who disbelieve"], "events": []}
+  ]
+}

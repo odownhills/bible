@@ -1,0 +1,15 @@
+{
+  "surah": 71,
+  "summary": "Noah warns his people night and day to worship God and seek forgiveness, points them to creation, is refused, and prays against the unbelievers, who are drowned.",
+  "sections": [
+    {"verses": "1-4", "about": "God sends Noah to warn his people before a painful punishment: worship God, be mindful of him, obey me, and he will forgive and give respite to an appointed term.",
+     "themes": ["warning before judgment", "call to worship one God", "mindfulness of God", "obedience", "forgiveness", "an appointed time", "a term that cannot be delayed"],
+     "people": ["God", "Noah", "Noah's people"], "events": ["Noah sent to his people"]},
+    {"verses": "5-20", "about": "Noah tells God he called his people openly and in secret; they stopped their ears in pride; he promised rain and wealth for repentance and pointed to creation.",
+     "themes": ["preaching", "refusing to listen", "pride", "seeking forgiveness", "rain", "children and wealth", "creation of man", "seven heavens", "sun and moon", "signs in creation", "from the earth and back"],
+     "people": ["Noah", "God", "Noah's people"], "events": ["Noah calls his people"]},
+    {"verses": "21-28", "about": "Noah says they followed the rich and clung to Wadd, Suwa, Yaghuth, Yauq and Nasr; they were drowned; Noah prays against the unbelievers and for believers.",
+     "themes": ["idols", "leaders who mislead", "plotting", "the flood", "the Fire", "false gods fail them", "prayer against enemies", "praying for parents", "seeking forgiveness", "leading astray"],
+     "people": ["Noah", "God", "Noah's people", "Noah's parents", "the believers"], "events": ["Noah's people drowned", "Noah prays against the unbelievers"]}
+  ]
+}

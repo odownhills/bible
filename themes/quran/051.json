@@ -1,0 +1,21 @@
+{
+  "surah": 51,
+  "summary": "By the winds, the promise is true and judgment will come; the mindful prayed and gave; Abraham's guests, Moses, Ad, Thamud and Noah are signs; jinn and humans were made to worship God.",
+  "sections": [
+    {"verses": "1-14", "about": "By the scattering winds, what they are promised is true and judgment will fall; the guessers who ask when the Day comes will be tried in the Fire.",
+     "themes": ["an oath", "the winds", "God keeps his word", "the Day of Judgment", "guesswork", "heedlessness", "mocking the promised punishment", "the Fire"],
+     "people": ["God", "the guessers"], "events": []},
+    {"verses": "15-23", "about": "The mindful slept little, asked forgiveness before dawn and gave the beggar his right; signs are in the earth, in themselves and in the sky.",
+     "themes": ["reward of the garden", "mindfulness of God", "doing good", "prayer at night", "seeking forgiveness", "care for the poor", "signs in creation", "God provides", "an oath"],
+     "people": ["God", "those mindful of God"], "events": []},
+    {"verses": "24-37", "about": "Abraham's honored guests are served a fat calf, promise his astonished wife a son, and are sent with stones of clay on a guilty people.",
+     "themes": ["hospitality", "angels as guests", "do not be afraid", "promise of a son", "barrenness", "laughter at a promise", "judgment on a city", "stones from heaven", "God saves the faithful", "a sign"],
+     "people": ["God", "Abraham", "Abraham's guests", "Abraham's wife", "a guilty people"], "events": ["Abraham's guests", "a son promised to Abraham's wife", "stones sent on a guilty people"]},
+    {"verses": "38-46", "about": "Pharaoh called Moses a sorcerer or madman and was cast into the sea; Ad met the barren wind, Thamud the thunderbolt, and Noah's people perished before them.",
+     "themes": ["sent to Pharaoh", "called a sorcerer", "called a madman", "Pharaoh's drowning", "the barren wind", "the thunderbolt", "lessons from destroyed peoples", "defiance"],
+     "people": ["God", "Moses", "Pharaoh", "Pharaoh's armies", "Ad", "Thamud", "Noah's people"], "events": ["Pharaoh drowned", "Ad destroyed by wind", "Thamud struck by the thunderbolt"]},
+    {"verses": "47-60", "about": "God built the sky, spread the earth and made pairs; flee to God; jinn and humans were made only to worship God, who needs no provision from them.",
+     "themes": ["God as creator", "signs in creation", "pairs in creation", "flee to God", "no partner with God", "called a sorcerer", "a reminder", "created to worship God", "God needs nothing", "God provides"],
+     "people": ["God", "the messenger", "the jinn", "humans"], "events": []}
+  ]
+}

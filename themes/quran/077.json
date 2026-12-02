@@ -1,0 +1,18 @@
+{
+  "surah": 77,
+  "summary": "By those sent forth, what is promised will happen on the Day of Sorting; refrain: woe that Day to the deniers; signs of creation, the Fire's sparks, and the mindful at ease.",
+  "sections": [
+    {"verses": "1-15", "about": "By those sent forth and those that deliver a reminder, what you are promised will happen: stars blotted out, sky split, mountains scattered, messengers given their time.",
+     "themes": ["God swears an oath", "the promise will come true", "the stars", "the sky split open", "mountains moved", "the Day of Sorting", "woe to the deniers", "an appointed time"],
+     "people": ["God", "those sent forth", "the messengers"], "events": []},
+    {"verses": "16-28", "about": "God destroyed former peoples; he made you from a lowly fluid in a safe place; the earth holds living and dead, with mountains and sweet water.",
+     "themes": ["destroyed generations", "creation of man", "the womb", "the earth as a home", "mountains", "water from God", "signs in creation", "woe to the deniers"],
+     "people": ["God"], "events": []},
+    {"verses": "29-40", "about": "The deniers are told to go to the shadow of three branches that gives no shade, throwing sparks like towers; they may not speak or excuse themselves.",
+     "themes": ["the Fire", "no excuse accepted", "silence on the Day", "the Day of Sorting", "gathered with the ancients", "plotting against God", "woe to the deniers"],
+     "people": ["God", "the deniers"], "events": []},
+    {"verses": "41-50", "about": "The mindful are among shade, springs and fruit, rewarded for their deeds; the guilty enjoy a little, refuse to bow, and will believe in no other message.",
+     "themes": ["reward of the garden", "mindfulness of God", "reward for good deeds", "doing good", "brief enjoyment", "refusing to bow", "rejecting the message", "woe to the deniers"],
+     "people": ["God", "the mindful", "the guilty"], "events": []}
+  ]
+}

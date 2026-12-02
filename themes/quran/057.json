@@ -1,0 +1,24 @@
+{
+  "surah": 57,
+  "summary": "All glorifies God, the First and the Last; believe and spend; on the Day the believers' light runs before them while hypocrites are shut out; this life is play; iron and the Book sent; monks' self-made monasticism.",
+  "sections": [
+    {"verses": "1-6", "about": "All in the heavens and earth glorifies God; his is the kingdom; he is the First and the Last, rose on the Throne, and is with you wherever you are.",
+     "themes": ["all creation praises God", "God's kingdom", "the First and the Last", "creation in six days", "the throne", "God is with a person", "God knows all", "night and day"],
+     "people": ["God"], "events": []},
+    {"verses": "7-11", "about": "Believe in God and his messenger and spend from what he entrusted to you; those who spent before the victory rank higher; who will lend God a good loan?",
+     "themes": ["faith", "giving to God", "God owns all things", "stewardship", "covenant", "ranks among believers", "a loan to God", "God repays"],
+     "people": ["God", "the messenger", "the believers"], "events": []},
+    {"verses": "12-15", "about": "On the Day believers walk with their light before them; hypocrites beg to borrow it but a wall divides them, mercy within and punishment without.",
+     "themes": ["the Day of Judgment", "light and darkness", "hypocrisy", "a wall between them", "deceived by this life", "doubt", "no ransom accepted", "the Fire"],
+     "people": ["God", "believing men", "believing women", "the hypocrites"], "events": []},
+    {"verses": "16-19", "about": "Is it not time for believers' hearts to humble themselves, unlike those given the Book before whose hearts hardened? God revives dead earth; givers are repaid double.",
+     "themes": ["humility", "remembering God", "hardening of the heart", "the earth revived", "giving alms", "a loan to God", "truthful ones and witnesses", "the Fire"],
+     "people": ["God", "those who believe", "those given the Book"], "events": []},
+    {"verses": "20-24", "about": "This life is play, distraction and boasting, like rain-fed growth that withers; race to forgiveness and a garden; every disaster is written beforehand, so neither despair nor exult.",
+     "themes": ["the shortness of life", "love of this world", "a parable", "boasting", "race to forgiveness", "reward of the garden", "God's decree", "contentment", "pride", "stinginess"],
+     "people": ["God"], "events": []},
+    {"verses": "25-29", "about": "Messengers came with the Book, the balance and iron; Noah, Abraham, then Jesus with the Gospel; his followers invented monasticism and did not keep it.",
+     "themes": ["God's messengers", "the balance", "justice", "iron", "the Gospel", "compassion", "monasticism", "religion invented by people", "God's favor", "light from God"],
+     "people": ["God", "Noah", "Abraham", "Jesus, son of Mary", "those who followed Jesus", "the People of the Book"], "events": []}
+  ]
+}

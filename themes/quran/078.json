@@ -1,0 +1,18 @@
+{
+  "surah": 78,
+  "summary": "They dispute the great news; God made earth, mountains, sleep, night and rain; the Day of Sorting is set, with Hell for transgressors and a triumph for the mindful.",
+  "sections": [
+    {"verses": "1-16", "about": "They question each other about the great news they dispute; God made the earth a bed, mountains pegs, people in pairs, sleep, night, day, sun and rain.",
+     "themes": ["disputing the resurrection", "the great news", "signs in creation", "God as creator", "mountains", "husband and wife", "sleep as rest", "night and day", "rain", "God provides"],
+     "people": ["God"], "events": []},
+    {"verses": "17-30", "about": "The Day of Sorting is an appointed time: the trumpet, the sky opened, mountains a mirage; Hell lies in wait for transgressors who expected no reckoning.",
+     "themes": ["the Day of Sorting", "an appointed time", "the trumpet", "mountains moved", "Hell", "a fitting repayment", "denying the reckoning", "rejecting signs", "God records all"],
+     "people": ["God", "the transgressors"], "events": []},
+    {"verses": "31-36", "about": "The mindful have a triumph: gardens, vines, companions of equal age, a full cup, no idle talk or lies, a gift from your Lord.",
+     "themes": ["reward of the garden", "mindfulness of God", "the garden", "no idle talk", "a gift from God"],
+     "people": ["God", "the mindful"], "events": []},
+    {"verses": "37-40", "about": "No one speaks before the All-Merciful; the spirit and angels stand in rows; whoever wills takes a way back; the unbeliever will wish he were dust.",
+     "themes": ["God as creator", "silence on the Day", "intercession only by permission", "the spirit", "angels", "return to God", "deeds sent ahead", "regret", "warning"],
+     "people": ["God", "the spirit", "the angels", "the unbeliever"], "events": []}
+  ]
+}

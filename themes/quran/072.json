@@ -1,0 +1,15 @@
+{
+  "surah": 72,
+  "summary": "A group of jinn hear the Quran and believe, confessing God has no wife or son and the heavens are guarded; the messenger only calls on his Lord, delivers the message, and does not know the unseen.",
+  "sections": [
+    {"verses": "1-7", "about": "A group of jinn hear a wondrous recitation and believe; they say their Lord has no wife or son, and that men sought refuge with jinn.",
+     "themes": ["the jinn", "hearing the Quran", "conversion", "no partner with God", "God has no son", "lies against God", "seeking refuge in other powers", "doubting the resurrection"],
+     "people": ["God", "the messenger", "the jinn"], "events": ["the jinn listen to the Quran"]},
+    {"verses": "8-17", "about": "The jinn found the sky guarded with flames; some of them are upright and some not; those who submit seek right guidance, the unjust fuel Hell.",
+     "themes": ["the heavens guarded", "shooting stars", "eavesdropping on heaven", "the limits of knowledge", "the righteous and the wicked", "no escape from God", "submission to God", "Hell", "the straight path", "testing a person"],
+     "people": ["God", "the jinn"], "events": []},
+    {"verses": "18-28", "about": "Places of worship belong to God; the messenger calls on his Lord alone, has no power to harm or guide, only delivers; God reveals the unseen to whom he chooses.",
+     "themes": ["worship God alone", "places of worship", "no partner with God", "the messenger is only human", "delivering the message", "no refuge but God", "the Fire", "the Hour unknown", "God knows the unseen", "revelation guarded"],
+     "people": ["God", "the servant of God", "the messenger"], "events": []}
+  ]
+}

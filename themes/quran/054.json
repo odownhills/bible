@@ -1,0 +1,24 @@
+{
+  "surah": 54,
+  "summary": "The Hour has drawn near and the moon split, yet they call signs magic; Noah's people, Ad, Thamud, Lot's people and Pharaoh's people were punished; the Quran is made easy to remember.",
+  "sections": [
+    {"verses": "1-8", "about": "The Hour has drawn near and the moon split; they turn from every sign calling it magic; on the Day they come from graves like scattered locusts.",
+     "themes": ["the Hour is near", "the moon split", "accusation of magic", "following desires", "turning from signs", "warning", "resurrection of the dead", "the cry"],
+     "people": ["God", "those who disbelieve", "the caller"], "events": ["the moon split"]},
+    {"verses": "9-17", "about": "Noah's people called God's servant mad, he cried for help; the sky's gates opened, the earth gushed, and a ship of planks carried him.",
+     "themes": ["rejecting God's messengers", "called a madman", "crying out to God", "the flood", "the ark", "God saves the faithful", "a sign", "the Quran made easy to remember"],
+     "people": ["God", "Noah", "Noah's people"], "events": ["the flood", "Noah carried on the ship"]},
+    {"verses": "18-22", "about": "Ad denied, and a howling wind on a day of ill omen tore people out like uprooted palm trunks.",
+     "themes": ["rejecting God's messengers", "the barren wind", "lessons from destroyed peoples", "the Quran made easy to remember"],
+     "people": ["God", "Ad"], "events": ["Ad destroyed by wind"]},
+    {"verses": "23-32", "about": "Thamud scorned following one human from among them; the she-camel was sent as a test with the water shared; they hamstrung her and one cry left them like dry stubble.",
+     "themes": ["rejecting God's messengers", "the messenger is only human", "pride", "the she-camel", "testing a person", "killing the she-camel", "the cry", "the Quran made easy to remember"],
+     "people": ["God", "Thamud", "their messenger", "their companion"], "events": ["Thamud kill the she-camel", "Thamud destroyed by the cry"]},
+    {"verses": "33-40", "about": "Lot's people denied the warnings and sought his guests; their eyes were blotted out and a storm of stones struck them at dawn, while Lot's family was saved before daybreak.",
+     "themes": ["rejecting God's messengers", "angels as guests", "sexual immorality", "blindness as judgment", "stones from heaven", "God saves the faithful", "thanksgiving", "the Quran made easy to remember"],
+     "people": ["God", "Lot", "Lot's people", "Lot's family", "Lot's guests"], "events": ["Lot's guests sought", "Lot's people struck with stones", "Lot's family saved"]},
+    {"verses": "41-55", "about": "Pharaoh's people denied every sign; are today's deniers better? Their host will flee; everything is created by measure and recorded; the mindful sit with the King in gardens.",
+     "themes": ["rejecting signs", "false security", "defeat", "the Hour", "the Fire", "God's decree", "be and it is", "the book of deeds", "reward of the garden", "mindfulness of God"],
+     "people": ["God", "Pharaoh's people", "those who disbelieve", "the guilty", "those mindful of God"], "events": []}
+  ]
+}
