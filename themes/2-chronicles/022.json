@@ -1,13 +1,69 @@
-{"book": "2 Chronicles", "chapter": 22,
- "summary": "Ahaziah, counseled by his mother Athaliah and Ahab's house, does evil and dies at Jehu's hand; Athaliah destroys the royal line, but Jehoshabeath hides young Joash in God's house.",
- "sections": [
-  {"verses": "1-6", "about": "Jerusalem makes Ahaziah king, the youngest son left; his mother Athaliah and Ahab's house counsel him to do evil, and he goes with Joram of Israel to war at Ramoth-gilead.",
-   "themes": ["succession", "doing evil in God's eyes", "bad counsel", "a mother's influence", "alliance with the wicked", "war"],
-   "people": ["Ahaziah", "Athaliah", "Joram son of Ahab", "Hazael"], "events": ["Ahaziah becomes king"]},
-  {"verses": "7-9", "about": "Ahaziah's downfall is from God: visiting Joram he meets Jehu, anointed to cut off Ahab's house; Jehu kills Judah's princes and Ahaziah, who is buried for Jehoshaphat's sake.",
-   "themes": ["God's hand in events", "judgment on Ahab's house", "anointing", "murder of a king", "buried for a father's sake", "seeking God with all the heart"],
-   "people": ["Ahaziah", "Joram son of Ahab", "Jehu son of Nimshi", "Yahweh", "God"], "events": ["Jehu kills Ahaziah"]},
-  {"verses": "10-12", "about": "Athaliah destroys all the royal offspring of Judah; Jehoshabeath, wife of Jehoiada the priest, steals Joash away and hides him six years in God's house while Athaliah reigns.",
-   "themes": ["killing of the whole family", "a usurper", "a hidden child", "a courageous woman", "preserving the line of David", "God protects his promise"],
-   "people": ["Athaliah", "Jehoshabeath", "Joash", "Jehoiada"], "events": ["Athaliah kills the royal family", "Joash is hidden"]}
- ]}
+{
+  "book": "2 Chronicles",
+  "chapter": 22,
+  "summary": "Ahaziah, counseled by his mother Athaliah and Ahab's house, does evil and dies at Jehu's hand; Athaliah destroys the royal line, but Jehoshabeath hides young Joash in God's house.",
+  "sections": [
+    {
+      "verses": "1-6",
+      "about": "Jerusalem makes Ahaziah king, the youngest son left; his mother Athaliah and Ahab's house counsel him to do evil, and he goes with Joram of Israel to war at Ramoth-gilead.",
+      "themes": [
+        "succession",
+        "doing evil in God's eyes",
+        "bad counsel",
+        "a mother's influence",
+        "alliance with the wicked",
+        "war"
+      ],
+      "people": [
+        "Ahaziah",
+        "Athaliah",
+        "Joram son of Ahab"
+      ],
+      "events": [
+        "Ahaziah becomes king"
+      ]
+    },
+    {
+      "verses": "7-9",
+      "about": "Ahaziah's downfall is from God: visiting Joram he meets Jehu, anointed to cut off Ahab's house; Jehu kills Judah's princes and Ahaziah, who is buried for Jehoshaphat's sake.",
+      "themes": [
+        "God's hand in events",
+        "judgment on Ahab's house",
+        "anointing",
+        "murder of a king",
+        "buried for a father's sake",
+        "seeking God with all the heart"
+      ],
+      "people": [
+        "Ahaziah",
+        "Joram son of Ahab",
+        "Jehu son of Nimshi",
+        "Yahweh",
+        "God"
+      ],
+      "events": [
+        "Jehu kills Ahaziah"
+      ]
+    },
+    {
+      "verses": "10-12",
+      "about": "Athaliah destroys all the royal offspring of Judah; Jehoshabeath, wife of Jehoiada the priest, steals Joash away and hides him six years in God's house while Athaliah reigns.",
+      "themes": [
+        "killing of the whole family",
+        "a usurper",
+        "a hidden child",
+        "a courageous woman",
+        "preserving the line of David"
+      ],
+      "people": [
+        "Athaliah",
+        "Jehoshabeath",
+        "Joash"
+      ],
+      "events": [
+        "Athaliah kills the royal family",
+        "Joash is hidden"
+      ]
+    }
+  ]
+}

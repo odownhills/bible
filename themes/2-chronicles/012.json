@@ -1,16 +1,88 @@
-{"book": "2 Chronicles", "chapter": 12,
- "summary": "Once strong, Rehoboam and Israel forsake Yahweh's law; Shishak of Egypt invades, they humble themselves and are spared destruction but serve Shishak, who takes the temple treasures.",
- "sections": [
-  {"verses": "1-4", "about": "When Rehoboam's kingdom is strong he and all Israel forsake Yahweh's law, and in his fifth year Shishak of Egypt comes with a vast army and takes Judah's fortified cities.",
-   "themes": ["forsaking God", "pride in strength", "unfaithfulness", "invasion", "Egypt", "God repays"],
-   "people": ["Rehoboam", "Shishak"], "events": ["Shishak invades Judah"]},
-  {"verses": "5-8", "about": "Shemaiah says they forsook Yahweh so he forsakes them; the princes and king humble themselves, saying Yahweh is righteous, and Yahweh grants some deliverance but makes them serve Shishak.",
-   "themes": ["a prophet's message", "humility", "God is righteous", "God relents", "mercy after judgment", "serving God or kings", "partial deliverance"],
-   "people": ["Shemaiah", "Rehoboam", "the princes of Judah", "Yahweh"], "events": ["Rehoboam humbles himself"]},
-  {"verses": "9-12", "about": "Shishak takes the treasures of Yahweh's house and the king's house and Solomon's gold shields; Rehoboam makes bronze ones, and because he humbled himself Yahweh's anger turns away.",
-   "themes": ["temple treasures", "plunder", "loss of glory", "humility", "anger of God turned away", "some good remains"],
-   "people": ["Shishak", "Rehoboam", "Yahweh"], "events": ["Shishak takes the temple treasures"]},
-  {"verses": "13-16", "about": "Rehoboam reigns seventeen years in the city Yahweh chose; he does evil because he did not set his heart to seek Yahweh, and dies, and Abijah reigns.",
-   "themes": ["reign of a king", "doing evil in God's eyes", "seeking God", "a heart not set on God", "written records", "death of a king", "succession"],
-   "people": ["Rehoboam", "Naamah", "Shemaiah", "Iddo", "Abijah"], "events": ["death of Rehoboam"]}
- ]}
+{
+  "book": "2 Chronicles",
+  "chapter": 12,
+  "summary": "Once strong, Rehoboam and Israel forsake Yahweh's law; Shishak of Egypt invades, they humble themselves and are spared destruction but serve Shishak, who takes the temple treasures.",
+  "sections": [
+    {
+      "verses": "1-4",
+      "about": "When Rehoboam's kingdom is strong he and all Israel forsake Yahweh's law, and in his fifth year Shishak of Egypt comes with a vast army and takes Judah's fortified cities.",
+      "themes": [
+        "forsaking God",
+        "pride in strength",
+        "unfaithfulness",
+        "invasion",
+        "Egypt",
+        "God repays"
+      ],
+      "people": [
+        "Rehoboam",
+        "Shishak"
+      ],
+      "events": [
+        "Shishak invades Judah"
+      ]
+    },
+    {
+      "verses": "5-8",
+      "about": "Shemaiah says they forsook Yahweh so he forsakes them; the princes and king humble themselves, saying Yahweh is righteous, and Yahweh grants some deliverance but makes them serve Shishak.",
+      "themes": [
+        "a prophet's message",
+        "humility",
+        "God is righteous",
+        "God relents",
+        "mercy after judgment",
+        "serving God or kings",
+        "partial deliverance"
+      ],
+      "people": [
+        "Shemaiah",
+        "Rehoboam",
+        "the princes of Judah",
+        "Yahweh"
+      ],
+      "events": [
+        "Rehoboam humbles himself"
+      ]
+    },
+    {
+      "verses": "9-12",
+      "about": "Shishak takes the treasures of Yahweh's house and the king's house and Solomon's gold shields; Rehoboam makes bronze ones, and because he humbled himself Yahweh's anger turns away.",
+      "themes": [
+        "temple treasures",
+        "plunder",
+        "loss of glory",
+        "humility",
+        "anger of God turned away",
+        "some good remains"
+      ],
+      "people": [
+        "Shishak",
+        "Rehoboam",
+        "Yahweh"
+      ],
+      "events": [
+        "Shishak takes the temple treasures"
+      ]
+    },
+    {
+      "verses": "13-16",
+      "about": "Rehoboam reigns seventeen years in the city Yahweh chose; he does evil because he did not set his heart to seek Yahweh, and dies, and Abijah reigns.",
+      "themes": [
+        "reign of a king",
+        "doing evil in God's eyes",
+        "seeking God",
+        "a heart not set on God",
+        "written records",
+        "death of a king",
+        "succession"
+      ],
+      "people": [
+        "Rehoboam",
+        "Abijah"
+      ],
+      "events": [
+        "death of Rehoboam"
+      ]
+    }
+  ]
+}
