@@ -2906,3 +2906,18 @@ closed. Close calls go in the chapter's decision log instead.
 - gad (16:31; Num 11:7) "coriander"; tsappichit (16:31; only here) "wafer". tsintsenet (16:33; only here) "jar". he'ekhil (16:32) "feed".
 - ha'edut (16:34; 25:16, 21; 27:21; 31:18) "the testimony", lowercase.
 - erets noshavet (16:35) "an inhabited land".
+
+## Settled in Exodus 17
+- al-pi YHWH (17:1; Num 3:16; 9:18) "at the command of Yahweh": the idiom ("at the mouth of") is translated by its meaning.
+- Names: Refidim (17:1, 8; 19:2) "Rephidim"; Yehoshua (17:9) "Joshua"; Chur (17:10; 24:14) "Hur"; Massah and Merivah (17:7) "Massah and Meribah", with one bracketed note at 17:7 (the words for "testing" and "quarreling"); Amaleq of the people (17:8-16) "Amalek", singular as in the Hebrew ("his people").
+- riv im of the people and Moses (17:2) "quarrel with" and riv, the noun (17:7) "quarrel", as at Gen 13:7; mah with it (17:2) "Why".
+- tsame (17:3) "thirst" (verb) and tsama "thirst": batstsama "by thirst", as bara'av "by hunger" (16:3).
+- od me'at we- (17:4) "A little more and". avar lifne (17:5) "pass on ahead of".
+- tsur (17:6) "rock"; hikkah be- with it "strike", as at 7:20; what sela is to be called beside it (Num 20:8) is for that chapter.
+- nilcham im (17:8) "fight with", beside nilcham be- (17:9, 10) "fight against".
+- gavar of a side in battle (17:11) "prevail", as at Gen 7:18; heniach yad (17:11) "let one's hand rest", beside herim yad "raise one's hand".
+- tamakh be- (17:12) "hold up"; emunah of hands (17:12) "steady": the noun is "steadiness", and "faithfulness" is left for it elsewhere.
+- chalash with an object (17:13) "lay low", as at Job 14:10.
+- zekher of what is left of a people (17:14; Deut 25:19) "memory", beside zikkaron "remembrance" in the same verse; machah ... mittachat hashamayim "wipe away ... from under the sky". sim be'ozne (17:14) "put in the ears of", as dibber be'ozne. bassefer of a book being written in (17:14; Num 5:23) "in a book".
+- nes (17:15) "banner": YHWH nissi "Yahweh Is My Banner", the name translated, as at Gen 33:20.
+- yad al-kes Yah (17:16) "a hand is on the throne of Yah" [alt: Because a hand was against the throne of Yah] (decision log, call: ask); milchamah le- be- (17:16) "be at war with"; middor dor "generation after generation", as planned at 3:15.
