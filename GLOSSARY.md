@@ -2817,3 +2817,22 @@ closed. Close calls go in the chapter's decision log instead.
 - moshav of time (12:40) "the time that ... lived"; beMitsrayim there [alt: in the land of Egypt and in the land of Canaan, the old Greek and Samaritan copies] (decision log, call: ask).
 - lel shimmurim (12:42; only here) "a night of keeping watch", so that "keep" (12:17, 24, 25) is heard in it; laYHWH there "by Yahweh" [alt: a night to be kept for Yahweh] (decision log, call: close).
 - torah of a rule (12:49; Num 15:16, 29) "law", the same English as nomos: torah achat "one law" ("teaching" at Job 22:22). toshav wesakhir (12:45) "a settler or a hired worker". eved ish miqnat-kasef (12:44) "a slave of a man, bought with silver".
+
+## Settled in Exodus 13
+- peter rechem (13:2, 12, 15; 34:19; Num 3:12; 18:15) "what opens the womb", "everything that opens the womb": the English of patach rechem (Gen 29:31) and of Luke 2:23, kept distinct from bekhor "firstborn"; peter kol-rechem (13:2) "what opens every womb"; peter with an animal named (13:13; 34:20) "every donkey that opens the womb", with "the womb" supplied. sheger (13:12; Deut 7:13) "the young": peter sheger behemah "everything that opens the womb among the young of the beasts".
+- chozeq yad (13:3, 14, 16) "strength of hand": bechozeq yad "by strength of hand", kept distinct from beyad chazaqah "by a strong hand" (13:9).
+- chodesh ha'aviv (13:4; 23:15; 34:18; Deut 16:1) "the month of Abib", with one bracketed note at 13:4 that the name is the word for grain in the ear (9:31); the note is not repeated.
+- avad et-ha'avodah (13:5) "perform the service" (the cognate object is not shown), beside shamar et-ha'avodah "keep the service" (12:25).
+- lo yera'eh lekha (13:7; Deut 16:4) "is not to be seen with you"; bekhol gevulekha "in all your territory", gevul as at 8:2.
+- ba'avur zeh asah YHWH li (13:8) "It is because of what Yahweh did for me" [alt: For the sake of this Yahweh acted for me] (decision log, call: ask).
+- torat YHWH (13:9) "the law of Yahweh", torah as at 12:49 and as nomos kyriou (Luke 2:23, which cites this chapter).
+- lemo'adah (13:10) "at its set time", mo'ed as at 9:5; miyyamim yamimah (13:10; Judg 11:40; 21:19; 1 Sam 1:3) "from year to year": the idiom ("from days to days") is translated by its meaning.
+- he'evir le- (13:12) "hand over to": the verb is "make pass", and "pass over" is kept for pasach.
+- padah of a firstborn (13:13, 15; 34:20; Num 18:15) "ransom", as at Job 5:20, kept distinct from ga'al "redeem" (6:6); pedut stays "redemption" (8:23). araf (13:13; 34:20; Deut 21:4) "break the neck of". seh (13:13) "an animal from the flock", as at 12:3.
+- machar of a time far off (13:14; Deut 6:20; Josh 4:6) "in time to come", beside beyom machar "on a day to come" (Gen 30:33).
+- hiqshah with an infinitive (13:15) "harden oneself against", as hiqshah el (Job 9:4). al-ken (13:15) "That is why".
+- totafot (13:16; Deut 6:8; 11:18) "bands": the word stands only in these three places, each time "between your eyes".
+- ki qarov hu (13:17) "though it was near" [alt: for it was near] (decision log, call: close). nicham, the niphal, of people who change their minds (13:17) "regret", as at Gen 6:6, with one bracketed note on the sound it shares with nachah "lead".
+- hesev (13:18) "take around", leaving "lead" for nachah. chamushim (13:18; Josh 1:14; 4:12; Judg 7:11) "armed".
+- ammud anan, ammud esh (13:21, 22; 14:24; Num 14:14) "a pillar of cloud", "a pillar of fire"; he'ir le- (13:21) "give light to"; hemish with no object (13:22; 33:11) "depart", as at Job 23:12.
+- Names: Etam (13:20; Num 33:6) "Etham".
