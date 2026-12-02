@@ -2956,3 +2956,21 @@ closed. Close calls go in the chapter's decision log instead.
 - he'id be- (19:21, 23; Deut 8:19; 32:46) "caution", kept apart from hizhir "warn" (18:20); with heaven and earth as witnesses (Deut 4:26) another wording will be needed.
 - haras el, haras with an infinitive (19:21, 24) "break through to", "break through to go up" ("tear down" stays at 15:7); parats be- of Yahweh (19:22, 24; 2 Sam 6:8; 1 Chr 15:13) "burst out against" ("breach" stays at Job 16:14, "spread out" of herds and peoples).
 - hitqaddesh (19:22) "make oneself holy", beside qiddesh "make holy".
+
+## Settled in Exodus 20
+- The ten words in Exodus 20 (20:2-17) keep the published wording of Deuteronomy 5 word for word where the Hebrew is the same, with the differences the Deuteronomy 5 line lists; also heard: 20:5 has no "and" before "the third", and 20:10 no "or" before "your male slave". The brackets of Deut 5:7, 11 and 17 are written again at 20:3, 7 and 13 with the same calls (close, ask, clear), since they are the same sentences in another book and Exodus is read first; 20:6 has mitswotay "my commandments" written, with no bracket. Paragraphs follow the breaks in the Hebrew text (20:2-6, 7, 8-11, 12, 13, 14, 15, 16, 17), each opening with a double quotation mark.
+- shamayim in Exodus 20 (20:4, 11, 22) "the heavens", as in Deut 5:8 and Gen 1:1, though the rest of Exodus has "sky" (16:4); min-hashamayim dibbarti immakhem (20:22) "from the heavens I have spoken with you".
+- sheshet-yamim asah (20:11; 31:17) "in six days ... made"; nuach of Yahweh (20:11) "rest", leaving "cease" for shavat (Gen 2:2-3).
+- ed shaqer (20:16) "a lying witness", as the Deuteronomy 5 line planned, with no note.
+- lappidim (20:18) "torches", the word of Gen 15:17 (lappid esh "a flaming torch"), where it also stands beside smoke; kept apart from beraqim "lightning" (19:16).
+- ro'im of the people (20:18) "were seeing", the participle kept; wayyar ha'am "the people saw" [alt at 20:18: were afraid, the same letters with other vowels, the old Greek and Latin] (decision log, call: close).
+- nua of the people (20:18) "shake": it shares its English with ragaz (15:14); "tremble" stays for charad (19:16, 18). amad merachoq (20:18, 21) "stand at a distance".
+- dibber im (20:19, 22) "speak with", as at 19:9; wenishma'ah (20:19) "and we will hear", shama "hear" as at Deut 5:27; pen (20:19) "so that ... not", as at 19:21.
+- leva'avur with an infinitive, ba'avur with an imperfect (20:20) "in order to", "in order that"; levilti with an imperfect (20:20) "so that ... not". yir'ato al-penekhem (20:20) "the fear of him ... before your faces", al-pene as al panay (20:3).
+- arafel (20:21) "the thick darkness", as at Deut 5:22, beside av he'anan "the thick cloud" (19:9); nagash el (20:21) "come close to", as at 19:22.
+- itti of what is made beside Yahweh (20:23) "alongside me"; elohe khesef, elohe zahav (20:23; 32:31) "gods of silver", "gods of gold"; lo ta'asun itti "You must not make anything alongside me", read as the accents divide, with "anything" supplied [alt at 20:23: gods of silver taken with the first verb] (decision log, call: close).
+- adamah as a material (20:24; 2 Kgs 5:17) "earth": mizbach adamah "an altar of earth" ("ground" stays everywhere else).
+- shelamim (20:24; 24:5; 29:28; 32:6; Leviticus 3) "peace offerings", so that shalom "peace" is heard in it; zavach al (20:24) "sacrifice on"; tson and baqar beside them "your flocks and your cattle", as at 9:3.
+- hizkir shem with Yahweh as its subject (20:24) "cause my name to be remembered" (2 Sam 18:18; Ps 45:17), heard with zakar "remember" (20:8); "mention" stays at Gen 40:14 and is the wording for 23:13. bekhol-hammaqom asher (20:24) "In every place where", as kol-hammaqom asher at Gen 20:13.
+- gazit (20:25; 1 Kgs 5:17; 6:36) "cut stone"; banah with the stones as its object "build them"; cherev of the stonecutter's tool (20:25) "blade" ("sword" stays elsewhere; Deut 27:5 and Josh 8:31 say "iron"); henif with it (20:25; Deut 27:5) "swing over"; chillel "desecrate", as at Gen 49:4.
+- ma'alot (20:26) "steps"; alah al with an altar "go up onto"; asher lo with an imperfect (20:26) "so that ... not"; niglah of nakedness "be uncovered", beside gillah "uncover".
