@@ -2836,3 +2836,23 @@ closed. Close calls go in the chapter's decision log instead.
 - hesev (13:18) "take around", leaving "lead" for nachah. chamushim (13:18; Josh 1:14; 4:12; Judg 7:11) "armed".
 - ammud anan, ammud esh (13:21, 22; 14:24; Num 14:14) "a pillar of cloud", "a pillar of fire"; he'ir le- (13:21) "give light to"; hemish with no object (13:22; 33:11) "depart", as at Job 23:12.
 - Names: Etam (13:20; Num 33:6) "Etham".
+
+## Settled in Exodus 14
+- Names (14:2, 9): Pi Hachirot "Pi-Hahiroth"; Migdol "Migdol"; Ba'al Tsefon "Baal-Zephon". nikhcho (14:2) "opposite it": it shares its English with minneged.
+- nevukhim (14:3) "confused", kept distinct from hamam (14:24; 23:27; Josh 10:10) "throw into panic".
+- nikhbad be- (14:4, 17, 18) "gain glory through": the niphal of kaved, beside kavod "glory"; kevedut (14:25; only here) "heaviness", bikhvedut "heavily", with one bracketed note at 14:25 that the two are from one word.
+- chayil of Pharaoh's force (14:4, 9, 17, 28; 15:4) "army": it shares its English with tseva'ot (6:26); "wealth" stays of goods.
+- rekhev with asar and a singular owner (14:6; 2 Kgs 9:21) "his chariot"; elsewhere in the chapter it is the collective "chariots", as at Gen 50:9. rekhev bachur (14:7) "chosen chariots".
+- shalishim (14:7; 15:4) "captains", leaving "officer" for shoter and "chief" for sar.
+- beyad ramah (14:8; Num 15:30; 33:3) "with a raised hand": the picture is kept, so that it is heard with "raise your staff" (14:16) and the hands of 14:30-31.
+- hissig (14:9; 15:9) "overtake". nasa of a camp or the pillar (14:10, 15, 19) "march", "set out" (as at 13:20), "move", by what fits.
+- hamibbeli en (14:11) "Was it because there were no". chadal min (14:12) "leave alone", as at Job 7:16.
+- yeshu'ah (14:13; 15:2) "salvation", the noun of hoshia "save" (14:30); asah with it "accomplish".
+- nilcham le- (14:14, 25) "fight for"; nilcham be- (14:25) "fight against". hecherish (14:14) "keep silent", as at Gen 24:21.
+- mal'akh ha'elohim (14:19) "the angel of God".
+- holikh with the sea as its object (14:21) "make go away"; az of a wind (14:21) "fierce", leaving "strong" for chazaq (10:19); sim le- (14:21) "make" (the sea dry ground); chomah (14:22, 29) "wall": it shares its English with shur.
+- bo betokh hayyam and bo el-tokh hayyam (14:16, 22, 23) both "go into the midst of the sea"; bayyabbashah (14:16, 22, 29; 15:19) "on dry land".
+- ashmoret habboqer (14:24; 1 Sam 11:11) "the morning watch"; hishqif el (14:24) "look down at".
+- hesir with a wheel as its object (14:25) "remove" [alt: bound, the old Greek and Samaritan copies] (decision log, call: clear); nihag with bikhvedut (14:25) "drive along heavily".
+- shuv of the waters (14:26, 27, 28) "come back"; of Israel (14:2) "turn back". lifnot boqer (14:27; Judg 19:26; Ps 46:5) "as morning broke": the idiom ("at the turning of morning") is translated by its meaning. le'etano (14:27) "to its steady flow", etan as of a stream that never fails (Amos 5:24), with "flow" supplied. ni'er (14:27; Ps 136:15) "shake off".
+- hayyad haggedolah (14:31) "the great hand": the picture is kept; asah with it "use". he'emin be- (14:31; Gen 15:6) "put one's trust in", beside he'emin le- "believe" (4:1).
