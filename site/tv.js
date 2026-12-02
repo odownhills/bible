@@ -284,6 +284,27 @@ function rate(){var r=parseFloat(get('tvRate',1));return RATES.indexOf(r)<0?1:r}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 function noop(){}
 function json(u){return fetch(u).then(function(r){if(!r.ok)throw new Error('load');return r.json()})}
+function grab(u){   // a download that stalls (a weak signal in the car) is given up after a minute
+  var ac=window.AbortController?new AbortController():null,t=setTimeout(function(){ if(ac) ac.abort(); },60000);
+  return fetch(u,ac?{signal:ac.signal}:{}).then(function(r){ if(!r.ok)throw new Error('load'); return r.blob(); })
+    .then(function(b){ clearTimeout(t); if(!b.size)throw new Error('load'); return b; },function(e){ clearTimeout(t); throw e; });
+}
+function recording(u){
+  // downloaded whole and tried once more if it fails; failing that, played straight from the site
+  return grab(u).catch(function(){ return new Promise(function(ok){ setTimeout(ok,1500); }).then(function(){ return grab(u); }); })
+    .then(function(b){ return URL.createObjectURL(b); },function(){ return u; });
+}
+function forget(c){ if(!c)return; var key=c.id+(c.script?'.'+c.script:''),k=order.indexOf(key); delete cache[key]; if(k>=0) order.splice(k,1); }
+function retry(){
+  // The chapter did not load, or its recording stopped loading: try again by itself a few times, keeping
+  // the place, before showing "Try again".
+  var o=S.o||{},n=o.again||0; if(RECV||C.on||n>=3||!S.me)return false;
+  var playing=S.ready?!stage.classList.contains('tv-paused'):!!(o.play||o.auto);
+  var t=S.ready&&audio.currentTime>0?audio.currentTime:(o.auto?0:o.t),id=S.id,mine=++S.serial;
+  forget(S.me); S.ready=false; spin(true); clearTimeout(S.waitT);
+  setTimeout(function(){ if(mine===S.serial&&S.open) load(id,{play:playing,t:t,again:n+1}); },1000*(n+1));
+  return true;
+}
 function name(c){return c.title||c.book+' '+c.chapter}
 function home(){return !!(d.getElementById('tv-resume')||d.getElementById('tv-list'))}   // a Watch page, not a chapter page
 function listPage(c){   // the Watch page that lists a chapter: its book's (the Bible), or the surahs in English or Arabic
@@ -313,7 +334,7 @@ function bundle(c){
     json(ROOT+(c.tv||'tv/'+c.slug+'/'+c.chapter+'.json')).catch(function(){return {verses:[],scenes:[]}}),
     fetch(ROOT+c.text).then(function(r){if(!r.ok)throw new Error('load');return r.text()}),
     c.sync?json(ROOT+c.sync).catch(function(){return null}):null,
-    c.stream||RECV?ROOT+c.audio:fetch(ROOT+c.audio).then(function(r){if(!r.ok)throw new Error('load');return r.blob()}).then(function(b){return URL.createObjectURL(b)})
+    c.stream||RECV?ROOT+c.audio:recording(ROOT+c.audio)
   ]).then(function(g){return {tv:g[0],text:g[1],sync:g[2],src:g[3]}});
   cache[key]=p; order.push(key);
   p.catch(function(){ if(cache[key]===p){ delete cache[key]; order.splice(order.indexOf(key),1); } });
@@ -376,11 +397,12 @@ function build(){
   // while casting, this audio stays silent and the TV's own state drives the screen (castPaused())
   audio.addEventListener('play',function(){ if(N.busy){ audio.pause(); return; } if(!S.ready||C.on)return; stage.classList.remove('tv-paused'); icons(); loop(); awake(true); poke(); });
   audio.addEventListener('pause',function(){ heard(); if(!S.ready||C.on||N.busy)return; stage.classList.add('tv-paused'); icons(); awake(false); if(!audio.ended){ savePos(true); poke(); } });
-  audio.addEventListener('timeupdate',function(){ if(!S.ready||C.on)return; paint(); mark(); savePos(false); famCheck(); heard(); });
+  audio.addEventListener('timeupdate',function(){ if(!S.ready||C.on)return; paint(); mark(); savePos(false); famCheck(); heard();
+    if(!S.near&&isFinite(audio.duration)&&audio.duration-audio.currentTime<90){ S.near=S.serial; ahead(S.serial,true); } });
   audio.addEventListener('seeked',function(){ if(!S.ready)return; paint(); mark(); if(RECV) poke(); famCheck(); });
   audio.addEventListener('ratechange',posState);
   audio.addEventListener('ended',ended);
-  audio.addEventListener('error',function(){ if(S.ready){ S.ready=false; fail('load'); } });
+  audio.addEventListener('error',function(){ if(!S.open||RECV||C.on||!audio.getAttribute('src')||audio.src===SILENT||!S.me)return; if(!retry()&&S.id){ S.ready=false; fail('load'); } });
 
   el.cast.hidden=true; el.cast.onclick=castClick;
   el.play.onclick=toggle;
@@ -502,7 +524,7 @@ function fail(why){ S.ready=false; cover(why==='unknown'||why==='noaudio'?why:'e
 
 /* ---- loading a chapter ---- */
 function load(id,o){
-  var mine=++S.serial; o=o||{};
+  var mine=++S.serial; o=o||{}; S.o=o; S.near=0; clearTimeout(S.waitT);
   if(S.ready) savePos(true);
   S.ready=false; S.id=id; S.drag=false; S.castMax=0; hush(); clearTimeout(S.famT); S.famNow=false; stage.classList.remove('tv-famplain');
   if(!RECV){ try{ audio.pause(); }catch(e){} }   // on the TV's page the Cast framework runs the audio
@@ -519,7 +541,7 @@ function load(id,o){
     if(!S.me.audio) throw new Error('noaudio');
     return bundle(S.me);
   }).then(function(b){ if(mine===S.serial) setup(b,o,mine); })
-  .catch(function(e){ if(mine===S.serial) fail(e&&e.message); });
+  .catch(function(e){ if(mine!==S.serial)return; var why=e&&e.message; if(why!=='unknown'&&why!=='noaudio'&&retry())return; fail(why); });
 }
 function setup(b,o,mine){
   var text=b.text,m,last=0,c=S.me;
@@ -563,7 +585,9 @@ function setup(b,o,mine){
       if(back) toast('Carrying on from '+fmt(pos)+'.','Start from the beginning',function(){ jump(0); });
     }else cover('start',pos);
     // have the next chapter ready, so it follows without a gap
-    if(!RECV) setTimeout(function(){ if(mine===S.serial&&S.next) bundle(S.next).then(function(n){ if(n.tv.scenes&&n.tv.scenes[0]&&n.tv.scenes[0].img) (new Image()).src=ROOT+n.tv.scenes[0].img; },noop); },5000);
+    // (its recording, words and first pictures; near the end, a recording whose download fell back to the
+    // site is fetched again)
+    if(!RECV) setTimeout(function(){ ahead(mine,false); },5000);
   }
   function check(){ if(audio.readyState>=1&&isFinite(audio.duration)&&(!c.duration||Math.abs(audio.duration-c.duration)<4)) go(); }
   if(RECV){
@@ -573,7 +597,17 @@ function setup(b,o,mine){
     check(); return;
   }
   audio.addEventListener('loadedmetadata',go);
+  // a recording that has not even started loading after a while is tried again
+  S.waitT=setTimeout(function(){ if(mine===S.serial&&!S.ready){ audio.removeEventListener('loadedmetadata',go); if(!retry()) fail('load'); } },c.stream?30000:20000);
   audio.src=b.src; audio.defaultPlaybackRate=rate(); audio.playbackRate=rate(); audio.load();
+}
+function ahead(mine,again){
+  if(mine!==S.serial||!S.next||RECV)return; var nx=S.next;
+  function pics(n){ (n.tv.scenes||[]).slice(0,again?3:1).forEach(function(s){ if(s.img) (new Image()).src=ROOT+s.img; }); }
+  bundle(nx).then(function(n){
+    if(again&&!nx.stream&&n.src.indexOf('blob:')!==0){ forget(nx); bundle(nx).then(pics,noop); return; }
+    pics(n);
+  },noop);
 }
 function spread(dur){   // no measured timings: spread the words evenly by their length
   var total=0,run=0,out=[],k; for(k=0;k<S.words.length;k++) total+=S.words[k].length+2;

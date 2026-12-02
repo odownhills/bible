@@ -257,7 +257,7 @@ p.more{font-family:var(--sans);font-size:.9rem;color:var(--text-soft);background
 (function(){
 var $=function(id){return document.getElementById(id)};
 var audio=$('audio'),seek=$('seek'),synth=window.speechSynthesis;
-var list=[],i=0,busy=false,fails=0,want=false,mode='audio',dragging=false,sents=[],si=0,sleepT=null,stopAtEnd=false,lastSave=0;
+var list=[],i=0,busy=false,tries=0,broken=false,waitT=0,lseq=0,nearEnd=false,fails=0,want=false,mode='audio',dragging=false,sents=[],si=0,sleepT=null,stopAtEnd=false,lastSave=0;
 var PLAY='<path class="solid" d="M8 5.200v13.600a.6.6 0 0 0 .900.500l11-6.800a.6.6 0 0 0 0-1L8.900 4.700a.6.6 0 0 0-.900.500z"/>';
 var PAUSE='<path class="solid" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/>';
 function get(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}}
@@ -388,7 +388,8 @@ function speakNext(){
     si++; speakNext(); };
   synth.speak(u);
 }
-function load(k,auto){
+function load(k,auto,again){
+  tries=again||0; broken=false; nearEnd=false; clearTimeout(waitT); var mine=++lseq;
   busy=true; stopAll(); hush(); clearTimeout(famT); i=k; var c=list[i]; want=!!auto; setIcon(); show();
   if(wholeSkip(c)){   // said, not played: the next chapter follows (it is loaded only once it is reached)
     mode='audio'; busy=false; audio.removeAttribute('src'); seek.disabled=true; paint(0,0); $('tcur').textContent='0:00'; $('trem').textContent='';
@@ -400,14 +401,17 @@ function load(k,auto){
     // The whole recording is downloaded first and played from memory. The site's host does not
     // answer partial-file requests, and without them the browser cannot jump ahead in a file.
     whole(c).then(function(src){
-      if(list[i]!==c)return;
+      if(list[i]!==c||mine!==lseq)return;
       audio.defaultPlaybackRate=rate(); audio.src=src; audio.playbackRate=rate();
       audio.addEventListener('loadedmetadata',function once(){ audio.removeEventListener('loadedmetadata',once);
+        if(mine!==lseq)return; clearTimeout(waitT); if(again) $('note').hidden=true;
         busy=false; seek.disabled=false; $('sub').textContent=place(c);
         if(resume&&resume<audio.duration-5){ audio.currentTime=resume; if(!want){ $('note').hidden=false; $('note').textContent='Back where you left off, at '+fmt(resume)+'. Press play to carry on.'; } }
         paint(audio.currentTime,audio.duration); posState();
         if(list[i+1]&&list[i+1].audio) whole(list[i+1]); });
-      audio.load(); if(want) audio.play().catch(function(){want=false;setIcon();});
+      audio.load(); if(want) start(mine);
+      // a recording that has not even started loading after a while is tried again
+      waitT=setTimeout(function(){ if(mine===lseq&&busy) failed(); },c.stream?30000:20000);
     });
   }else{
     mode='tts'; busy=false; audio.removeAttribute('src'); sents=[]; si=0; seek.step=1; paint(0,1);
@@ -420,13 +424,41 @@ var blobs={},order=[];
 function whole(c){
   if(c.stream)return Promise.resolve('../'+c.audio);   // a long recording (the Quran in Arabic): played straight from the server
   if(blobs[c.id])return blobs[c.id];
-  var pr=fetch('../'+c.audio).then(function(r){ if(!r.ok)throw 0; return r.blob(); })
+  // A download that stalls (a weak signal in the car, a phone holding back a page in the background) is
+  // given up after a while and tried once more; failing that, the recording is played straight from the site.
+  var url='../'+c.audio;
+  var pr=grab(url).catch(function(){ return new Promise(function(ok){ setTimeout(ok,1500); }).then(function(){ return grab(url); }); })
     .then(function(b){ return URL.createObjectURL(b); })
     .catch(function(){ delete blobs[c.id]; return '../'+c.audio; });
   blobs[c.id]=pr; order.push(c.id);
   while(order.length>4){ var old=order.shift(); if(list[i]&&old===list[i].id){ order.push(old); break; }
     (function(q){ if(q) q.then(function(u){ if(u.indexOf('blob:')===0) URL.revokeObjectURL(u); }); })(blobs[old]); delete blobs[old]; }
   return pr;
+}
+function grab(url){
+  var ac=window.AbortController?new AbortController():null,t=setTimeout(function(){ if(ac) ac.abort(); },60000);
+  return fetch(url,ac?{signal:ac.signal}:{}).then(function(r){ if(!r.ok)throw 0; return r.blob(); })
+    .then(function(b){ clearTimeout(t); if(!b.size)throw 0; return b; },function(e){ clearTimeout(t); throw e; });
+}
+function start(mine){
+  // If the phone cut the play request short while the file was still being set up (not a refusal to
+  // play), ask once more when it can play.
+  audio.play().catch(function(e){
+    if(mine!==lseq)return;
+    if(e&&e.name==='AbortError'&&want){ audio.addEventListener('canplay',function once(){ audio.removeEventListener('canplay',once); if(mine===lseq&&want&&audio.paused) audio.play().catch(function(){want=false;setIcon();}); }); return; }
+    want=false; setIcon();
+  });
+}
+function failed(){
+  // The recording did not load or stopped loading: try again by itself a few times, keeping the place,
+  // before asking for play to be pressed.
+  clearTimeout(waitT); var c=list[i]; if(!c||mode!=='audio')return;
+  var was=want;
+  if(!busy&&audio.currentTime>3){ pos[c.id]=Math.floor(audio.currentTime); put('listenPos',pos); }
+  if(blobs[c.id]){ var q=blobs[c.id]; delete blobs[c.id]; if(order.indexOf(c.id)>=0) order.splice(order.indexOf(c.id),1); q.then(function(u){ if(u.indexOf('blob:')===0&&audio.src!==u) URL.revokeObjectURL(u); }); }
+  if(tries<3){ tries++; var n=tries,k=i,mine=++lseq; busy=true; setTimeout(function(){ if(mine===lseq&&i===k) load(k,was,n); },1000*n); return; }
+  lseq++; busy=false; broken=true; want=false; setIcon(); $('note').hidden=false;
+  $('note').textContent='This recording could not be loaded. Check your connection and press play again.';
 }
 function heard(){ var c=list[i]; if(window.PlayLog&&c&&!busy) PlayLog.tick(c.id,audio.currentTime,!audio.paused); }   // the listening log (scripts/history.js)
 function logged(c){
@@ -442,6 +474,7 @@ function ended(){
   if(i+1<list.length) load(i+1,true); else { want=false; setIcon(); rows(); $('sub').textContent='You are all caught up'; }
 }
 function play(){ unlock(); want=true; setIcon(); var c=list[i];
+  if(broken){ load(i,true); return; }
   if(wholeSkip(c)){ if(!N.busy) skipWhole(c); return; }
   if(mode==='audio'&&c&&c.audio) $('note').hidden=true;
   if(mode==='audio'){ if(busy)return; if(N.busy) return; audio.playbackRate=rate(); audio.play().catch(function(){want=false;setIcon();}); } else speakNext(); }
@@ -468,7 +501,12 @@ audio.addEventListener('ended',function(){ if(mode==='audio') ended(); });
 audio.addEventListener('play',function(){ if(N.busy){ audio.pause(); return; } want=true; setIcon(); posState(); famCheck(); });
 audio.addEventListener('pause',function(){ heard(); if(N.busy)return; if(!busy&&mode==='audio'&&!audio.ended&&audio.readyState>0&&!audio.seeking){ want=false; setIcon(); savePos(true); rows(); } });
 audio.addEventListener('ratechange',posState);
-audio.addEventListener('error',function(){ if(mode==='audio'&&audio.getAttribute('src')){ want=false; setIcon(); $('note').hidden=false; $('note').textContent='This recording could not be loaded. Check your connection and press play again.'; } });
+audio.addEventListener('error',function(){ if(mode==='audio'&&audio.getAttribute('src')) failed(); });
+// Near the end, the next recording is made ready again if its download fell back to the site (it did not finish).
+audio.addEventListener('timeupdate',function(){
+  var c=list[i],nx=list[i+1]; if(nearEnd||busy||mode!=='audio'||!nx||!nx.audio||nx.stream||!isFinite(audio.duration)||audio.duration-audio.currentTime>90)return;
+  nearEnd=true; if(blobs[nx.id]) blobs[nx.id].then(function(u){ if(u.indexOf('blob:')!==0){ delete blobs[nx.id]; if(order.indexOf(nx.id)>=0) order.splice(order.indexOf(nx.id),1); whole(nx); } }); else whole(nx);
+});
 seek.addEventListener('input',function(){ dragging=true; paint(mode==='audio'?audio.currentTime:si,mode==='audio'?audio.duration:sents.length); });
 seek.addEventListener('change',function(){ var v=parseFloat(seek.value); dragging=false;
   if(mode==='audio'){ if(isFinite(audio.duration)){ if(N.busy) noticeStop(); var r=inFam(list[i],v); if(r) v=r.t[1]==null?audio.duration-0.2:r.t[1];

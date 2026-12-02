@@ -11,7 +11,7 @@
 'use strict';
 var d=document,ch=null,words=[],T=null,cur=-1,active=false,want=false,busy=false,ready=false,dragging=false;
 var follow=true,followT=0,raf=0,lastSave=0,wake=null,blobs={},bar=null,audio=null,serial=0;
-var pill=null,pillTop=null,glideRaf=0,gliding=false,pendingV=0;
+var pill=null,pillTop=null,glideRaf=0,gliding=false,pendingV=0,tries=0,broken=false,waitT=0,pages={},nearEnd=false;
 var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var PLAY='<path class="solid" d="M8 5.200v13.600a.6.6 0 0 0 .900.500l11-6.800a.6.6 0 0 0 0-1L8.900 4.700a.6.6 0 0 0-.900.500z"/>';
 var PAUSE='<path class="solid" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/>';
@@ -58,13 +58,14 @@ function build(){
   audio=d.createElement('audio'); audio.preload='auto'; d.body.appendChild(audio);
   $('lr-rate').value=String(get('readRate','1.25')); if(!$('lr-rate').value) $('lr-rate').value='1.25';
 
-  audio.addEventListener('timeupdate',function(){ if(!active)return; paint(); mark(); savePos(false); heard(); });
+  audio.addEventListener('timeupdate',function(){ if(!active)return; paint(); mark(); savePos(false); heard();
+    if(ready&&!nearEnd&&isFinite(audio.duration)&&audio.duration-audio.currentTime<90){ nearEnd=true; ahead(true); } });
   audio.addEventListener('play',function(){ want=true; icon(); loop(); awake(true); posState(); });
   audio.addEventListener('pause',function(){ heard(); if(busy||audio.ended||audio.seeking)return; want=false; icon(); savePos(true); awake(false); });
   audio.addEventListener('ended',ended);
   audio.addEventListener('seeked',function(){ mark(); });
   audio.addEventListener('ratechange',posState);
-  audio.addEventListener('error',function(){ if(active&&audio.getAttribute('src')){ want=false; icon(); msg('This recording could not be loaded. Check your connection and press play again.'); } });
+  audio.addEventListener('error',function(){ if(active&&audio.getAttribute('src')) failed(); });
   var seek=$('lr-seek');
   seek.addEventListener('input',function(){ dragging=true; paint(); });
   seek.addEventListener('change',function(){ var v=parseFloat(seek.value); dragging=false; if(isFinite(audio.duration)) jump(v); });
@@ -195,8 +196,42 @@ function whole(url){
   // played from memory; otherwise the browser cannot jump around inside it.
   if(blobs[url])return blobs[url];
   var keys=Object.keys(blobs); if(keys.length>3){ var old=keys[0]; blobs[old].then(function(u){ if(u.indexOf('blob:')===0&&audio.src!==u) URL.revokeObjectURL(u); }); delete blobs[old]; }
-  return blobs[url]=fetch(url).then(function(r){ if(!r.ok)throw 0; return r.blob(); })
+  // A download that stalls (a weak signal in the car, a phone holding back a page in the background) is
+  // given up after a while and tried once more; failing that, the recording is played straight from the site.
+  return blobs[url]=grab(url).catch(function(){ return new Promise(function(ok){ setTimeout(ok,1500); }).then(function(){ return grab(url); }); })
     .then(function(b){ return URL.createObjectURL(b); }).catch(function(){ delete blobs[url]; return url; });
+}
+function grab(url){
+  var ac=window.AbortController?new AbortController():null,t=setTimeout(function(){ if(ac) ac.abort(); },60000);
+  return fetch(url,ac?{signal:ac.signal}:{}).then(function(r){ if(!r.ok)throw 0; return r.blob(); })
+    .then(function(b){ clearTimeout(t); if(!b.size)throw 0; return b; },function(e){ clearTimeout(t); throw e; });
+}
+function page(url){
+  // the next chapter's page, fetched ahead so the move to it needs no connection at that moment
+  if(pages[url])return pages[url];
+  return pages[url]=fetch(url).then(function(r){ if(!r.ok)throw 0; return r.text(); })
+    .catch(function(e){ delete pages[url]; throw e; });
+}
+function ahead(again){
+  // Have the next chapter ready: its page, its timings and its recording. Near the end, a download that
+  // fell back to the site (it did not finish) is tried again.
+  if(!ch||!ch.dataset.next)return;
+  var nx=abs(ch.dataset.next),na=ch.dataset.nextAudio?abs(ch.dataset.nextAudio):null;
+  page(nx).then(function(html){ var m=/data-sync="([^"]+)"/.exec(html); if(m) fetch(new URL(m[1].replace(/&amp;/g,'&'),nx).href).catch(function(){}); },function(){});
+  if(!na||stream())return;
+  if(again&&blobs[na]) blobs[na].then(function(u){ if(u.indexOf('blob:')!==0){ delete blobs[na]; whole(na); } });
+  else whole(na);
+}
+function failed(){
+  // The recording did not load or stopped loading. Try again by itself a few times (keeping the place)
+  // before asking the reader to press play.
+  clearTimeout(waitT); if(!active||!ch)return;
+  var was=want||pendingV>0,src=ch.dataset.audio?abs(ch.dataset.audio):'';
+  if(ready&&audio.currentTime>3){ var pos=get('listenPos',{}); pos[ch.dataset.id]=Math.floor(audio.currentTime); put('listenPos',pos); }
+  if(src&&blobs[src]){ var q=blobs[src]; delete blobs[src]; q.then(function(u){ if(u.indexOf('blob:')===0&&audio.src!==u) URL.revokeObjectURL(u); }); }
+  if(tries<3){ tries++; var n=tries,mine=++serial; busy=true; ready=false; paint(); setTimeout(function(){ if(mine===serial&&active) begin(was,false,0,n); },1000*n); return; }
+  serial++; busy=false; ready=false; broken=true; want=false; icon();
+  msg('This recording could not be loaded. Check your connection and press play again.');
 }
 function stream(){ return !!(ch&&ch.dataset.stream); }
 function firstWordOf(v){
@@ -205,11 +240,11 @@ function firstWordOf(v){
   while(lo<=hi){ var mid=(lo+hi)>>1; if(a.compareDocumentPosition(words[mid])&4){ k=mid; hi=mid-1; } else lo=mid+1; }
   return k;
 }
-function begin(auto,note,fromVerse){
-  build(); hooks(); chapter();
+function begin(auto,note,fromVerse,again){
+  build(); hooks(); chapter(); tries=again||0; broken=false; nearEnd=false; clearTimeout(waitT);
   if(!ch||!ch.dataset.audio){ if(active) { want=false; icon(); msg('This has no recording yet.'); } return; }
   var mine=++serial,id=ch.dataset.id,src=abs(ch.dataset.audio),sync=ch.dataset.sync?abs(ch.dataset.sync):null,skip=parseInt(ch.dataset.skip||'0',10);
-  active=true; busy=true; ready=false; follow=true; want=!!auto; d.body.classList.add('lr'); bar.hidden=false; msg(''); icon(); alts();
+  active=true; busy=true; ready=false; follow=true; want=!!auto; d.body.classList.add('lr'); bar.hidden=false; if(!again) msg(''); icon(); alts();
   $('lr-seek').disabled=true; audio.pause(); paint(); put('listenAt',id);
   spot({mode:'lr',t:get('listenPos',{})[id]||0});
   var timing=sync?fetch(sync).then(function(r){ return r.ok?r.json():null; }).catch(function(){ return null; }):Promise.resolve(null);
@@ -218,7 +253,7 @@ function begin(auto,note,fromVerse){
     var j=got[1];
     audio.defaultPlaybackRate=rate(); audio.src=got[0]; audio.playbackRate=rate();
     audio.addEventListener('loadedmetadata',function once(){ audio.removeEventListener('loadedmetadata',once);
-      if(mine!==serial)return;
+      if(mine!==serial)return; clearTimeout(waitT);
       T=(j&&j.t&&j.t.length-skip===words.length)?j.t.slice(skip).map(function(x){return x/100}):estimate(audio.duration);
       var resume=get('listenPos',{})[id]||0;
       var fw=pendingV?firstWordOf(pendingV):fromVerse>1?firstWordOf(fromVerse):-1;   // a verse number tapped while loading, or the verse on screen
@@ -227,15 +262,27 @@ function begin(auto,note,fromVerse){
       if(resume&&resume<audio.duration-5) audio.currentTime=resume;
       busy=false; ready=true; $('lr-seek').disabled=false; paint(); mark(); posState(); scrollToWord(true);
       if(want&&audio.paused) play();   // a verse number was tapped while the recording was loading
+      if(again) msg('');
       if(note&&!want) msg(resume?'Back where you left off, at '+fmt(resume)+'. Press play to carry on.':'Press play to start.');
-      if(ch.dataset.nextAudio&&!stream()) whole(abs(ch.dataset.nextAudio));
+      ahead(false);
     });
     audio.load();
-    if(want) audio.play().catch(function(){ want=false; icon(); });
+    // a recording that has not even started loading after a while is tried again
+    waitT=setTimeout(function(){ if(mine===serial&&!ready) failed(); },stream()?30000:20000);
+    if(want) start(mine);
     if('mediaSession' in navigator){ try{navigator.mediaSession.metadata=new MediaMetadata({title:ch.dataset.title,artist:ch.dataset.artist||'The Quran, Freshly Translated',album:'Listen + Read'});}catch(e){} }
   });
 }
-function play(){ want=true; icon(); if(busy)return; msg(''); audio.playbackRate=rate(); audio.play().catch(function(){ want=false; icon(); }); }
+function start(mine){
+  // Playing the next chapter's recording. If the phone cut the request short while the file was still
+  // being set up (not a refusal to play), ask once more when it can play.
+  audio.play().catch(function(e){
+    if(mine!==serial||!active)return;
+    if(e&&e.name==='AbortError'&&want){ audio.addEventListener('canplay',function once(){ audio.removeEventListener('canplay',once); if(mine===serial&&want&&audio.paused) audio.play().catch(function(){ want=false; icon(); }); }); return; }
+    want=false; icon();
+  });
+}
+function play(){ want=true; icon(); if(broken){ begin(true,false,0); return; } if(busy)return; msg(''); audio.playbackRate=rate(); audio.play().catch(function(){ want=false; icon(); }); }
 function pause(){ want=false; icon(); if(busy)return; audio.pause(); }
 function jump(t){
   if(!ready||!isFinite(audio.duration))return;
@@ -256,7 +303,7 @@ function fromNumber(n){
   jump(at); if(!want)play();
 }
 function close(){
-  if(!active)return; savePos(true); serial++; pendingV=0; audio.pause(); active=false; want=false; ready=false; awake(false);
+  if(!active)return; savePos(true); serial++; clearTimeout(waitT); broken=false; pendingV=0; audio.pause(); active=false; want=false; ready=false; awake(false);
   d.body.classList.remove('lr'); bar.hidden=true; clearWords();
 }
 function heard(){ if(window.PlayLog&&ready&&ch) PlayLog.tick(ch.dataset.id,audio.currentTime,!audio.paused); }   // the listening log (scripts/history.js)
@@ -270,8 +317,8 @@ function ended(){
 }
 function go(rel,auto){
   // Move to another chapter without leaving the page, so the voice can carry straight on.
-  var url=abs(rel),mine=++serial; busy=true; savePos(true); audio.pause();
-  fetch(url).then(function(r){ if(!r.ok)throw 0; return r.text(); }).then(function(html){
+  var url=abs(rel),mine=++serial; busy=true; clearTimeout(waitT); savePos(true); audio.pause();
+  page(url).catch(function(){ return new Promise(function(ok){ setTimeout(ok,2000); }).then(function(){ return page(url); }); }).then(function(html){
     if(mine!==serial)return;
     var doc=new DOMParser().parseFromString(html,'text/html'),fresh=doc.querySelector('.wrap');
     if(!fresh||!doc.getElementById('ch'))throw 0;
