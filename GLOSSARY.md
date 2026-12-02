@@ -2992,3 +2992,24 @@ closed. Close calls go in the chapter's decision log instead.
 - nagach (21:28-36) "gore"; shor naggach hu mittemol shilshom (21:29, 36) "it is an ox that has been goring in the past"; hu'ad be- (21:29) "be cautioned", he'id as at 19:21; shamar of an ox (21:29, 36) "keep watch on"; hemit of the ox (21:29) "put to death", heard with yumat.
 - kofer (21:30; 30:12; Num 35:31) "ransom"; pidyon (21:30; Ps 49:8) "redemption price", beside pedut "redemption", kept apart from kofer in the same verse.
 - shillem with no object or with an animal (21:34, 36; 22:1-15) "repay"; heshiv kesef (21:34) "give back silver"; hammet (21:34, 35, 36) "the dead animal", "the dead one"; kissah of a pit (21:33) "cover".
+
+## Settled in Exodus 22
+- machteret (22:2; Jer 2:34) "breaking in". damim lo, en lo damim (22:2, 3; Num 35:27) "there is bloodguilt for him", "there is no bloodguilt for him": "for him" is left as open as the Hebrew (the dead thief, or the one who struck him).
+- genevah (22:3, 4) "theft", "the stolen thing"; shillem shenayim (22:4, 7, 9) "repay double" (the word is "two").
+- seh in the laws of Exodus 22 (22:1, 4, 9, 10) "an animal from the flock", as at 12:3; tson beside it (22:1) "of the flock"; baqar "cattle".
+- hiv'ir and bi'er of a field (22:5; Isa 3:14; 5:5) "have ... grazed", "graze" [alt at 22:5: set fire to, burn] (decision log, call: clear); shillach of animals (22:5) "let loose", as at Gen 49:21; be'ir "animals", as at Gen 45:17.
+- hammav'ir et-habbe'erah (22:6) "the one who started the blaze": be'erah "blaze", beside esh "fire"; yatsa of fire "get out"; qotsim "thorns"; qamah (22:6; Deut 16:9; 23:25) "standing grain"; ne'ekhal of what fire eats "be consumed", as at 3:2.
+- lishmor of what is left with a neighbor (22:7, 10) "to keep"; kelim beside silver (22:7) "articles", as at 3:22.
+- mela'khah of what a man owns (22:8, 11) "property" ("work" stays at 12:16); shalach yad be- "reach out one's hand to"; im lo of the thing to be settled (22:8, 11) "as to whether or not", with "as to" supplied.
+- hirshia (22:9; Deut 25:1) "declare in the wrong", beside rasha "the one in the wrong" (2:13); avedah (22:9; Lev 6:3; Deut 22:3) "lost thing"; salmah of the one garment (22:9, 26) "cloak", as simlah (22:27).
+- nishbar of an animal (22:10, 14) "be injured" ("break" stays for shavar elsewhere); nishbah of an animal (22:10) "be carried off"; shevu'at YHWH (22:11; 2 Sam 21:7) "an oath by Yahweh"; laqach of the oath (22:11) "accept".
+- ed of a thing brought (22:13) "evidence" ("witness" stays of people, 20:16).
+- sha'al me'im of a thing that is to be given back (22:14; 2 Kgs 6:5) "borrow" ("ask for" stays at 3:22; 11:2; 12:35); sakhir of a thing (22:15) "hired" [alt: a hired worker] (decision log, call: close), sakhar with it "hire".
+- pittah (22:16; Deut 11:16; Judg 14:15) "seduce"; betulah "virgin"; orasah (22:16; Deut 22:23) "engaged"; mahar (22:16; the verb only here) "pay the bride price for".
+- mekhashshefah (22:18) "sorceress"; hochoram (22:20; Lev 27:29) "be devoted to destruction", for cherem and hecherim later.
+- honah (22:21; Lev 19:33; 25:14) "mistreat", kept distinct from lachats "oppress" and innah "afflict".
+- hilwah (22:25) "lend"; ani beside it "poor"; nosheh "creditor"; neshekh (22:25; Lev 25:36; Deut 23:19) "interest", sim neshekh al "put interest on".
+- kesut of what a man sleeps in (22:27) "covering" ("clothing" at 21:10); channun (22:27; 34:6) "gracious", leaving "compassionate" for rachum.
+- qillel beside arar (22:28) "call down a curse on", as at Gen 12:3, with arar "curse" as everywhere; qillel with no arar beside it stays "curse" (21:17).
+- mele'ah (22:29; Num 18:27; Deut 22:9) "full yield"; dema (22:29; only here) "the juice of your presses", with "presses" supplied: the word is "tears", what drips from the press; ichar (22:29) "delay".
+- anshe-qodesh (22:31) "holy people", beside goy qadosh "a holy nation" (19:6); basar ... terefah (22:31) "flesh torn"; lakkelev "to the dogs", the singular as English says it.
