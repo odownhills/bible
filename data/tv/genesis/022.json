@@ -439,7 +439,7 @@
     "abraham",
     "isaac"
    ],
-   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a dark red flannel shirt, tan canvas trousers and worn leather boots. Isaac is a boy of about twelve with short curly black hair, wearing a sky-blue hooded sweatshirt, jeans and sneakers. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky. There stands a waist-high altar of rough unworked fieldstones, with split firewood laid in order on top of it. Isaac lies on his back on top of the wood, calm and still, his wrists tied together in front of him with rope, looking up at his father. Abraham stands close over him at the altar with both hands resting on his son, his face full of sorrow. Clear bright daylight with the sun high in the sky; no sunset and no low sun. They are the only two people in the picture.",
+   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a dark red flannel shirt, tan canvas trousers and worn leather boots. Isaac is a boy of about twelve with short curly black hair, wearing a sky-blue hooded sweatshirt, jeans and sneakers. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky. There stands a waist-high altar of rough unworked fieldstones, with split firewood laid in order on top of it. Isaac rests on his back on top of the wood, calm and peaceful, his hands together on his chest with a rope wound loosely round his wrists, looking up at his father. Abraham stands beside the altar with one hand resting gently on his son's shoulder, his face full of sorrow. Clear bright daylight with the sun high in the sky; no sunset and no low sun. They are the only two people in the picture.",
    "from": "and he bound Isaac"
   },
   {
@@ -449,10 +449,9 @@
    "image": "cand/then-13-10-takes-knife.jpg",
    "style": "story-then",
    "who": [
-    "abraham",
-    "isaac"
+    "abraham"
    ],
-   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a long plain cream wool tunic with a wide dark red sash at the waist and leather sandals. Isaac is a boy of about twelve with short curly black hair, wearing a knee-length sky-blue tunic with a rope belt and leather sandals. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky, at a waist-high altar of rough unworked fieldstones. Abraham stands at the altar with his arm stretched out, his hand closing around the handle of a plain bronze knife with a wooden handle that lies on a stone of the altar. His eyes are shut tight and his face is full of anguish. Behind him Isaac lies quietly on the firewood on top of the altar. Clear bright daylight with the sun high in the sky; no sunset and no low sun. They are the only two people in the picture."
+   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a long plain cream wool tunic with a wide dark red sash at the waist and leather sandals. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky, at a waist-high altar of rough unworked fieldstones with split firewood laid on top of it. Close view of Abraham standing at the altar: his arm is stretched out and his hand takes hold of the wooden handle of a plain bronze knife with a wooden handle that lies on a flat stone at the edge of the altar. His head is bowed, his eyes are shut and his face is full of sorrow. Clear bright daylight with the sun high in the sky; no sunset and no low sun. He is the only person in the picture."
   },
   {
    "verse": 10,
@@ -461,10 +460,9 @@
    "image": "cand/today-13-10-takes-knife.jpg",
    "style": "story-today",
    "who": [
-    "abraham",
-    "isaac"
+    "abraham"
    ],
-   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a dark red flannel shirt, tan canvas trousers and worn leather boots. Isaac is a boy of about twelve with short curly black hair, wearing a sky-blue hooded sweatshirt, jeans and sneakers. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky, at a waist-high altar of rough unworked fieldstones. Abraham stands at the altar with his arm stretched out, his hand closing around the handle of a plain hunting knife with a wooden handle that lies on a stone of the altar. His eyes are shut tight and his face is full of anguish. Behind him Isaac lies quietly on the firewood on top of the altar. Clear bright daylight with the sun high in the sky; no sunset and no low sun. They are the only two people in the picture."
+   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a dark red flannel shirt, tan canvas trousers and worn leather boots. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky, at a waist-high altar of rough unworked fieldstones with split firewood laid on top of it. Close view of Abraham standing at the altar: his arm is stretched out and his hand takes hold of the wooden handle of a plain hunting knife with a wooden handle that lies on a flat stone at the edge of the altar. His head is bowed, his eyes are shut and his face is full of sorrow. Clear bright daylight with the sun high in the sky; no sunset and no low sun. He is the only person in the picture."
   },
   {
    "verse": 11,
@@ -476,7 +474,7 @@
     "abraham",
     "isaac"
    ],
-   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a long plain cream wool tunic with a wide dark red sash at the waist and leather sandals. Isaac is a boy of about twelve with short curly black hair, wearing a knee-length sky-blue tunic with a rope belt and leather sandals. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky, at a waist-high altar of rough unworked fieldstones. A brilliant shaft of white light breaks down from the open sky and falls on them. There is no figure in the sky, only light. Abraham has frozen where he stands at the altar and looks straight up into the light, startled, his mouth open; a plain bronze knife with a wooden handle hangs still in his lowered hand. Isaac lies on the firewood on top of the altar and looks up into the light too. They are the only two people in the picture."
+   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a long plain cream wool tunic with a wide dark red sash at the waist and leather sandals. Isaac is a boy of about twelve with short curly black hair, wearing a knee-length sky-blue tunic with a rope belt and leather sandals. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky, at a waist-high altar of rough unworked fieldstones. A brilliant shaft of white light breaks down from the open sky and falls on them. There is no figure in the sky, only light. Abraham has frozen where he stands beside the altar and looks straight up into the light, startled, his mouth open, one empty hand lifted in front of him toward the light. Isaac rests on the firewood on top of the altar, unharmed, and looks up into the light too. They are the only two people in the picture."
   },
   {
    "verse": 11,
@@ -488,7 +486,7 @@
     "abraham",
     "isaac"
    ],
-   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a dark red flannel shirt, tan canvas trousers and worn leather boots. Isaac is a boy of about twelve with short curly black hair, wearing a sky-blue hooded sweatshirt, jeans and sneakers. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky, at a waist-high altar of rough unworked fieldstones. A brilliant shaft of white light breaks down from the open sky and falls on them. There is no figure in the sky, only light. Abraham has frozen where he stands at the altar and looks straight up into the light, startled, his mouth open; a plain hunting knife with a wooden handle hangs still in his lowered hand. Isaac lies on the firewood on top of the altar and looks up into the light too. They are the only two people in the picture."
+   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a dark red flannel shirt, tan canvas trousers and worn leather boots. Isaac is a boy of about twelve with short curly black hair, wearing a sky-blue hooded sweatshirt, jeans and sneakers. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky, at a waist-high altar of rough unworked fieldstones. A brilliant shaft of white light breaks down from the open sky and falls on them. There is no figure in the sky, only light. Abraham has frozen where he stands beside the altar and looks straight up into the light, startled, his mouth open, one empty hand lifted in front of him toward the light. Isaac rests on the firewood on top of the altar, unharmed, and looks up into the light too. They are the only two people in the picture."
   },
   {
    "verse": 12,
@@ -653,7 +651,7 @@
     "abraham",
     "isaac"
    ],
-   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a dark red flannel shirt, tan canvas trousers and worn leather boots. Isaac is a boy of about twelve with short curly black hair, wearing a sky-blue hooded sweatshirt, jeans and sneakers. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky, beside a waist-high altar of rough unworked fieldstones with smoke rising from it. A brilliant shaft of white light breaks down from the open sky and falls on them. There is no figure in the sky, only light. Abraham stands behind his son with both hands on Isaac's shoulders, holding him close. Both look up into the light, and Abraham's face is full of awe. They are the only two people in the picture."
+   "prompt": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a dark red flannel shirt, tan canvas trousers and worn leather boots. Isaac is a boy of about twelve with short curly black hair, wearing a sky-blue hooded sweatshirt, jeans and sneakers. On a bare rocky mountaintop of pale limestone with a few thorn bushes, dry hills far below under a wide clear sky, beside a waist-high altar of rough unworked fieldstones with smoke rising from it. A brilliant shaft of white light breaks down from the open sky and falls on them. There is no figure in the sky, only light. Abraham and Isaac stand side by side, Abraham's arm round his son's shoulders. Both look up into the light, and Abraham's face is full of awe. They are the only two people in the picture."
   },
   {
    "verse": 19,
