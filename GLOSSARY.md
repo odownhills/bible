@@ -2921,3 +2921,21 @@ closed. Close calls go in the chapter's decision log instead.
 - zekher of what is left of a people (17:14; Deut 25:19) "memory", beside zikkaron "remembrance" in the same verse; machah ... mittachat hashamayim "wipe away ... from under the sky". sim be'ozne (17:14) "put in the ears of", as dibber be'ozne. bassefer of a book being written in (17:14; Num 5:23) "in a book".
 - nes (17:15) "banner": YHWH nissi "Yahweh Is My Banner", the name translated, as at Gen 33:20.
 - yad al-kes Yah (17:16) "a hand is on the throne of Yah" [alt: Because a hand was against the throne of Yah] (decision log, call: ask); milchamah le- be- (17:16) "be at war with"; middor dor "generation after generation", as planned at 3:15.
+
+## Settled in Exodus 18
+- Eli'ezer (18:4) "Eliezer", Moses's son, spelled as at Gen 15:2, with one bracketed note at 18:4 ("my God is help"); the Gershom note of 2:22 is repeated at 18:3, in the same words.
+- achar shilluchehah (18:2) "after she had been sent away": shillach "send away" (Gen 28:6), with the sender left unsaid as in the Hebrew.
+- al odot (18:8) "on account of".
+- tela'ah (18:8; Num 20:14; Neh 9:32) "hardship"; matsa with it "meet", leaving "come upon" for paga (5:3).
+- barukh YHWH (18:10) "Blessed be Yahweh".
+- zid al (18:11; 21:14; Neh 9:10) "act arrogantly against".
+- davar in Exodus 18: "thing" of what is done (18:11, 14, 17, 18, 23) and "matter" of a dispute (18:16, 19, 22, 26); haddavar haqqasheh (18:26) "the hard matter".
+- amad al and nitsav al of people around one who sits (18:13, 14) "stand around": the two share their English, as at Gen 24.
+- naval of people (18:18) "wear out" ("crumble away" of a mountain, Job 14:18).
+- ya'ats (18:19) "give counsel", beside yo'ets "counselor"; mul ha'elohim (18:19) "in front of God", leaving "before" for lifne (18:12).
+- hizhir with two objects (18:20) "warn ... about"; hodia (18:16, 20) "make known".
+- chazah of picking out men (18:21) "look for" ("gaze on" stays at Job 19:26); yir'e Elohim "who fear God"; anshe emet "men of truth"; betsa (18:21) "dishonest gain".
+- sare alafim, sare me'ot, sare chamishim, sare asarot (18:21, 25; Deut 1:15) "chiefs of thousands, chiefs of hundreds, chiefs of fifties and chiefs of tens"; rashim al-ha'am (18:25) "heads over the people", rosh "head" as at Deut 5:23.
+- heqel me'al (18:22; 1 Kgs 12:4) "make it lighter on"; nasa et (18:22) "bear it with", with "it" supplied.
+- yakhol amod (18:23) "be able to stand": "stand" is kept, heard with the people standing (18:13).
+- halakh lo (18:27) "go off".
