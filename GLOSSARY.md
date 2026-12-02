@@ -2856,3 +2856,29 @@ closed. Close calls go in the chapter's decision log instead.
 - hesir with a wheel as its object (14:25) "remove" [alt: bound, the old Greek and Samaritan copies] (decision log, call: clear); nihag with bikhvedut (14:25) "drive along heavily".
 - shuv of the waters (14:26, 27, 28) "come back"; of Israel (14:2) "turn back". lifnot boqer (14:27; Judg 19:26; Ps 46:5) "as morning broke": the idiom ("at the turning of morning") is translated by its meaning. le'etano (14:27) "to its steady flow", etan as of a stream that never fails (Amos 5:24), with "flow" supplied. ni'er (14:27; Ps 136:15) "shake off".
 - hayyad haggedolah (14:31) "the great hand": the picture is kept; asah with it "use". he'emin be- (14:31; Gen 15:6) "put one's trust in", beside he'emin le- "believe" (4:1).
+
+## Settled in Exodus 15
+- Yah (15:2; 17:16) "Yah": the short form of the name, written as the Hebrew has it, beside YHWH "Yahweh"; nothing is noted.
+- ga'ah of Yahweh (15:1, 21) "rise in majesty": ga'oh ga'ah "he has risen high in majesty", the infinitive absolute carried by "high"; ga'on (15:7) "majesty", the noun of the same root; berov ge'onkha "in the greatness of your majesty" (rov with a quality shares "greatness" with godel, 15:16).
+- ramah (15:1, 21) "hurl"; yarah of what is flung into the sea (15:4) "cast"; hishlikh stays "throw" (15:25). The three are kept distinct. sus werokhevo "horse and its rider".
+- oz (15:2, 13) "strength" in Exodus, the root of az "fierce" (14:21), since koach is "power" there (9:16; 15:6); Job has them the other way (Job 12:16; 26:2).
+- zimrah (15:2; Isa 12:2; Ps 118:14) "song" [alt at 15:2: might] (decision log, call: clear); ozzi wezimrat Yah "Yah is my strength and song", one "my" for both.
+- hinwah (15:2; only here) "praise" [alt: make a home for] (decision log, call: close): it shares its English with tehillah (15:11). romem (15:2) "exalt".
+- ish milchamah (15:3) "a man of war", like ish devarim "a man of words" (4:10).
+- markevot (15:4) "chariots", the same English as rekhev; mivchar shalishav "the choicest of his captains"; tubba (15:4) "be sunk" and tsalal (15:10) "sink" share their English; metsolot (15:5) "the depths", beside tehomot "the deeps"; oferet "lead".
+- ne'dar (15:6, 11) "magnificent", leaving "glory" for kavod and "majesty" for ga'on; addir (15:10) "mighty", its echo with ne'dar not shown. ra'ats (15:6; Judg 10:8) "shatter": it shares its English with shibber (9:25).
+- haras (15:7) "tear down"; qamim with a suffix "those who rise against"; charon (15:7) "burning anger", the same English as chori af (11:8); akal of anger "consume".
+- ruach appekha (15:8) "the breath of your nostrils", with one bracketed note that the words are also "wind" and "anger"; ruach (15:10) "breath". ne'eram (15:8; only here) "be piled up"; ned (15:8; Josh 3:13, 16; Ps 78:13) "heap", kept apart from chomah "wall" (14:22); nozelim "the flowing waters"; qafa "congeal"; lev-yam "the heart of the sea".
+- timla'emo nafshi (15:9) "my soul will have its fill of them"; heriq cherev "draw one's sword" (heriq of men stays "lead out", Gen 14:14); horish with people as its object (15:9) "dispossess". nashaf (15:10) "blow".
+- elim (15:11) "gods" [alt: the mighty] (decision log, call: clear); ele Mo'av (15:15) "the mighty of Moab", as elim at Job 41:25. baqqodesh (15:11) "in holiness" [alt: in the holy place] (decision log, call: close). nora "fearsome"; tehillot "praises"; oseh fele "doing wonders", pele sharing its English with nifla'ot (3:20).
+- nihel el (15:13) "guide to" ("lead through" at Gen 47:17), beside nachah "lead"; neweh qodshekha "your holy home", naweh as listed.
+- ragaz of peoples (15:14) "shake", as hirgiz (Job 9:6); chil "anguish"; nivhal (15:15) "be dismayed"; ra'ad "trembling"; namog "melt away"; emah "terror" and pachad "dread" (15:16), as listed; damam (15:16) "be still"; Peleshet "Philistia".
+- avar of Israel going past the nations (15:16) "pass by", leaving "pass over" for pasach. qanah of Yahweh and his people (15:16; Ps 74:2) "acquire", with no bracket.
+- har nachalatekha (15:17) "the mountain of your inheritance"; makhon leshivtekha (15:17; 1 Kgs 8:13) "the place ... for your dwelling"; pa'al "make"; miqdash "sanctuary"; konen "establish": it shares its English with heqim. le'olam wa'ed (15:18) "forever and ever".
+- Names: Miryam "Miriam"; Marah "Marah", with one bracketed note at 15:23; Elim "Elim"; midbar Shur "the wilderness of Shur", Shur as at Gen 16:7.
+- nevi'ah (15:20) "prophetess"; tof "tambourine" (Gen 31:27 and Job 21:12 have "drum"; a wording choice, reported for review); mecholot "dances"; anah le- (15:21) "answer".
+- hissia (15:22) "make set out", beside nasa "set out". heshiv with water as its object (15:19) "bring back", beside shuv "come back" (14:26-28).
+- lun al (15:24; 16:2, 7, 8; 17:3; Num 14:2) "grumble against", leaving "complain" for siach.
+- horah with a thing as its object (15:25) "point out", leaving "show" for her'ah; ets of what is thrown into the water (15:25; 2 Kgs 6:6) "a piece of wood"; mataq of water "become sweet"; sim choq umishpat le- (15:25; Josh 24:25) "set a statute and a judgment for"; nissah "test".
+- shamoa tishma in a condition (15:26; 19:5; Deut 28:1) "truly listen"; shama leqol "listen to the voice of"; hayyashar be'enav "what is right in his eyes"; he'ezin le- (15:26) "pay attention to", beside shama; machalah (15:26; 23:25) "sickness"; rofe of Yahweh "healer", as at Job 13:4.
+- enot mayim (15:27) "springs of water"; temarim "palm trees"; chanah al-hammayim "camp by the water", as al-hayyam (14:2).
