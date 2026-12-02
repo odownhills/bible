@@ -141,7 +141,8 @@ function once(req) {   // a script or font that never changes under its address
 
 // A saved recording or picture, from the copy; the audio player asks for pieces of a recording.
 function saved(req) {
-  return caches.open(SAVED).then(function (c) { return c.match(req.url, { ignoreSearch: true }); }).then(function (r) {
+  // (a store that cannot be read is no reason to fail: the site is asked instead)
+  return caches.open(SAVED).then(function (c) { return c.match(req.url, { ignoreSearch: true }); }, function () { return null; }).then(function (r) {
     if (!r) return fetch(req);
     var range = req.headers.get('range');
     if (!range) return r;
