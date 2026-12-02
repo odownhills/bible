@@ -2939,3 +2939,20 @@ closed. Close calls go in the chapter's decision log instead.
 - heqel me'al (18:22; 1 Kgs 12:4) "make it lighter on"; nasa et (18:22) "bear it with", with "it" supplied.
 - yakhol amod (18:23) "be able to stand": "stand" is kept, heard with the people standing (18:13).
 - halakh lo (18:27) "go off".
+
+## Settled in Exodus 19
+- segullah (19:5; Deut 7:6; 14:2; 26:18; Ps 135:4; Mal 3:17) "own treasure": what a king keeps as his own (1 Chr 29:3; Eccl 2:8); wihyitem li segullah "you will be my own treasure"; mikkol-ha'ammim "out of all the peoples"; kol-ha'arets (19:5) "the whole earth".
+- mamlekhet kohanim (19:6) "a kingdom of priests", as open as the Hebrew, with no bracket; goy qadosh "a holy nation"; hayah li with them "be to me".
+- har Sinay (19:11, 18, 20, 23; 24:16; 31:18; 34:2) "Mount Sinai": har before the name of one mountain "Mount"; rosh hahar (19:20; 24:17; 34:2) "the top of the mountain"; tachtit hahar (19:17) "the foot of the mountain"; neged hahar (19:2) "opposite the mountain".
+- av he'anan (19:9) "the thick cloud", av "thick cloud" beside anan "cloud"; anan kaved (19:16) "a heavy cloud", kaved as of the swarm and the hail.
+- sim lifne of words (19:7; 21:1) "set before"; heshiv devarim el (19:8) "bring the words back to", as at Gen 37:14, beside higgid "tell" (19:9).
+- nakhon le- (19:11, 15) "ready for"; lishloshet yamim (19:15) "in three days": the third day is meant, as at 19:11. le'ene (19:11) "before the eyes of".
+- higbil (19:12, 23) "set a boundary for", beside gevul; hishamer lekha with a bare infinitive (19:12) "be careful not to", as hishamer lekha min (Gen 31:29).
+- mot yumat (19:12; 21:12, 15-17; 31:14) "is certainly to be put to death", hemit as at 1:16; saqol yissaqel (19:13; 21:28) "is certainly to be stoned"; yarah in the niphal (19:13; only here) "be shot" ("cast" stays at 15:4); lo yichyeh (19:13) "he is not to live".
+- yovel (19:13; Josh 6:5) "the ram's horn": it shares its English with shofar (19:16, 19; the two stand together at Josh 6:4-5); mashakh with it "sound a long blast".
+- nagash el of a man and a woman (19:15) and of the priests and Yahweh (19:22) "come close to", leaving "come near" for qarav.
+- beraqim (19:16) "lightning"; ashan, the verb (19:18; 20:18) "smoke", beside ashan "smoke"; ke'eshen hakkivshan "like the smoke of a furnace", as at Gen 19:28.
+- holekh we- with an adjective (19:19) "keep growing": holekh wechazeq me'od "kept growing much stronger", chazaq "strong" as at 19:16.
+- he'id be- (19:21, 23; Deut 8:19; 32:46) "caution", kept apart from hizhir "warn" (18:20); with heaven and earth as witnesses (Deut 4:26) another wording will be needed.
+- haras el, haras with an infinitive (19:21, 24) "break through to", "break through to go up" ("tear down" stays at 15:7); parats be- of Yahweh (19:22, 24; 2 Sam 6:8; 1 Chr 15:13) "burst out against" ("breach" stays at Job 16:14, "spread out" of herds and peoples).
+- hitqaddesh (19:22) "make oneself holy", beside qiddesh "make holy".
