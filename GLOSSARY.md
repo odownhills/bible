@@ -3037,3 +3037,22 @@ closed. Close calls go in the chapter's decision log instead.
 - natan oref (23:27) "make ... turn their backs": the idiom ("give the neck") is translated by its meaning.
 - tsir'ah (23:28; Deut 7:20; Josh 24:12) "the hornets": a collective singular, plural in English, as arbeh.
 - me'at me'at (23:30) "little by little"; gevul with "from ... to" (23:31) "border"; yam Pelishtim "the Sea of the Philistines"; yoshve ha'arets (23:31) "those who live in the land"; hecheti (23:33) "make sin".
+
+## Settled in Exodus 24
+- tachat hahar (24:4; 32:19) "below the mountain", leaving "the foot of the mountain" for tachtit hahar (19:17).
+- zavach zevachim shelamim (24:5) "sacrifice ... as sacrifices of peace offerings", with he'elah olot "offer up burnt offerings" beside it; parim "bulls", par as at Job 42:8.
+- aggan (24:6; Isa 22:24) "bowl", leaving "basin" for saf (12:22).
+- zaraq of blood (24:6, 8; 29:16; Lev 1:5) "throw", as at Job 2:12; zaraq al "throw on".
+- sefer habberit (24:7; 2 Kgs 23:2) "the book of the covenant"; qara be'ozne "read in the ears of", as dibber be'ozne.
+- na'aseh wenishma (24:7) "we will do, and we will listen": shama with no object "listen", which carries both hearing and heeding.
+- dam habberit (24:8; Zech 9:11) "the blood of the covenant", the English of Matt 26:28 and Heb 9:20; karat berit im ... al (24:8) "make a covenant with ... in accordance with".
+- ma'aseh livnat hassappir (24:10) "brickwork of sapphire": livnah read as levenah "brick" (1:14; 5:7); sappir "sapphire", as at Job 28:6, with the bracket not repeated.
+- etsem hashamayim (24:10) "the sky itself", etsem as in be'etsem hayyom hazzeh; tohar (24:10) "clearness", the noun of tahor "clean", said of the sky as tiher is at Job 37:21.
+- atsilim of people (24:11; only here) "leading men", leaving "nobles" for nadiv and "chief" for sar.
+- chazah of the elders and God (24:11) "gaze on", as at Job 19:26, beside ra'ah "see" (24:10).
+- luchot ha'even (24:12; 31:18) "the tablets of stone", as luchot avanim (Deut 5:22); hattorah wehammitswah (24:12) "the law and the commandment", both singular; lehorotam "to teach them", horah as at Job 6:24.
+- mesharet (24:13; 33:11; Num 11:28; Josh 1:1) "attendant", beside sheret "attend".
+- alah el-hahar (24:13, 15, 18) "go up the mountain"; aleh elay haharah (24:12) "Come up to me on the mountain".
+- yashav le- with bazeh (24:14) "stay here for"; ba'al devarim (24:14; only here) "whoever has a matter", davar "matter" as in Exodus 18; nagash el of one bringing a matter (24:14) "approach", as at Gen 18:23.
+- shakan al of the glory of Yahweh (24:16; 40:35) "settle on", as at Job 3:5.
+- esh okhelet (24:17; Deut 4:24; 9:3) "a consuming fire", akal of fire as at 3:2 and 15:7.
