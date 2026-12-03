@@ -3013,3 +3013,27 @@ closed. Close calls go in the chapter's decision log instead.
 - qillel beside arar (22:28) "call down a curse on", as at Gen 12:3, with arar "curse" as everywhere; qillel with no arar beside it stays "curse" (21:17).
 - mele'ah (22:29; Num 18:27; Deut 22:9) "full yield"; dema (22:29; only here) "the juice of your presses", with "presses" supplied: the word is "tears", what drips from the press; ichar (22:29) "delay".
 - anshe-qodesh (22:31) "holy people", beside goy qadosh "a holy nation" (19:6); basar ... terefah (22:31) "flesh torn"; lakkelev "to the dogs", the singular as English says it.
+
+## Settled in Exodus 23
+- shema shaw (23:1) "a false report", shaw as in ed shaw; ed chamas (23:1; Deut 19:16) "a witness who does violence"; shit yad im (23:1) "join one's hand with".
+- riv of a case at law (23:2, 3, 6) "dispute" ("quarrel" stays at 17:2, 7); anah al-riv (23:2) "testify in a dispute".
+- rabbim (23:2) "the many" [alt at 23:2: the mighty] (decision log, call: close).
+- hittah mishpat (23:2, 6; Deut 16:19; 24:17; 27:19) "turn justice aside", heard with natah acharei "turn aside after" (23:2); with no object (23:2) "justice" is supplied.
+- dal of a person (23:3; Lev 19:15) "poor", sharing its English with ani (22:25); evyon (23:6, 11) "needy". hadar, the verb (23:3; Lev 19:15) "favor".
+- to'eh of an animal (23:4) "straying"; heshiv of it "bring back".
+- azav of a loaded animal (23:5) "set free", all three times; massa "load"; chadal min with an infinitive (23:5) "hold back from".
+- tsaddiq in a case at law (23:7, 8; Deut 25:1) "the one in the right"; hitsdiq (23:7) "declare ... to be in the right"; devar-sheqer (23:7) "a lying word".
+- shochad (23:8; Deut 16:19) "bribe"; piqchim "those who see"; silef (23:8; Deut 16:19; Prov 22:12) "twist"; divre tsaddiqim "the words of those in the right" [alt at 23:8: the words of the righteous] (decision log, call: close).
+- yada et-nefesh hagger (23:9) "know the soul of the resident foreigner": nefesh as the seat of feeling.
+- tevu'ah (23:10) "produce"; shamat (23:11; Deut 15:2) "release"; natash of land (23:11) "let lie"; yitram "what they leave over"; zayit beside kerem (23:11) "olive grove".
+- hinnafesh (23:12; 31:17; 2 Sam 16:14) "be refreshed".
+- shalosh regalim (23:14; Num 22:28) "three occasions", kept apart from shalosh pe'amim "three times" (23:17).
+- chag hammatstsot (23:15; 34:18) "the Festival of Unleavened Bread"; chag haqqatsir (23:16) "the Festival of Harvest"; chag ha'asif (23:16; 34:22) "the Festival of Gathering", heard with asaf "gather" (not "Ingathering"); bikkurim "firstfruits"; betset hashanah "at the going out of the year".
+- nir'ah with pene YHWH (23:15, 17; 34:20, 23, 24; Deut 16:16) "appear before" [alt at 23:15: my face is not to be seen] (decision log, call: ask); the bracket is not repeated. ha'adon YHWH (23:17; 34:23) "the Lord Yahweh"; zakhur "males".
+- lin of what is left of an offering (23:18; 34:25) "stay overnight"; reshit bikkure (23:19; 34:26) "the first of the firstfruits", "first" left open as at Job 40:19; gedi "young goat".
+- hekhin (23:20) "prepare"; hishamer mippene (23:21) "be careful before"; tammer be- (23:21) "rebel against"; nasa le-pesha (23:21; Josh 24:19) "forgive the offense", pesha as at 22:9.
+- ayav, tsarar (23:22) "be an enemy to", "be a foe to"; tsorer "foe".
+- hikhchid (23:23) "wipe out", as nikchad.
+- natan oref (23:27) "make ... turn their backs": the idiom ("give the neck") is translated by its meaning.
+- tsir'ah (23:28; Deut 7:20; Josh 24:12) "the hornets": a collective singular, plural in English, as arbeh.
+- me'at me'at (23:30) "little by little"; gevul with "from ... to" (23:31) "border"; yam Pelishtim "the Sea of the Philistines"; yoshve ha'arets (23:31) "those who live in the land"; hecheti (23:33) "make sin".
