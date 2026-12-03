@@ -3056,3 +3056,29 @@ closed. Close calls go in the chapter's decision log instead.
 - yashav le- with bazeh (24:14) "stay here for"; ba'al devarim (24:14; only here) "whoever has a matter", davar "matter" as in Exodus 18; nagash el of one bringing a matter (24:14) "approach", as at Gen 18:23.
 - shakan al of the glory of Yahweh (24:16; 40:35) "settle on", as at Job 3:5.
 - esh okhelet (24:17; Deut 4:24; 9:3) "a consuming fire", akal of fire as at 3:2 and 15:7.
+
+## Settled in Exodus 25
+- terumah (25:2, 3) "contribution"; nadav of the heart (25:2; 35:21, 29) "make willing": asher yiddevennu libbo "whose heart makes him willing", so that nediv lev (35:5) can be "willing of heart".
+- nechoshet (25:3) "bronze", as at Gen 4:22.
+- tekhelet, argaman, tola'at shani (25:4) "blue and purple and scarlet yarn", with "yarn" supplied once for the three; izzim of the material (25:4) "goats' hair", with "hair" supplied; shesh "fine linen", as at Gen 41:42.
+- orot elim me'oddamim (25:5) "rams' skins dyed red"; orot techashim (25:5; 26:14; Num 4:6) "skins of fine leather" [alt at 25:5: skins of sea cows] (decision log, call: close); the bracket is not repeated.
+- atse shittim (25:5, 10) "acacia wood".
+- ma'or (25:6) "light": shemen lamma'or "oil for the light"; besamim "spices"; shemen hammishchah "the anointing oil", mashach "anoint" as listed; qetoret hassammim "the fragrant incense" (sammim by itself, 30:34, is for that chapter).
+- avne shoham (25:7) "onyx stones", with the bracket of Gen 2:12 not repeated; avne millu'im "stones for setting"; efod "ephod", the name as English has it; choshen "breastpiece".
+- miqdash (25:8) "sanctuary", as at 15:17; shakan betokh of Yahweh (25:8; 29:45) "live in the midst of", shakan as listed.
+- hammishkan (25:9; 26:1 onward) "the dwelling", lowercase, mishkan as at Job 18:21 (not "tabernacle"), with one bracketed note at 25:9 that it is from the verb "live" (25:8) and "settle" (24:16); the note is not repeated.
+- tavnit (25:9, 40) "pattern"; kelim of the dwelling and of the lampstand (25:9, 39) "articles", as at 3:22.
+- aron (25:10 onward) "chest", kept distinct from tevah "ark" (Gen 6:14; Exod 2:3), as the Genesis 6 and Genesis 50 lines planned; aron ha'edut (25:22) "the chest of the testimony".
+- Measures (25:10, 17, 23): "two and a half cubits its length, and a cubit and a half its width"; orekh "length", rochav "width", qomah "height".
+- tsippah (25:11) "overlay"; zahav tahor "pure gold" (tahor is "clean" elsewhere); zer (25:11, 24, 25) "molding"; saviv "all around".
+- yatsaq of metal (25:12) "cast" ("pour" of oil); tabba'at of a chest or table "ring"; pa'amot (25:12) "feet": the word is "foot" or "step" everywhere else; tsela (25:12, 14) "side", sharing its English with tsad (25:32); baddim (25:13) "poles"; hevi be- of the poles (25:14) "put into", as at 4:6.
+- kapporet (25:17 onward) "atonement cover": the word is made from kipper "atone", and blood is put on it to make atonement (Lev 16:14-16); it lies on top of the chest (25:21). Not "mercy seat". No bracket.
+- miqshah (25:18, 31, 36) "hammered work"; qatsah (25:18, 19) "end"; min of what is made in one piece with another thing (25:19, 31, 36) "of one piece with".
+- sakhakh al (25:20; 40:3) "screen", for masakh "screen" (26:36); ish el-achiv of things (25:20) "toward one another".
+- no'ad le- (25:22; 29:42; 30:6) "meet with", for ohel mo'ed (27:21); me'al "from above"; mibben "from between".
+- shulchan (25:23) "table"; misgeret (25:25, 27) "frame"; tofach "a handbreadth"; pe'ah (25:26) "corner"; regel of a table "leg"; le'ummat (25:27) "close to"; battim le- (25:27) "holders for".
+- qe'arot (25:29) "dishes"; kappot "ladles" (kaf "palm" as a vessel; Num 7:14); qesot "pitchers"; menaqqiyyot "bowls", sharing its English with aggan (24:6); nasakh, hussakh (25:29) "pour a drink offering", "drink offerings are poured".
+- lechem panim (25:30) "the bread of the presence", with one bracketed note at 25:30 on "face" and "before me"; tamid (25:30) "continually".
+- menorah (25:31) "lampstand"; yarekh of it "base"; qaneh of it "shaft" (25:31) and "branch" (25:32-36); gevia "cup"; kaftor "knob"; perach "flower", leaving "blossom" for tsits; meshuqqadim (25:33, 34) "shaped like almonds".
+- ner (25:37) "lamp"; he'elah nerot (25:37; 27:20; 30:8; 40:4; Num 8:2) "light the lamps" [alt at 25:37: set up] (decision log, call: close), the bracket not repeated; he'ir al "give light on"; ever paneha "the side in front of it".
+- malqachayim (25:38) "tongs"; machtah (25:38; Lev 10:1; 16:12) "fire pan"; kikkar (25:39) "talent".
