@@ -1,0 +1,8 @@
+{
+ "_about": "Genesis cast sheet for story pictures (see 'Story chapters' in TV_PICTURES.md). One fixed description of every person, animal, place and thing that returns in the book. scripts/pictures.py pastes these words into prompts: a scene's \"who\" names whole-sentence entries, and {name} inside a prompt takes an entry's words. Never change an entry that finished pictures already use; add a new entry instead (isaac-man beside isaac-boy, in the same colour). Each person keeps one colour of their own through the book: Abraham dark red, Isaac sky blue, Abraham's young men grey-brown.",
+ "abraham-old": "Abraham is a very old but strong man with white hair, a long white beard and a deeply lined sun-browned face, wearing a dark red flannel shirt, tan canvas trousers and worn leather boots.",
+ "isaac-boy": "Isaac is a boy of about twelve with short curly black hair, wearing a sky-blue hooded sweatshirt, jeans and sneakers.",
+ "abraham-young-men": "The two young men are in their twenties with short dark hair and short dark beards, both wearing grey-brown work jackets and jeans.",
+ "donkey": "The donkey is grey, with a simple cloth saddle.",
+ "abraham-tent": "a small plain weathered tan canvas tent on a simple wooden pole frame, beside a tamarisk tree in dry open country"
+}
