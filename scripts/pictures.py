@@ -74,8 +74,8 @@ SHAPES = {
 # literal picture of one moment of the story, not a visual parable. The people of the story are shown themselves,
 # as people of today, and look the same in every picture because their descriptions are never retyped: the book's
 # cast sheet, data/tv/<slug>/cast.json, holds one fixed description of every person, animal, place and thing that
-# returns ({"abraham-old": "Abraham is a very old but strong man with ...", "tent": "a small plain ... tent"}), and
-# a plan may add its own under "cast". A scene's "who" names the entries pasted in front of its prompt as whole
+# returns ({"abraham-old": "Abraham is a very old but strong man with ...", "tent": "a small plain ... tent"}),
+# data/tv/cast.json holds the people who appear in more than one book, and a plan may add its own under "cast". A scene's "who" names the entries pasted in front of its prompt as whole
 # sentences (people and animals), and {name} inside the prompt is replaced by that entry's words (places, things).
 _STORY = ("One moment from a story, shown exactly as described and nothing else. The people described are large in "
           "the frame, with their faces and hands clearly visible, caught in the middle of what they are doing. Each "
@@ -89,11 +89,13 @@ _STORY_PEOPLE = ("The people are ordinary people of today in plain everyday clot
 
 
 def cast_sheet(slug, plan):
-    """The book's cast sheet with the plan's own additions: {name: fixed description}."""
+    """The cast sheet a plan's story scenes are filled from: {name: fixed description}. The shared sheet,
+    data/tv/cast.json, holds the people who appear in more than one book (Jesus is one); the book's own sheet
+    adds to it, and the plan's own "cast" adds what belongs to that chapter only."""
     sheet = {}
-    path = os.path.join(ROOT, "data", "tv", slug, "cast.json")
-    if os.path.exists(path):
-        sheet.update(json.load(open(path, encoding="utf-8")))
+    for path in (os.path.join(ROOT, "data", "tv", "cast.json"), os.path.join(ROOT, "data", "tv", slug, "cast.json")):
+        if os.path.exists(path):
+            sheet.update(json.load(open(path, encoding="utf-8")))
     sheet.update(plan.get("cast") or {})
     return sheet
 
