@@ -11,8 +11,8 @@ chapter that teaches**. A chapter with both uses each for its own verses. The re
 ## What a picture is
 - A present-day or timeless picture of what the verses teach, one idea per picture. Not a historical scene:
   no robes, ancient buildings, halos, crosses or other religious symbols.
-- God is never pictured. Jesus is not portrayed. In text that teaches, biblical people are not portrayed
-  either (in a story they are: see Story chapters). An ordinary father, seen from behind or only as hands and
+- God is never pictured. In text that teaches, Jesus and the Bible's people are not portrayed (in a story
+  they are: see Story chapters). An ordinary father, seen from behind or only as hands and
   arms, may stand as a likeness of the Father; showing what the father does is better than showing the father.
   John's own images of light and love are welcome.
 - Stay as close to the words as a picture can (Obay, 2026-12-02: "I want the images to stick to depicting the
@@ -40,8 +40,13 @@ What a story picture is:
 - God is never pictured, and an angel is never shown as a figure: no figure in the sky, no wings, halo or
   glowing person. When God or an angel speaks, show the one who is spoken to, hearing it; a shaft of light from
   the open sky may stand for a voice from heaven. Where the text itself says "men" (Genesis 18), show men.
-- Jesus is not shown yet. Obay has not decided how (asked 2026-12-02), so until he does the Gospels keep the
-  pictures they have and no new Gospel chapter is made this way.
+- Jesus is shown like everyone else in a story (Obay, 2026-12-02: "Plain man, ethnically ambiguous"): a plain
+  man of today with a face, the same man in every picture, whose looks could come from almost anywhere.
+  Nothing marks him out but what he does: no halo, no glow, no robe, not the long-haired figure of church
+  pictures. His one fixed description is the `jesus` entry of the shared cast sheet, `data/tv/cast.json`.
+  Obay pointed to his reels project's knowledge for the look; it could not be read when the entry was written,
+  so it follows his words and is his to correct. John 1 to 6, pictured earlier without him, keep their
+  pictures until Obay asks for them to be redone.
 - No violence and no nakedness, as everywhere. Show the moment before or after, never the blow, blood or a
   body. The image service also refuses a child shown tied up or near a weapon, and more often with a child of
   today: keep the verse and change the frame (Genesis 22: Abraham takes the knife alone at the altar; the rope
@@ -54,7 +59,9 @@ Steps:
    dark red, Isaac sky blue), so a child knows them at a glance. Read the sheet first and add the chapter's new
    people and places. Never change an entry that finished pictures use; someone who has grown older gets a new
    entry (`isaac-man` beside `isaac-boy`) in the same colour. Things that belong to one chapter only go in that
-   plan's own `"cast"`. `scripts/pictures.py` pastes these words into the prompts, so nobody retypes them.
+   plan's own `"cast"`. People who appear in more than one book (Jesus, Moses, David, Peter, Paul) go in the
+   shared sheet, `data/tv/cast.json`, which every book reads first. `scripts/pictures.py` pastes these words
+   into the prompts, so nobody retypes them.
 2. **Shot list.** Go through the chapter verse by verse. Start a new shot whenever the action, the place or
    the people change; a verse with two actions gets two shots, the second starting at its own words (`"from"`).
    For each shot fill five blanks from the verse alone: who is there, where they are, what they are doing at

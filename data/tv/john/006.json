@@ -383,5 +383,16 @@
    "shows": "A small group of friends standing together on an empty road, not following the crowd walking away in the distance.",
    "prompt": "A small group of friends stands together on an empty road, not following the crowd walking away in the distance. Soft evening light."
   }
+ ],
+ "candidates": [
+  {
+   "verse": 11,
+   "image": "cand/jesus-sample-bread.jpg",
+   "style": "story",
+   "who": [
+    "jesus"
+   ],
+   "prompt": "A grassy hillside above a wide lake. A great crowd of ordinary people sits on the grass behind. In front of them Jesus stands holding a flat loaf of bread in both hands and breaks it, his face lifted to the sky in thanks. Beside him a boy of about ten holds up a small basket with flat loaves and two small fish. Jesus is the largest figure in the frame. Clear bright daylight with the sun high in the sky; no sunset and no low sun."
+  }
  ]
 }
