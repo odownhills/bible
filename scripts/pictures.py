@@ -9,6 +9,10 @@ Both shapes are made from the same prompt plus a fixed style block (below), wide
 tall at 1088x1920 (tall ones only when PICTURES_TALL=1; they are switched off for now). A scene with "people": false gets the style block that forbids any figure,
 because the image model otherwise tends to add one.
 
+A scene with "style": "story" is a literal picture of one moment of a story chapter. Its words are put together
+from the book's cast sheet, data/tv/<slug>/cast.json, so that a person looks the same in every picture (see the
+note above cast_sheet below, and "Story chapters" in TV_PICTURES.md).
+
 A plan may also carry "candidates": scenes in the same form (usually wide only, named cand/<name>.jpg) that are
 made so the best of several ideas can be chosen by eye. The site ignores them; the losers are deleted afterwards.
 
@@ -23,6 +27,7 @@ import base64
 import concurrent.futures
 import json
 import os
+import re
 import sys
 import threading
 import time
@@ -65,8 +70,50 @@ SHAPES = {
 }
 
 
-def full_prompt(scene, shape):
+# Story chapters (Obay, 2026-12-02; see "Story chapters" in TV_PICTURES.md): a scene with "style": "story" is a
+# literal picture of one moment of the story, not a visual parable. The people of the story are shown themselves,
+# as people of today, and look the same in every picture because their descriptions are never retyped: the book's
+# cast sheet, data/tv/<slug>/cast.json, holds one fixed description of every person, animal, place and thing that
+# returns ({"abraham-old": "Abraham is a very old but strong man with ...", "tent": "a small plain ... tent"}), and
+# a plan may add its own under "cast". A scene's "who" names the entries pasted in front of its prompt as whole
+# sentences (people and animals), and {name} inside the prompt is replaced by that entry's words (places, things).
+_STORY = ("One moment from a story, shown exactly as described and nothing else. The people described are large in "
+          "the frame, with their faces and hands clearly visible, caught in the middle of what they are doing. Each "
+          "person looks exactly as described, with the same clothes and colours. %s"
+          "God and angels are never shown as figures: no figure in the sky, no wings, no halos, no glowing people. "
+          "No crosses or other religious symbols. No text, letters, numbers, captions, logos, borders or watermarks "
+          "anywhere. %s Bright enough to read clearly on a small phone screen.")
+_STORY_PEOPLE = ("The people are ordinary people of today in plain everyday clothes. The place is plain and timeless, "
+                 "just as described: no cars, phones, screens, signs, paved roads, power lines or machines, and no "
+                 "robes, ancient costumes, temples or ruins. ")
+
+
+def cast_sheet(slug, plan):
+    """The book's cast sheet with the plan's own additions: {name: fixed description}."""
+    sheet = {}
+    path = os.path.join(ROOT, "data", "tv", slug, "cast.json")
+    if os.path.exists(path):
+        sheet.update(json.load(open(path, encoding="utf-8")))
+    sheet.update(plan.get("cast") or {})
+    return sheet
+
+
+def story_text(scene, sheet):
+    """A story scene's own words: the cast sheet's sentences for "who", then the prompt with {names} filled in.
+    A name that is not on the sheet is an error, so a picture is never made from a half-filled prompt."""
+    def entry(name):
+        if not isinstance(sheet.get(name), str):
+            raise KeyError("%s: %r is not on the cast sheet" % (scene.get("image"), name))
+        return sheet[name]
+    body = re.sub(r"\{([a-z0-9\-]+)\}", lambda m: entry(m.group(1)), scene["prompt"])
+    return " ".join([entry(w) for w in scene.get("who") or []] + [body])
+
+
+def full_prompt(scene, shape, sheet=None):
     _, head, tail = SHAPES[shape]
+    if scene.get("style") == "story":
+        world = _STORY_PEOPLE if scene.get("people", True) else _NOBODY
+        return story_text(scene, sheet or {}) + "\n\n" + head + _STORY % (world, tail)
     return scene["prompt"] + "\n\n" + head + _BASE % (_PEOPLE if scene.get("people", True) else _NOBODY, tail)
 
 
@@ -79,11 +126,14 @@ def missing():
         if not os.path.isdir(os.path.join(base, slug)):
             continue
         for name in sorted(os.listdir(os.path.join(base, slug))):
-            if not name.endswith(".json"):
-                continue
+            if not name.endswith(".json") or not name[:-5].isdigit():
+                continue   # cast.json is the book's cast sheet, not a plan
             n = int(name[:-5])
             plan = json.load(open(os.path.join(base, slug, name), encoding="utf-8"))
+            sheet = cast_sheet(slug, plan)
             for scene in plan["scenes"] + plan.get("candidates", []):
+                if scene.get("style") == "story":
+                    scene["_sheet"] = sheet
                 for shape, key in (("wide", "image"), ("tall", "tall")):
                     if not scene.get(key) or (shape == "tall" and not MAKE_TALL):
                         continue
@@ -101,7 +151,7 @@ class Refused(Exception):
 
 def make(scene, shape, key):
     """One picture: (jpeg bytes, cost in dollars)."""
-    body = json.dumps({"model": MODEL, "prompt": full_prompt(scene, shape), "n": 1, "size": SHAPES[shape][0],
+    body = json.dumps({"model": MODEL, "prompt": full_prompt(scene, shape, scene.get("_sheet")), "n": 1, "size": SHAPES[shape][0],
                        "quality": QUALITY, "output_format": "jpeg", "output_compression": 88}).encode()
     for attempt in range(5):
         req = urllib.request.Request("https://api.openai.com/v1/images/generations", data=body, headers={
