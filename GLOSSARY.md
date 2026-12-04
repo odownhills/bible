@@ -3082,3 +3082,28 @@ closed. Close calls go in the chapter's decision log instead.
 - menorah (25:31) "lampstand"; yarekh of it "base"; qaneh of it "shaft" (25:31) and "branch" (25:32-36); gevia "cup"; kaftor "knob"; perach "flower", leaving "blossom" for tsits; meshuqqadim (25:33, 34) "shaped like almonds".
 - ner (25:37) "lamp"; he'elah nerot (25:37; 27:20; 30:8; 40:4; Num 8:2) "light the lamps" [alt at 25:37: set up] (decision log, call: close), the bracket not repeated; he'ir al "give light on"; ever paneha "the side in front of it".
 - malqachayim (25:38) "tongs"; machtah (25:38; Lev 10:1; 16:12) "fire pan"; kikkar (25:39) "talent".
+
+## Settled in Exodus 26
+- yeri'ah (26:1-13) "curtain"; shesh moshzar (26:1, 31, 36) "twisted fine linen", shesh as listed.
+- choshev (26:1, 31; 28:6; 35:35) "designer", beside chashav "plan": ma'aseh choshev "the work of a designer"; roqem (26:36; 27:16) "embroiderer": ma'aseh roqem "the work of an embroiderer", both like ma'aseh ofeh (Gen 40:17).
+- chavar of curtains (26:3, 6, 9, 11) "join"; ishah el-achotah of things (26:3, 5, 6, 17) "one to another", "one another"; levad (26:9) "by themselves".
+- choveret (26:4, 10; 36:17) "set" and machberet (26:4, 5; 36:11, 12) "joined set": two nouns of chavar for the joined curtains, kept apart (machberet of the ephod, 28:27, may need "joining").
+- lula'ot (26:4, 5, 10, 11) "loops"; safah of a curtain (26:4, 10) "edge"; qatsah and qatseh (26:4, 5, 28) both "end", as qatsah at 25:18; qitson (26:4, 10) "outermost".
+- maqbilot (26:5; 36:12) "opposite": it shares its English with nokhach (26:35).
+- qeres (26:6, 11, 33) "clasp".
+- ohel of the goats' hair curtains (26:7-14, 36) "the tent", beside hammishkan "the dwelling"; mikhseh (26:14) "covering".
+- kafal (26:9) "double over", beside kefel "double"; el-mul pene (26:9) "at the front of".
+- serach (26:12; only here) "overhang" and sarach (26:12, 13) "hang over"; ha'odef (26:12, 13) "surplus", as at 16:23; achore hammishkan (26:12) "the back of the dwelling"; mizzeh ... mizzeh (26:13) "on one side ... on the other".
+- qeresh (26:15-29) "board": the word is a ship's planking at Ezek 27:6 (not "frame"); omdim of boards (26:15) "standing upright".
+- yadot of a board (26:17, 19) "tenons": the word is "hands"; "pegs" is left for yated (27:19).
+- meshullavot (26:17; 36:22; only there) "set parallel" [alt at 26:17: linked] (decision log, call: close); the bracket is not repeated.
+- eden (26:19-37) "base": it shares its English with yarekh of the lampstand (25:31); not "socket".
+- pe'ah with a direction (26:18, 20; 27:9) "side" ("corner" of the table, 25:26): lif'at negbah teimanah "for the south side, toward the south"; lif'at tsafon "for the north side". tsela of the dwelling (26:20, 26, 27, 35) "side", as at 25:12; hashenit with it "the second".
+- yarkatayim of the dwelling (26:22, 23, 27) "the far end" ("far side" at Gen 49:13); yammah "westward", as at Gen 13:14; mequts'ot, miqtso'ot (26:23, 24) "corners": it shares its English with pe'ah (25:26).
+- to'amim (26:24; 36:29) "paired": the word of "twins" (Gen 25:24); tammim there "whole" [alt at 26:24: paired, the Samaritan copy] (decision log, call: clear); millemattah "at the bottom"; al-rosho "at its top".
+- beriach (26:26-29) "bar", as at Job 38:10; hivriach of the middle bar (26:28) "run" ("make flee" at Job 41:28); hattikhon "the middle".
+- heqim of the dwelling (26:30; 40:2, 17) "set up" ("establish" stays of a covenant); mishpat of how it is to be set up (26:30; 1 Kgs 6:38) "plan": it shares its English with machshavah.
+- parokhet (26:31-35) "veil", leaving "curtain" for yeri'ah and "screen" for masakh; mibbet la- (26:33) "inside"; michuts la- (26:35) "outside".
+- ammud of the veil and the screen (26:32, 37) "pillar", as ammud anan; ammude shittim "pillars of acacia", with no "wood" where the Hebrew has none; wawim (26:32, 37) "hooks".
+- haqqodesh of the room (26:33) "the holy place" and qodesh haqqodashim (26:33, 34) "the most holy place": the superlative is translated by its meaning, with "place" supplied; hivdil ben ... uven (26:33) "separate ... from".
+- masakh (26:36, 37) "screen", as sakhakh "screen" (25:20) planned; petach ha'ohel "the entrance of the tent".
