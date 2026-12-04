@@ -3205,3 +3205,20 @@ closed. Close calls go in the chapter's decision log instead.
 - memullach (30:35) "salted" [alt: blended, as the old Greek has it] (decision log, call: clear), melach "salt" as listed.
 - shachaq of incense (30:36) "pound" ("wear away" at Job 14:19), leaving "grind" for tachan (32:20); hadeq "fine".
 - qodesh ... laYHWH of the incense (30:37) "holy to Yahweh", as at 28:36; heriach be- (30:38) "smell".
+
+## Settled in Exodus 31
+- Names: Betsal'el (31:2; 35:30) "Bezalel"; Uri "Uri"; Oholi'av (31:6; 35:34) "Oholiab"; Achisamakh "Ahisamach"; Chur "Hur", as at 17:10.
+- matteh of a tribe (31:2, 6; 35:30; Numbers 1) "tribe": it shares its English with shevet (Deut 5:23); "staff" stays of the rod. qara beshem with a person (31:2; 35:30) "call by name".
+- ruach Elohim (31:3; 35:31) "the spirit of God", lowercase, as at Gen 41:38, beside ruach chokhmah "a spirit of wisdom" (28:3); tevunah "understanding"; da'at "knowledge"; bekhol-mela'khah (31:3, 5) "in every kind of work", mela'khah "work" as at 12:16.
+- chashav machashavot of a craftsman (31:4; 35:32) "plan designs", heard with choshev "designer" (26:1); asah be- of a material (31:4, 5) "work in".
+- charoshet (31:5; 35:33) "crafting", beside charash "craftsman" (28:11): charoshet even lemallot "the crafting of stone for setting", millu'im as at 25:7.
+- natan et of a person (31:6) "put with"; natan chokhmah belev "put wisdom in the heart of": natan "put" both times, as at 30:6; kol-chakham-lev, singular (31:6; 35:10) "everyone who is wise of heart".
+- ha'aron la'edut (31:7) "the chest for the testimony", beside aron ha'edut "the chest of the testimony" (25:22); hammenorah hattehorah (31:8; 39:37; Lev 24:4) "the pure lampstand", tahor as of gold (25:11).
+- bigde hasserad (31:10; 35:19; 39:1, 41) "the woven garments" [alt at 31:10: the garments of service] (decision log, call: close); the bracket is not repeated. lekhahen with no "to me" (31:10; 35:19; 39:41) "to be priests".
+- laqqodesh of what the incense is for (31:11) "for the holy place", haqqodesh as at 26:33.
+- akh at the head of a command that limits what was just said (31:13) "But"; shabbetotay (31:13; Lev 19:3, 30) "my Sabbaths"; YHWH meqaddishkhem (31:13; Lev 20:8) "Yahweh, who makes you holy".
+- chillel of the Sabbath (31:14) "desecrate", as at 20:25; nikhrat miqqerev ammeha (31:14) "be cut off from the midst of his people", beside nikhrat me'ammav "be cut off from his people" (30:33).
+- shabbat shabbaton (31:15; 35:2; Lev 16:31; 23:3, 32; 25:4) "a Sabbath of rest": shabbaton "rest", with no "day" supplied where "Sabbath" stands beside it ("a day of rest" at 16:23).
+- asah et-hashabbat (31:16) "hold the Sabbath", as asah pesach "hold the Passover" (12:47).
+- shavat wayyinnafash of Yahweh (31:17) "he ceased and was refreshed": shavat "cease" with the sound note of Gen 2:2 in the same words, hinnafesh as at 23:12.
+- shene luchot ha'edut (31:18; 32:15; 34:29) "the two tablets of the testimony"; killah ledabber et (31:18; Gen 17:22) "finish speaking with"; ketuvim be'etsba Elohim "written with the finger of God", with no bracket (8:19 has it).
