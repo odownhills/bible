@@ -3107,3 +3107,21 @@ closed. Close calls go in the chapter's decision log instead.
 - ammud of the veil and the screen (26:32, 37) "pillar", as ammud anan; ammude shittim "pillars of acacia", with no "wood" where the Hebrew has none; wawim (26:32, 37) "hooks".
 - haqqodesh of the room (26:33) "the holy place" and qodesh haqqodashim (26:33, 34) "the most holy place": the superlative is translated by its meaning, with "place" supplied; hivdil ben ... uven (26:33) "separate ... from".
 - masakh (26:36, 37) "screen", as sakhakh "screen" (25:20) planned; petach ha'ohel "the entrance of the tent".
+
+## Settled in Exodus 27
+- ravua (27:1; 28:16; 30:2) "square".
+- qarnot of the altar (27:2; 29:12; 30:2) "horns", qeren as at Job 16:15; pinnot "corners", as at Job 1:19.
+- sirot of the altar (27:3; 38:3) "pots", sir as at 16:3; dishshen (27:3; Num 4:13) "clear of ashes"; ya'im "shovels"; mizlagot "forks"; machtot "fire pans", as at 25:38.
+- mizraqot (27:3; 38:3; Num 4:14; 7:13) "basins": the vessel named from zaraq "throw"; it shares its English with saf (12:22), and where the two stand together (1 Kgs 7:50) they will need to be kept apart.
+- mikhbar (27:4; 38:4, 5, 30) "grating"; ma'aseh reshet (27:4) "a network", like "brickwork" (24:10), with reshet beside it "the net", as at Job 18:8; qetsot of it "ends", as qatsah at 25:18.
+- karkov (27:5; 38:4; only there) "ledge"; millemattah with tachat (27:5) "below" ("at the bottom" at 26:24); ad chatsi hammizbeach "to the middle of the altar", left as open as the Hebrew.
+- luchot of wood (27:8; 38:7) "planks" ("tablets" of stone, 24:12; "boards" stays for qeresh); nevuv luchot "hollow, of planks", navuv as at Job 11:12.
+- chatser of the dwelling (27:9-19) "court" ("courtyards" at 8:13, "village" at Gen 25:16); qela'im (27:9-15) "hangings", leaving "curtain" for yeri'ah, "veil" for parokhet and "screen" for masakh; sha'ar hechatser (27:16) "the gate of the court".
+- chashuqim (27:10, 11; 38:10-19) "bands" [alt at 27:10: connecting rods] (decision log, call: close), the bracket not repeated; mechushshaqim (27:17; 38:17) "banded"; it shares its English with totafot (13:16).
+- lif'at yam (27:12) "for the west side"; lif'at qedmah mizrachah (27:13; 38:13) "for the east side, toward the sunrise": mizrach "sunrise", so that the two words for east are both heard.
+- katef of the court on either side of its gate (27:14, 15; 38:14, 15) "flank": the word is "shoulder", which stays for the ephod (28:7).
+- chamishshim bachamishshim (27:18) "fifty by fifty" [alt: fifty cubits, the Samaritan copy] (decision log, call: clear).
+- yated (27:19; 35:18; 38:20) "peg", as the Exodus 26 line planned; bekhol avodato "in all its service", avodah as at Gen 29:27.
+- shemen zayit zakh katit (27:20; Lev 24:2) "pure oil of beaten olives": zakh of oil "pure", sharing its English with tahor of gold (25:11); leha'alot ner tamid "to light a lamp continually", tamid as at 25:30.
+- ohel mo'ed (27:21 onward) "the tent of meeting", lowercase, heard with no'ad "meet with" (25:22).
+- arakh of the lamp (27:21; Lev 24:3, 4) "keep in order": the verb is "arrange"; me'et bene Yisra'el of what is due (27:21; 29:28) "from the sons of Israel".
