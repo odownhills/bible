@@ -3146,3 +3146,38 @@ closed. Close calls go in the chapter's decision log instead.
 - hiqdish (28:38) "make holy": it shares its English with qiddesh; mattenot qodshehem "their holy gifts"; ratson (28:38) "acceptance", beside ratsah "accept" (Gen 33:10).
 - mille yad (28:41; 29:9, 29, 33, 35) "ordain": the idiom ("fill the hand") is translated by its meaning.
 - besar ervah (28:42) "the flesh of their nakedness", ervah as at 20:26, with "their" supplied.
+
+## Settled in Exodus 29
+- par echad ben-baqar (29:1; Lev 4:3) "one young bull of the cattle"; lekhahen li (29:1, 44) "so that they may be priests to me", as at 28:1.
+- challah (29:2, 23; Lev 2:4; 24:5) "loaf", leaving "cake" for uggah (12:39): challot matstsot "unleavened loaves"; challat lechem shemen (29:23) "a loaf of oiled bread".
+- raqiq (29:2, 23; Lev 2:4) "wafer": it shares its English with tsappichit (16:31).
+- solet (29:2, 40) "fine flour"; solet chittim "fine wheat flour"; balul bashemen "mixed with oil"; mashuach bashemen of wafers (29:2; Lev 2:4) "spread with oil" ("anoint" stays of people and of holy things).
+- rachats bammayim of another person or of parts of an animal (29:4, 17) "wash with water" ("bathe" stays at 2:5).
+- afad (29:5; Lev 8:7) "fasten the ephod on": the verb is made from the noun.
+- nezer haqqodesh (29:6; 39:30; Lev 8:9) "the holy crown": nezer shares its English with atarah (Job 19:9); it is from the root of nazir "set apart" (Gen 49:26), which is not shown.
+- chagar with avnet (29:9) "belt with a sash", as at 12:11; chavash of caps (29:9; Lev 8:13) "bind on"; kehunnah (29:9; 40:15) "priesthood".
+- samakh yad al-rosh (29:10, 15, 19; Lev 1:4) "lay one's hands on the head of".
+- yesod of the altar (29:12; Lev 4:7) "base": it shares its English with eden (26:19).
+- yoteret (29:13, 22; Lev 3:4) "lobe": hayyoteret al-hakkaved "the lobe on the liver"; kaved "liver"; tenukh ozen (29:20; Lev 8:23; 14:14) "the lobe of the ear", the two sharing their English; bohen "thumb" of a hand and "big toe" of a foot.
+- hiqtir (29:13, 18, 25; Lev 1:9) "send up in smoke", beside qitor "smoke", kept distinct from saraf "burn" (29:14, 34); hammizbechah "on the altar".
+- peresh (29:14; Lev 4:11) "dung".
+- chatta't of an offering (29:14, 36; 30:10; Leviticus 4) "sin offering", so that "sin" is heard in it; par chatta't "a bull for a sin offering".
+- nittach lintachav (29:17; Lev 1:6, 12) "cut into its pieces".
+- ishsheh (29:18, 25, 41; 30:20; Lev 1:9) "an offering by fire": the word looks like esh "fire"; no bracket.
+- hizzah (29:21; Lev 4:6) "sprinkle", kept distinct from zaraq "throw" (29:16, 20).
+- qadash, the simple form (29:21, 37; 30:29) "be holy": weqadash "and he will be holy".
+- alyah (29:22; Lev 3:9) "fat tail"; shoq of an animal (29:22, 27; Lev 7:32) "thigh": it shares its English with yarekh, since kera'ayim is "legs" (29:17).
+- millu'im of priests (29:22, 26, 27, 31, 34; Lev 8:22, 33) "ordination", beside mille yad "ordain": el hammillu'im "the ram of ordination", with one bracketed note at 29:9 on "fill the hand" and "filling"; the note is not repeated.
+- kikkar lechem (29:23; 1 Sam 2:36) "a round loaf of bread" ("talent" of a weight, 25:39).
+- henif tenufah (29:24, 26; Lev 7:30) "wave as a wave offering"; chazeh "breast": chazeh hattenufah "the breast of the wave offering" ("swing" stays of a blade, 20:25).
+- manah (29:26; Lev 7:33) "portion".
+- shoq hatterumah (29:27; Lev 7:34) "the thigh of the contribution", terumah as at 25:2; huram of it "be raised", herim as at 7:20 (the echo with terumah is not shown).
+- choq of a share that is owed (29:28; Lev 7:34; 10:13) "due": choq-olam "an everlasting due", beside chuqqat olam "an everlasting statute" (29:9).
+- zar of one who is not a priest (29:33; 30:33; Num 3:10) "stranger", as at Job 19:27.
+- kipper al (29:36, 37; 30:10, 15) "make atonement for"; kuppar (29:33) "atonement was made"; kippurim (29:36; 30:10, 16) "atonement".
+- chitte (29:36; Lev 8:15; Ezek 43:20) "purify from sin" [alt at 29:36: offer a sin offering on the altar] (decision log, call: clear).
+- qodesh qodashim of a thing (29:37; 30:10, 29) "most holy"; kol-hannogea be- ... yiqdash (29:37; 30:29; Lev 6:18, 27) "whatever touches ... will be holy" [alt at 29:37: whoever touches the altar must be holy] (decision log, call: close); the bracket is not repeated.
+- issaron (29:40; Lev 14:10; Num 15:4) "a tenth of an ephah", with "of an ephah" supplied (Num 28:5 says it); hin "hin"; reva "a quarter" and revi'it "a fourth".
+- shemen katit (29:40; Num 28:5) "oil of beaten olives", as at 27:20, with "olives" supplied; nesekh (29:40, 41; 30:9) "drink offering", as nasakh at 25:29.
+- minchat habboqer (29:41) "the offering of the morning", minchah as at Gen 4:3; olat tamid (29:42; Num 28:6) "a continual burnt offering".
+- niqdash (29:43) "be made holy" [alt at 29:43: I will be shown holy by my glory, the old Greek] (decision log, call: clear).
