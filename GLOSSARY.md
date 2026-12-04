@@ -3181,3 +3181,27 @@ closed. Close calls go in the chapter's decision log instead.
 - shemen katit (29:40; Num 28:5) "oil of beaten olives", as at 27:20, with "olives" supplied; nesekh (29:40, 41; 30:9) "drink offering", as nasakh at 25:29.
 - minchat habboqer (29:41) "the offering of the morning", minchah as at Gen 4:3; olat tamid (29:42; Num 28:6) "a continual burnt offering".
 - niqdash (29:43) "be made holy" [alt at 29:43: I will be shown holy by my glory, the old Greek] (decision log, call: clear).
+
+## Settled in Exodus 30
+- miqtar (30:1; only here) "a place for sending up in smoke": mizbeach miqtar qetoret "an altar, a place for sending incense up in smoke", heard with hiqtir "send up in smoke" (30:7, 8, 20); mizbach haqqetoret (30:27; 31:8) "the altar of incense"; mizbach ha'olah (30:28; 31:9) "the altar of burnt offering".
+- gag and qirot of the altar (30:3; 37:26) "top" and "sides": the words are "roof" and "walls"; qir shares "side" with tsela and tsad, which stand together at 30:4 ("on its two sides ... on both its sides").
+- hetiv et-hannerot (30:7) "tend the lamps" ("deal well with" stays for hetiv le-).
+- qetoret sammim (30:7) "fragrant incense", as at 25:6; qetoret tamid (30:8) "a continual incense"; qetoret zarah (30:9) "strange incense", heard with zar "stranger" (30:33), for esh zarah (Lev 10:1).
+- kipper al-qarnotav (30:10) "make atonement on its horns", where the blood is put, beside kipper alav "make atonement for it" [alt at 30:10: on it] (decision log, call: clear); chatta't hakkippurim (30:10; Num 29:11) "the sin offering of atonement"; kesef hakkippurim (30:16) "the silver of atonement".
+- nasa et-rosh of a people (30:12; Num 1:2; 4:2; 26:2) "take a census of": the idiom ("lift the head") is translated by its meaning; the picture stays at Gen 40.
+- paqad of a census (30:12; Numbers 1-4; 26) "register", leaving "count" for manah and safar; lifqudehem (30:12) "to register them"; happequdim (30:13, 14; 38:25, 26) "those who are registered"; avar al-happequdim (30:13, 14; 38:26) "cross over to those who are registered" ("pass over" stays for pasach).
+- kofer nafsho (30:12) "a ransom for his life"; kipper al-nafshotekhem (30:15, 16; Lev 17:11) "make atonement for your lives", nefesh "life" so that the two are heard together.
+- sheqel haqqodesh (30:13, 24; 38:24-26; Lev 5:15; 27:25; Num 3:47) "the holy shekel", like nezer haqqodesh "the holy crown"; machatsit hasheqel "half a shekel"; gerah (30:13; Lev 27:25) "gerah", the unit kept.
+- terumat YHWH (30:14, 15) "Yahweh's contribution", beside terumah laYHWH "a contribution to Yahweh" (30:13).
+- ashir (30:15) "rich"; hirbah and him'it of an amount (30:15; 16:17, 18) "give more", "give less"; the singular "the rich", "the poor" is plural as English says it.
+- natan al-avodat (30:16) "give for the service of".
+- kiyyor (30:18, 28; 31:9; 35:16; 38:8; 40:7, 11, 30) "washbasin", leaving "basin" for saf and mizraqot; kan (30:18, 28) "stand"; lerochtsah "for washing"; rachats of hands and feet (30:19, 21) "wash".
+- besamim rosh (30:23) "the finest spices"; mor-deror "flowing myrrh" (deror is "release", Lev 25:10); qinneman-besem "aromatic cinnamon"; qeneh-bosem "aromatic cane": besem in these two "aromatic", leaving "fragrant" for sammim; qiddah (30:24) "cassia"; shemen zayit "olive oil". The weights of 30:23 are left with no unit, since 30:24 names it.
+- shemen mishchat-qodesh (30:25, 31) "a holy anointing oil"; roqach (30:25, 35) "perfume", roqeach "perfumer" (ma'aseh roqeach "the work of a perfumer"), mirqachat (30:25) "blended", raqach (30:33) "blend".
+- sukh of oil on the body (30:32 yisakh; Deut 28:40; Ruth 3:3; 2 Sam 12:20) "rub", kept apart from mashach "anoint" and yatsaq "pour"; besar adam (30:32) "human flesh".
+- matkonet of a mixture (30:32, 37) "proportions" ("number" of bricks, 5:8).
+- sammim by itself (30:34) "fragrances"; nataf (30:34) "drops of resin": the word is "drop" (netef, Job 36:27); shechelet "onycha" and chelbenah "galbanum", the names as English has them; levonah zakkah "pure frankincense", zakh as at 27:20.
+- bad bevad (30:34; only here) "an equal part of each" [alt: each is to be by itself] (decision log, call: clear).
+- memullach (30:35) "salted" [alt: blended, as the old Greek has it] (decision log, call: clear), melach "salt" as listed.
+- shachaq of incense (30:36) "pound" ("wear away" at Job 14:19), leaving "grind" for tachan (32:20); hadeq "fine".
+- qodesh ... laYHWH of the incense (30:37) "holy to Yahweh", as at 28:36; heriach be- (30:38) "smell".
