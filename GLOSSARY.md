@@ -3125,3 +3125,24 @@ closed. Close calls go in the chapter's decision log instead.
 - shemen zayit zakh katit (27:20; Lev 24:2) "pure oil of beaten olives": zakh of oil "pure", sharing its English with tahor of gold (25:11); leha'alot ner tamid "to light a lamp continually", tamid as at 25:30.
 - ohel mo'ed (27:21 onward) "the tent of meeting", lowercase, heard with no'ad "meet with" (25:22).
 - arakh of the lamp (27:21; Lev 24:3, 4) "keep in order": the verb is "arrange"; me'et bene Yisra'el of what is due (27:21; 29:28) "from the sons of Israel".
+
+## Settled in Exodus 28
+- kihen (28:1, 3, 4, 41) "be a priest": lekhahano-li "so that he may be a priest to me" (the form is singular, of Aaron, also after "and his sons"); wekhihanu li "and they will be priests to me".
+- bigde-qodesh (28:2, 4) "holy garments"; tif'eret of the garments (28:2, 40) "splendor": lekhavod uletif'aret "for glory and for splendor" ("honor" stays planned for Judg 4:9).
+- chakhme-lev (28:3; 31:6; 35:10) "wise of heart"; ruach chokhmah (28:3) "a spirit of wisdom", lowercase.
+- me'il (28:4, 31) "robe"; ketonet (28:4, 39, 40) "tunic"; tashbets (28:4) "checkered" and shibbets (28:39) "weave in checkered work"; mitsnefet "turban"; avnet "sash"; migba'ot (28:40) "caps"; mikhnese-vad (28:42) "linen undergarments", bad "linen" beside shesh "fine linen".
+- katef of the ephod (28:7, 12, 25, 27) "shoulder piece", with "piece" supplied, so that it is heard with Aaron's "two shoulders" (28:12); "flank" stays of the court (27:14).
+- cheshev (28:8, 27, 28; 29:5) "designed band", heard with choshev "designer"; afuddah (28:8) the noun of fastening: cheshev afuddato "the designed band that fastens it".
+- pittach (28:9, 11, 36) "engrave", another verb than pittach "undo"; pittuche chotam (28:11, 21, 36) "the engravings of a seal": chotam "seal", leaving "signet ring" for tabba'at (Gen 41:42); charash even (28:11) "a craftsman in stone".
+- mishbetsot (28:11, 13, 14, 25) "mountings" and meshubbatsim (28:20) "mounted", leaving "setting" for millu'ah and millu'im (28:17, 20; 25:7); the root is that of tashbets "checkered", and the echo is not shown.
+- sharsherot, sharshot (28:14, 22) "chains"; migbalot, gavlut (28:14, 22; 39:15; only there) "braided" [alt at 28:14: for the border] (decision log, call: close), the bracket not repeated; avot (28:14, 22, 24, 25) "rope", leaving "cord" for petil: ma'aseh avot "ropework", like "network" and "brickwork".
+- choshen mishpat (28:15, 29, 30) "the breastpiece of judgment"; kaful (28:16) "doubled over", as kafal (26:9); zeret "span".
+- tur (28:17-20) "row"; mille with millu'at even (28:17) "set ... a setting of stones". The stones: odem "carnelian", pitdah "topaz" (as at Job 28:19), bareqet "emerald"; nofekh "turquoise", sappir "sapphire", yahalom "diamond"; leshem "jacinth", shevo "agate", achlamah "amethyst"; tarshish "beryl", shoham "onyx", yashfeh "jasper".
+- rakhas (28:28; 39:21) "tie", leaving "bind" for asar; zachach (28:28; 39:21; only there) "come loose"; machberet of the ephod (28:27) "joining", as the Exodus 26 line planned.
+- nasa of what Aaron carries (28:12, 29, 30, 38) "bear"; nasa avon (28:38, 43) "bear guilt" ("forgive" stays where the one wronged is the subject, 10:17; 23:21).
+- ha'urim wehattummim (28:30; Lev 8:8) "the Urim and the Thummim", the names as English has them, with one bracketed note at 28:30.
+- kelil (28:31) "entirely"; pi-rosho (28:32) "its opening for the head", peh of a garment "opening"; ma'aseh oreg "the work of a weaver"; tachra (28:32; 39:23; only there) "coat of armor"; shulayim (28:33, 34) "hem"; rimmon "pomegranate"; pa'amon "bell".
+- tsits of gold (28:36; 39:30; Lev 8:9) "blossom", as the Exodus 25 line left it [alt at 28:36: a plate] (decision log, call: ask); qodesh laYHWH "Holy to Yahweh"; metsach (28:38) "forehead".
+- hiqdish (28:38) "make holy": it shares its English with qiddesh; mattenot qodshehem "their holy gifts"; ratson (28:38) "acceptance", beside ratsah "accept" (Gen 33:10).
+- mille yad (28:41; 29:9, 29, 33, 35) "ordain": the idiom ("fill the hand") is translated by its meaning.
+- besar ervah (28:42) "the flesh of their nakedness", ervah as at 20:26, with "their" supplied.
