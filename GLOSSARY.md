@@ -3393,3 +3393,20 @@ closed. Close calls go in the chapter's decision log instead.
 - kesev (3:7; 4:35) "sheep", as kesavim (1:10), leaving "lamb" for keves; ez (3:12) "goat".
 - lifne ohel mo'ed (3:8, 13) "before the tent of meeting", beside petach ohel mo'ed (3:2) "at the entrance of the tent of meeting".
 - kol-chelev laYHWH (3:16) "All fat is Yahweh's"; kol-chelev wekhol-dam lo tokhelu (3:17) "you must not eat any fat or any blood".
+
+## Settled in Leviticus 4
+- shegagah (4:2, 22, 27; 5:15, 18; Num 15:24-29) bishgagah "by mistake": what is done without knowing it (4:13 "hidden"; Num 35:11 beside Deut 19:4); shagah (4:13) stays "go astray".
+- mitswot YHWH asher lo te'asenah (4:2, 13, 22, 27; 5:17) "the things that Yahweh has commanded not to be done": the noun is put as a verb, since "do a commandment" would be heard as keeping it.
+- hakkohen hammashiach (4:3, 5, 16; 6:22) "the anointed priest"; le'ashmat ha'am (4:3) "bringing guilt on the people", ashmah "guilt" like asham.
+- ashem, the verb (4:13, 22, 27; 5:2-5, 17; 6:4) "be guilty" [alt at 4:13: realize one's guilt] (decision log, call: ask); the bracket is not repeated. o hoda elav (4:23, 28) "or ... is made known to him", "or" kept as the Hebrew has it.
+- chatta't asher chata (4:3, 14, 23, 28, 35; 5:6, 10, 13) "the sin that he has committed": the cognate verb is not shown, as at Exod 32:30, with or without bah / aleha.
+- lechattat (4:3, 14, 32, 33; 5:6-11) "for a sin offering"; par hachattat (4:8, 20) "the bull of the sin offering".
+- parokhet haqqodesh (4:6; only here) "the veil of the holy place", as adne haqqodesh (Exod 38:27); et-pene happarokhet (4:6, 17) "in front of the veil", et-pene as at Gen 33:18.
+- mizbach qetoret hassammim (4:7) "the altar of fragrant incense".
+- shefekh haddeshen (4:12; only here) "where the ashes are poured out", heard with shafakh "pour out" (4:7); hotsi el-michuts lammachaneh (4:12, 21; 6:11) "bring outside the camp"; maqom tahor "a clean place".
+- nislach lo, lahem (4:20, 26, 31, 35; 5:10, 13, 16, 18; 19:22; Num 15:25-28) "he will be pardoned", "they will be pardoned", salach as at Exod 34:9.
+- kipper alav mechattato (4:26; 5:6, 10) "make atonement for him from his sin": min kept as "from" (16:30, 34), beside al-chattato "for his sin" (4:35).
+- se'ir izzim (4:23; 9:3; 16:5) "male goat", hassa'ir "the goat"; se'irat izzim (4:28; 5:6) "female goat"; keves (4:32) "lamb", beside kesev "sheep" (4:35).
+- A verb with no subject named, of the slaughtering (4:15 weshachat; 4:24, 33 asher yishchat) is an English passive: "is to be slaughtered", "where the burnt offering is slaughtered".
+- nefesh achat me'am ha'arets (4:27) "one person from the people of the land".
+- al ishe YHWH (4:35; 5:12) "on Yahweh's offerings by fire", "on" as at 3:5.
