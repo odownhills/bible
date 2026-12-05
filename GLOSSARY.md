@@ -3444,3 +3444,19 @@ closed. Close calls go in the chapter's decision log instead.
 - chitte with the offering as its object (6:26; 9:15) "offer as a sin offering" ("purify from sin" stays where the altar is its object).
 - nazah, the simple form (6:27) "spatter", beside hizzah "sprinkle"; kibbes of a garment "wash".
 - keli-cheres (6:28; 11:33; 15:12) "a clay vessel"; keli nechoshet "a bronze vessel"; moraq "be scoured"; shuttaf bammayim "be rinsed with water".
+
+## Settled in Leviticus 7
+- todah (7:12, 13, 15; 22:29) "thanksgiving": zevach hattodah "the sacrifice of thanksgiving"; zevach todat shelamav "the sacrifice of thanksgiving of his peace offerings"; al-todah "for thanksgiving".
+- lakkohen ... lo yihyeh (7:7, 8, 9, 14) "will belong to the priest ...; it will be his", both halves kept.
+- ish ke'achiv of shares (7:10) "one as much as another": the idiom is translated by its meaning.
+- neder o nedavah (7:16; 22:21) "a vow or a freewill offering".
+- basar of a sacrifice that is eaten (7:15-21) "flesh", as at 6:27 ("meat" stays for food on a table, Exod 16:3).
+- he'akhol ye'akhel in a condition (7:18; 19:7) "is eaten at all".
+- piggul (7:18; 19:7) "a foul thing": sacrificial flesh kept past its time.
+- lo yeratseh of a sacrifice (7:18; 19:7; 22:23) "it will not be accepted" [alt at 7:18: the one who brings it near will not be accepted] (decision log, call: clear); lo yechashev lo "it will not be counted to him", chashav le- as at Gen 15:6.
+- sheqets (7:21; 11:10-42) "loathsome thing", kept apart from ti'ev "detest" [alt at 7:21: swarming thing, the Samaritan copy] (decision log, call: clear).
+- nikhretah hannefesh hahi me'ammeha (7:20, 21, 25, 27) "that person will be cut off from his people", "his" as at Exod 31:14.
+- terefah (7:24; 17:15; 22:8) "an animal torn by wild animals", with "by wild animals" supplied; ye'aseh lekhol-melakhah "may be used for any kind of work".
+- mishchah of what the priests receive (7:35) "anointing portion", with "portion" supplied as with azkarah, since 7:36 ties it to the day he anointed them.
+- zot hattorah la- (7:37) "This is the law for", beside torat ha- "the law of" (7:1, 11); lammillu'im "for the ordination".
+- behar Sinay of Yahweh commanding Moses (7:38; 25:1; 26:46; 27:34) "on Mount Sinai", as at Exod 31:18 [alt at 7:38: at Mount Sinai] (decision log, call: close); the bracket is not repeated.
