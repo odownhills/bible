@@ -3515,3 +3515,14 @@ closed. Close calls go in the chapter's decision log instead.
 - hitqaddesh (11:44; 20:7) "make oneself holy", beside qiddesh "make holy" and hittaher "make oneself clean"; wihyitem qedoshim ki qadosh ani (11:44, 45; 19:2; 20:26) "be holy, for I am holy".
 - hamma'aleh etkhem me'erets Mitsrayim (11:45) "who brought you up from the land of Egypt": he'elah "bring up", kept apart from hotsi "bring out", and the same verb as "brings up the cud"; lihyot lakhem lelohim "to be God to you", as at Exod 29:45.
 - nefesh by itself of animals (11:46) "creature"; nefesh hachayyah haromeset bammayim "living creature that moves in the waters", as at Gen 1:21.
+
+## Settled in Leviticus 12
+- hizria of a woman (12:2) "conceive": the verb is "yield seed" (Gen 1:11-12) and stands where harah usually stands before "give birth".
+- zakhar, neqevah of a child (12:2, 5, 7) "a male", "a female", beside ben, bat "a son", "a daughter" (12:6).
+- niddah (12:2, 5; Leviticus 15; 18:19; Num 19:9) "impurity", kept apart from tum'ah "uncleanness"; dawah of a woman (12:2; 15:33; 20:18) "menstruate" (the word is "be unwell"): niddat dewotah "her menstrual impurity"; kenidatah (12:5) "as in her impurity".
+- tohorah (12:4, 6; 13:7; 14:2; 15:13) "cleansing": yeme tohorah "the days of her cleansing"; deme tohorah (12:4, 5) "the blood of cleansing" [alt at 12:4: in clean blood] (decision log, call: clear), the bracket not repeated; yashav be- (12:4) and yashav al (12:5) with it both "stay in".
+- bo el-hammiqdash (12:4) "come into the sanctuary".
+- ben-shenato (12:6; 14:10; 23:12; Num 6:12) "a year old", as ben N shanah "N years old": Num 7:15 and 7:17 use the form with "its" and the form without it of the same lambs.
+- maqor (12:7; 20:18) "source": meqor dameha "the source of her blood".
+- torat hayyoledet (12:7) "the law of the woman who gives birth"; lazzakhar o lanneqevah "for a male or for a female", as leven o levat (12:6) "for a son or for a daughter".
+- matsa yad de (12:8; 25:28) "find means enough for", kept apart from higgia yad de (5:7) "his means are enough for" and hissig yad le- (5:11) "his means reach to": the Leviticus 5 line names 12:8 under higgia, but the verb at 12:8 is matsa "find".
