@@ -3526,3 +3526,21 @@ closed. Close calls go in the chapter's decision log instead.
 - maqor (12:7; 20:18) "source": meqor dameha "the source of her blood".
 - torat hayyoledet (12:7) "the law of the woman who gives birth"; lazzakhar o lanneqevah "for a male or for a female", as leven o levat (12:6) "for a son or for a daughter".
 - matsa yad de (12:8; 25:28) "find means enough for", kept apart from higgia yad de (5:7) "his means are enough for" and hissig yad le- (5:11) "his means reach to": the Leviticus 5 line names 12:8 under higgia, but the verb at 12:8 is matsa "find".
+
+## Settled in Leviticus 13
+- tsara'at (13:2-59; Leviticus 14) "leprosy": one English word, as the Hebrew has one, for skin, cloth and houses, beside metsora "leprous" (Exod 4:6); nega tsara'at "a plague of leprosy", nega "plague" as listed (Gen 12:17; Exod 11:1); tsara'at noshenet (13:11) "old leprosy".
+- tsarua (13:44, 45) "leprous": ish tsarua "a leprous man", hatstsarua "the leprous person".
+- se'et of the skin (13:2, 10, 19, 28, 43; 14:56) "swelling" ("a lifting up" at Gen 4:7); sappachat (13:2; 14:56) and mispachat (13:6-8) both "scab", two forms of one word; baheret (13:2-39; 14:56) "bright spot".
+- ra'ah of the priest (13:3-56; Leviticus 14) "examine", so that wehinneh "and look" can follow it; where it has no object, "him" or "it" is supplied; nir'ah el (13:7, 19) "show oneself to"; hor'ah et (13:49) "be shown to"; nir'ah of a plague (13:14, 57) "appear".
+- timme, tihar with the priest as subject (13:3-59; 14:7-48) "pronounce unclean", "pronounce clean".
+- hisgir (13:4-54; 14:38, 46) "shut in", as at Job 11:10; its object is often the plague itself, and that is kept.
+- pasah (13:5-57; 14:39-48) "spread"; kehah, the verb (13:6, 56) "grow dim" and the adjective (13:21, 26, 28, 39) "dim"; amad be'enav (13:5, 37) "stay as it was in his eyes" [alt at 13:5: has kept its appearance] (decision log, call: clear), the bracket not repeated; tachteha ta'amod (13:23, 28) "stay where it is", as at Exod 16:29; hafakh et-eno (13:55) "change its appearance".
+- basar chay (13:10, 14-16) "raw flesh"; michyah (13:10, 24) "patch of raw flesh", "raw patch" ("preserving life" at Gen 45:5).
+- shafal min (13:20, 21, 26) "lower than"; tsarevet (13:23, 28) "scar"; mikhwah (13:24-28) "burn": mikhwat-esh "a burn from fire".
+- neteq (13:30-37; 14:54) "sore": the word is from nataq "tear off", and Scripture does not say what the disease is; tsahov "yellow"; shachor "black" [alt at 13:31: yellow, the old Greek] (decision log, call: clear); biqqer le- (13:36) "look for".
+- bohaq (13:39; only here) "rash".
+- nimrat rosho (13:40, 41) "his head loses its hair"; qereach "bald", qarachat "bald head"; gibbeach "bald at the forehead", gabbachat "bald forehead"; of cloth (13:55) "back" and "front", with one bracketed note there.
+- safam (13:45) "upper lip"; atah al "cover"; badad (13:46) "alone"; moshav "dwelling place" (mishkan stays "dwelling").
+- tsemer "wool"; pishtim (13:47-59) "linen": it shares its English with bad (pishtah stays "flax"); sheti "warp", erev "weft"; or of an article "skin", keli-or "article of skin", mel'ekhet or "anything made of skin".
+- yeraqraq (13:49; 14:37) "greenish"; adamdam "reddish"; lavan adamdam "reddish white".
+- mam'eret (13:51, 52; 14:44) "malignant": the word of the brier that hurts (Ezek 28:24); pechetet (13:55; only here) "an eating away", from the word for a pit.
