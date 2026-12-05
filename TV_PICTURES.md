@@ -7,6 +7,10 @@ for choosing the pictures. They apply to every chapter. A chapter's plan is `dat
 There are two kinds of text, and each has its own way. Verses that tell a story (what people did and said)
 follow **Story chapters** below. Verses that teach (letters, poetry, laws, long speeches) follow **Steps for a
 chapter that teaches**. A chapter with both uses each for its own verses. The rest of this file applies to both.
+**Which way for which kind of book** says how each kind of book is taken.
+
+New chapters only (Obay, 2026-12-05: "don't remake any. just use the new rules going forward"): a chapter that
+already has its pictures keeps them. Do not offer to remake finished chapters.
 
 ## What a picture is
 - A present-day or timeless picture of what the verses teach, one idea per picture. Not a historical scene:
@@ -46,7 +50,7 @@ What a story picture is:
   pictures. His one fixed description is the `jesus` entry of the shared cast sheet, `data/tv/cast.json`.
   Obay pointed to his reels project's knowledge for the look; it could not be read when the entry was written,
   so it follows his words and is his to correct. John 1 to 6, pictured earlier without him, keep their
-  pictures until Obay asks for them to be redone.
+  pictures (Obay, 2026-12-05: "don't remake any").
 - No violence and no nakedness, as everywhere. Show the moment before or after, never the blow, blood or a
   body. The image service also refuses a child shown tied up or near a weapon, and more often with a child of
   today: keep the verse and change the frame (Genesis 22: Abraham takes the knife alone at the altar; the rope
@@ -87,7 +91,53 @@ Steps:
 7. **Say what was added.** If a picture has to show something its verse does not say (who brought the news in
    Genesis 22:20), write it in the plan's `"note"` and tell Obay.
 
-Chapters pictured before 2026-12-02 keep their pictures until Obay asks for them to be redone.
+Chapters pictured before 2026-12-02 keep their pictures (Obay, 2026-12-05: "don't remake any").
+
+## Which way for which kind of book
+Obay, 2026-12-05: "will this work for all types of bible books (proverbs, epistles, wisdom, history, law,
+gospels, etc.)?" It does, each kind taken its own way. Go by the verses, not by the book: most books mix kinds.
+Only stories have been made and checked this way so far (Genesis 22). The first chapter made of any other
+kind gets the blind check too, and Obay is told how it went.
+
+- **Stories** (Genesis, the stories in Exodus to Deuteronomy, Joshua to Esther, the beginning and end of Job,
+  Jonah, Daniel 1 to 6, the stories in the prophets, the Gospels, Acts): Story chapters. Kings, priests,
+  soldiers and crowds are people of today too. What marks them is what the verse names (a throne, a crown, a
+  sword, a spear, a chariot), shown as the thing it is and never swapped for a modern one: no guns, no cars. A
+  battle, a killing or the cross is shown just before or just after, or by those who stand watching: never the
+  blow, the blood or the body. A story someone tells inside the story (a parable of Jesus, Nathan's lamb) is
+  shown as its own small story with its own people.
+- **Speeches inside a story** (Moses in Deuteronomy, Jesus teaching, Peter and Paul in Acts): open on the
+  speaker and the hearers where they are, then picture what is said by the steps for text that teaches, and
+  come back to the speaker when the scene moves on.
+- **Laws** (Exodus 20 to 23, Leviticus, the laws in Numbers and Deuteronomy): a law about daily life is its
+  own small scene with people of today. Show the case the law names: the ox that gores, the edge of the field
+  left for the poor, the honest weights. For the tent, the offerings and the priests, show the thing the verse
+  describes (the lampstand, the table, the curtains, the altar) and the person bringing what the verse names
+  (a man leading a lamb to the tent, a woman with two doves, a bowl of flour and oil). Never the killing, the
+  blood or a cut animal: show the bringing, the hand laid on its head, the fire and the smoke.
+- **Wisdom and poetry** (Proverbs, Ecclesiastes, Job's speeches, the Psalms, Song of Songs, Lamentations, the
+  poems of the prophets): text that teaches, and almost every line names something that can be seen (the ant,
+  the lazy man on his bed, a tree by streams of water, a city with its wall broken down). Show that, with
+  people of today, not an idea standing in for it. In Proverbs 10 onward each saying is its own thought: give
+  each saying, or two that belong together, its own picture, which may be as short as six seconds. People who
+  return (the father and his son, Wisdom calling in the street, the lazy man, the fool) go on the book's cast
+  sheet so that they look the same each time.
+- **Letters** (Romans to Jude): text that teaches, as 1 John was done. Where the letter has its own picture (a
+  runner, a soldier's armour, a body with many parts, a branch grafted into an olive tree), show that. Where
+  the writer tells what happened to him (Galatians 1 to 2), that part is a story.
+- **Visions** (Ezekiel, Daniel 7 to 12, Zechariah, Revelation): show what the seer sees as the text describes
+  it (the valley of dry bones, the four beasts from the sea, the basket of summer fruit, the sealed scroll).
+  God, the one on the throne, angels and other beings of heaven are never figures: show light, or the seer
+  from behind before a great brightness. No vision has been pictured yet, so show Obay the first one.
+- **Family lists** are skipped (see below).
+
+When a line that teaches names its own picture, make that one picture: it needs no ten ideas and no pair of
+trials. Remake it only if it fails the test. The ten ideas are for a line that names nothing to see.
+
+Clothes the verse names. A garment that the verse names is one of its things, so it is shown. Use its plain
+form of today where there is one (Joseph's robe is a fine long coat). Where the text describes a special
+garment piece by piece (the priest's garments, Exodus 28 and Leviticus 8), show it as the text describes it,
+worn over today's clothes. Everything the verse does not describe stays today's.
 
 ## Steps for a chapter that teaches
 1. Split the chapter into sections that each carry one deep meaning, written as one plain sentence.
