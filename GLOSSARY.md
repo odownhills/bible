@@ -3460,3 +3460,15 @@ closed. Close calls go in the chapter's decision log instead.
 - mishchah of what the priests receive (7:35) "anointing portion", with "portion" supplied as with azkarah, since 7:36 ties it to the day he anointed them.
 - zot hattorah la- (7:37) "This is the law for", beside torat ha- "the law of" (7:1, 11); lammillu'im "for the ordination".
 - behar Sinay of Yahweh commanding Moses (7:38; 25:1; 26:46; 27:34) "on Mount Sinai", as at Exod 31:18 [alt at 7:38: at Mount Sinai] (decision log, call: close); the bracket is not repeated.
+
+## Settled in Leviticus 8
+- tsiwwah la'asot (8:5, 34) "command to be done", as tsiwwah latet "command to be given" (7:36); tsiwwah beyad (8:36) "command through", as dibber beyad (Exod 9:35).
+- hilbish beside natan al of the garments (8:7, 13) both "put on", as at Exod 29:5, 8; el-mul panav of the turban (8:9) "at its front", read by Exod 28:37 ("at the front of the turban"); tsits hazzahav "the gold blossom".
+- wayyishchat with no subject named, before Moses is named (8:15, 19, 23) "And he slaughtered it", with "it" supplied: Exod 29:11, 16, 20 give the slaughtering to Moses.
+- yatsaq of blood (8:15; 9:9) "pour", leaving "pour out" for shafakh (4:7; Exod 29:12).
+- lekhapper alav of the altar (8:15) "to make atonement for it" [alt at 8:15: to make atonement on it] (decision log, call: clear); the bracket is not repeated.
+- el ha'olah (8:18) "the ram of the burnt offering"; millu'im hem (8:28) "They were an ordination offering", with "offering" supplied; sal hammillu'im (8:31) "the basket of ordination".
+- ka'asher tsiwwiti (8:31; 10:18) "as I commanded" [alt at 8:31: as I was commanded] (decision log, call: close); ki-khen tsuwweti (8:35; 10:13) "for so I have been commanded".
+- hannotar be- (8:32) "what is left of", as hannotar min (7:17).
+- melot yeme millu'ekhem (8:33) "the days of your ordination are completed", with one bracketed note at 8:33 on "fill"; yemalle et-yedkhem with no subject named (8:33) "you will be ordained"; ka'asher asah with no subject named (8:34) "As has been done".
+- shamar mishmeret YHWH (8:35; 18:30; 22:9; Num 9:19) "keep Yahweh's charge", mishmeret as at Gen 26:5; welo tamutu (8:35; 10:6, 7, 9) "so that you do not die".
