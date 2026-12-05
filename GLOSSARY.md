@@ -3425,3 +3425,22 @@ closed. Close calls go in the chapter's decision log instead.
 - ma'al ma'al (5:15; 6:2; Num 5:6, 12) "act unfaithfully", the cognate noun not shown; qodshe YHWH "Yahweh's holy things"; chata min-haqqodesh (5:16) "sin in ... of the holy thing".
 - erekh of worth (5:15, 18; 6:6; Leviticus 27) "valuation": be'erkekha "at your valuation", the "your" kept ("arrangement" stays at Exod 40:4).
 - shagag shegagah (5:18) "make a mistake": shiggato asher shagag "his mistake that he made".
+
+## Settled in Leviticus 6
+- amit (6:2; 18:20; 19:11, 15, 17; 24:19; 25:14-17) "fellow", kept distinct from rea "neighbor" (the two stand side by side at 19:17-18).
+- kichesh be- with the person and the matter (6:2, 3; 19:11) "lie to ... about", "lie about it": "deny to his fellow a deposit" would be heard as refusing him one; "deny" stays elsewhere (Gen 18:15; Job 8:18).
+- piqqadon of a thing left with someone (6:2, 4) "deposit" ("reserve" stays at Gen 41:36); hofqad itto "was entrusted to him".
+- tesumet yad (6:2; only here) "something put in his hand" [alt: a partnership] (decision log, call: close).
+- gazel (6:2) "something seized"; haggezelah asher gazal (6:4) "what he seized" and ha'osheq asher ashaq "what he took by oppression", the cognates not shown; ashaq et "oppress", as listed.
+- nishba al-shaqer, nishba lasheqer (6:3, 5; 19:12) "swear falsely".
+- heshiv of a thing wrongly held (6:4; Num 5:7) "return"; shillem berosho (6:5; berosho again at Num 5:7) "repay in full": the idiom ("in its head") is translated by its meaning; chamishitav (6:5, plural) "a fifth of it", as chamishito (5:16); beyom ashmato "on the day of his guilt".
+- torat ha- of an offering (6:9, 14, 25; 7:1, 11, 37) "the law of".
+- moqedah (6:9; only here) "hearth"; huqad (6:9, 12, 13) "be kept burning"; kavah "go out"; esh tamid "a continual fire", like olat tamid; bi'er etsim (6:12) "burn wood".
+- mad (6:10) "garment": it shares its English with beged; pashat begadim (6:11) "take off garments"; herim et-haddeshen "take up the ashes" ("raise from" stays for the memorial portion, 6:15).
+- chelve hashelamim (6:12) "the fat parts of the peace offerings", the plural shown.
+- choq-olam of what the priests receive (6:18; 7:34; 10:13-15; Num 18:8) "an everlasting allotment" [alt at 6:18: an everlasting statute] (decision log, call: close); choq-olam of a rule (6:22; Exod 30:21) "an everlasting statute"; cheleq of what Yahweh gives them (6:17) "portion".
+- murbekhet (6:21; 7:12; 1 Chr 23:29) "well stirred", kept apart from balul "mixed"; tufine (6:21; only here) "baked": tufine minchat pittim "a baked offering of bits".
+- kalil of an offering (6:22, 23) "entirely"; as a noun (6:23; Deut 33:10) "an entire offering".
+- chitte with the offering as its object (6:26; 9:15) "offer as a sin offering" ("purify from sin" stays where the altar is its object).
+- nazah, the simple form (6:27) "spatter", beside hizzah "sprinkle"; kibbes of a garment "wash".
+- keli-cheres (6:28; 11:33; 15:12) "a clay vessel"; keli nechoshet "a bronze vessel"; moraq "be scoured"; shuttaf bammayim "be rinsed with water".
