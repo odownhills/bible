@@ -3761,3 +3761,15 @@ closed. Close calls go in the chapter's decision log instead.
 - morekh (26:36; only here) "faintness"; tequmah (26:37; only here): lo tihyeh lakhem tequmah "you will not be able to stand"; nimmaq (26:39; Ezek 4:17; 24:23; 33:10) "rot away"; nikhna (26:41) "be humbled"; levav arel "uncircumcised heart".
 - even maskit (26:1; maskit again at Num 33:52) "figured stone".
 - berit rishonim (26:45) "the covenant with those who came first"; natan ben ... uven (26:46) "set between", as at Gen 17:2; torot "laws".
+
+## Settled in Leviticus 27
+- hifli neder (27:2; Num 6:2) "make a special vow": the causing form is "make extraordinary" (Deut 28:59; Isa 28:29), beside pille neder "fulfill a vow" (22:21); no bracket.
+- he'erikh (27:8, 12, 14) "value", the verb of erekh "valuation"; erkekha keeps its "your" all through, also ha'erkekha (27:23) "your valuation"; be'erkekha "at your valuation", ke'erkekha "according to your valuation"; ke'erkekha hakkohen (27:12) "as your valuation is, priest".
+- behemah in Leviticus 27 "beast": a single animal that is vowed, exchanged or stood before the priest, so "livestock" does not fit; behemah teme'ah (27:11, 27) "unclean beast"; me'adam uvehemah (27:28) "of human being and beast".
+- hechelif of an animal (27:10) "replace"; hemir (27:10, 33) "exchange", temurato "the one exchanged for it"; ben tov uven ra with he'erikh (27:12, 14) "as good or bad"; biqqer ben tov lara (27:33) "look into whether it is good or bad".
+- yasaf chamishito al (27:13, 15, 19, 27, 31) "add a fifth of it to", as at 5:16; nigra min (27:18) "a reduction is to be made from", gara "reduce" as listed.
+- chomer, the measure (27:16; Num 11:32; Ezek 45:11) "homer": the unit is kept, like omer and ephah (not chomer "clay"); se'orim "barley"; mikhsah (27:23) "amount".
+- cherem of what a man gives over to Yahweh (27:21, 28; Num 18:14) "devoted thing", sedeh hacherem "a devoted field", hecherim (27:28) "devote": it goes to the priest and is not destroyed, so "to destruction" is not added; hochoram of a person (27:29) stays "be devoted to destruction", as at Exod 22:20, with cherem there "devoted one" (decision log, call: ask).
+- bekhor asher yevukkar laYHWH (27:26) "a firstborn, which as a firstborn is Yahweh's"; padah "ransom" and ga'al "redeem" kept apart in 27:27, 29.
+- ma'sar ha'arets (27:30) "tenth of the land", ma'sar baqar watson (27:32) "tenth of cattle and flock"; avar tachat hashevet "pass under the rod".
+- hammitswot asher tsiwwah YHWH et-Mosheh el-bene Yisra'el (27:34; Num 36:13) "the commandments that Yahweh commanded Moses for the sons of Israel", tsiwwah el as at Exod 6:13.
