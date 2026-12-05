@@ -3340,3 +3340,14 @@ closed. Close calls go in the chapter's decision log instead.
 - nerot hamma'arakhah (39:37) "the lamps set in order", heard with arakh "keep in order" (27:21; Lev 24:4); ma'arakhah of the bread (Lev 24:6) can be "row".
 - mizbach hazzahav (39:38; 40:5, 26) "the gold altar", like mizbach hannechoshet "the bronze altar".
 - hammasakh lesha'ar hechatser (39:40) "the screen for the gate of the court", "for" for le-, beside "the screen of the gate of the court" (35:17).
+
+## Settled in Exodus 40
+- erekh (40:4, 23) "arrangement": arakh et-erko "set its arrangement in order", arakh erekh lechem "set an arrangement of bread in order", arakh "set in order" as at 27:21 and 39:37.
+- sim of the court, a screen, the veil and the boards (40:5, 8, 18, 21, 28) "put up", leaving "set up" for heqim (40:2, 17, 18, 33); natan and sim of things put in their places both "put".
+- moshchah (40:15) "anointing": moshchatam "their anointing"; hayetah lihyot lahem ... le- "is to be theirs for".
+- yerekh of the dwelling (40:22, 24; of the altar, Lev 1:11) "side": yerekh hammishkan tsafonah "the side of the dwelling toward the north"; it shares its English with tsela (26:35).
+- alav milma'lah, al-ha'aron milma'lah (40:19, 20) "on top of it", "on top of the chest", as at 25:21.
+- qarav el of the altar (40:32) "come near to", beside nagash el "come close to" (30:20).
+- he'alah, the niphal, of the cloud (40:36, 37; Num 9:17, 21, 22; 10:11) "be taken up"; me'al hammishkan "from over the dwelling".
+- massa (40:36, 38; Num 10:12; 33:1) "journey": bekhol mas'ehem "in all their journeys"; it is the noun of nasa "set out", and the echo is not shown.
+- anan YHWH (40:38; Num 10:34) "the cloud of Yahweh"; kol-bet-Yisra'el (40:38) "all the house of Israel", bayit of a line "house" as at 2:1.
