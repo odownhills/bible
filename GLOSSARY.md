@@ -3283,3 +3283,20 @@ closed. Close calls go in the chapter's decision log instead.
 - hirchiv gevul (34:24; Deut 12:20; 19:8) "broaden the territory", rachav "broad" as listed.
 - qaran (34:29, 30, 35) "shine" [alt at 34:29: had horns] (decision log, call: clear); the bracket is not repeated.
 - masweh (34:33, 34, 35; only here) "veil": it shares its English with parokhet (26:31).
+
+## Settled in Exodus 35
+- hiqhil with an object (35:1; Lev 8:3; Num 20:8) "assemble", as niqhal (32:1); "call an assembly" stays where it has no object (Job 11:10).
+- bi'er esh (35:3) "light a fire": the verb is "make burn" (Jer 7:18; Ezek 39:9); ba'ar stays "burn".
+- nediv lev (35:5, 22) "willing of heart", as the Exodus 25 line planned; nedavah (35:29; 36:3; Lev 7:16) "freewill offering", beside nadav "make willing".
+- parokhet hammasakh (35:12; 39:34; 40:21; Num 4:5) "the veil of the screen"; masakh happetach (35:15) "the screen of the entrance"; masakh sha'ar hechatser (35:17) "the screen of the gate of the court".
+- menorat hamma'or (35:14; Num 4:9) "the lampstand of the light" and shemen hamma'or (35:14; 39:37) "the oil of the light", beside shemen lamma'or "oil for the light" (35:8): "of" for the construct and "for" for le-, as at 31:7.
+- mikhbar hannechoshet asher-lo (35:16; 38:30; 39:39) "the bronze grating that belongs to it".
+- metar (35:18; 39:40; Num 3:26, 37) "cord": it shares its English with petil.
+- sheret baqqodesh (35:19; 39:1, 41) "attend in the holy place", sheret as at Gen 39:4.
+- nasa lev with a person as its object (35:21, 26; 36:2) "move": the idiom ("his heart lifted him") is translated by its meaning; nadevah rucho oto (35:21) "his spirit made him willing".
+- chach as an ornament (35:22) "brooch": the word is a hook (2 Kgs 19:28); kumaz (35:22; Num 31:50) "pendant"; with them nezem stays "ring" and tabba'at "signet ring"; kol-keli zahav "every kind of article of gold".
+- henif tenufat zahav (35:22) "wave a wave offering of gold"; herim terumah (35:24; Num 15:19) "raise a contribution", herim as at 29:27.
+- melekhet ha'avodah (35:24; 36:1, 3) "the work of the service"; melekhet ohel mo'ed (35:21) "the work of the tent of meeting".
+- tavah (35:25, 26; only here) "spin"; matweh (35:25; only here) "what they had spun".
+- bosem, singular (35:28) "the spice", beside besamim "spices".
+- melekhet machashavet (35:33) "design work", beside chashav machashavot "plan designs"; chokhmat-lev (35:35) "wisdom of heart"; oreg (35:35) "weaver"; ose kol-mela'khah wechoshve machashavot "those who do every kind of work and plan designs".
