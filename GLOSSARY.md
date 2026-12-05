@@ -3605,3 +3605,20 @@ closed. Close calls go in the chapter's decision log instead.
 - damo venafsho hu (17:14) "its blood is its life": be- read as marking what the blood is, as the end of the verse says ("the life of all flesh is its blood").
 - tsud tsed chayyah o-of (17:13) "hunt game, a wild animal or a bird", tsud tsayid as at Gen 27:3; kissah be'afar "cover with dust".
 - nevelah uterefah (17:15; 22:8) "a carcass or an animal torn by wild animals", as at 7:24; ba'ezrach uvagger "whether a native or a resident foreigner", as at Exod 12:19.
+
+## Settled in Leviticus 18
+- she'er of a relative (18:6, 12, 13; 20:19; 21:2; 25:49; Num 27:11) "kin": she'er besaro (18:6) "kin of his flesh"; sha'arah (18:17; only here) "kin", by the Masoretic vowels; "food" stays at Exod 21:10.
+- gillah ervat (18:6-19; 20:11-21) "uncover the nakedness of": the picture is kept, as at Gen 9:22-23; legallot ervah with no suffix (18:6) "to uncover nakedness".
+- ervat avikha we'ervat immekha (18:7) "The nakedness of your father, that is, the nakedness of your mother" [alt at 18:7: and the nakedness of your mother] (decision log, call: ask).
+- moledet bayit, moledet chuts (18:9) "born in the house", "born outside"; moledet avikha (18:11) "born to your father".
+- zimmah of a sexual act (18:17; 19:29; 20:14) "depravity"; "purpose" stays of a person's plans (Job 17:11).
+- laqach of a woman beside "uncover her nakedness" (18:17, 18) "take", the plain word kept; ishah el-achotah of women (18:18) "a woman in addition to her sister" [alt at 18:18: one woman in addition to another] (decision log, call: clear); tsarar of a second wife (18:18) "be a rival", heard with tsarah "rival" (1 Sam 1:6); aleha there "alongside her"; bechayyeha "in her lifetime".
+- niddat tum'atah (18:19) "the impurity of her uncleanness".
+- natan shekhovet el / be- (18:20, 23; 20:15; Num 5:20) "give one's emission to"; shekhovtekha lezara (18:20) "your emission of semen", as shikhvat-zera (15:16); letom'ah vah (18:20, 23) "becoming unclean by her", "by it".
+- he'evir lammolekh (18:21; Jer 32:35) "hand over to Molech": the verb is "make pass", and no fire is named here; with ba'esh (Deut 18:10; 2 Kgs 23:10) it will need "pass through the fire". Molekh "Molech"; zera of children (18:21; 20:2-4) "offspring".
+- shakhav et ... mishkeve ishah (18:22; 20:13) "lie with ... as one lies with a woman": the idiom ("the lyings of a woman") is translated by its meaning; zakhar "a male", as at 12:2.
+- behemah of an animal a person lies with (18:23; 20:15-16) "beast", as at 11:2; rava (18:23; 20:16) "mate with", and the causing form (19:19) "make mate".
+- tevel (18:23; 20:12) "perversion": from balal "mix", a mixing of what is to be kept apart; not the word tevel "world" (Job 18:18).
+- heqi of the land (18:25, 28; 20:22) "vomit out", beside qi "vomit up" (Job 20:15); paqad avon al of the land (18:25) "punish ... for its guilt".
+- ma'aseh erets (18:3) "as is done in the land of"; asah mishpatim (18:4, 5; 19:37) "do judgments", asah kept as "do" through 18:3-5, 26-30; mishpatim beside chuqqot (18:4, 5, 26) "judgments" and "statutes"; halakh be- with them "walk in"; chay bahem (18:5; Ezek 20:11; Neh 9:29) "live by them".
+- to'evot (18:26, 27, 29) "detestable things", as to'evah (Gen 43:32); chuqqot hatto'evot (18:30) "the detestable statutes"; anshe ha'arets (18:27) "the men of the land".
