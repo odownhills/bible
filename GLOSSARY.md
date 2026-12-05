@@ -3351,3 +3351,21 @@ closed. Close calls go in the chapter's decision log instead.
 - he'alah, the niphal, of the cloud (40:36, 37; Num 9:17, 21, 22; 10:11) "be taken up"; me'al hammishkan "from over the dwelling".
 - massa (40:36, 38; Num 10:12; 33:1) "journey": bekhol mas'ehem "in all their journeys"; it is the noun of nasa "set out", and the echo is not shown.
 - anan YHWH (40:38; Num 10:34) "the cloud of Yahweh"; kol-bet-Yisra'el (40:38) "all the house of Israel", bayit of a line "house" as at 2:1.
+
+## Settled in Leviticus 1
+- qorban (1:2, 3, 10, 14) "gift": the thing that is brought near (hiqriv "bring near"), and Mark 7:11 gives the word's meaning as "a gift"; kept apart from minchah "offering", so that qorban minchah (2:1) can be "a gift of an offering"; it shares its English with mattanah (Exod 28:38). One bracketed note at 1:2 on "bring near"; the note is not repeated.
+- adam ki (1:2) "When a person"; the sentence turns to the plural "you" as the Hebrew does.
+- lirtsono (1:3) "for his acceptance" [alt at 1:3: of his own will] (decision log, call: clear), ratson as at Exod 28:38; the bracket is not repeated. nirtsah lo (1:4) "be accepted for him".
+- ben habbaqar (1:5) "the young bull", ben as in par ben-baqar "young bull of the cattle" (Exod 29:1); bene hayyonah (1:14; 5:7; 12:8) "young doves", ben as "young" again; torim "turtledoves".
+- bene Aharon hakkohanim (1:5, 8, 11) "the sons of Aaron, the priests"; bene Aharon hakkohen (1:7) "the sons of Aaron the priest", singular as the Hebrew has it.
+- hifshit of an animal (1:6) "skin" ("strip" stays of clothes).
+- arakh of wood and of the pieces (1:7, 8, 12) "set in order", as at Exod 40:4, 23.
+- pader (1:8, 12; 8:20) "suet", kept distinct from chelev "fat".
+- kesavim beside izzim (1:10; 22:19) "the sheep" and "the goats".
+- isheh reach nichoach laYHWH (1:9, 13, 17) "an offering by fire, a soothing aroma to Yahweh", the two side by side as at Exod 29:18; hiqtir et-hakkol "send all of it up in smoke".
+- malaq (1:15; 5:8) "wring off": here the head goes on the altar first; at 5:8 "he is not to separate it" follows, so there "wring" without "off".
+- nimtsah of blood (1:15; 5:9) "be drained out"; qir of the altar "side", as at Exod 30:3 (it shares its English with yerekh, 1:11).
+- mur'ah (1:16; only here) "crop"; notsah "feathers" [alt at 1:16: with its contents] (decision log, call: close).
+- hishlikh (1:16) "throw": it shares its English with zaraq, which is of blood (1:5, 11).
+- deshen of the altar (1:16; 4:12; 6:10) "ashes", as dishshen "clear of ashes" (Exod 27:3): meqom haddeshen "the place of the ashes"; etsel hammizbeach qedmah "beside the altar toward the east".
+- shissa (1:17; Judg 14:6) "tear open"; lo yavdil "he is not to separate it", hivdil as listed.
