@@ -3472,3 +3472,15 @@ closed. Close calls go in the chapter's decision log instead.
 - hannotar be- (8:32) "what is left of", as hannotar min (7:17).
 - melot yeme millu'ekhem (8:33) "the days of your ordination are completed", with one bracketed note at 8:33 on "fill"; yemalle et-yedkhem with no subject named (8:33) "you will be ordained"; ka'asher asah with no subject named (8:34) "As has been done".
 - shamar mishmeret YHWH (8:35; 18:30; 22:9; Num 9:19) "keep Yahweh's charge", mishmeret as at Gen 26:5; welo tamutu (8:35; 10:6, 7, 9) "so that you do not die".
+
+## Settled in Leviticus 9
+- egel ben-baqar (9:2) "a calf of the cattle", ben-baqar as in par ben-baqar (Exod 29:1); egel hachattat (9:8) "the calf of the sin offering"; se'ir hachattat (9:15; 10:16) "the goat of the sin offering".
+- himtsi el (9:12, 13, 18) "hand to", kept apart from hiqriv el "bring near to" (9:9); lintacheha (9:13) "in its pieces", as nittach lintachav (1:6).
+- asher lo, asher la'am of an offering (9:8, 15, 18) "which was for himself", "which was for the people".
+- hayyoteret min-hakkaved (9:10) "the lobe from the liver", beside "the lobe on the liver" (3:4) and "the lobe of the liver" (8:16; 9:19).
+- hamekhasseh by itself (9:19) "the covering fat", with "fat" supplied (3:3 "the fat that covers the inner parts").
+- mille kaf min (9:17) "fill one's palm from", kaf "palm" as listed; olat habboqer (9:17; Num 28:23) "the burnt offering of the morning", like minchat habboqer (Exod 29:41).
+- karishon (9:15) "like the first one".
+- nasa yad el of blessing (9:22) "lift one's hand toward", nasa yad as at Exod 6:8 [alt at 9:22: his hands, the Qere] (decision log, call: close).
+- wattetse esh millifne YHWH wattokhal (9:24; 10:2) "And fire came out from before Yahweh and consumed", akal of fire "consume".
+- ranan (9:24) "shout for joy": the verb is a ringing cry, almost always of joy (Ps 32:11; Isa 12:6).
