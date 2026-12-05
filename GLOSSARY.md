@@ -3737,3 +3737,27 @@ closed. Close calls go in the chapter's decision log instead.
 - eved of Israel as Yahweh's (25:42, 55) "slave", the same English as the eved who is bought and sold in the chapter; eved beside amah (25:6, 44) "male slave".
 - nimkar of a person (25:39, 47, 48, 50) "be sold" [alt at 25:39: sell himself] (decision log, call: close), the bracket not repeated.
 - hitnachel with le- (25:46) "make an inheritance for"; eqer (25:47; only here) "offshoot".
+
+## Settled in Leviticus 26
+- qeri (26:21, 23, 24, 27, 28, 40, 41; only in this chapter) "opposition": halakh im ... qeri / beqeri "walk in opposition to"; chamat-qeri (26:28) "wrathful opposition" [alt at 26:21: walk with me as if by chance] (decision log, call: clear), the bracket not repeated.
+- ratsah with Sabbaths or guilt as its object (26:34, 41, 43; 2 Chr 36:21; Isa 40:2) "pay off", the same English for the land and for the people [alt at 26:34: enjoy its Sabbaths; at 26:41: accept their punishment] (decision log, both call: close), the brackets not repeated at 26:43.
+- wehitwaddu (26:40) "And they will confess" [alt: But if they confess] (decision log, call: ask); o-az (26:41) "or then", "or" kept as the Hebrew has it.
+- ga'al (26:11, 15, 30, 43, 44; Jer 14:19; Ezek 16:45) "loathe", with nefesh as its subject "my soul loathes": it shares its English with shiqqets; ma'as (26:15, 43, 44) "reject".
+- hefer berit (26:15, 44; Deut 31:16, 20) "annul a covenant", as hefer mishpat (Job 40:8), leaving "break" for shavar (26:13, 19, 26).
+- yevul (26:4, 20; Deut 11:17) "yield": it shares its English with tevu'ah; ets hassadeh, ets ha'arets "the tree of the field", "the tree of the land", singular as in the Hebrew.
+- hissig of seasons (26:5; Amos 9:13) "overtake", as at Exod 14:9; dayish "threshing", batsir "grape harvest", zera there "sowing".
+- yashan noshan (26:10) "the old, long stored", yashan "the old" as at 25:22.
+- hithallekh betokh, of Yahweh (26:12; Deut 23:14) "walk about in the midst of".
+- motot ol (26:13; Ezek 34:27) "the bars of a yoke"; qomemiyyut (26:13; only here) "upright".
+- hifqid al of a punishment (26:16) "appoint over"; behalah (26:16; Ps 78:33; Isa 65:23) "sudden terror", kept apart from emah "terror"; shachefet, qaddachat (26:16; Deut 28:22) "wasting disease", "fever"; hediv nefesh "make the soul pine away".
+- lariq (26:16, 20; Isa 49:4) "for nothing", leaving "in vain" for lashaw.
+- niggaf lifne (26:17; Num 14:42; Deut 28:25) "be defeated before".
+- yisser (26:18, 28; Deut 8:5) "discipline", the niphal (26:23) "let oneself be disciplined"; sheva of punishment (26:18, 21, 24, 28) "seven times over"; makkah (26:21; Deut 28:59) "blow", the noun of hikkah "strike".
+- ge'on oz (26:19; Ezek 24:21; 30:6) "the pride of ... strength"; nechushah "bronze", as nechoshet.
+- cherev noqemet neqam-berit (26:25) "a sword that takes the vengeance of the covenant"; matteh-lechem (26:26; Ps 105:16; Ezek 4:16) "staff of bread", the picture kept.
+- bamot (26:30; Num 33:52) "high places"; chammanim (26:30; Isa 17:8; Ezek 6:4) "incense altars": they stand above the altars (2 Chr 34:4) and are named apart from pillars (2 Chr 14:3-5); gillulim (26:30; Deut 29:17; often in Ezekiel) "filthy idols", a scornful name like the word for dung (Job 20:7), kept apart from elilim "worthless idols" and atsabbim "idols"; peger of a person and of an idol alike "carcass".
+- shamem (26:22), hesham (26:31, 32), shemamah (26:33), hoshammah (26:34, 35, 43) "be desolate", "make desolate", "a desolation", "lie desolate"; shamam al (26:32) "be appalled at", as in Job 17:8, with one bracketed note at 26:32; chorbah (26:31, 33) "ruins".
+- zerah (26:33; Ezek 5:10) "scatter"; heriq cherev acharei (26:33; Ezek 5:2, 12) "draw a sword after".
+- morekh (26:36; only here) "faintness"; tequmah (26:37; only here): lo tihyeh lakhem tequmah "you will not be able to stand"; nimmaq (26:39; Ezek 4:17; 24:23; 33:10) "rot away"; nikhna (26:41) "be humbled"; levav arel "uncircumcised heart".
+- even maskit (26:1; maskit again at Num 33:52) "figured stone".
+- berit rishonim (26:45) "the covenant with those who came first"; natan ben ... uven (26:46) "set between", as at Gen 17:2; torot "laws".
