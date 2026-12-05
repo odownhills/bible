@@ -3484,3 +3484,18 @@ closed. Close calls go in the chapter's decision log instead.
 - nasa yad el of blessing (9:22) "lift one's hand toward", nasa yad as at Exod 6:8 [alt at 9:22: his hands, the Qere] (decision log, call: close).
 - wattetse esh millifne YHWH wattokhal (9:24; 10:2) "And fire came out from before Yahweh and consumed", akal of fire "consume".
 - ranan (9:24) "shout for joy": the verb is a ringing cry, almost always of joy (Ps 32:11; Isa 12:6).
+
+## Settled in Leviticus 10
+- niqdash be-, of Yahweh (10:3; Num 20:13; Ezek 28:22) "show oneself holy through" [alt at 10:3: be treated as holy among] (decision log, call: close), the bracket not repeated; nikhbad beside it "gain glory", as at Exod 14:4.
+- damam of a person who says nothing (10:3) "be silent" ("be still" stays at Exod 15:16).
+- para rosh (10:6; 13:45; 21:10; Num 5:18) "let the hair of the head hang loose", with "the hair of" supplied: para "let loose" as at Exod 32:25, and the noun from it is loose hair (Num 6:5; Ezek 44:20).
+- param (10:6; 13:45; 21:10) "tear": it shares its English with qara.
+- serefah (10:6) "burning": hasserefah asher saraf YHWH "the burning that Yahweh has burned", the cognate kept.
+- shemen mishchat YHWH (10:7; 21:12) "Yahweh's anointing oil".
+- shekhar (10:9; Num 6:3; 28:7) "strong drink": yayin weshekhar "wine or strong drink".
+- chol (10:10; Ezek 22:26; 44:23) "common": hivdil ben haqqodesh uven hachol "separate the holy from the common", hivdil ben ... uven as at Exod 26:33.
+- hannotarim of Aaron's sons (10:12, 16) "who were left", heard with hannoteret "that is left" of the offering (10:12).
+- darosh darash (10:16) "seek carefully", darash "seek" as listed.
+- meqom haqqodesh (10:17; 14:13) "the holy place", like nezer haqqodesh "the holy crown", beside maqom qadosh "a holy place" (10:13) and maqom tahor "a clean place" (10:14).
+- akhol tokhelu of what should have been done (10:18) "you should certainly have eaten".
+- qara of things that happen to a person (10:19) "happen to" ("come to" stays of harm, Gen 42:4); yatav be'ene (10:19, 20) "be good in the eyes of".
