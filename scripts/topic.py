@@ -874,6 +874,30 @@ def build_theme_search(d, page=None):
     return len(seen)
 
 
+def build_english(d):
+    """Write <d>/en/<slug>/<chapter>.json, [[verse, KJV, WEB], ...] from sources/english/ (scripts/english_sources.py).
+    The Topics pages show these, labeled, only for a chapter whose own translation the Bible site does not have yet:
+    the reader's browser asks the Bible site for ours first. Never used anywhere else."""
+    import shutil
+    out = os.path.join(d, "en")
+    if os.path.isdir(out):
+        shutil.rmtree(out)
+    src = os.path.join(ROOT, "sources", "english")
+    if not os.path.isdir(src):
+        return
+    for b in BOOKS:
+        ch = {}
+        for tag, k in (("kjv", 1), ("web", 2)):
+            for line in open(os.path.join(src, tag, b["slug"] + ".txt"), encoding="utf-8"):
+                at, text = line.rstrip("\n").split("\t", 1)
+                c, v = (int(x) for x in at.split(":"))
+                ch.setdefault(c, {}).setdefault(v, [v, "", ""])[k] = text
+        os.makedirs(os.path.join(out, b["slug"]))
+        for c, vs in ch.items():
+            open(os.path.join(out, b["slug"], "%d.json" % c), "w", encoding="utf-8").write(
+                json.dumps([vs[v] for v in sorted(vs)], ensure_ascii=False, separators=(",", ":")))
+
+
 THEME_BOX = """<h3 class="group">Search by theme</h3>
 <form class="tsearch" id="tform" role="search"><input id="tq" type="search" autocomplete="off" placeholder="A theme, person or event: forgiveness, Elijah, a prophet who lies"
  aria-label="Search the themes of every chapter"><button type="submit">Search</button></form>
@@ -915,11 +939,18 @@ var body=el('div','tpass');body.textContent='Loading the passage…';dv.appendCh
 function tags(name,list,go){if(!list)return;var t=list.split('|').filter(Boolean);if(!t.length)return;dv.appendChild(el('p','tlab',name));var row=el('div','tsug');t.forEach(function(x){var b=el('button',null,x);b.type='button';b.onclick=function(){if(go){q.value=x;go_();window.scrollTo(0,0)}};if(!go)b.disabled=true;row.appendChild(b)});dv.appendChild(row)}
 tags('Themes (tap one to search it)',r[4],1);tags('People',r[5],1);tags('Events',r[6],1);
 if(r[7]){var op=el('a','topen','Open '+(qn?'the surah':'the chapter')+' at this passage →');op.href=link;dv.appendChild(op)}
-function show(rows,orig){body.innerHTML='';if(orig){body.appendChild(el('p','tnt','Not translated yet. The original text:'))}
-rows.forEach(function(x){if(x[0]<a||x[0]>z)return;var p=el('p',orig?'torig':'ten');if(orig){p.lang=qn?'ar':(D.he&&D.he.indexOf(r[0])>=0?'he':'el');if(p.lang!=='el')p.dir='rtl'}
+function show(rows,cls,label){if(label)body.appendChild(el('p','tnt',label));
+rows.forEach(function(x){if(x[0]<a||x[0]>z||!x[1])return;var p=el('p',cls);if(cls==='torig'){p.lang=qn?'ar':(D.he&&D.he.indexOf(r[0])>=0?'he':'el');if(p.lang!=='el')p.dir='rtl'}
 var n=el('sup','n',String(x[0]));p.appendChild(n);p.appendChild(document.createTextNode(' '+x[1]));body.appendChild(p)})}
-function original(){return txt('words/t/'+slug+'/'+r[1]+'.txt').then(function(t){var rows=[];t.split('\\n').forEach(function(l){if(!l)return;var i=l.indexOf('\\t');rows.push([+l.slice(0,i),l.slice(i+1).split(' ').map(function(w){return w.split('|')[0]}).join(' ')])});show(rows,1)})}
-(r[7]?txt(qn?D.quran+'/search/t/'+r[1]+'.json':D.bible+'/search/t/'+slug+'/'+r[1]+'.json').then(function(rows){show(rows.map(function(x){return[x[0],x[x.length-1]]}),0)}).catch(original):original()).catch(function(){body.textContent='The passage could not be loaded just now.'})}
+function original(label){return txt('words/t/'+slug+'/'+r[1]+'.txt').then(function(t){var rows=[];t.split('\\n').forEach(function(l){if(!l)return;var i=l.indexOf('\\t');rows.push([+l.slice(0,i),l.slice(i+1).split(' ').map(function(w){return w.split('|')[0]}).join(' ')])});show(rows,'torig',label)})}
+function ours(){return txt(qn?D.quran+'/search/t/'+r[1]+'.json':D.bible+'/search/t/'+slug+'/'+r[1]+'.json').then(function(rows){body.innerHTML='';show(rows.map(function(x){return[x[0],x[x.length-1]]}),'ten');
+if(!r[7]){var op=el('a','topen','Open the chapter at this passage →');op.href=link;dv.appendChild(op)}})}
+function stand(){return txt('en/'+slug+'/'+r[1]+'.json').then(function(rows){body.innerHTML='';
+show(rows.map(function(x){return[x[0],x[2]]}),'ten','Not translated here yet. World English Bible (WEB), until translated:');
+show(rows.map(function(x){return[x[0],x[1]]}),'ten','King James Version (KJV), until translated:');
+var he=D.he&&D.he.indexOf(r[0])>=0,ob=el('button','tsmall',he?'Show the Hebrew':'Show the Greek');ob.type='button';ob.onclick=function(){ob.remove();original(he?'The Hebrew:':'The Greek:')};body.appendChild(ob)})}
+function bare_(){body.innerHTML='';return original('Not translated yet. The original text:')}
+(qn?(r[7]?ours().catch(bare_):bare_()):ours().catch(function(){return stand().catch(bare_)})).catch(function(){body.textContent='The passage could not be loaded just now.'})}
 function go_(){go()}
 function suggest(){var p=norm(q.value);sug.innerHTML='';if(!D||p.length<3)return;var out=[];for(var t in F){if((' '+norm(t)).indexOf(' '+p)>=0)out.push(t)}
 out.sort(function(a,b){return F[b]-F[a]});out.slice(0,8).forEach(function(t){var b=el('button',null,t);b.type='button';b.onclick=function(){q.value=t;go()};sug.appendChild(b)})}
@@ -950,6 +981,7 @@ THEME_CSS = """
 .tpass p{margin:.2rem 0;line-height:1.6}
 .tpass .n{font-family:var(--sans);font-size:.65em;color:var(--num);user-select:none}
 .tpass .torig{font-size:1.1em;line-height:1.9}
+.tpass .tsmall{font:inherit;font-family:var(--sans);font-size:.78rem;color:var(--accent);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.25rem .7rem;margin:.5rem 0 .2rem;cursor:pointer}
 .tpass .tnt,.tdet .tlab{font-family:var(--sans);font-size:.75rem;letter-spacing:.04em;color:var(--num);margin:.5rem 0 .2rem}
 .tdet .tsug button:disabled{color:var(--text-soft);cursor:default}
 .topen{display:inline-block;font-family:var(--sans);font-size:.85rem;margin:.3rem 0 .1rem}
@@ -1008,6 +1040,7 @@ def build(out, page):
         open(target, "w", encoding="utf-8").write(page(meta["title"], body, 1 if kind == "bible" else 2, CSS))
 
     n_themes = build_theme_search(d, page)
+    build_english(d)
     import words_site   # search by the original word: topics/words/ (scripts/words_site.py)
     words_site.build(d, page, CSS + THEME_CSS)
     nq = build_theme_search.surahs

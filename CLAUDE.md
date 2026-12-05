@@ -240,3 +240,8 @@ search can be opus"). The search texts are in `sources/words/` (written once by 
 never edit them by hand) and the search is `scripts/topic.py`, which costs no model use. `python3 scripts/study.py`
 builds the Topics pages with the rest of `site-study/`. A topic run changes only new files under `topics/` and the
 rebuilt `site-study/`, and never edits a translation, a decision log or a glossary.
+Where a passage's chapter is not translated yet, the Topics pages (theme search and the original-word search) show
+the World English Bible and the King James Version, both public domain and labeled "until translated" (Obay,
+2026-12-05: "let's do kjv and web both"), from `sources/english/` (written once by `scripts/english_sources.py`).
+The reader's browser asks the Bible site for our own wording first, so a chapter switches to ours as soon as it is
+published. Those texts are never used in the Bible site, a translation, a decision log, the glossary or a translator's brief.
