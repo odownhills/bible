@@ -3655,3 +3655,17 @@ closed. Close calls go in the chapter's decision log instead.
 - he'erah (20:18, 19) "lay bare", kept apart from gillah "uncover" in the same verse; its tie to ervah "nakedness" is not shown.
 - dodah (20:20) "aunt", as at 18:14; dod "uncle"; aririm (20:20, 21) "childless".
 - hivdil le- ... letamme (20:25) "separate for ... to regard as unclean"; hivdil min ha'ammim (20:24, 26) "separate from the peoples"; lihyot li (20:26) "to be mine".
+
+## Settled in Leviticus 21
+- ba'al be'ammav (21:4) "as a husband among his people" [alt at 21:4: as a leader among his people] (decision log, call: ask); lehechallo "so as to desecrate himself", "desecrate" as for every form of chillel.
+- hayetah le'ish (21:3; Ezek 44:25) "have a husband": asher lo-hayetah le'ish "who has had no husband"; ish there and at 21:7 (me'ishah) "husband".
+- qarach qorchah (21:5; qorchah again at Deut 14:1) "make a bald patch"; sarat saretet (21:5) "cut a gash", saretet sharing "gash" with seret (19:28).
+- chalalah (21:7, 14) "desecrated", heard with chillel "desecrate"; ishah zonah wachalalah (21:7) "a woman who is a prostitute and desecrated" [alt at 21:7: who is a prostitute or who is desecrated] (decision log, call: close), the bracket not repeated; chalalah zonah (21:14, no "and" in the Hebrew) "a desecrated woman, a prostitute".
+- gerushah (21:7, 14; 22:13; Num 30:9) "divorced": the set word for a woman whose husband has sent her away (the word is "driven out", from garash; "drive out" stays for the verb); gerushah me'ishah "divorced from her husband".
+- laqach of a priest and a woman (21:7, 13, 14) "take", as at 18:17 and 20:14; yiqqach ishah (21:14) "take as wife"; ishah bivtuleha (21:13) "a woman in her virginity".
+- hakkohen haggadol me'echav (21:10) "the priest who is greater than his brothers", the comparison kept; hakkohen haggadol by itself (Num 35:25, 28) is left for its chapter.
+- nafshot met (21:11; nefesh met at Num 6:6) "dead person": al kol-nafshot met lo yavo "he is not to go to any dead person".
+- nezer shemen mishchat elohav (21:12) "the crown of the anointing oil of his God" [alt at 21:12: the setting apart of the anointing oil of his God] (decision log, call: close); Num 6:7 has nearly the same sentence, with nezer of the one under a vow.
+- welo yechallel after a command (21:12, 15, 23) "so that he does not desecrate", as welo tamutu "so that you do not die" (8:35; 10:6); after "They are to be holy" (21:6) "and they are not to desecrate".
+- Blemishes of a man (21:18-20): mum "blemish", as listed; iwwer "blind"; pisseach "lame"; charum (only here) "disfigured"; sarua (21:18; 22:23) "with a limb too long" (the verb is "stretch out", Isa 28:20); shever regel, shever yad "a broken foot", "a broken hand"; gibben (only here) "hunchbacked" (the word of the "peaks" of Ps 68:15-16); daq of a man "thin", as at Gen 41:3; tevallul be'eno (only here) "a clouding in his eye" (from balal "mix"); garav (21:20; 22:22; Deut 28:27) "itching sores"; yallefet (21:20; 22:22) "running sores"; meroach ashekh (only here) "a crushed testicle". Several cannot be identified from Scripture; no brackets.
+- qodshe haqqodashim beside haqqodashim (21:22) "the most holy things" and "the holy things"; miqdashay (21:23) "my sanctuaries", plural as the Hebrew has it.
