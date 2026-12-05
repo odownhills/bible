@@ -3669,3 +3669,19 @@ closed. Close calls go in the chapter's decision log instead.
 - welo yechallel after a command (21:12, 15, 23) "so that he does not desecrate", as welo tamutu "so that you do not die" (8:35; 10:6); after "They are to be holy" (21:6) "and they are not to desecrate".
 - Blemishes of a man (21:18-20): mum "blemish", as listed; iwwer "blind"; pisseach "lame"; charum (only here) "disfigured"; sarua (21:18; 22:23) "with a limb too long" (the verb is "stretch out", Isa 28:20); shever regel, shever yad "a broken foot", "a broken hand"; gibben (only here) "hunchbacked" (the word of the "peaks" of Ps 68:15-16); daq of a man "thin", as at Gen 41:3; tevallul be'eno (only here) "a clouding in his eye" (from balal "mix"); garav (21:20; 22:22; Deut 28:27) "itching sores"; yallefet (21:20; 22:22) "running sores"; meroach ashekh (only here) "a crushed testicle". Several cannot be identified from Scripture; no brackets.
 - qodshe haqqodashim beside haqqodashim (21:22) "the most holy things" and "the holy things"; miqdashay (21:23) "my sanctuaries", plural as the Hebrew has it.
+
+## Settled in Leviticus 22
+- ninzar min (22:2) "keep oneself apart from", beside hizzir min "keep apart from" (15:31).
+- kol-teme-nefesh (22:4; teme-nefesh again at Hag 2:13) "anything that is unclean through a dead person": "anything" as bekhol-tame is "any unclean thing" at 7:21, though it may be a person.
+- asher yitma-lo (22:5) "by which he becomes unclean", "by whom he becomes unclean"; lekhol tum'ato "whatever his uncleanness".
+- toshav kohen wesakhir (22:10) "a priest's settler or hired worker"; qinyan kaspo (22:11) "a purchase of his silver"; yelid beto "those born in his house".
+- hayah le'ish zar (22:12) "have a stranger as her husband", as hayetah le'ish (21:3); terumat haqqodashim (22:12; Num 18:19) "the contribution of the holy things"; herim laYHWH (22:15) "raise to Yahweh".
+- hissi avon ashmah (22:16; only here) "cause to bear the punishment of guilt" [alt at 22:16: and bring on themselves the punishment of guilt] (decision log, call: close): avon "punishment" beside ashmah "guilt", since both are "guilt" elsewhere.
+- leratson (22:20, 21) "for acceptance", beside lirtsonkhem "for your acceptance" (22:19, 29; 19:5; 23:11).
+- pille neder (22:21; Num 15:3, 8) "fulfill a vow" [alt at 22:21: for a special vow] (decision log, call: close), the bracket not repeated; hifli neder (27:2; Num 6:2) is of making the vow and is left for its chapter.
+- Blemishes of an animal (22:22-24): awweret "blind"; shavur "broken"; charuts "maimed" (the word is "cut"); yabbelet (only here) "an oozing sore" (the root is "flow"); garav, yallefet and sarua as at 21:18-20; qalut (only here) "with a limb too short", paired with sarua; ma'ukh "bruised", katut "crushed" (it shares its English with meroach, 21:20), natuq "torn", karut "cut", with no part of the body supplied. Several cannot be identified from Scripture; no brackets.
+- ben-nekhar (22:25) "foreigner": it shares its English with nokhri; moshchat (22:25; only here) "ruin", shachat "ruin" as listed: moshchatam bahem "their ruin is in them".
+- tachat immo (22:27) "under its mother", beside im immo "with its mother" (Exod 22:30); miyyom hashemini wahal'ah "from the eighth day onward"; qorban isheh "a gift of an offering by fire".
+- oto we'et-beno of an animal (22:28) "it and its young", ben "young" as at 1:5; beyom echad "on one day".
+- hotir min ... ad-boqer (22:30) "leave any of ... until morning": it shares its English with hinniach (7:15).
+- niqdash betokh, of Yahweh (22:32) "be shown holy among": left open between the two readings of 10:3; hammotsi etkhem me'erets Mitsrayim (22:33) "who brought you out of the land of Egypt".
