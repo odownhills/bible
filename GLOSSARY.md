@@ -3247,3 +3247,23 @@ closed. Close calls go in the chapter's decision log instead.
 - anna before a confession (32:31) "Oh".
 - machah missefer (32:32, 33) "wipe from the book", machah as listed.
 - paqad chatta't al (32:34) "punish ... for sin", as paqad avon al (20:5); beyom poqdi "on the day when I punish".
+
+## Settled in Exodus 33
+- adi (33:4, 5, 6) "ornaments": a collective singular, plural in English; shit adi al "put one's ornaments on", horid adi me'al "take off one's ornaments".
+- hitnatstsel (33:6; only here) "strip oneself of", heard with nitstsel "strip" (3:22; 12:36); mehar Chorev (33:6) "from Mount Horeb onward" [alt at 33:6: at Mount Horeb] (decision log, call: clear).
+- rega echad with two verbs and no "if" (33:5) "If ... for one moment, I would" [alt at 33:5: In one moment I will] (decision log, call: clear).
+- haddavar hara (33:4) "this evil word": ra as at 32:22, though ra'ah of what Yahweh would do is "harm" (32:12, 14). Reported for review.
+- Verbs of what used to happen (33:7-11) "would take", "would go out"; wehayah there "And it would happen that".
+- natah-lo (33:7) "pitch it for himself"; harcheq min (33:7) "far off from"; mevaqqesh YHWH (33:7) "who sought Yahweh", biqqesh "seek" as at 4:19.
+- hibbit acharei (33:8) "gaze after" ("look after" would be misheard); nitsav petach (33:8) "stand at the entrance of", sharing "stand" with amad (33:9, 10).
+- ish el-re'ehu of speaking face to face (33:11) "a man ... to his neighbor", rea as at 2:13 and 32:27.
+- Names: Nun (33:11) "Nun": Yehoshua bin-Nun "Joshua the son of Nun"; na'ar of Joshua (33:11) "a young man".
+- yada beshem (33:12, 17) "know by name": yeda'tikha "I know you"; matsa chen be'ene (33:12-17; 34:9) "find favor in the eyes of", as at Gen 6:8.
+- hodia et-derakhekha (33:13) "make your ways known": plural, as the Masoretic vowels have it and as at Ps 103:7.
+- panim of Yahweh going with the people (33:14, 15) "presence", as in lechem panim (25:30), with one bracketed note at 33:14; "face" stays in 33:11, 19, 20, 23.
+- heniach le- (33:14; Deut 3:20; 12:10; Josh 1:13) "give rest to", beside hinniach le- "let be" (32:10).
+- niflah, the niphal of the verb of hiflah (33:16) "be set apart", as at 8:22; kol-ha'am asher al-pene ha'adamah (33:16) "all the people who are on the face of the ground", singular as in the Hebrew.
+- tuv of Yahweh (33:19) "goodness"; he'evir al-pene (33:19) "make pass before the face of", for avar al-panav (34:6); avar of the glory and of Yahweh (33:22) "pass by".
+- qara veshem YHWH with Yahweh as its subject (33:19; 34:5) "call out the name of Yahweh" ("call on the name of Yahweh" stays where people call).
+- chanan (33:19) "be gracious to", beside channun "gracious" (22:27); richam (33:19) "have compassion on", beside rachamim "compassion", for rachum "compassionate" (34:6).
+- niqrat hatstsur (33:22; Isa 2:21) "the cleft of the rock"; sakhakh kaf al (33:22) "screen with one's palm", sakhakh as at 25:20 and kaf "palm" as at 4:4; achoray (33:23) "my back".
