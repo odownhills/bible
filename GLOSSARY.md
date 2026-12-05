@@ -3622,3 +3622,26 @@ closed. Close calls go in the chapter's decision log instead.
 - heqi of the land (18:25, 28; 20:22) "vomit out", beside qi "vomit up" (Job 20:15); paqad avon al of the land (18:25) "punish ... for its guilt".
 - ma'aseh erets (18:3) "as is done in the land of"; asah mishpatim (18:4, 5; 19:37) "do judgments", asah kept as "do" through 18:3-5, 26-30; mishpatim beside chuqqot (18:4, 5, 26) "judgments" and "statutes"; halakh be- with them "walk in"; chay bahem (18:5; Ezek 20:11; Neh 9:29) "live by them".
 - to'evot (18:26, 27, 29) "detestable things", as to'evah (Gen 43:32); chuqqot hatto'evot (18:30) "the detestable statutes"; anshe ha'arets (18:27) "the men of the land".
+
+## Settled in Leviticus 19
+- elilim (19:4; 26:1) "worthless idols": one Hebrew word, the word of the "worthless" physicians (Job 13:4); "idols" alone is left for atsabbim.
+- pe'ah of a field, the head and the beard (19:9, 27; 21:5; 23:22) "edge" ("corner" stays of the table and "side" with a direction); killah liqtsor "finish harvesting".
+- leqet (19:9; 23:22) "gleanings", with liqqet "gather"; olel of a vineyard (19:10; Deut 24:21) "pick clean"; peret (19:10; only here) "fallen grapes".
+- shiqqer be- (19:11) "deal falsely with"; ish ba'amito "each one with his fellow".
+- gazal with no object (19:13) "seize what is his", with "what is his" supplied; pe'ullat sakhir "the wages of a hired worker"; lin itto ad-boqer "stay with ... overnight until morning".
+- mikhshol (19:14) "stumbling block"; yare me'elohekha (19:14, 32; 25:17, 36, 43) "fear your God".
+- awel (19:15, 35) "injustice": asah awel bammishpat "do injustice in judgment"; gadol of a person (19:15) "a great man".
+- rakhil (19:16; Prov 11:13; Jer 6:28; Ezek 22:9) "slanderer": halakh rakhil "go about as a slanderer"; be'ammekha "among your people". amad al dam re'ekha (19:16) "stand against the blood of your neighbor" [alt at 19:16: stand idly by the blood of your neighbor] (decision log, call: ask).
+- hokhiach (19:17) "rebuke"; nasa chet al (19:17; 22:9; Num 18:32) "bear sin because of", told as a result.
+- natar et (19:18; Nah 1:2) "hold a grudge against"; ahav le- ... kamokha (19:18, 34) "love ... as yourself".
+- kil'ayim (19:19; Deut 22:9) "two kinds"; sha'atnez (19:19; Deut 22:11, which says it is wool and linen together) "mixed cloth"; behemah of a man's own animals (19:19) "livestock".
+- necherefet le- (19:20; only here in this sense) "promised to", leaving the word for an engaged woman (Deut 22:23) free; chufshah "freedom", chuppash "be freed"; biqqoret (19:20) "inquiry" [alt at 19:20: punishment] (decision log, call: close).
+- aral orlah of a tree (19:23) "regard as its foreskin"; ets ma'akhal "tree for food"; hillulim (19:24; Judg 9:27) "praise": qodesh hillulim "a holy thing of praise"; tevu'ah (19:25) "yield".
+- akhal al haddam (19:26; 1 Sam 14:32-34; Ezek 33:25) "eat with the blood" [alt at 19:26: eat over the blood] (decision log, call: close).
+- nichesh with no object (19:26; Deut 18:10; 2 Kgs 21:6) "practice divination" ("learn by divination" stays in Genesis); onen (19:26; Deut 18:10, 14) "tell fortunes".
+- hiqqif of the head (19:27) "round off"; hishchit of the beard "ruin", as shachat everywhere.
+- seret (19:28; 21:5) "gash"; lanefesh of the dead (19:28; 21:1; 22:4; Num 5:2) "for a dead person"; ketovet qa'aqa (only here) "tattooed writing".
+- ov (19:31; 20:6, 27; Deut 18:11; 1 Sam 28:7-9; Isa 29:4) "ghost" and yidde'oni "knowing spirit": 20:27 has them "in" a man or a woman, and Isa 29:4 gives the first a voice from the ground, so they are not the people who call them up.
+- hadar pene zaqen (19:32; Lam 5:12) "honor an old man": the verb that is "favor" in court (19:15; Exod 23:3); mippene sevah qum "rise before gray hair".
+- middah, mishqal, mesurah (19:35) "measure", "weight", "volume".
+- tsedeq of scales and measures (19:36; Deut 25:15; Ezek 45:10) "righteous": mozne tsedeq "righteous scales", avne tsedeq "righteous weights" (the word is "stones"), so that it is heard with betsedeq "in righteousness" (19:15).
