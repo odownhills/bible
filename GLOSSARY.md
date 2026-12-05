@@ -3384,3 +3384,12 @@ closed. Close calls go in the chapter's decision log instead.
 - malach bammelach (2:13) "salt with salt"; melach berit elohekha "the salt of the covenant of your God"; hishbit me'al "make cease from", as hishbit min (Exod 12:15).
 - al of what goes along with an offering (2:2, 13, 16) "with".
 - aviv as a noun (2:14) "grain in the ear", as at Exod 9:31; qaluy ba'esh "roasted with fire"; geres (2:14, 16) "crushed grain"; karmel of grain (2:14; 23:14; 2 Kgs 4:42) "fresh grain".
+
+## Settled in Leviticus 3
+- kesalim (3:4, 10, 15; 4:9; 7:4) "flanks", as kesel at Job 15:27: asher al-hakkesalim "which is by the flanks"; kept distinct from chalatsayim "loins" and motnayim "waist", "hips".
+- hesir of a part of the animal (3:4, 9, 10, 15; 4:9, 31, 35) "remove"; al-hakkelayot yesirennah "which he is to remove with the kidneys" [alt at 3:4: which he is to remove at the kidneys] (decision log, call: close); the bracket is not repeated (3:10, 15; 4:9; 7:4).
+- atseh (3:9; only here) "backbone"; le'ummat "close by"; ha'alyah temimah "the whole fat tail", tamim as "whole" (Exod 26:24) beside "without defect" of the animal (3:1, 6).
+- lechem of what is sent up on the altar (3:11, 16; 21:6; Num 28:2) "food": it is fat and kidneys, not bread; lechem isheh "as food, an offering by fire", the two side by side as at 21:6. It shares its English with okhel.
+- kesev (3:7; 4:35) "sheep", as kesavim (1:10), leaving "lamb" for keves; ez (3:12) "goat".
+- lifne ohel mo'ed (3:8, 13) "before the tent of meeting", beside petach ohel mo'ed (3:2) "at the entrance of the tent of meeting".
+- kol-chelev laYHWH (3:16) "All fat is Yahweh's"; kol-chelev wekhol-dam lo tokhelu (3:17) "you must not eat any fat or any blood".
