@@ -3410,3 +3410,18 @@ closed. Close calls go in the chapter's decision log instead.
 - A verb with no subject named, of the slaughtering (4:15 weshachat; 4:24, 33 asher yishchat) is an English passive: "is to be slaughtered", "where the burnt offering is slaughtered".
 - nefesh achat me'am ha'arets (4:27) "one person from the people of the land".
 - al ishe YHWH (4:35; 5:12) "on Yahweh's offerings by fire", "on" as at 3:5.
+
+## Settled in Leviticus 5
+- asham of the thing brought (5:6, 7, 15; Num 5:7-8) "payment for guilt" [alt at 5:6: guilt offering] (decision log, call: clear), the bracket not repeated; asham of the offering (5:15, 16, 18, 19; 6:6; 7:1) "guilt offering", so that "guilt" is heard in it, like "sin offering"; el ha'asham "the ram of the guilt offering"; ashom asham le- (5:19) "has certainly been guilty toward".
+- qol alah (5:1) "a curse spoken aloud": left open, a call for witnesses under a curse (Prov 29:24; Judg 17:2) or a curse overheard; alah stays "curse". nasa avono (5:1, 17) "bear his guilt", as at Exod 28:38.
+- nevelah (5:2; 11:8-40) "carcass": it shares its English with peger. behemah teme'ah "unclean livestock", chayyah teme'ah "an unclean wild animal", sherets tame "an unclean swarming thing"; tum'ah (5:3) "uncleanness": tum'at adam "the uncleanness of a person".
+- wehu yada after ne'lam mimmennu (5:3, 4) "and he comes to know it" [alt at 5:3: though he knew it] (decision log, call: close); welo yada (5:17) "and did not know it" [alt: and does not know it] (decision log, call: close); wehu lo yada (5:18) "though he did not know it".
+- bitte (5:4; Ps 106:33; Prov 12:18) "speak rashly"; lehara o lehetiv (5:4) "to do harm or to do good".
+- hitvaddah (5:5; 16:21; 26:40; Num 5:7) "confess".
+- kisbah (5:6; only here) "female sheep": the feminine of kesev "sheep", leaving "ewe lamb" for kivsah (Gen 21:28) and "lamb" for keves.
+- higgia yad de (5:7; 12:8) "his means are enough for" and hissig yad le- (5:11; 14:21; 25:26; 27:8) "his means reach to": the idiom ("his hand") is translated by its meaning, the two verbs kept apart.
+- kammishpat of an offering (5:10; 9:16; Num 15:24) "according to the rule".
+- asirit ha'efah as a measure of flour (5:11; 6:20; Num 5:15) "a tenth of an ephah", sharing its English with issaron; "a tenth of the ephah" stays at Exod 16:36.
+- ma'al ma'al (5:15; 6:2; Num 5:6, 12) "act unfaithfully", the cognate noun not shown; qodshe YHWH "Yahweh's holy things"; chata min-haqqodesh (5:16) "sin in ... of the holy thing".
+- erekh of worth (5:15, 18; 6:6; Leviticus 27) "valuation": be'erkekha "at your valuation", the "your" kept ("arrangement" stays at Exod 40:4).
+- shagag shegagah (5:18) "make a mistake": shiggato asher shagag "his mistake that he made".
