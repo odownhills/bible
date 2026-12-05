@@ -3544,3 +3544,21 @@ closed. Close calls go in the chapter's decision log instead.
 - tsemer "wool"; pishtim (13:47-59) "linen": it shares its English with bad (pishtah stays "flax"); sheti "warp", erev "weft"; or of an article "skin", keli-or "article of skin", mel'ekhet or "anything made of skin".
 - yeraqraq (13:49; 14:37) "greenish"; adamdam "reddish"; lavan adamdam "reddish white".
 - mam'eret (13:51, 52; 14:44) "malignant": the word of the brier that hurts (Ezek 28:24); pechetet (13:55; only here) "an eating away", from the word for a pit.
+
+## Settled in Leviticus 14
+- hammetsora (14:2) "the leprous person", the same English as hatstsarua (13:45; 14:3).
+- hammittaher (14:4-31) "the one being cleansed", beside tohorah "cleansing"; hakkohen hametaher (14:11) "the priest who is doing the cleansing"; tihar with the priest as subject stays "pronounce clean" (14:7, 48) [alt at 14:7: cleanse him] (decision log, call: close), the bracket not repeated.
+- tsippor (14:4-53) "bird"; chayyah of a bird "live"; mayim chayyim (14:5, 6, 50-52; 15:13; Num 19:17) "living water": fresh, flowing water, the Hebrew words kept so that they are heard with "the live bird".
+- ets erez (14:4-52; Num 19:6) "cedar wood"; sheni tola'at "scarlet yarn", as tola'at shani (Exod 25:4); ezov "hyssop", as at Exod 12:22.
+- shillach of the bird (14:7, 53) "send out", as of Noah's birds (Gen 8:7-12); al-pene hassadeh (14:7) "over the open field", el-pene hassadeh (14:53) "to the open field".
+- gabbot enayim (14:9) "eyebrows"; gillach et-kol-se'aro "shave off all his hair".
+- kavsah (14:10; Num 6:14) "ewe lamb", the same word as kivsah (Gen 21:28).
+- log (14:10-24) "log": the measure's name is kept, like hin and omer.
+- he'emid lifne YHWH (14:11; 16:7; Num 5:16) "stand ... before Yahweh".
+- en yado masseget, lo tassig yado with nothing named (14:21, 32) "his means do not reach so far", with "so far" supplied; asher tassig yado (14:22, 30, 31) "whichever his means reach to", "what his means reach to".
+- sheqa'arurot (14:37; only here) "hollows"; qir of a house "wall" ("side" stays of the altar).
+- hisgir of a house (14:38, 46) "shut up": "shut in the house" would be heard as shutting someone inside it; "shut in" stays of a person, a plague or a garment.
+- chillets of stones (14:40, 43) "pull out" ("deliver" stays at Job 36:15); hiqtsia, hiqtsah (14:41, 43) "scrape", "scrape off"; afar of a house (14:41, 42, 45) "plaster" (the word is "dust"); tach, hittoach (14:42, 43, 48) "plaster", "be plastered"; natats of a house (14:45) "pull down", as listed; etsim of a house "timbers".
+- chitte with a house as its object (14:49, 52) "purify from sin", as of the altar (Exod 29:36).
+- hizzah el (14:51; Num 19:4) "sprinkle toward", beside hizzah al "sprinkle on" (14:7).
+- lehorot beyom hattame uveyom hattahor (14:57) "to teach when a thing is unclean and when it is clean": the idiom is translated by its meaning, horah "teach" as listed.
