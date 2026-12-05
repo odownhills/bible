@@ -3575,3 +3575,22 @@ closed. Close calls go in the chapter's decision log instead.
 - belo et-niddatah (15:25) "not at the time of her impurity"; al-niddatah "beyond her impurity"; haddawah beniddatah (15:33) "the woman who is menstruating in her impurity".
 - hizzir min (15:31) "keep apart from", the verb of nazir "set apart"; kept distinct from hivdil "separate" and hizhir "warn".
 - timme et-mishkani (15:31; 20:3; Num 19:13, 20) "make unclean", so that it is heard with tum'ah "uncleanness" in the same verse ("defile" stays at Gen 34:5).
+
+## Settled in Leviticus 16
+- Aza'zel (16:8, 10, 26) "Azazel": the name kept as the Hebrew has it [alt at 16:8: for the goat that goes away] (decision log, call: ask); the bracket is not repeated.
+- goral (16:8-10) "lot"; natan goralot al "cast lots over"; alah alav haggoral "the lot came up on it".
+- kipper alav of the live goat (16:10) "make atonement over it" [alt: for it] (decision log, call: clear), heard with hitvaddah alav "confess over it" (16:21); of the altar and the holy place it stays "make atonement for".
+- shillach of the goat (16:10, 21, 26) "send out", as of the bird (14:7); with bammidbar (16:22) "let go", as of one who is held (Gen 32:26).
+- bekhol-et (16:2) "at just any time": the words are "at every time" (Exod 18:22), and "at any time" would be heard as "never".
+- tsanaf with mitsnefet (16:4) "wrap one's head with", with "head" supplied.
+- gachale-esh (16:12) "burning coals"; qetoret sammim daqqah "fine fragrant incense", daq as at Exod 16:14.
+- al-pene hakkapporet qedmah (16:14) "on the front of the atonement cover, toward the east"; el-pene hakkapporet (16:2) "in front of the atonement cover"; lifne hakkapporet "before the atonement cover".
+- pesha beside avon and chatta't (16:16, 21) "offense", as at Exod 34:7; awonot "guilty deeds", as at Job 13:23; lekhol-chattotam "in all their sins".
+- hashokhen ittam of the tent (16:16) "which lives with them", shakan as listed; tum'ot (16:16, 19) "uncleannesses".
+- tiher of the altar and of the people (16:19, 30) "cleanse" ("pronounce clean" stays where the priest declares it).
+- ish itti (16:21; only here) "a man who is ready"; erets gezerah (16:22; only here) "a land cut off".
+- nasa avonot of the goat, with el (16:22) "carry", the picture the Job 7:21 line names ("bear guilt" stays at 5:1).
+- hinniach (16:23) "leave".
+- innah et-nefesh (16:29, 31; 23:27, 32; Num 29:7) "afflict oneself": innah "afflict" as listed, nefesh as "oneself" as at 11:44.
+- yekhapper with no subject named (16:30) "atonement will be made"; asher yimshach oto, yemalle et-yado with no subject named (16:32) "who is anointed", "who is ordained".
+- miqdash haqqodesh (16:33; only here) "the holy sanctuary"; am haqqahal "the people of the assembly".
