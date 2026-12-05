@@ -3685,3 +3685,23 @@ closed. Close calls go in the chapter's decision log instead.
 - oto we'et-beno of an animal (22:28) "it and its young", ben "young" as at 1:5; beyom echad "on one day".
 - hotir min ... ad-boqer (22:30) "leave any of ... until morning": it shares its English with hinniach (7:15).
 - niqdash betokh, of Yahweh (22:32) "be shown holy among": left open between the two readings of 10:3; hammotsi etkhem me'erets Mitsrayim (22:33) "who brought you out of the land of Egypt".
+
+## Settled in Leviticus 23
+- mo'ade YHWH (23:2, 4, 37, 44) "the set times of Yahweh", mo'ed "set time" as at Exod 23:15; bemo'adam (23:4) "at their set time"; qara with miqra'e qodesh (23:2, 4, 37) "proclaim as holy gatherings", miqra qodesh "a holy gathering" as at Exod 12:16; qara with no object (23:21) "make a proclamation".
+- melekhet avodah (23:7, 8, 21, 25, 35, 36; Numbers 28-29) "work of labor": avodah as a person's own labor; kept apart from kol-melakhah "any work" (23:3, 28, 30, 31) and from melekhet ha'avodah "the work of the service" (Exod 35:24).
+- omer of cut grain (23:10, 11, 12, 15) "sheaf" [alt at 23:10: an omer] (decision log, call: clear), the bracket not repeated; omer reshit qetsirkhem "the sheaf of the first of your harvest", reshit "first" as at 2:12; omer hattenufah "the sheaf of the wave offering".
+- mimmochorat hashabbat (23:11, 15, 16) "the day after the Sabbath": left as open as the Hebrew, which does not say which Sabbath.
+- sheva shabbatot temimot (23:15) "seven whole Sabbaths" [alt: seven whole weeks] (decision log, call: close), tamim "whole" as at 3:9; shabbat of a span of seven returns at 25:8.
+- henif, tenufah (23:11, 12, 15, 17, 20) "wave", "wave offering", as at Exod 29:24-27; lechem tenufah "bread for a wave offering".
+- shetayim of the bread (23:17) "two loaves", with "loaves" supplied; chamets te'afenah "they are to be baked leavened"; lechem habbikkurim (23:20) "the bread of the firstfruits".
+- zikhron teru'ah (23:24) "a remembrance with a blast" [alt: a remembrance with shouting] (decision log, call: clear); teru'ah of a horn or trumpets (25:9; Num 10:5; 29:1) "blast".
+- yom hakkippurim (23:27; 25:9) "the Day of Atonement"; yom kippurim (23:28) "a day of atonement".
+- unnah, the passive, with nefesh as its subject (23:29) "be afflicted", beside innah et-nefesh "afflict oneself".
+- he'evid (23:30) "make perish": he'evadti ... miqqerev ammah "I will make ... perish from the midst of his people".
+- shavat shabbat (23:32; 25:2; 26:35) "cease for a Sabbath", so that shavat stays "cease", with one bracketed sound note at 23:32; me'erev ad-erev "from evening to evening".
+- chag hassukkot (23:34; Deut 16:13) "the Festival of Booths"; sukkah of the festival (23:42, 43) "booth" (elsewhere "shelter", Gen 33:17); yashav bassukkot "live in booths"; hoshiv "make live".
+- atseret (23:36; Num 29:35; Deut 16:8) "assembly": a body of people gathered (Jer 9:2; Joel 1:14); it shares its English with qahal.
+- devar-yom beyomo of offerings (23:37) "what belongs to each day on its day".
+- mattanot beside nedarim and nedavot (23:38) "gifts": mattanah shares "gift" with qorban (23:14), as the Leviticus 1 line says.
+- chagag et-chag-YHWH (23:39) "hold the festival of Yahweh"; be'ospekhem et-tevu'at ha'arets "when you gather the yield of the land", heard with "the Festival of Gathering" (Exod 23:16).
+- peri ets hadar (23:40) "fruit of grand trees", hadar "grandeur" as at Job 40:10; kappot temarim "fronds of palm trees"; anaf ets-avot (23:40; Neh 8:15) "boughs of leafy trees"; arve-nachal "willows of the torrent", as at Job 40:22.
