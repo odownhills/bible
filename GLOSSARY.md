@@ -3267,3 +3267,19 @@ closed. Close calls go in the chapter's decision log instead.
 - qara veshem YHWH with Yahweh as its subject (33:19; 34:5) "call out the name of Yahweh" ("call on the name of Yahweh" stays where people call).
 - chanan (33:19) "be gracious to", beside channun "gracious" (22:27); richam (33:19) "have compassion on", beside rachamim "compassion", for rachum "compassionate" (34:6).
 - niqrat hatstsur (33:22; Isa 2:21) "the cleft of the rock"; sakhakh kaf al (33:22) "screen with one's palm", sakhakh as at 25:20 and kaf "palm" as at 4:4; achoray (33:23) "my back".
+
+## Settled in Exodus 34
+- pasal (34:1, 4; Deut 10:1, 3) "carve", the verb of pesel "carved image" (20:4): pesol-lekha "Carve for yourself"; karishonim "like the first ones".
+- nitsav le- (34:2) "stand ... for"; hityatsev im (34:5) "take one's stand with", hityatsev as at 2:4, kept apart from nitsav "stand".
+- el-mul of a mountain (34:3) "in front of", mul as at 18:19; ra'ah of flocks and cattle (34:3) "graze".
+- El rachum wechannun (34:6; Ps 86:15) "a compassionate and gracious God", rachum as planned at 22:27; erekh appayim (34:6; Num 14:18) "slow to anger": the idiom is translated by its meaning; rav-chesed we'emet "abounding in faithful love and truth", chesed of Yahweh "faithful love" as at 20:6.
+- natsar chesed (34:7) "keep faithful love": natsar here shares its English with shamar; nasa avon wafesha wechatta'ah (34:7; Num 14:18) "forgive guilt and offense and sin"; naqqeh lo yenaqqeh (34:7; Num 14:18; Nah 1:3) "will certainly not hold the guilty innocent", with "the guilty" supplied.
+- salach le- (34:9; Lev 4:20; Num 14:19, 20) "pardon", leaving "forgive" for nasa; nachal with people as its object (34:9) "take as one's inheritance".
+- yoshev ha'arets, singular (34:12, 15) "those who live in the land", as at 23:31, with "they", "their" for the Hebrew "he", "his" (34:13, 15, 16); pen by itself at the head of a sentence (34:15) "Be careful that ... not", taking up 34:12.
+- natats of altars (34:13; Deut 7:5; 12:3) "pull down", leaving "tear down" for haras (23:24); asherim (34:13; Deut 7:5; 12:3) "Asherah poles", with "poles" supplied: they are wood that is planted, cut down and burned (Deut 16:21; Judg 6:25-26).
+- el acher (34:14) "another god"; YHWH qanna shemo (34:14) "Yahweh, whose name is Jealous", el qanna "a jealous God" as at 20:5.
+- zanah acharei (34:15, 16; Lev 17:7; Deut 31:16) "prostitute oneself after", zanah as at Gen 38:24; hiznah (34:16) "make ... prostitute themselves"; qara le- of a sacrifice (34:15) "invite".
+- chag shavu'ot (34:22; Deut 16:10) "the Festival of Weeks"; tequfat hashanah (34:22) "the turn of the year", beside tset hashanah "the going out of the year" (23:16); chag happesach (34:25) "the Passover Festival".
+- hirchiv gevul (34:24; Deut 12:20; 19:8) "broaden the territory", rachav "broad" as listed.
+- qaran (34:29, 30, 35) "shine" [alt at 34:29: had horns] (decision log, call: clear); the bracket is not repeated.
+- masweh (34:33, 34, 35; only here) "veil": it shares its English with parokhet (26:31).
