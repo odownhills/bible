@@ -3313,3 +3313,6 @@ closed. Close calls go in the chapter's decision log instead.
 - achat el-echat of things (36:10, 12, 13, 22) "one to another", "one another": it shares its English with ishah el-achotah (26:3).
 - shene adanim shene adanim tachat haqqeresh ha'echad (36:30) "two bases under each board": a number said twice, as the Genesis 7 line says.
 - rosh of a pillar (36:38; 38:17, 19, 28) "top".
+
+## Settled in Exodus 37
+- qetsot, written qtswwtw in the Ketiv (37:8; again at 39:4) "ends": the Ketiv is another spelling of the same plural as the Qere qetsotav, so "its ends" either way and nothing is noted.
