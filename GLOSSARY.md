@@ -3316,3 +3316,14 @@ closed. Close calls go in the chapter's decision log instead.
 
 ## Settled in Exodus 37
 - qetsot, written qtswwtw in the Ketiv (37:8; again at 39:4) "ends": the Ketiv is another spelling of the same plural as the Qere qetsotav, so "its ends" either way and nothing is noted.
+
+## Settled in Exodus 38
+- tsava, of the women at the tent (38:8; 1 Sam 2:22) "do duty": hatsove'ot asher tsave'u "the women on duty, who did duty" [alt at 38:8: the women in ranks, who gathered in ranks] (decision log, call: clear); the bracket is not repeated. It leaves "serve" for avad and "attend" for sheret, for litsvo tsava beside la'avod avodah (Num 4:23; 8:24).
+- mar'ot (38:8; in this sense only here) "mirrors": it shares its English with re'i (Job 37:18); be- of what a thing is made with (38:8, 30) "with".
+- tsippuy (38:17, 19; Num 16:38) "overlay" (noun), beside tsippah "overlay"; chishshaq (38:28) "band" (verb), beside chashuqim "bands".
+- le'ummat of a measure (38:18) "in line with": beside the hangings and matching them ("close to" stays at 25:27); weqomah verochav "and the height, in the width".
+- pequde hammishkan (38:21) "the things registered for the dwelling", paqad "register" as at 30:12; kesef pequde ha'edah (38:25) "the silver of those of the community who were registered".
+- mishkan ha'edut (38:21; Num 1:50, 53; 10:11) "the dwelling of the testimony"; al-pi Mosheh (38:21) "at the command of Moses", as al-pi YHWH (17:1).
+- beyad of the one under whom a work is done (38:21; Num 4:28, 33; 7:8) "by the hand of".
+- zehav hattenufah, nechoshet hattenufah (38:24, 29) "the gold of the wave offering", "the bronze of the wave offering"; he'asuy la- (38:24) "used for".
+- mizbach hannechoshet (38:30; 39:39) "the bronze altar"; adne haqqodesh (38:27) "the bases of the holy place".
