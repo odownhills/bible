@@ -144,22 +144,35 @@ function original(ch){
   });
 }
 function english(ch){
-  if(!ch.pub) return Promise.resolve(null);
-  return get(ch.en,'json').then(function(rows){ var m={}; rows.forEach(function(r){ m[r[0]]=r[r.length-1]; }); return m; },function(){ return null; });
+  /* ours first, asked of the Bible site every time, so a chapter shows our wording as soon as it is published;
+     until then the World English Bible and the King James Version (public domain, ../en/, labeled) */
+  if(!ch.pub&&ch.slug==='quran') return Promise.resolve(null);
+  function stand(){
+    if(ch.slug==='quran') return null;
+    return get('../en/'+ch.slug+'/'+ch.c+'.json','json').then(function(rows){ var m={}; rows.forEach(function(r){ m[r[0]]={kjv:r[1],web:r[2]}; }); return {s:m}; },function(){ return null; });
+  }
+  return get(ch.en,'json').then(function(rows){ var m={}; rows.forEach(function(r){ m[r[0]]=r[r.length-1]; }); return m; },stand);
 }
 function moreVerses(){
   var my=cur,slice=hits.slice(done,done+30);
   var old=d.getElementById('wmore'); if(old) old.remove();
   Promise.all(slice.map(function(h){
     var ch=chapterOf(h[0]);
-    return Promise.all([original(ch).catch(function(){ return {}; }),english(ch)]).then(function(x){ return {ch:ch,v:h[1],o:x[0][h[1]]||'',e:x[1]&&x[1][h[1]]}; });
+    return Promise.all([original(ch).catch(function(){ return {}; }),english(ch)]).then(function(x){ var en=x[1]; return {ch:ch,v:h[1],o:x[0][h[1]]||'',e:en&&!en.s&&en[h[1]],s:en&&en.s&&en.s[h[1]]}; });
   })).then(function(items){
     if(my!==cur) return;
     items.forEach(function(it){
       var box=el('div','thit'),top=el('p','ref'),ref=it.ch.name+':'+it.v;
-      if(it.ch.pub&&it.e){ var a=el('a',null,ref); a.href=it.ch.link+it.v; top.appendChild(a); } else top.appendChild(el('span',null,ref));
+      if(it.e){ var a=el('a',null,ref); a.href=it.ch.link+it.v; top.appendChild(a); } else top.appendChild(el('span',null,ref));
       box.appendChild(top);
-      if(it.e) box.appendChild(el('p','en',it.e)); else box.appendChild(el('p','nt','Not translated yet.'));
+      if(it.e) box.appendChild(el('p','en',it.e));
+      else if(it.s&&(it.s.web||it.s.kjv)){
+        box.appendChild(el('p','nt','Not translated here yet. World English Bible (WEB), until translated:'));
+        if(it.s.web) box.appendChild(el('p','en',it.s.web));
+        box.appendChild(el('p','nt','King James Version (KJV), until translated:'));
+        if(it.s.kjv) box.appendChild(el('p','en',it.s.kjv));
+      }
+      else box.appendChild(el('p','nt','Not translated yet.'));
       var o=el('p','orig'),q2=side(cur)==='quran';
       o.lang=q2?'ar':(cur[0]==='H'?'he':'el'); if(q2||cur[0]==='H') o.dir='rtl';
       it.o.split(' ').forEach(function(w,i){
