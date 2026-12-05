@@ -3562,3 +3562,16 @@ closed. Close calls go in the chapter's decision log instead.
 - chitte with a house as its object (14:49, 52) "purify from sin", as of the altar (Exod 29:36).
 - hizzah el (14:51; Num 19:4) "sprinkle toward", beside hizzah al "sprinkle on" (14:7).
 - lehorot beyom hattame uveyom hattahor (14:57) "to teach when a thing is unclean and when it is clean": the idiom is translated by its meaning, horah "teach" as listed.
+
+## Settled in Leviticus 15
+- zav (15:2-33; 22:4; Num 5:2) "the one with the discharge"; zov "discharge"; hayah zav, zavah (15:2, 19) "have a discharge"; zuv with zov as its subject (15:25) "flow", as of the land flowing with milk and honey; zov tum'atah (15:25, 30) "the discharge of her uncleanness"; basar in this chapter stays "flesh", as open as the Hebrew.
+- ish ish ki (15:2; 24:15; Num 5:12; 9:10) "When any man".
+- rar (15:3; only here) "run with"; hechtim (15:3; this form only here) "be sealed up", chatam as listed.
+- keli of what is sat on (15:4, 6, 22, 23, 26) "article", as at 11:32; kol-keli-ets (15:12) "every article of wood".
+- merkav (15:9) "saddle": what is ridden on, beside rakhav "ride".
+- shataf yadayim bammayim (15:11) "rinse one's hands with water", as shuttaf bammayim (6:28).
+- taher min of a discharge ending (15:13, 28) "become clean from"; safar lo, lah (15:13, 28) "count for himself", "count for herself".
+- shikhvat-zera (15:16, 17, 18, 32; 19:20; 22:4; Num 5:13) "an emission of semen"; yatsa min with it "come out of"; shakhav et ... shikhvat-zera (15:18) "lie with ... with an emission of semen".
+- belo et-niddatah (15:25) "not at the time of her impurity"; al-niddatah "beyond her impurity"; haddawah beniddatah (15:33) "the woman who is menstruating in her impurity".
+- hizzir min (15:31) "keep apart from", the verb of nazir "set apart"; kept distinct from hivdil "separate" and hizhir "warn".
+- timme et-mishkani (15:31; 20:3; Num 19:13, 20) "make unclean", so that it is heard with tum'ah "uncleanness" in the same verse ("defile" stays at Gen 34:5).
