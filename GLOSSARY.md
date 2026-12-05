@@ -3645,3 +3645,13 @@ closed. Close calls go in the chapter's decision log instead.
 - hadar pene zaqen (19:32; Lam 5:12) "honor an old man": the verb that is "favor" in court (19:15; Exod 23:3); mippene sevah qum "rise before gray hair".
 - middah, mishqal, mesurah (19:35) "measure", "weight", "volume".
 - tsedeq of scales and measures (19:36; Deut 25:15; Ezek 45:10) "righteous": mozne tsedeq "righteous scales", avne tsedeq "righteous weights" (the word is "stones"), so that it is heard with betsedeq "in righteousness" (19:15).
+
+## Settled in Leviticus 20
+- ragam ba'even (20:2, 27; 24:23; Num 15:35) "stone with stones": it shares its English with saqal; with no subject named (20:27) "are to be stoned with stones".
+- he'elim enayim min (20:4; Prov 28:27; Ezek 22:26) "hide one's eyes from": the picture is kept, alam "hide" as at 4:13.
+- damav bo, demehem bam (20:9, 11, 12, 13, 16, 27; Ezek 18:13) "his blood is on him", "their blood is on them".
+- na'af et (20:10) "commit adultery with"; hanno'ef wehanno'afet "the adulterer and the adulteress".
+- chesed of a shameful thing (20:17; Prov 14:34) "disgrace": a second word written like chesed "faithful love", which cannot be meant between "perversion", "depravity" and "they will be cut off".
+- he'erah (20:18, 19) "lay bare", kept apart from gillah "uncover" in the same verse; its tie to ervah "nakedness" is not shown.
+- dodah (20:20) "aunt", as at 18:14; dod "uncle"; aririm (20:20, 21) "childless".
+- hivdil le- ... letamme (20:25) "separate for ... to regard as unclean"; hivdil min ha'ammim (20:24, 26) "separate from the peoples"; lihyot li (20:26) "to be mine".
