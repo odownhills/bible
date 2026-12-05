@@ -3705,3 +3705,15 @@ closed. Close calls go in the chapter's decision log instead.
 - mattanot beside nedarim and nedavot (23:38) "gifts": mattanah shares "gift" with qorban (23:14), as the Leviticus 1 line says.
 - chagag et-chag-YHWH (23:39) "hold the festival of Yahweh"; be'ospekhem et-tevu'at ha'arets "when you gather the yield of the land", heard with "the Festival of Gathering" (Exod 23:16).
 - peri ets hadar (23:40) "fruit of grand trees", hadar "grandeur" as at Job 40:10; kappot temarim "fronds of palm trees"; anaf ets-avot (23:40; Neh 8:15) "boughs of leafy trees"; arve-nachal "willows of the torrent", as at Job 40:22.
+
+## Settled in Leviticus 24
+- ma'arekhet of the bread (24:6, 7) "row" [alt at 24:6: pile] (decision log, call: close), the bracket not repeated: shetayim ma'arakhot shesh hamma'arakhet "in two rows, six to a row"; al-hamma'arekhet (24:7) "on each row"; hashulchan hattahor (24:6; 2 Chr 13:11) "the pure table", tahor as of the lampstand.
+- naqav with shem as its object (24:11, 16) "blaspheme" [alt at 24:11: pronounce] (decision log, call: ask), the bracket not repeated at 24:16: "curse" is left for qillel, which stands beside it; hashem by itself (24:11, and shem with no article at 24:16) "the Name", capitalized; hameqallel (24:14, 23) "the one who cursed".
+- levonah zakkah (24:7) "pure frankincense", zakh "pure" as of the oil (24:2); hayetah lallechem le'azkarah "be for the bread as a memorial portion".
+- beyom hashabbat beyom hashabbat (24:8) "Sabbath day by Sabbath day", as babboqer babboqer "morning by morning"; arakh of the bread (24:8) "set in order", beside "keep in order" of the lamps (24:3, 4); berit olam "an everlasting covenant".
+- hinniach bammishmar (24:12; Num 15:34) "put in custody", mishmar as at Gen 40:3; parash (24:12; Num 15:34) "make clear"; al-pi YHWH of a ruling that is waited for (24:12) "according to the word of Yahweh" ("at the command of" stays where a thing is done at his order).
+- samakh yad al-rosh of the witnesses (24:14) "lay one's hands on the head of"; kol-hashome'im "all who heard", with no object supplied; ragam by itself (24:14, 16) "stone", ragam even (24:23) "stone with stones".
+- hikkah kol-nefesh adam (24:17) "take any human life" and makkeh nefesh-behemah (24:18) "one who takes the life of a beast", hikkah nefesh as at Gen 37:21; makkeh behemah, makkeh adam (24:21) "one who strikes down a beast", "one who strikes down a human being"; behemah of another person's animal "beast"; nefesh tachat nafesh "life for life", as at Exod 21:23.
+- natan mum be- (24:19, 20) "put a blemish on", the passive (24:20) "be put on"; shever (24:20) "break", as at 21:19.
+- kagger ka'ezrach (24:16) "the resident foreigner like the native", and with yihyeh (24:22) "it is to be for the resident foreigner as for the native"; mishpat echad (24:22; Num 15:16) "one judgment".
+- Names: Shelomit "Shelomith"; Divri "Dibri"; yisre'elit, yisre'eli (24:10, 11) "Israelite"; lematteh-Dan "of the tribe of Dan", matteh as at Exod 31:2.
