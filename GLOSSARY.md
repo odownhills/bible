@@ -3717,3 +3717,23 @@ closed. Close calls go in the chapter's decision log instead.
 - natan mum be- (24:19, 20) "put a blemish on", the passive (24:20) "be put on"; shever (24:20) "break", as at 21:19.
 - kagger ka'ezrach (24:16) "the resident foreigner like the native", and with yihyeh (24:22) "it is to be for the resident foreigner as for the native"; mishpat echad (24:22; Num 15:16) "one judgment".
 - Names: Shelomit "Shelomith"; Divri "Dibri"; yisre'elit, yisre'eli (24:10, 11) "Israelite"; lematteh-Dan "of the tribe of Dan", matteh as at Exod 31:2.
+
+## Settled in Leviticus 25
+- yovel of the year (25:10-54; 27:17-24; Num 36:4) "Jubilee", capitalized: shenat hayyovel "the year of the Jubilee"; one bracketed note at 25:10 that the name is a word for the ram's horn (Exod 19:13), not repeated.
+- deror (25:10; Isa 61:1; Jer 34:8) "release": qara deror "proclaim release".
+- zamar of a vineyard (25:3, 4) "prune"; safiach (25:5, 11) "what grows of itself", as the Job 14 line says; nazir of a vine (25:5, 11) "untrimmed vine", the word for one set apart (Gen 49:26); batsar (25:5, 11) "pick".
+- shabbetot shanim (25:8) "Sabbaths of years": the verse itself says they are sevens of years, so no bracket; shenat shabbaton (25:5) "a year of rest".
+- he'evir shofar (25:9) "sound a ram's horn": the idiom ("make a horn pass") is translated by its meaning; shofar teru'ah "a ram's horn blast".
+- mimkar (25:14-50) "sale", "what he sold"; miqnah of the amount paid (25:16, 51) "purchase price", kesef miqnato "the silver of his purchase"; tevu'ot (25:15, 16) "yields".
+- litsmitut (25:23, 30) "permanently".
+- ge'ullah (25:24-52) "redemption", beside ga'al "redeem" and go'el "redeemer" (Gen 48:16; Job 19:25); of the payment (25:51, 52) "the price of his redemption", with "the price of" supplied; natan ge'ullah le- (25:24) "grant redemption for".
+- mukh (25:25, 35, 39, 47; 27:8) "grow poor": it shares "poor" with dal and ani.
+- chishshav, the piel (25:27, 50, 52; 27:18, 23) "reckon"; ha'odef (25:27) "what is left over".
+- hissig yad with nothing named (25:26, 49) "his means reach so far", as at 14:21; of one who grows rich (25:47) "come to have means".
+- bet-moshav ir chomah (25:29) "a dwelling house in a walled city"; qam le- of property (25:30; 27:19) "stand as belonging to".
+- migrash (25:34; Numbers 35) "pastureland".
+- matah yad (25:35; only here) "his hand gives way", the picture kept, with hecheziq be- "take hold of"; chay im (25:35, 36) "live on with", since "live with" would be heard as yashav.
+- tarbit, marbit (25:36, 37) "increase", beside neshekh "interest".
+- eved of Israel as Yahweh's (25:42, 55) "slave", the same English as the eved who is bought and sold in the chapter; eved beside amah (25:6, 44) "male slave".
+- nimkar of a person (25:39, 47, 48, 50) "be sold" [alt at 25:39: sell himself] (decision log, call: close), the bracket not repeated.
+- hitnachel with le- (25:46) "make an inheritance for"; eqer (25:47; only here) "offshoot".
