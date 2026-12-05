@@ -3369,3 +3369,18 @@ closed. Close calls go in the chapter's decision log instead.
 - hishlikh (1:16) "throw": it shares its English with zaraq, which is of blood (1:5, 11).
 - deshen of the altar (1:16; 4:12; 6:10) "ashes", as dishshen "clear of ashes" (Exod 27:3): meqom haddeshen "the place of the ashes"; etsel hammizbeach qedmah "beside the altar toward the east".
 - shissa (1:17; Judg 14:6) "tear open"; lo yavdil "he is not to separate it", hivdil as listed.
+
+## Settled in Leviticus 2
+- nefesh ki (2:1; 4:2; 5:1) "when anyone", kept apart from adam ki "When a person" (1:2); the "his" that follows is masculine as in the Hebrew.
+- qamats (2:2; 5:12) "take a handful"; melo qumtso "his full handful".
+- azkarah (2:2, 9, 16; 5:12; 6:15; 24:7; Num 5:26) "memorial portion", with "portion" supplied: the part of the offering that brings it to remembrance.
+- hannoteret min (2:3, 10; 6:16) "what is left of"; qodesh qodashim me'ishe YHWH "most holy, from Yahweh's offerings by fire".
+- ma'afeh tannur (2:4; 7:9) "baked in an oven"; machavat (2:5; 6:21; 7:9) "griddle"; marcheshet (2:7; 7:9) "pan": minchat marcheshet "an offering in a pan" (7:9 says "made in the pan").
+- patat (2:6) "break"; pittim "bits", leaving "pieces" for netachim (1:6).
+- higgish (2:8) "bring close", beside hiqriv "bring near", as nagash and qarav are kept apart.
+- herim min of the memorial portion (2:9; 6:15) "raise from", herim as at Exod 29:27.
+- lo te'aseh chamets (2:11; 6:17) "is not to be made leavened"; se'or "leaven" and devash "honey", as listed.
+- qorban reshit (2:12) "a gift of the first": reshit "first" left open as at Exod 23:19, kept apart from bikkurim "firstfruits" (2:14).
+- malach bammelach (2:13) "salt with salt"; melach berit elohekha "the salt of the covenant of your God"; hishbit me'al "make cease from", as hishbit min (Exod 12:15).
+- al of what goes along with an offering (2:2, 13, 16) "with".
+- aviv as a noun (2:14) "grain in the ear", as at Exod 9:31; qaluy ba'esh "roasted with fire"; geres (2:14, 16) "crushed grain"; karmel of grain (2:14; 23:14; 2 Kgs 4:42) "fresh grain".
