@@ -3300,3 +3300,16 @@ closed. Close calls go in the chapter's decision log instead.
 - tavah (35:25, 26; only here) "spin"; matweh (35:25; only here) "what they had spun".
 - bosem, singular (35:28) "the spice", beside besamim "spices".
 - melekhet machashavet (35:33) "design work", beside chashav machashavot "plan designs"; chokhmat-lev (35:35) "wisdom of heart"; oreg (35:35) "weaver"; ose kol-mela'khah wechoshve machashavot "those who do every kind of work and plan designs".
+
+## Settled in Exodus 36
+- we'asah (36:1) "are to do": the verse is read as the last words of Moses's speech (35:30-36:1), like we'asu at 31:6 [alt at 36:1: did, as the story] (decision log, call: clear); asah lekhol asher tsiwwah "do according to all that ... has commanded".
+- haqqodesh after a noun of work or giving (36:1, 3, 4, 6; 38:24) "the holy place", the whole sanctuary, as at 35:19: avodat haqqodesh "the service of the holy place", melekhet haqqodesh "the work of the holy place", terumat haqqodesh "the contribution for the holy place" ("the holy shekel" and "the holy crown" stay as they are).
+- qarav el-hammelakhah (36:2) "come near to the work", qarav as listed.
+- hachakhamim of the craftsmen (36:4) "the wise men", as at Gen 41:8; ish ish with a plural (36:4) "each one".
+- midde (36:5) "more than enough for", with hirbah lehavi "bring more"; day (36:7) "enough": dayyam "enough for them"; wehoter (36:7) "with some left over", hotir as at 10:15.
+- he'evir qol be- (36:6; Ezra 1:1) "send a proclamation through": the idiom ("make a voice pass") is translated by its meaning.
+- nikhla min (36:6) "be held back from".
+- hammelakhah of what had been brought (36:7) "the material": the same word as "work" in the same verse, in the sense of 22:8 ("property").
+- achat el-echat of things (36:10, 12, 13, 22) "one to another", "one another": it shares its English with ishah el-achotah (26:3).
+- shene adanim shene adanim tachat haqqeresh ha'echad (36:30) "two bases under each board": a number said twice, as the Genesis 7 line says.
+- rosh of a pillar (36:38; 38:17, 19, 28) "top".
