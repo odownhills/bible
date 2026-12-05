@@ -3594,3 +3594,14 @@ closed. Close calls go in the chapter's decision log instead.
 - innah et-nefesh (16:29, 31; 23:27, 32; Num 29:7) "afflict oneself": innah "afflict" as listed, nefesh as "oneself" as at 11:44.
 - yekhapper with no subject named (16:30) "atonement will be made"; asher yimshach oto, yemalle et-yado with no subject named (16:32) "who is anointed", "who is ordained".
 - miqdash haqqodesh (16:33; only here) "the holy sanctuary"; am haqqahal "the people of the assembly".
+
+## Settled in Leviticus 17
+- se'irim of what is worshiped (17:7; 2 Chr 11:15) "the goats" [alt at 17:7: the goat demons] (decision log, call: close); the bracket is not repeated.
+- ish ish mibbet Yisra'el asher (17:3, 8, 10; 20:2; 22:18) "Any man from the house of Israel who"; umin-hagger after it "or from the resident foreigners", the singular put as a plural after "any man from"; asher yagur betokham (17:8) "who stay among them", beside haggar betokham (17:10, 13) "who are staying among them".
+- dam yechashev le- (17:4) "blood will be counted to", chashav le- as at 7:18; dam shafakh "he has shed blood", shafakh "shed" of bloodguilt as at Gen 9:6 ("pour out" stays of an animal's blood, 17:13).
+- natan panim be- (17:10; 20:3, 6; 26:17) "set one's face against".
+- kipper be- of the means (17:11) "make atonement by" [alt at 17:11: in exchange for the life] (decision log, call: close); the bracket is not repeated.
+- nefesh in 17:10-15: "person" of the one who eats (17:10, 12, 15) and "life" of the flesh and of those atoned for (17:11, 14), with one bracketed note at 17:12.
+- damo venafsho hu (17:14) "its blood is its life": be- read as marking what the blood is, as the end of the verse says ("the life of all flesh is its blood").
+- tsud tsed chayyah o-of (17:13) "hunt game, a wild animal or a bird", tsud tsayid as at Gen 27:3; kissah be'afar "cover with dust".
+- nevelah uterefah (17:15; 22:8) "a carcass or an animal torn by wild animals", as at 7:24; ba'ezrach uvagger "whether a native or a resident foreigner", as at Exod 12:19.
