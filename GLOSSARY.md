@@ -3327,3 +3327,16 @@ closed. Close calls go in the chapter's decision log instead.
 - beyad of the one under whom a work is done (38:21; Num 4:28, 33; 7:8) "by the hand of".
 - zehav hattenufah, nechoshet hattenufah (38:24, 29) "the gold of the wave offering", "the bronze of the wave offering"; he'asuy la- (38:24) "used for".
 - mizbach hannechoshet (38:30; 39:39) "the bronze altar"; adne haqqodesh (38:27) "the bases of the holy place".
+
+## Settled in Exodus 39
+- riqqa (39:3; Num 16:39) "hammer out"; pach of metal (39:3; Num 16:38) "sheet": pache hazzahav "the sheets of gold"; qitstsets (39:3) "cut".
+- petilim of gold (39:3) "threads": cut from the sheets to be worked into the yarn; petil stays "cord" of the cord of blue (39:21, 31).
+- asah betokh (39:3) "work in among": asah be- "work in" as at 31:4, betokh "among" as at 28:33 and 39:25, with no object supplied.
+- moshzar by itself, of the yarn of the pomegranates (39:24) "twisted" [alt at 39:24: and twisted fine linen] (decision log, call: clear).
+- pa'are hammigba'ot (39:28) "the headdresses of the caps": pe'er "headdress" (Isa 61:10; Ezek 24:17; 44:18), the two nouns kept as short as the Hebrew.
+- mikhtav pittuche chotam (39:30) "a writing with the engravings of a seal", mikhtav as at 32:16; tsits nezer-haqqodesh "the blossom of the holy crown", the bracket of 28:36 not repeated.
+- kalah of a work (39:32) "be finished", so that it is heard with killah "finish" (Gen 2:2; Exod 40:33); "come to an end" stays elsewhere.
+- mishkan ohel mo'ed (39:32; 40:2, 6, 29) "the dwelling of the tent of meeting"; kele avodat hammishkan (39:40) "the articles of the service of the dwelling".
+- nerot hamma'arakhah (39:37) "the lamps set in order", heard with arakh "keep in order" (27:21; Lev 24:4); ma'arakhah of the bread (Lev 24:6) can be "row".
+- mizbach hazzahav (39:38; 40:5, 26) "the gold altar", like mizbach hannechoshet "the bronze altar".
+- hammasakh lesha'ar hechatser (39:40) "the screen for the gate of the court", "for" for le-, beside "the screen of the gate of the court" (35:17).
