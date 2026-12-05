@@ -3222,3 +3222,28 @@ closed. Close calls go in the chapter's decision log instead.
 - asah et-hashabbat (31:16) "hold the Sabbath", as asah pesach "hold the Passover" (12:47).
 - shavat wayyinnafash of Yahweh (31:17) "he ceased and was refreshed": shavat "cease" with the sound note of Gen 2:2 in the same words, hinnafesh as at 23:12.
 - shene luchot ha'edut (31:18; 32:15; 34:29) "the two tablets of the testimony"; killah ledabber et (31:18; Gen 17:22) "finish speaking with"; ketuvim be'etsba Elohim "written with the finger of God", with no bracket (8:19 has it).
+
+## Settled in Exodus 32
+- boshesh (32:1; Judg 5:28) "be long in": boshesh laredet "was long in coming down", leaving "delay" for hitmahmeah and ichar.
+- niqhal al (32:1; Num 16:3; 20:2) "assemble against" [alt at 32:1: assembled around] (decision log, call: clear); the bracket is not repeated.
+- elohim with plural verbs in the mouth of the people (32:1, 4, 8, 23) "gods" [alt at 32:1: a god] (decision log, call: ask), the bracket given once; asah lanu "make for us" (not "make us gods", which can be misheard); elohe zahav (32:31) "gods of gold", as planned.
+- paraq, hitpareq of rings (32:2, 3, 24) "tear off" ("break off" stays of a yoke, Gen 27:40); nizme hazzahav "the gold rings".
+- wayyatsar oto bacheret (32:4) "shaped it with an engraving tool" [alt: tied it up in a bag] (decision log, call: close); "the gold" is supplied as the object of "took".
+- massekhah (32:4, 8; 34:17; Deut 9:12, 16) "cast metal": egel massekhah "a calf of cast metal"; elohe massekhah (34:17) can be "gods of cast metal"; egel "calf".
+- tsicheq with nothing after it, of the people at the feast (32:6) "revel"; "laughing" stays at Gen 21:9, "joke" at Gen 19:14, "toy with" at Gen 39:14.
+- shichet with no object (32:7; Deut 9:12) "bring ruin", shachat "ruin" as listed; sur maher min hadderekh (32:8; Deut 9:12, 16) "turn aside quickly from the way".
+- am qesheh-oref (32:9; 33:3, 5; 34:9; Deut 9:6, 13) "a stiff-necked people": the picture is kept, though qasheh is "hard" elsewhere.
+- hinniach le- (32:10) "let be", leaving "leave alone" for chadal min (14:12).
+- nicham al-hara'ah, of Yahweh (32:12, 14; Jer 18:8; Jonah 3:10) "change one's mind about the harm": ra'ah "harm" all three times in 32:12-14 (bera'ah "for harm"); "regret" stays at Gen 6:6-7 and Exod 13:17. Reported for review.
+- nishba be- (32:13) "swear by"; zakhar le- with persons (32:13) "remember".
+- ever of a tablet (32:15) "side"; mikhtav (32:16; 39:30) "writing"; charut (32:16; only here) "cut into", leaving "engrave" for pittach.
+- anot, annot (32:18) "song", "song", "singing": one word three times, kept as one English word, so no note; gevurah "might"; chalushah (only here) "defeat", the noun of chalash "lay low" (17:13).
+- bera of the people (32:22) "set on evil".
+- parua, para (32:25) "let loose", as hifria at 5:4; shimtsah (only here) "to be whispered about", the root of shemets "whisper" (Job 4:12); qamehem "those who rise against them", as at 15:7.
+- ish with a plural command (32:27) "each of you", with "your" for the Hebrew "his"; avar washuv (32:27) "pass through and come back"; qarov of a person (32:27) "the one near to you", as at Job 19:14.
+- mil'u yedkhem (the simple form of "fill the hand"; 32:29) "ordain yourselves" [alt: you have ordained yourselves] (decision log, call: clear), mille yad as at 28:41.
+- chata chata'ah gedolah (32:30, 31) "commit a great sin": the cognate object is not shown; hevi chata'ah al (32:21) "bring a sin upon".
+- kipper be'ad (32:30) "make atonement for": it shares its English with kipper al (29:36).
+- anna before a confession (32:31) "Oh".
+- machah missefer (32:32, 33) "wipe from the book", machah as listed.
+- paqad chatta't al (32:34) "punish ... for sin", as paqad avon al (20:5); beyom poqdi "on the day when I punish".
