@@ -1,7 +1,7 @@
 [
 {"n": 1, "verses": 7, "arabic_words": 29, "name": "The Opening", "parts": [[1, 7]]},
 {"n": 2, "verses": 286, "arabic_words": 6118, "name": "The Cow", "parts": [[1, 29], [30, 61], [62, 82], [83, 103], [104, 123], [124, 152], [153, 177], [178, 203], [204, 220], [221, 242], [243, 260], [261, 286]]},
-{"n": 3, "verses": 200, "arabic_words": 3481},
+{"n": 3, "verses": 200, "arabic_words": 3481, "name": "The Family of Imran", "parts": [[1, 32], [33, 63], [64, 91], [92, 120], [121, 148], [149, 175], [176, 200]]},
 {"n": 4, "verses": 176, "arabic_words": 3747},
 {"n": 5, "verses": 120, "arabic_words": 2804},
 {"n": 6, "verses": 165, "arabic_words": 3050},

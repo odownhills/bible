@@ -1493,3 +1493,135 @@ Verses 90-111:
   at 42:45; read so here, he has no ally because he is low. Both say he is not one who needs an ally, so there
   is no bracket. dhull is "humiliation" here and "humility" at 17:24.
 - kabbirhu takbiran "declare how great he is" (17:111), of kabbara "declare great" (2:185).
+
+## Settled in Surah 3
+Verses 1-32:
+- The surah's name in data/quran.json is "The Family of Imran". 'Imran "Imran" (3:33, 35; 66:12), in plain Latin
+  letters. He is the father of Mary, and that person has no name in English. The Arabic name is the one the
+  Bible's English writes "Amram", the father of Moses and Aaron (Exodus 6:20), but names take the English form
+  of the person, not of the name: Maryam here is "Mary" and not "Miriam". Told to Obay with the part, to switch
+  if he wants "Amram".
+- The opening letters (3:1) "A. L. M.", with the note of 2:1. 3:2 is worded as the opening of 2:255, with no
+  bracket, since al-qayyum was bracketed there.
+- at-Tawra "the Torah", al-Injil "the Gospel" (3:3, 48, 65): their English names. min qablu "before". 3:3-4 are
+  one sentence and are kept whole across the verse number. nazzala and anzala in it are both "send down".
+- intiqam "vengeance": dhu ntiqam "one who takes vengeance" (3:4; 5:95; 14:47; 39:37), intaqama min "take
+  vengeance on" (7:136; 30:47; 43:25), beside 'iqab "retribution" (3:11).
+- khafiya 'ala "be hidden from" (3:5; 14:38; 40:16), of akhfa "hide".
+- sawwara "shape" (3:6; 7:11; 40:64; 64:3), al-musawwir (59:24), beside sawwa "form". kayfa yasha' "however he
+  wills" (3:6; 5:64; 30:48).
+- muhkamat "firm" (3:7); ahkama "make firm" (11:1; 22:52), muhkama of a surah (47:20). It shares the English of
+  thabbata (2:250): English has no second plain word for it. Not "clear", which is bayyin and mubin.
+- umm al-kitab "the mother of the Book" (3:7; 13:39; 43:4): the image stays.
+- mutashabihat "ambiguous", ma tashabaha minhu "what is ambiguous in it" (3:7). It is the word for "look alike"
+  (2:25, 70, 118): things so alike that one cannot tell which is meant, as the cows of 2:70 and the creation of
+  13:16. Here it is set against "firm", so "ambiguous" says what the likeness does. No bracket: it is one
+  meaning. Where the whole Book is called by this word (39:23) "alike" will fit.
+- zaygh "swerving", azagha "make swerve" (3:7, 8; 61:5), zagha "swerve" (9:117; 33:10; 53:17), beside dalla "go
+  astray" and a'rada "turn aside".
+- fitna at 3:7 "trouble": ibtigha'a l-fitna "seeking to make trouble", the phrase of 9:47-48. It is the word that
+  is "trial" (2:102) and "persecution" (2:191); what is sought here can be to set people against one another or
+  to draw them away from what was sent down (5:49; 22:53), and "trouble" is left as wide as the Arabic. No
+  bracket.
+- ta'wil of words, dreams and deeds whose sense is hidden "interpretation" (3:7; 12:6, 36, 44, 101; 18:78, 82),
+  which the line for 17:35 left to this part. It stays "outcome" of a course of action (4:59; 17:35), and
+  "outcome" will fit where the ta'wil of the Book "comes" (7:53; 10:39) and at 12:100. Bracketed once, at 3:7
+  (decision log, call: close); no standing bracket.
+- The pause at 3:7, after "except God" or after "knowledge", is in the decision log (call: ask).
+- ar-rasikhuna fi l-'ilm "those who are well grounded in knowledge" (3:7; 4:162): the word is being fixed deep
+  in a thing. Not "firm", which stands in the same verse.
+- kullun min 'indi rabbina "all of it is from our Lord" (3:7). The quotation marks close after it: the next
+  sentence is word for word the end of 2:269, where no one is speaking. 3:8-9 is a prayer with no "they say"
+  before it, set in quotation marks as at 2:286; the marks close before the last sentence of 3:9, which is no
+  longer said to God (as at 17:64-65), though 3:194 says the same thing to him.
+- wahaba "give" (3:8, 38; 19:5; 25:74; 38:35), al-wahhab "the Ever-Giving" (3:8; 38:9, 35): a strong form, made
+  like at-tawwab "the Ever-Relenting". The verb shares the English of ata so that "give us ... You are the
+  Ever-Giving" is heard as one word, as in the Arabic.
+- jama'a "bring together" (3:9, 25; 4:87; 6:12), of ijtama'a "come together" (17:88), beside hashara "gather"
+  (3:12). innaka jami'u n-nas "you will bring people together": the Arabic form names the doer of what is
+  coming. li-yawmin la rayba fihi "for a day in which there is no doubt" (3:9, 25), as at 17:99.
+- al-mi'ad "the promise" (3:9, 194; 13:31; 39:20), sharing the English of wa'd, of whose root it is and beside
+  which it stands at 13:31 and 39:20. Of a time or place set between people (8:42; 34:30) "appointment" will fit.
+- aghna 'an ... shay'an "be of any use to" (3:10, 116; 58:17; 111:2), with mina llah "against God", as with
+  nasir (2:120). It is of the family of ghaniyy "rich".
+- ka-da'bi "As it was with" (3:11; 8:52, 54): the word is how a thing keeps going, what someone always does or
+  what always happens with him (12:47; 14:33), so it can be their conduct or their end. mithla da'bi (40:31) is
+  left to be settled there.
+- akhadha, of God punishing a people, "seize" (3:11; 8:52; 40:21): "God took them" can be heard in English as a
+  gentle word for death. It stays "take" of the thunderbolt (2:55).
+- 3:12 follows the Hafs reading, "You will be overcome". The other reading, "they will be overcome", tells the
+  same people the same thing and is not noted.
+- iltaqa "meet" (3:13, 155, 166; 8:41), of laqiya. mithlayhim "twice their number": "number" is the small word
+  English needs. "They saw them as twice their number" leaves it as open as the Arabic who saw whom, and twice
+  whose number. ra'ya l-'ayn "with the sight of the eye". The other reading, "you saw them", is in the decision
+  log (call: clear).
+- 'ibra "lesson" (3:13; 12:111; 16:66; 24:44; 79:26), i'tabara (59:2) of the same family. It shares the English
+  that maw'iza has at 2:66; at 3:138 maw'iza is words and can be "counsel". ulu l-absar "those who have sight"
+  (3:13; 24:44; 59:2), as the line for ulu l-albab planned.
+- shahawat "what they crave" (3:14), "cravings" (4:27; 19:59), shahwa (7:81; 27:55), ishtaha "crave" (21:102;
+  41:31; 43:71), leaving "desire" for hawiya (2:87). zuyyina li-n-nas "has been made attractive to people": the
+  Arabic does not say by whom.
+- al-qanatir al-muqantara "heaps upon heaps" (3:14): the Arabic says the one word twice over. qintar alone, a
+  very large weight of gold or silver (3:75; 4:20), is left to be settled there. dhahab "gold", fidda "silver".
+- al-khayl al-musawwama "branded horses" (3:14): the word is "marked", as of the stones of 11:83 and 51:34 and
+  the angels of 3:125, of the family of sima "mark" (2:273). It can also be taken as "put out to graze" (the
+  verb of 16:10). Either way they are horses that are prized, so there is no bracket.
+- al-an'am "livestock" (3:14; 6:142; 16:5, 66). harth at 3:14 "fields".
+- ma'ab "homecoming" (3:14; 13:29, 36; 38:25, 40, 49, 55; 78:22, 39): the returning, or the place returned to.
+  It is of the family of awwab "one who keeps returning" (17:25) and iyab (88:25); "return" is raja'a and "place
+  of return" is mathaba (2:125). husn al-ma'ab "the good homecoming", set against sharr ma'ab (38:55).
+- ridwan "approval" (3:15; 9:21, 72; 57:20), of the family of radiya 'an "be pleased with". Where it is a thing
+  followed or sought (3:162, 174; 5:16; 57:27) "what pleases God" will fit, as mardat is "to please God" (2:207).
+- 3:15 follows the pause that the written text marks after "better than that". alladhina at the head of 3:16
+  "They are those who": the words can go back to "those who are mindful of God" or to "his servants", and "They"
+  leaves both. The "Say" of 3:15 runs to the end of 3:17, since 3:16-17 hang on words inside it.
+- basirun bi-l-'ibad "sees his servants" (3:15, 20), as ra'ufun bi-l-'ibad is "kind to his servants" (3:30).
+- as-sadiqin "those who are truthful", al-qanitin "those who are obedient", al-munfiqin "those who spend",
+  al-mustaghfirin "those who ask for forgiveness" (3:17), each worded like as-sabirin. al-ashar "the hours before
+  dawn" (3:17; 51:18), sahar (54:34), leaving "dawn" for fajr.
+- shahida in the Arabic past "has borne witness" (3:18); yashhadu "bears witness" (4:166; 63:1). ulu l-'ilm "those
+  who have knowledge" (3:18).
+- qist "fairness" (3:18, 21; 4:135; 57:25), bi-l-qist "fairly" (10:47), as the line for ma'ruf planned, leaving
+  "justice" for 'adl. qa'iman bi-l-qist "upholding fairness" (3:18), as aqama is "uphold" (2:229). The Arabic word
+  is singular and speaks of God; English has no ending to show that, so it is moved up beside "him".
+- inna d-dina 'inda llahi l-islam "The religion in the sight of God is submission" (3:19). The other reading
+  makes it "that the religion ...", part of what is witnessed at 3:18; it says the same thing and is not noted.
+  The next sentence of 3:19 is worded as 2:213.
+- al-ummiyyin set beside those who were given the Book "those who have no Book" (3:20; so 3:75; 62:2), which the
+  line for 2:78 left to be weighed here. Bracketed once, at 3:20 (decision log, call: close); no standing
+  bracket. It stays "unlettered" at 2:78; 7:157-158 is still to be weighed there.
+- al-balagh "the delivering" (3:20; 5:92, 99; 13:40; 16:35, 82; 24:54), of ballagha "deliver" (5:67) and balagha
+  "reach": fa-innama 'alayka l-balagh "then on you is only the delivering". The Arabic does not name what is
+  delivered. Of the Quran itself (14:52) it is left to be settled there.
+- bi-ghayri haqq with no "the" "without any right" (3:21, 112, 181; 4:155), beside bi-ghayri l-haqq "without
+  right" (2:61). The other reading at 3:21, "fight" for the second "kill", is in the decision log (call: clear).
+- bashshirhum bi-'adhab "give them the good news of a ... punishment" (3:21; 4:138; 9:3, 34; 84:24): it is the
+  word used for the gardens (2:25), and it is kept.
+- ma lahum min nasirin "they have no one to aid them" (3:22, 56, 91), as at 2:270.
+- utu nasiban mina l-kitab "were given a portion of the Book" (3:23; 4:44, 51). li-yahkuma baynahum at 3:23 "so
+  that it may judge between them": the Book of God is the nearest word. Where they are called to God and his
+  messenger (24:48) it will be "he".
+- fa-kayfa idha "So how will it be when" (3:25; 4:41).
+- Allahumma "God," (3:26; 5:114; 8:32; 10:10; 39:46): the name in the form used for calling on him, with no "O".
+- naza'a "strip": naza'a l-mulka min "strip the kingdom from" (3:26), as of garments (7:27), leaving "take away"
+  for dhahaba bi. a'azza "give might to", adhalla "humiliate" (3:26), of al-'izza "might" and dhilla
+  "humiliation". bi-yadika l-khayr "In your hand is good".
+- awlaja fi "make pass into" (3:27; 22:61; 31:29; 35:13; 57:6); walaja (7:40; 34:2) is left to be settled there,
+  beside dakhala "enter". al-hayy "the living", al-mayyit "the dead" (3:27), lowercase.
+- min duni l-mu'minin "rather than the believers" (3:28; 4:139, 144).
+- laysa mina llahi fi shay' "has nothing to do with God" (3:28); so lasta minhum fi shay' (6:159). An idiom,
+  translated by its meaning.
+- illa an tattaqu minhum tuqatan "unless you are guarding yourselves against them as a precaution" (3:28):
+  ittaqa with people as its object keeps "guard yourselves against". tuqatan is the same verb said again as a
+  noun, "a guarding"; haqqa tuqatihi (3:102) is the same noun.
+- hadhdhara "caution against" (3:28, 30): to make someone beware, of hadhira "beware of" (2:235), leaving "warn"
+  for andhara. yuhadhdhirukumu llahu nafsahu "God cautions you against himself".
+- 3:29 is worded as 2:284. The quotation marks close at the end of 3:29: 3:30 ends with the words that 3:28 says
+  outside any "Say".
+- muhdar "brought before it" (3:30), of hadara; of people who are brought (30:16; 36:32; 37:57) it is left to be
+  settled there. amad "distance" (3:30), which in English as in Arabic can be of time; of a length of time
+  (57:16; 72:25) it is left to be settled there. baynaha wa-baynahu "between itself and that": "that" can be the
+  evil or the day, as in the Arabic. No bracket.
+- fa-in tawallaw at 3:32 "But if they turn away", outside the quotation marks, as at 3:20, 63 and 64. The same
+  letters can be "if you turn away", still said to them, as at 24:54 and 11:57. Either way the ones who turn
+  away are told the same thing, so there is no bracket.
