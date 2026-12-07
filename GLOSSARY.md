@@ -3773,3 +3773,27 @@ closed. Close calls go in the chapter's decision log instead.
 - bekhor asher yevukkar laYHWH (27:26) "a firstborn, which as a firstborn is Yahweh's"; padah "ransom" and ga'al "redeem" kept apart in 27:27, 29.
 - ma'sar ha'arets (27:30) "tenth of the land", ma'sar baqar watson (27:32) "tenth of cattle and flock"; avar tachat hashevet "pass under the rod".
 - hammitswot asher tsiwwah YHWH et-Mosheh el-bene Yisra'el (27:34; Num 36:13) "the commandments that Yahweh commanded Moses for the sons of Israel", tsiwwah el as at Exod 6:13.
+
+## Settled in Proverbs 1
+- musar in Proverbs (1:2, 3, 7, 8) "discipline", as in Job (5:17; 20:3; 36:10), of a father's teaching too, so that one word runs through the book (3:11; 13:24; 22:15); musar haskel (1:3) "the discipline of insight".
+- emer in Proverbs (1:2, 21) "sayings", leaving "words" for davar (1:6, 23): imre vinah "sayings of understanding"; amareha tomer "she speaks her sayings".
+- mesharim (1:3; 2:9; 8:6; 23:16) "uprightness": it shares its English with yosher (two nouns from one root).
+- peti (1:4, 22, 32) "the simple", "simple ones", and the noun (1:22) "being simple", beside poteh "simpleton" (Job 5:2); ormah (1:4) "shrewdness", as orem.
+- mezimmah in a good sense (1:4; 2:11; 3:21; 5:2; 8:12) "discretion"; "scheme" stays for the bad sense (12:2; 24:8).
+- leqach of what a person has taken in (1:5; 9:9) "learning": yosef leqach "add to his learning"; "teaching" stays where it is given (4:2).
+- navon (1:5) "one who understands", bin as at Job 18:2; tachbulot (1:5; 11:14; 20:18; 24:6) "guidance".
+- melitsah (1:6; Hab 2:6) "a puzzling saying" [alt at 1:6: a taunt] (decision log, call: clear); chidah "riddle".
+- reshit da'at (1:7) "the beginning of knowledge" [alt: the chief part of knowledge] (decision log, call: clear), the bracket not to be repeated at 4:7 or 9:10.
+- ewil (1:7) and kesil (1:22, 32) both "fool": English has no second plain word (as with naval), and iwwelet "folly" stands beside both; bazah (1:7) "despise", beside buz "contempt"; na'ats (1:30) "spurn".
+- natash of teaching (1:8; 6:20) "abandon"; para of counsel (1:25; 8:33; 13:18; 15:32) "let go", beside "let loose" (Exod 32:25).
+- liwyat chen (1:9; 4:9) "a wreath of grace"; anaqim "necklaces"; gargerot (1:9; 3:3, 22; 6:21) "neck": it shares its English with tsavvar.
+- pittah of sinners (1:10; 16:29) "entice" ("seduce" stays at Exod 22:16); avah with no object (1:10) "consent", and of counsel and correction (1:25, 30) "want".
+- arav (1:11, 18) "lie in wait": it shares its English with tsadah; tsafan le- with no object (1:11, 18) "lie hidden for"; chinnam (1:11, 17) "for nothing", as in Job.
+- temimim (1:12) "whole" [alt: the blameless] (decision log, call: close); elsewhere in Proverbs "the blameless".
+- hon "wealth"; kis (1:14) "purse"; hippil goral betokh "cast one's lot among"; netivah (1:15) "pathway", the same English as nativ.
+- ba'al kanaf (1:17) "winged creature": the idiom is translated by its meaning; botsea batsa (1:19; 15:27) "one who makes dishonest gain"; be'alav "its owner".
+- ranan of Wisdom (1:20; 8:3) "cry aloud"; natan qol (1:20; 8:1) "let out one's voice", as at Gen 45:2; rechovot "squares"; homiyyot (1:21) "the noisy streets", with "streets" supplied.
+- lets "scoffer" and latson "scoffing" (1:22), beside "scoff" (Job 16:20); tokhachat (1:23, 25, 30) "correction" (it pairs with musar "discipline": 3:11; 12:1).
+- hibbia ruach (1:23) "pour out one's spirit"; ed (1:26, 27) "calamity", as in Job; sho'ah and the Ketiv's form of it (1:27) "storm": it shares its English with sa'arah; sufah "whirlwind"; tsarah wetsuqah "distress and anguish".
+- tachat ki (1:29) "Since", leaving "Because" for ya'an (1:24); mo'etsot (1:31) "counsels", so that it is heard with etsah "counsel" (1:25, 30).
+- meshuvah (1:32) "turning away", heard with shuv "turn back" (1:23); shalwah "ease", beside shalah "be at ease"; mippachad ra'ah (1:33) "without dread of harm", as at Job 21:9.
