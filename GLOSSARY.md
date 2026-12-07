@@ -3797,3 +3797,18 @@ closed. Close calls go in the chapter's decision log instead.
 - hibbia ruach (1:23) "pour out one's spirit"; ed (1:26, 27) "calamity", as in Job; sho'ah and the Ketiv's form of it (1:27) "storm": it shares its English with sa'arah; sufah "whirlwind"; tsarah wetsuqah "distress and anguish".
 - tachat ki (1:29) "Since", leaving "Because" for ya'an (1:24); mo'etsot (1:31) "counsels", so that it is heard with etsah "counsel" (1:25, 30).
 - meshuvah (1:32) "turning away", heard with shuv "turn back" (1:23); shalwah "ease", beside shalah "be at ease"; mippachad ra'ah (1:33) "without dread of harm", as at Job 21:9.
+
+## Settled in Proverbs 2
+- ma'gal (2:9, 15, 18; 4:11, 26; 5:6, 21) "track", kept distinct from orach "path", derekh "way" and netivah "pathway".
+- binah beside tevunah in one verse (2:3) "discernment", so that the two lines stay apart; everywhere else both stay "understanding".
+- hiqshiv ozen le- (2:2) "make one's ear pay attention to"; hittah lev le- (2:2; 21:1) "turn the heart to".
+- tushiyyah in Proverbs (2:7; 3:21; 8:14; 18:1) "sound wisdom" [alt at 2:7: success] (decision log, call: clear), the bracket not repeated; "success" stays at Job 5:12.
+- chasid (2:8) "faithful one", beside chesed "faithful love"; the Ketiv "his faithful one" is followed and the Qere "his faithful ones" is the alt (decision log, call: close).
+- natsar beside shamar (2:8, 11) "guard", with shamar "keep watch over"; shamar with a path (2:20) "keep to", as at Job 22:15.
+- tahpukhot (2:12, 14; 6:14; 8:13; 10:31; 16:28) "perverse things".
+- naloz (2:15; 3:32; 14:2) "devious": it shares its English with niftal.
+- ishah zarah (2:16; 5:3, 20; 7:5) "the woman who is a stranger", zar as listed; nokhriyyah of a woman (2:16; 5:20; 6:24; 7:5) "the foreign woman": the words are translated as they stand, and who she is (2:17) is left to the text. hecheliq amarim (2:16; 7:5) "make one's sayings smooth", chalaq "smooth" as at Gen 27:11.
+- alluf of a person one is close to (2:17; 16:28; 17:9) "companion".
+- shuach (2:18) "sink down", kept apart from shachach "bow low"; refa'im (2:18) "the dead", as at Job 26:5, with no bracket.
+- erets in 2:21-22 "the land" [alt at 2:21: on the earth] (decision log, call: ask), the bracket not repeated in 2:22; the same question returns at 10:30.
+- nasach (2:22; 15:25; Deut 28:63) "tear from"; bogdim "the treacherous", beside bagad "be treacherous"; yissechu, an active verb with no subject named, is put in the passive, as at Job 4:19.
