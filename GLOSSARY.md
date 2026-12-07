@@ -3812,3 +3812,26 @@ closed. Close calls go in the chapter's decision log instead.
 - shuach (2:18) "sink down", kept apart from shachach "bow low"; refa'im (2:18) "the dead", as at Job 26:5, with no bracket.
 - erets in 2:21-22 "the land" [alt at 2:21: on the earth] (decision log, call: ask), the bracket not repeated in 2:22; the same question returns at 10:30.
 - nasach (2:22; 15:25; Deut 28:63) "tear from"; bogdim "the treacherous", beside bagad "be treacherous"; yissechu, an active verb with no subject named, is put in the passive, as at Job 4:19.
+
+## Settled in Proverbs 3
+- chesed we'emet with no giver named (3:3; 14:22; 16:6; 20:28) "faithful love and truth": left as open as the Hebrew (Yahweh's toward the son, as at Gen 24:27, or the son's own), so "loyalty" is not used here.
+- sekhel tov (3:4; 13:15; Ps 111:10) "good insight", sekhel as at Job 17:4.
+- yishsher with paths or a way (3:6; 11:5) "make straight"; its echo with yashar "upright" is not shown.
+- rif'ut (3:8; only here) "healing"; shor "navel", as the Hebrew has it; shiqquy (3:8; Hos 2:5) "a drink", beside hishqah "give a drink".
+- asam (3:10; Deut 28:8) "storehouse"; tirosh "new wine"; parats of winepresses (3:10) "burst".
+- ma'as with musar (3:11; Job 5:17) "reject"; quts be- (3:11) "loathe", as the Exodus 1 line says.
+- hefiq (3:13; 8:35; 12:2; 18:22) "obtain".
+- sachar (3:14; 31:18) "profit", leaving "gain" for ho'il and batsa; charuts (3:14; 8:10, 19; 16:16) "gold": it shares its English with zahav.
+- chafatsim (3:15; 8:11) "what one wishes for", chafets "wish" as in Job; shawah be- "equal".
+- osher (3:16; 8:18) "riches", beside ashir "rich"; kavod beside riches and against qalon (3:16, 35) "honor"; qalon (3:35; 6:33; 9:7; 11:2) "disgrace", leaving "shame" for kelimmah.
+- tamakh (3:18; 4:4) "grasp", beside hecheziq be- "hold fast to"; me'ushshar (3:18) "called happy", so that it is heard with ashre "happy is" (3:13).
+- luz min (3:21; 4:21) "slip away from": the root of naloz "devious", the echo not shown.
+- arev of sleep (3:24; Jer 31:26) "be sweet", leaving "pleasant" for na'em and no'am; lekhed (3:26; only here) "being caught", beside lakad "catch".
+- kesel (3:26) "confidence" [alt at 3:26: at your side] (decision log, call: clear), as at Job 8:14; 31:24.
+- le'el yad (3:27; Gen 31:29; Mic 2:1) "in the power of one's hand(s)"; be'alav of a good that is owed (3:27) "the one it belongs to", singular as at 1:19.
+- charash with harm or evil as its object in Proverbs (3:29; 6:14, 18; 12:20; 14:22) "devise"; "plow" stays where sowing and reaping stand beside it (Job 4:8).
+- qinne be- (3:31; 23:17; 24:1, 19) "be jealous of", beside qin'ah "jealousy"; ish chamas "a man of violence".
+- sod of Yahweh with people (3:32; Ps 25:14) "close counsel"; "inner circle" stays of a person's friends (Job 19:19).
+- me'erah (3:33; 28:27; Deut 28:20) "curse", the noun of arar.
+- lits le- (3:34) "scoff at", beside lets "scoffer"; the Ketiv aniyyim "the afflicted" is followed where the Qere is anawim "the humble" (3:34; the same pair returns at 14:21; 16:19).
+- herim with qalon (3:35) "carry off" [alt at 3:35: disgrace lifts up fools] (decision log, call: close); at 14:29 the verb will need "lift up".
