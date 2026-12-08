@@ -1,7 +1,7 @@
 /* Listen + Read mode for chapter pages: plays the chapter's recording while the words on the page
    brighten as the voice reaches them, a soft marker glides from word to word, and the page stays
    still while the voice reads down it, gliding up now and then to keep the words in view.
-   Alternate readings and notes (not read aloud) are shown dimmed; "Hide alt" hides them.
+   Alternate readings and notes (not read aloud) are shown dimmed; "Hide alt" hides them, here and in plain reading.
    Tapping a word starts the voice at that word, and tapping a verse number at the start of that verse.
    Word start times come from audio/<book>/<n>.json (made by scripts/align.py).
    A page marked data-stream (the Quran's Arabic surahs, whose recordings can be hours long) plays its
@@ -73,7 +73,7 @@ function build(){
   $('lr-back').onclick=function(){ jump(audio.currentTime-10); };
   $('lr-fwd').onclick=function(){ jump(audio.currentTime+10); };
   $('lr-close').onclick=close;
-  $('lr-alt').onclick=function(){ put('lrAlts',!get('lrAlts',true)); alts(); pillTop=null; marker(); scrollToWord(true); };
+  $('lr-alt').onclick=flipAlts;
   window.addEventListener('resize',function(){ if(active){ pillTop=null; marker(); } });
   $('lr-rate').onchange=function(){ put('readRate',$('lr-rate').value); audio.defaultPlaybackRate=rate(); audio.playbackRate=rate(); paint(); };
 
@@ -98,10 +98,22 @@ function hooks(){
 }
 
 function alts(){
-  // Alternate readings are shown unless the reader chose to hide them; the choice is remembered.
-  var show=get('lrAlts',true),b=$('lr-alt');
+  // Alternate readings are shown unless the reader chose to hide them; the choice is remembered, and is the
+  // same in plain reading and in Listen + Read. Plain reading has its own button beside the chapter's other
+  // buttons (Obay, 2026-12-08); it is added here, so every chapter page gets it with no change to the build.
+  var show=get('lrAlts',true),c=$('ch'),has=!!(c&&c.querySelector('.aside')),sub=d.querySelector('.sub'),r=$('rd-alt');
+  if(!r&&has&&sub){
+    r=d.createElement('button'); r.className='btn ghost'; r.id='rd-alt'; r.type='button';
+    var last=sub.querySelectorAll('.btn'); last=last[last.length-1];
+    if(last){ sub.insertBefore(r,last.nextSibling); sub.insertBefore(d.createTextNode(' '),r); } else sub.appendChild(r);
+  }
   d.body.classList.toggle('noalt',!show);
-  if(b){ b.textContent=show?'Hide alt':'Show alt'; b.setAttribute('aria-pressed',String(!show)); b.hidden=!(ch&&ch.querySelector('.aside')); }
+  [$('lr-alt'),r].forEach(function(b){ if(!b)return;
+    b.textContent=show?'Hide alt':'Show alt'; b.setAttribute('aria-pressed',String(!show)); b.hidden=!has; });
+}
+function flipAlts(){
+  put('lrAlts',!get('lrAlts',true)); alts();
+  if(active){ pillTop=null; marker(); scrollToWord(true); }
 }
 function msg(t){ var m=$('lr-msg'); m.hidden=!t; m.textContent=t||''; }
 function icon(){ $('lr-ico').innerHTML=want?PAUSE:PLAY; $('lr-play').setAttribute('aria-label',want?'Pause':'Play'); }
@@ -332,6 +344,7 @@ d.addEventListener('click',function(e){
   var t=e.target; if(!t.closest)return;
   // the Listen + Read button; on the Quran site also the one in the bar of sections, which stays on screen
   if(t.closest('#lr-start,.lr-here')){ e.preventDefault(); if(active){ follow=true; scrollToWord(true); if(!want)play(); } else begin(true,false,$('ch')&&$('ch').dataset.stream?verseAtTop($('ch')):0); return; }
+  if(t.closest('#rd-alt')){ e.preventDefault(); flipAlts(); return; }
   if(!active)return;
   // A verse number (on the Arabic pages, the number in the ring that closes each verse) starts the
   // voice at the beginning of that verse.
@@ -413,6 +426,7 @@ window.addEventListener('scroll',function(){ if(active)return; clearTimeout(plac
 d.addEventListener('visibilitychange',function(){ if(d.hidden&&!active&&moved) savePlace(); });
 window.addEventListener('pagehide',function(){ if(!active&&moved) savePlace(); });
 
+alts();
 var h=location.hash,hasAudio=$('ch')&&$('ch').dataset.audio;
 if((h==='#listen-read'||h==='#resume-lr')&&hasAudio){ history.replaceState(null,'',location.pathname+location.search); begin(h==='#listen-read',h==='#resume-lr'); }
 else if(!h) restore();
