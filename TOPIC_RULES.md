@@ -52,27 +52,40 @@ These rules are improved over time. Lines marked (Obay, date) are his decisions.
 7. Add the stories the words miss. A topic often appears without its words (Balaam, the old prophet of
    Bethel, Hananiah). List every story or passage known to bear on the topic, then confirm each by
    reading it, the same as a search result.
-8. Read in the original. `python3 scripts/topic.py read <slug> <chapter>` prints the chapter in Hebrew or
+8. Follow the links (Obay, 2026-12-08: "chain/linking concepts will drive a lot of good findings"). Where
+   Scripture says A is B in one place and B is C in another (God is spirit, John 4:24; the Spirit is the
+   truth, 1 John 5:6), find both links and read each in its own setting, in the original. When the words
+   really name the same thing in both places, the chain goes into the study as a linked entry: tagged
+   `linked` (add `linked = Linked passages` to the tags line), its address the passage of the last link, its
+   summary naming every verse of the chain and the conclusion as a chain ("Linked: God is spirit (John 4:24),
+   and the Spirit is the truth (1 John 5:6), so ..."), and a paragraph that says plainly that no single verse
+   states the conclusion and how the places differ (here "spirit" in John 4:24 says what God is, and in
+   1 John 5:6 "the Spirit" is the one who testifies). Look for a verse that states the conclusion directly
+   (Jeremiah 10:10, Yahweh is the true God); a stated verse ranks above a chain, and the chain then names it.
+   Leave out a chain that holds only in English: the same English word for different words of the original,
+   or the same word in different senses. Look for chains both ways: from the topic outward (what the topic
+   is said to be, and what those things are said to be) and inward (what is said to be the topic).
+9. Read in the original. `python3 scripts/topic.py read <slug> <chapter>` prints the chapter in Hebrew or
    Greek (and in the published English when there is one). Read every candidate around its hits, and
    whole stories for stories. Keep only what the text itself says. Leave out a passage that only shares
    a word.
-9. Sort and rank. Supports, Challenges, Related; most relevant first in each. A challenge is a real
+10. Sort and rank. Supports, Challenges, Related; most relevant first in each. A challenge is a real
    tension in the text (a true word from an unlikely mouth, a prophecy that did not happen as spoken,
    God himself sending a deceiving spirit), stated fairly, not explained away.
-10. Write `topics/bible/<topic>.md` (and `topics/quran/<topic>.md`), in the format below.
-11. `python3 scripts/topic.py check topics/<bible|quran>/<topic>.md` must print OK. Then reread every
+11. Write `topics/bible/<topic>.md` (and `topics/quran/<topic>.md`), in the format below.
+12. `python3 scripts/topic.py check topics/<bible|quran>/<topic>.md` must print OK. Then reread every
    entry against the original and against the passage it quotes, and take out anything the text does not
    say.
-12. Clear the gap report. Run your main searches again through
+13. Clear the gap report. Run your main searches again through
    `python3 scripts/topic.py gaps topics/<bible|quran>/<topic>.md find <terms> ...` and
    `... gaps <study> themes <words>`: they list only the hits the study does not have yet. Go through the
    strongest of each and either add the passage or be able to say why it was left out (it only shares a word).
    Check the expected list (step 2) the same way.
-13. A fresh gap check. A second writer (Opus, high effort), who has not seen the search, is given only the
-   question. It writes its own expected list from Scripture first, then reads the study and the gap report,
+14. A fresh gap check. A second writer (Opus, high effort), who has not seen the search, is given only the
+   question. It writes its own expected list from Scripture first, and its own chains (step 8), then reads the study and the gap report,
    and adds what is missing by these same rules (or says why a passage stays out). The passages left out on
    purpose, with their reasons, go in the commit message.
-14. `python3 scripts/study.py` rebuilds `site-study/` (Topics included). Commit `Add topic: <title>`, pull
+15. `python3 scripts/study.py` rebuilds `site-study/` (Topics included). Commit `Add topic: <title>`, pull
    with rebase, and push.
 
 ## Writing
