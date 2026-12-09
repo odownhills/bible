@@ -1,8 +1,8 @@
 ---
 title: What love is
 question: What does Scripture say love is? | What does Scripture say love does and does not do?
-tags: god = God's love; neighbor = Love for others; forGod = Love for God; enemy = Love for enemies; marriage = Love between husband and wife; false = What looks like love but is not
-searched: love, the one who loves, desire and setting the heart on, friend and neighbor, faithful love and loyalty, compassion and pity, cling, cover and hate in the Hebrew; both Greek verbs for love and their nouns, brotherly love, love of strangers, of money, of self and of pleasure, compassion, mercy, kindness, patience, gentleness, friend, kiss and hate in the Greek; then the stories where those words are missing or carry less than the story (Ruth and Naomi, Jonathan and David, Judah and Benjamin, the mother before Solomon, David sparing Saul, Elisha feeding the raiders, the Samaritan, the father of the son who came home, the washing of feet, the woman at the Pharisee's table, Judas's kiss); then the theme index of all 1,189 chapters (love, friendship, compassion, kindness, loyalty, mercy, love of enemies, self-sacrifice, forgiveness, hatred, jealousy, lust); then, in a second check, each repeated phrase to all its places (love your neighbor as yourself, love Yahweh with all your heart, those who love him, compassionate and gracious and abounding in faithful love, his faithful love is forever, my beloved Son), love for God's law, the other gods called lovers, and Jesus' compassion
+tags: god = God's love; neighbor = Love for others; forGod = Love for God; enemy = Love for enemies; marriage = Love between husband and wife; false = What looks like love but is not; linked = Linked passages
+searched: love, the one who loves, desire and setting the heart on, friend and neighbor, faithful love and loyalty, compassion and pity, cling, cover and hate in the Hebrew; both Greek verbs for love and their nouns, brotherly love, love of strangers, of money, of self and of pleasure, compassion, mercy, kindness, patience, gentleness, friend, kiss and hate in the Greek; then the stories where those words are missing or carry less than the story (Ruth and Naomi, Jonathan and David, Judah and Benjamin, the mother before Solomon, David sparing Saul, Elisha feeding the raiders, the Samaritan, the father of the son who came home, the washing of feet, the woman at the Pharisee's table, Judas's kiss); then the theme index of all 1,189 chapters (love, friendship, compassion, kindness, loyalty, mercy, love of enemies, self-sacrifice, forgiveness, hatred, jealousy, lust); then, in a second check, each repeated phrase to all its places (love your neighbor as yourself, love Yahweh with all your heart, those who love him, compassionate and gracious and abounding in faithful love, his faithful love is forever, my beloved Son), love for God's law, the other gods called lovers, and Jesus' compassion; then the links both ways: what love is said to be and what Scripture says those things are (the marks of 1 Corinthians 13 said of God, the fruit of the spirit and the spirit as the truth, the law love fulfills, the bond of completeness, the light), and what is said to be love (keeping his commandments, and what his commandment is)
 ---
 The best-known list is in 1 Corinthians 13: love is patient and kind, and does not envy, brag or seek its own. Gentle is not on that list; it stands beside love in Galatians 5:22-23 and Ephesians 4:2. This study gathers what the rest of Scripture says love is, found in the Hebrew and Greek: God's love for his people and for the world, love for God, love for neighbor, stranger, friend and enemy, and love between husband and wife. It also gathers what Scripture calls love but shows to be something else, and the passages that pull against the simple picture: love and hate side by side, love commanded, love that disciplines, and love that can grow cold.
 
@@ -27,7 +27,7 @@ The frame matters as much as the list. Even prophecy, all knowledge, faith that 
 tags: god, neighbor
 John tells believers to love one another because love is from God and God is love, and says that love was shown, not in our loving God, but in his loving us and sending his Son as the atonement for our sins.
 
-"God is love" is said twice in Scripture, both times in this chapter (4:8, 16). John does not leave the words abstract. He says where love was shown: "God has sent his only Son into the world so that we might live through him" (4:9). And he says which way it runs: "not that we ourselves have loved God, but that he himself loved us" (4:10). Love begins with God, and it is known by what he did.
+"God is love" is said twice in Scripture, both times in this chapter (4:8, 16). John does not leave the words abstract. He says where love was shown: "God has sent his only Son into the world so that we might live through him" (4:9). And he says which way it runs: "not that we ourselves have loved God, but that he himself loved us" (4:10). Love begins with God, and it is known by what he did. The atonement it names is "not for ours only but also for the whole world" (2:2), as John 3:16 says that God loved the world.
 
 From that comes a debt: "if God loved us in this way, we ourselves also ought to love one another" (4:11). Love is also a sign of where a person comes from: "everyone who loves has been born from God and knows God. The one who does not love did not know God" (4:7-8). "No one has ever gazed at God," John adds, but where people love one another, God remains in them and his love is made complete in them (4:12).
 
@@ -38,6 +38,8 @@ John says again that God is love, that there is no fear in love and complete lov
 Three more things are said of love here. First, it has no fear in it. The fear John means is fear of the day of judgment, "because fear has punishment" (4:17-18). Love "made complete" gives boldness before God instead. Second, love is an answer: "We ourselves love, because he himself first loved us" (4:19).
 
 Third, love for God cannot be separated from love for people. "The one who does not love his brother, whom he has seen, cannot love God, whom he has not seen" (4:20). John calls the man who claims one without the other a liar, and he gives it as a single commandment: "the one who loves God should love his brother also" (4:21).
+
+Earlier John says the same with light. "God is light" (1:5), and "the one who loves his brother remains in the light," while the one who hates him "is in the darkness and walks in the darkness" (2:9-11). Put together, to love is to remain in the light that God is; 4:16 says it without the picture: "the one who remains in love remains in God."
 
 ### 1 John 3:1-2
 tags: god
@@ -119,6 +121,8 @@ Paul tells believers to owe no one anything except love, because the commandment
 Love is a debt that is never paid off: every other debt can be settled, this one cannot (13:8). And love is the sum of the commandments about other people. What they forbid, love does not do: "Love does no evil to a neighbor" (13:10).
 
 The words Paul quotes are from Leviticus 19:18. Galatians 5:14 says the same, and Jesus set the same verse beside the command to love God (Matthew 22:39).
+
+Earlier in the letter Paul says what the law is: "holy, and the commandment holy and righteous and good" (7:12), and "spiritual" (7:14). After God did what the law, weak through the flesh, could not do (8:3), its "righteous requirement" is "fulfilled in us who walk not according to the flesh but according to the spirit" (8:4), with the verb of 13:8. Romans does not join the two, but Galatians 5 does: the whole law is fulfilled in love (5:14), and love is the first fruit of the spirit, against which there is no law (5:22-23).
 
 ### Matthew 22:34-40
 tags: forGod, neighbor
@@ -296,7 +300,7 @@ Paul tells God's chosen people, holy and loved, to put on compassion, kindness, 
 > 13 bearing with one another and forgiving one another if anyone has a complaint against someone; just as the Lord forgave you, so also you must forgive.
 > 14 And over all these put on love, which is the bond of completeness.
 
-The picture is of clothes. The readers are "loved" before they are told to love (3:12). Love is put on last, "over all these," and it is what ties the rest together. "Completeness" is from the same root as "complete love" in 1 John 4:18.
+The picture is of clothes. The readers are "loved" before they are told to love (3:12). Love is put on last, "over all these," and it is what ties the rest together. "Completeness" is from the same root as "complete love" in 1 John 4:18, and as "complete" in Matthew 5:48, the line that closes Jesus' command to love enemies: "So you are to be complete, as your heavenly Father is complete." There completeness is loving as the Father does, who gives sun and rain to the evil and the good (5:45).
 
 The list beside love is the one of Galatians 5:22-23 and Ephesians 4:2 again: kindness, gentleness, patience. Love also bears with others and forgives, and the pattern for forgiving is the Lord's (3:13). Peter's list climbs the same way, from faith through godliness and brotherly love, and ends in love (2 Peter 1:5-7).
 
@@ -776,6 +780,38 @@ When Naomi urges her widowed daughters-in-law to go home, Orpah kisses her goodb
 Ruth does not use the word love; she acts it. "Clung" is the verb of Genesis 2:24, "a man ... clings to his wife," and of Israel clinging to Yahweh (Deuteronomy 10:20; 30:20). Her love chooses Naomi, her people and her God over going home, and it binds itself by oath.
 
 Others name it later. Boaz calls it her loyalty (3:10), and the women of Bethlehem call her "your daughter-in-law who loves you, who is better to you than seven sons" (4:15). Ittai, a foreigner from Gath, says nearly the same to David in his flight: "wherever my lord the king is, whether for death or for life, there your servant will be" (2 Samuel 15:21).
+
+### Romans 2:4
+tags: linked, god
+Linked: God is love (1 John 4:8, 16), and love is patient and kind and keeps no count of wrong (1 Corinthians 13:4-5); so these are God's own ways, and Scripture says each of him (Romans 2:4; 2 Corinthians 5:19).
+
+> 4 Or do you look down on the riches of his kindness and forbearance and patience, not knowing that the kindness of God is leading you to repentance?
+
+No single verse says that the love of 1 Corinthians 13 is God's own way; it takes a chain. John says what God is, "God is love," to tell believers to love one another (1 John 4:7-8). Paul's list does not mention God at all; it describes love among believers at Corinth. The verses that say the same things of God stand in other letters and settings, but with the same Greek words. Here "kindness" and "patience," the nouns of the first two verbs of 1 Corinthians 13:4, are God's, side by side, said to someone who judges others while doing the same things (2:1-3). Peter says the Lord "is patient toward you, not wanting any to perish" (2 Peter 3:9), and Jesus says God "is kind to the ungrateful and evil" (Luke 6:35).
+
+"Keeps no count of wrong" (1 Corinthians 13:5) uses the verb Paul uses of God, "reconciling the world to himself" in Christ, "not counting their offenses against them" (2 Corinthians 5:19), and of the one "whose sin the Lord will not count" (Romans 4:8, quoting Psalm 32:2). What love does not do in 1 Corinthians, God does not do in 2 Corinthians.
+
+The verses also show where the chain stops. God's patience does not mean wrong is never answered: the next verse says a hard and unrepentant heart stores up wrath (2:5). And one item is said of God in another sense. Love "is not jealous" (1 Corinthians 13:4), yet Paul says, "I am jealous for you with the jealousy of God, for I promised you to one husband" (2 Corinthians 11:2). In 1 Corinthians the word is the jealousy that goes with strife, which Paul found among them (3:3); in 2 Corinthians 11:2 it is the claim of one who has promised a bride to one husband.
+
+### 1 John 5:6
+tags: linked, neighbor
+Linked: the fruit of the spirit is love (Galatians 5:22), and the spirit is the truth (1 John 5:6), so love is the fruit of the one who is the truth; 2 John 1:1-2 comes nearest to saying it, loving "because of the truth."
+
+No single verse says that love grows from the truth; the two links are in different letters. In Galatians the spirit is set against the flesh, and love is the first of what grows from it (5:16-23). In 1 John 5:6 the spirit is the one who testifies about Jesus Christ, "because the spirit is the truth." The word is the same, and in both letters the spirit is the one God gives (Galatians 4:6; 1 John 3:24), but Paul is speaking of how people live and John of a witness.
+
+The nearest verse to the conclusion is 2 John 1:1-2: John loves the lady and her children "in truth," and so do "all who have known the truth, because of the truth that remains in us and will be with us forever." Those words are close to what Jesus says of "the spirit of truth," who will "be with you forever" and "remains with you and will be in you" (John 14:16-17), though 2 John does not name the spirit.
+
+Elsewhere love and truth stand together without the chain: love "rejoices with the truth" (1 Corinthians 13:6), believers are to love "in deed and truth" (1 John 3:18) and to speak "the truth in love" (Ephesians 4:15), and souls purified by obeying the truth are purified for brotherly love (1 Peter 1:22).
+
+### 1 John 3:23
+tags: linked, forGod, neighbor
+Linked: the love of God is keeping his commandments (1 John 5:3), and his commandment is to believe the name of his Son Jesus Christ and love one another (1 John 3:23); so love for God is believing his Son and loving one another.
+
+No single verse says that loving God is believing his Son; the two links are in two places of one letter. In 5:3 he says what love for God is (the verse before speaks of loving God, 5:2): keeping his commandments. In 3:22-23 he passes from "his commandments," plural, to "his commandment," singular, and says what it is: to believe the name of his Son and to love one another. The word for commandment is the same in both places, and so is the one who gives it.
+
+Half of the conclusion is stated outright: "we have this commandment from him: that the one who loves God should love his brother also" (4:21). The other half, belief, stands beside love in other verses without being called love for God: "everyone who believes that Jesus is the Christ has been born from God, and everyone who loves the one who fathered also loves the one who has been born from him" (5:1); "If God were your Father, you would love me" (John 8:42); "the Father himself holds you dear, because you have held me dear and have believed that I came from God" (John 16:27). John also says why the commandments are not burdensome: what is born from God conquers the world, and the victory is "our faith" (5:3-4).
+
+Jesus' words in John make the same chain about love for him: "The one who has my commandments and keeps them is the one who loves me" (John 14:21), and "This is my commandment, that you love one another just as I have loved you" (John 15:12). So love for him is shown by loving one another.
 
 ## Challenges
 ### Luke 14:25-27
@@ -1672,10 +1708,12 @@ Peter tells believers to be of one mind, sympathetic, loving as brothers, compas
 The love among brothers and the answer to enemies are in one sentence. Peter's list of what love looks like adds "sympathetic," feeling with another.
 
 ## What Scripture says
-Love begins with God. "God is love," and love was shown not in our loving him but in his loving us and sending his Son (1 John 4:8-10; John 3:16). He loved Israel for no reason in Israel (Deuteronomy 7:7-8), loved sinners and enemies (Romans 5:8, 10), and loves the foreigner (Deuteronomy 10:18). His love is compassionate, gracious, slow to anger and forgiving (Exodus 34:6-7), like a mother's and a father's (Isaiah 49:15; Hosea 11:1-4), everlasting, outlasting his anger (Jeremiah 31:3; Isaiah 54:8-10); it rejoices (Zephaniah 3:17), makes people his children (1 John 3:1) and disciplines (Hebrews 12:6).
+Love begins with God. "God is love," and love was shown not in our loving him but in his loving us and sending his Son (1 John 4:8-10; John 3:16). He loved Israel for no reason in Israel (Deuteronomy 7:7-8), loved sinners and enemies (Romans 5:8, 10), and loves the foreigner (Deuteronomy 10:18). His love is compassionate, gracious, slow to anger and forgiving (Exodus 34:6-7), like a mother's and a father's (Isaiah 49:15; Hosea 11:1-4), everlasting (Jeremiah 31:3; Isaiah 54:8-10); it makes people his children (1 John 3:1) and disciplines (Hebrews 12:6).
 
-What love is and does: it is patient and kind, not jealous or puffed up, does not seek its own, keeps no count of wrong, rejoices with the truth, endures all things and never falls (1 Corinthians 13:4-8). It is without pretense and hates evil (Romans 12:9), gentle and forbearing (Galatians 5:22-23; Ephesians 4:2). It covers offenses and rebukes openly (Proverbs 10:12; Leviticus 19:17), does no harm to a neighbor, builds up and serves (Romans 13:10; 1 Corinthians 8:1; John 13:14). It is shown in deeds: sharing goods, laying down one's life (1 John 3:16-18). It keeps God's commandments and loves his word (John 14:15; Psalm 119:97) and throws out fear (1 John 4:18). It is loyal to death (Ruth 1:16-17). It reaches the foreigner and the enemy, expecting nothing back (Leviticus 19:34; Luke 6:35). Love for God and for people cannot be separated (1 John 4:20). It is commanded, and it is given (Deuteronomy 30:6; Romans 5:5).
+What love is and does: it is patient and kind, not jealous or puffed up, does not seek its own, keeps no count of wrong, rejoices with the truth, endures all things and never falls (1 Corinthians 13:4-8). It is without pretense and hates evil (Romans 12:9), gentle and forbearing (Galatians 5:22-23; Ephesians 4:2). It covers offenses and rebukes openly (Proverbs 10:12; Leviticus 19:17), does no harm to a neighbor, builds up and serves (Romans 13:10; 1 Corinthians 8:1; John 13:14). It is shown in deeds: sharing goods, laying down one's life (1 John 3:16-18). It keeps God's commandments, throws out fear and is loyal to death (John 14:15; 1 John 4:18; Ruth 1:16-17). It reaches the foreigner and the enemy, expecting nothing back (Leviticus 19:34; Luke 6:35). Love for God and for people cannot be separated (1 John 4:20). It is commanded, and it is given (Deuteronomy 30:6; Romans 5:5).
 
-Some things called love are not: Amnon's, which took and then hated; Delilah's demand; love for the gifts that forgets the giver; love of money, self and the present age (2 Samuel 13:15; Judges 16:15; Hosea 2:5-13; 2 Timothy 3:2-4; 4:10).
+Linked passages (chains of two verses) add that love's marks are God's own (Romans 2:4; 2 Corinthians 5:19), that love is the fruit of the spirit, who is the truth (Galatians 5:22; 1 John 5:6), and that loving God is believing his Son and loving one another (1 John 5:3; 3:23).
 
-The tensions remain. God is love, and his soul hates the one who loves violence (Psalm 11:5); "Jacob I loved, Esau I hated" (Malachi 1:2-3). His love is everlasting, and "I will love them no more" (Hosea 9:15). Jesus says to love enemies; a psalm hates God's enemies, and a seer rebukes love for "those who hate Yahweh" (Psalm 139:22; 2 Chronicles 19:2). A disciple must hate father and mother (Luke 14:26). Love never falls, and it can grow cold (Matthew 24:12). Love uses the rod, and Paul sets the rod against love (Proverbs 13:24; 1 Corinthians 4:21). Scripture keeps both sides.
+Some things called love are not: Amnon's, which took and then hated; love for the gifts that forgets the giver; love of money, self and the present age (2 Samuel 13:15; Hosea 2:5-13; 2 Timothy 3:2-4; 4:10).
+
+The tensions remain. God is love, and his soul hates the one who loves violence (Psalm 11:5); "Jacob I loved, Esau I hated" (Malachi 1:2-3). His love is everlasting, and "I will love them no more" (Hosea 9:15). Jesus says to love enemies; a psalm hates God's enemies (Psalm 139:22). A disciple must hate father and mother (Luke 14:26). Love never falls, and it can grow cold (Matthew 24:12).

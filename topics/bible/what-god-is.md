@@ -1,8 +1,8 @@
 ---
 title: What God is
 question: What does Scripture say God is? | What does God say about himself?
-tags: love = Love; light = Light; spirit = Spirit; life = Life; fire = Consuming fire; jealous = Jealous; one = One; holy = Holy; eternal = Eternal; unchanging = Unchanging; true = True; faithful = Faithful; merciful = Merciful and gracious; patient = Slow to anger; good = Good; righteous = Righteous; judge = Judge; anger = Angry at evil; hates = Hates; unseen = Unseen; knows = Knows all; sees = Sees; everywhere = Everywhere; near = Near; with = With his people; power = All-powerful; wise = Wise; beyond = Beyond searching out; incomparable = None like him; great = Great; high = Most High; king = King; creator = Creator; needs = Needs nothing; provides = Provider; father = Father; shepherd = Shepherd; rock = Rock; refuge = Refuge; savior = Savior; keeper = Keeper; comfort = Comforter; heals = Healer; tempts = Tempts no one; son = Shown in the Son
-searched: "God is" and "I am" sentences and the names God gives himself in the Hebrew, Aramaic and Greek; love, light, spirit, life and the living God, fire, jealous, one and "no other", holy, everlasting, change and regret, see and unseen, know and search, fill, near and far, hide the face, power and "too hard", faithful, true and lie, compassionate and gracious with slow to anger (every place that repeats Exodus 34:6-7), good, wise, righteous and judge, hate, king, creator, father, shepherd, rock and refuge; then the stories where those words do not appear (Abraham's visitors, Jacob at the Jabbok, the elders on the mountain, Uzzah, Micaiah's vision, Jonah's flight); then the theme index of all 1,189 chapters (God is light, God is one, God is eternal, God does not change, God relents, none like Yahweh, no one has seen God, seeing God, God sees everything, God knows the heart, God is good, God is righteous, the living God, God is a rock, God as father, God as shepherd, Yahweh is king, God hides his face, what God hates, a jealous God, God is near, God is faithful, power of God, wisdom of God, God's patience, God as creator, and their neighbors); then, in a second check, every place of the exact Hebrew phrases "I am he", "you are he", "I am Yahweh", "Yahweh, he is God", "as I live" and "compassionate and gracious", and of "I am" in the Greek, with the theme index again (God speaks of himself, I am Yahweh, names of God, God's oath, the living God, God is a shield, God dwells among his people, Yahweh is king, God is a rock, God as father)
+tags: love = Love; light = Light; spirit = Spirit; life = Life; fire = Consuming fire; jealous = Jealous; one = One; holy = Holy; eternal = Eternal; unchanging = Unchanging; true = True and truth; faithful = Faithful; merciful = Merciful and gracious; patient = Slow to anger; good = Good; righteous = Righteous; judge = Judge; anger = Angry at evil; hates = Hates; unseen = Unseen; knows = Knows all; sees = Sees; everywhere = Everywhere; near = Near; with = With his people; power = All-powerful; wise = Wise; beyond = Beyond searching out; incomparable = None like him; great = Great; high = Most High; king = King; creator = Creator; needs = Needs nothing; provides = Provider; father = Father; shepherd = Shepherd; rock = Rock; refuge = Refuge; savior = Savior; keeper = Keeper; comfort = Comforter; heals = Healer; tempts = Tempts no one; son = Shown in the Son; linked = Linked passages
+searched: "God is" and "I am" sentences and the names God gives himself in the Hebrew, Aramaic and Greek; love, light, spirit, life and the living God, fire, jealous, one and "no other", holy, everlasting, change and regret, see and unseen, know and search, fill, near and far, hide the face, power and "too hard", faithful, true and lie, compassionate and gracious with slow to anger (every place that repeats Exodus 34:6-7), good, wise, righteous and judge, hate, king, creator, father, shepherd, rock and refuge; then the stories where those words do not appear (Abraham's visitors, Jacob at the Jabbok, the elders on the mountain, Uzzah, Micaiah's vision, Jonah's flight); then the theme index of all 1,189 chapters (God is light, God is one, God is eternal, God does not change, God relents, none like Yahweh, no one has seen God, seeing God, God sees everything, God knows the heart, God is good, God is righteous, the living God, God is a rock, God as father, God as shepherd, Yahweh is king, God hides his face, what God hates, a jealous God, God is near, God is faithful, power of God, wisdom of God, God's patience, God as creator, and their neighbors); then, in a second check, every place of the exact Hebrew phrases "I am he", "you are he", "I am Yahweh", "Yahweh, he is God", "as I live" and "compassionate and gracious", and of "I am" in the Greek, with the theme index again (God speaks of himself, I am Yahweh, names of God, God's oath, the living God, God is a shield, God dwells among his people, Yahweh is king, God is a rock, God as father); then, for truth, every place where the Hebrew "truth", "faithfulness" and "amen" or the Greek "truth", "true", "lie" and "liar" stand near God, Yahweh, the Father, the Son or the spirit; then the links: from each thing God is said to be (love, light, spirit, life, fire, one, holy, rock, king, father, shepherd, word, truth), what Scripture says that thing is, and the other way, what it says is God's, kept only where both links use the same word in the same sense
 ---
 John writes, "God is love" (1 John 4:8), and a few pages earlier, "God is light" (1 John 1:5). Jesus says, "God is spirit" (John 4:24). Moses calls him "a consuming fire, a jealous God" (Deuteronomy 4:24) and says, "he is your life" (Deuteronomy 30:20). God calls out his own name as compassionate and gracious, slow to anger (Exodus 34:6). This study gathers what Scripture says God is, searched in the Hebrew, Aramaic and Greek: his words about himself, the names he is given, and what the Son is said to show of him. It also gathers the passages that complicate the picture, such as the God who does not change and yet regrets, and leaves them standing.
 
@@ -225,10 +225,11 @@ Moses asks for glory and is promised goodness: "I myself will make all my goodne
 Then the limit: "You cannot see my face, for no human can see me and live" (33:20). God hides Moses in the cleft of the rock, covers him with his palm, and lets him see only his back. This is the plainest Old Testament statement that God cannot be fully seen. A few verses earlier the same chapter says Yahweh spoke with Moses "face to face, as a man speaks to his neighbor" (33:11). Both are under this study; the earlier verse is under Challenges.
 
 ### John 14:6-11
-tags: son, unseen, father
-key: 7-10
-When Philip asks Jesus to show them the Father, Jesus answers that whoever has seen him has seen the Father, because he is in the Father and the Father is in him.
+tags: son, unseen, father, true
+key: 6-10
+Jesus says, "I am the way and the truth and the life," and when Philip asks to be shown the Father, he answers that whoever has seen him has seen the Father, because he is in the Father and the Father is in him.
 
+> 6 Jesus says to him, "I am the way and the truth and the life. No one comes to the Father except through me.
 > 7 If you had known me, you would have known my Father also. From now on you know him and have seen him.
 > 8 Philip says to him, "Lord, show us the Father, and it is enough for us."
 > 9 Jesus says to him, "Have I been with you so long, and you have not known me, Philip? The one who has seen me has seen the Father. How can you say, 'Show us the Father'?
@@ -237,6 +238,8 @@ When Philip asks Jesus to show them the Father, Jesus answers that whoever has s
 Philip asks for what Moses asked for (Exodus 33:18). Jesus' answer does not say that the Father is visible. It says that the Father is seen in the Son: "the one who has seen me has seen the Father." This is the same claim as John 1:18 and Colossians 1:15.
 
 Jesus explains it by what he says and does. His words are not his own, and "the Father who remains in me does his works" (14:10). The Son is not called the Father; he says, "I am in the Father and the Father is in me." Later the same evening he says, "the Father is greater than I" (14:28), which stands under Challenges.
+
+Just before, Jesus says what he himself is: "the way and the truth and the life" (14:6). "The truth" here is the noun, with the article, not only "true." The Father is called "true" (John 7:28; 17:3), and the same noun is said of the spirit in 1 John 5:6 (see the linked entry below). John calls the Son "the true light" (1:9), and Jesus calls himself "the true vine" (15:1).
 
 ### John 1:1-5
 tags: son, life, light, creator, eternal
@@ -351,7 +354,7 @@ Paul says that God's wrath is revealed against those who suppress the truth, bec
 
 Paul joins "invisible" and "clearly seen" on purpose. God's "invisible things" are seen, not with the eye in the way a face is seen, but "understood through the things that have been made." Two of them are named: "his eternal power and divinity."
 
-What people did with this knowledge was to trade the "imperishable God" for images of perishable things (1:23), the very thing Deuteronomy 4:15-19 forbade. And God's response is "wrath," revealed from heaven (1:18). The anger is directed at people who "suppress the truth," not at ignorance.
+What people did with this knowledge was to trade the "imperishable God" for images of perishable things (1:23), the very thing Deuteronomy 4:15-19 forbade. And God's response is "wrath," revealed from heaven (1:18). The anger is directed at people who "suppress the truth," not at ignorance. Two verses on, Paul says they "exchanged the truth of God for the lie" (1:25).
 
 ### Romans 11:33-36
 tags: wise, knows, beyond, needs
@@ -814,7 +817,7 @@ Jeremiah contrasts the idols of the nations, made by craftsmen and unable to spe
 > 12 He made the earth by his power, he established the world by his wisdom, and by his understanding he stretched out the heavens.
 > 13 When he utters his voice there is a roar of waters in the heavens, and he makes the mists rise from the ends of the earth. He makes lightning for the rain, and he brings out the wind from his storehouses.
 
-Verse 10 gives three names in a row: "the true God," "the living God," "the everlasting King." Each is set against the idols, which are false ("a lie," 10:14), dead ("there is no breath in them," 10:14), and passing ("they will perish," 10:11, 15). Verse 11 alone is written in Aramaic, not Hebrew, and it is a message that Israel is "to say to them."
+Verse 10 gives three names in a row: "the true God," "the living God," "the everlasting King." Each is set against the idols, which are false ("a lie," 10:14), dead ("there is no breath in them," 10:14), and passing ("they will perish," 10:11, 15). Verse 11 alone is written in Aramaic, not Hebrew, and it is a message that Israel is "to say to them." In Hebrew "the true God" is the word "God" with the noun "truth" set after it, the same shape as "God of truth" in Psalm 31:5 and in 2 Chronicles 15:3, where Israel was long "without the true God."
 
 The chapter begins, "There is none like you, Yahweh; you are great, and your name is great in might" (10:6). Power, wisdom and understanding are named as the means of creation (10:12), as in Proverbs 3:19.
 
@@ -1027,7 +1030,7 @@ The writer says that when God made his promise to Abraham he swore by himself, s
 
 The two unchangeable things are God's promise and God's oath (6:13-17). Either one would be enough; God gave both so that people could be sure. The oath is sworn "by himself" (6:13), as in Genesis 22:16.
 
-"It is impossible for God to lie" is one of the few times Scripture says something is impossible for God. Beside "all things are possible with God" (Mark 10:27), it shows that what God cannot do is what is against his own nature. The hope it gives is called "an anchor of the soul" (6:19).
+"It is impossible for God to lie" is one of the few times Scripture says something is impossible for God. Beside "all things are possible with God" (Mark 10:27), it shows that what God cannot do is what is against his own nature. The hope it gives is called "an anchor of the soul" (6:19). God swears in the same way in Psalm 89:35: "Once I have sworn by my holiness: I will not lie to David."
 
 ### Titus 1:1-3
 tags: true, eternal, savior
@@ -1051,7 +1054,7 @@ Jesus lifts his eyes to heaven and prays that the Father glorify the Son, and sa
 
 Jesus calls the Father "the only true God." The word "true" here means real and genuine, as against what only claims the name. It is the word of 1 Thessalonians 1:9, "to serve a living and true God."
 
-Eternal life is defined as knowing this God, and knowing "Jesus Christ whom you sent." The verse does not set the two side by side as two Gods; it names the one true God and the one he sent. 1 John 5:20 ends, "This is the true God and eternal life," after naming both "the true one" and "his Son, Jesus Christ"; the Greek leaves open which one "this" points back to.
+Eternal life is defined as knowing this God, and knowing "Jesus Christ whom you sent." The verse does not set the two side by side as two Gods; it names the one true God and the one he sent. 1 John 5:20 ends, "This is the true God and eternal life," after naming both "the true one" and "his Son, Jesus Christ"; the Greek leaves open which one "this" points back to. Later in the same prayer Jesus says to the Father, "your word is truth" (17:17).
 
 ### Romans 3:1-8
 tags: true, faithful, righteous
@@ -1064,6 +1067,76 @@ Paul asks whether the unfaithfulness of some Jews cancels God's faithfulness, an
 The question is whether God can be counted on when his people are not. Paul's answer puts God's truth against the whole human race: "though every human being is a liar." The faithfulness of God does not depend on the faithfulness of those he made promises to.
 
 The quotation is from Psalm 51:4, where David, confessing his sin with Bathsheba, says God is right when he speaks and blameless when he judges. Paul then asks whether God is unrighteous to bring wrath, and answers that if he were, "how would God judge the world?" (3:5-6).
+
+### John 3:31-36
+tags: true, son, spirit
+John says that the one who comes from heaven testifies to what he has seen and heard, and whoever receives his testimony has set his seal to this, that God is true, because the one God sent speaks the words of God.
+
+These lines close the chapter of John 3:16, and they turn on testimony. The one from above tells what he has seen and heard, "and no one receives his testimony" (3:32). Whoever does receive it "set his seal to this: that God is true" (3:33), the verb for putting one's seal to something to confirm it. To believe the one God sent is to agree that God tells the truth, "for the one whom God sent speaks the words of God" (3:34).
+
+John's first letter says it from the other side: "the one who does not believe God has made him a liar, because he has not believed in the testimony that God has testified concerning his Son" (1 John 5:10; compare 1:10). Jesus says of the Father, "the one who sent me is true" (John 7:28, with the word of 17:3; 8:26, with the word of 3:33), and of the one who seeks the glory of the one who sent him, that he "is true, and there is no unrighteousness in him" (7:18). Against this he sets the devil, in whom "there is no truth," for "he is a liar and the father of it" (8:44).
+
+### 1 John 5:18-21
+tags: true, son, life
+John ends his letter: the Son of God has come and given us understanding to know the true one, and we are in the true one, in his Son Jesus Christ; "This is the true God and eternal life"; guard yourselves from idols.
+
+The letter's last word about God is "true," three times in one verse: "the true one," "in the true one," "the true God" (5:20). It is the Greek word for what is real and genuine, as in "the only true God" (John 17:3). The next line sets it against idols: "Little children, guard yourselves from idols" (5:21), as Jeremiah set "the true God" against the idols (Jeremiah 10:10-15), and as Paul speaks of turning "to God from idols, to serve a living and true God" (1 Thessalonians 1:9).
+
+"This" can point back to "his Son, Jesus Christ," the name just said, or to "the true one" before it; the Greek allows both. Either way, to be "in his Son" is to be "in the true one," and the true God is named with eternal life, as in 5:11: "God gave us eternal life, and this life is in his Son."
+
+### Psalms 31:1-6
+tags: true, refuge, rock, savior
+key: 5-6
+David asks Yahweh to be his rock and stronghold, and says, "Into your hand I entrust my spirit; you have ransomed me, Yahweh, God of truth," and turns from those who hold to empty vapors to trust in Yahweh.
+
+> 5 Into your hand I entrust my spirit; you have ransomed me, Yahweh, God of truth.
+> 6 I hate those who hold to empty vapors, but as for me, I trust in Yahweh.
+
+The psalm is a prayer under attack: "be a rock of refuge for me" (31:2), "you are my crag and my stronghold" (31:3). Verse 5 hands everything over, and it ends with the name "God of truth," set against the "empty vapors" that others hold to (31:6). Jesus takes up the first words of 31:5 as he dies (Luke 23:46).
+
+"God of truth" has the same Hebrew shape as "the true God" in Jeremiah 10:10. The psalms say that the truth of Yahweh is forever (Psalm 117:2) and that he keeps truth forever (Psalm 146:6), and they call his law, his commandments and the sum of his word "truth" (Psalm 119:142, 151, 160). David prays, "you are God, and your words are truth" (2 Samuel 7:28).
+
+### Isaiah 65:16
+tags: true
+Yahweh says that in the days to come whoever blesses himself in the land will bless himself by the God of amen, and whoever swears will swear by the God of amen, because the former troubles are forgotten.
+
+> 16 so that whoever blesses himself in the land will bless himself by the God of amen, and whoever swears in the land will swear by the God of amen, because the former troubles are forgotten and because they are hidden from my eyes.
+
+"Amen" is the word a people says to confirm what has been spoken: "and all the people will answer and say, Amen" (Deuteronomy 27:15). It is from the root of being firm and sure, the root of the Hebrew words for "faithful" and "truth." Here God himself is named by it, twice: "the God of amen," the God whose word is sure. The promise of "new heavens and a new earth" follows at once (65:17).
+
+Revelation gives the word to the Son as a name, "the Amen, the faithful and true witness" (Revelation 3:14), and Paul says that all God's promises have their "Yes" in Christ, "therefore also through him the Amen to God" (2 Corinthians 1:20).
+
+### Revelation 3:14
+tags: true, son, faithful
+The message to the church in Laodicea opens with the names of the one who speaks: the Amen, the faithful and true witness, the beginning of the creation of God.
+
+> 14 And to the angel of the church in Laodicea write: This is what the Amen says, the faithful and true witness, the beginning of the creation of God.
+
+Each of the seven messages opens with names of the one speaking, and here he takes the word that Isaiah made a name of God, "the God of amen" (Isaiah 65:16), and calls himself "the Amen." "Faithful and true witness" is the pair the people of Judah used of Yahweh when they asked him to be "a true and faithful witness" against them (Jeremiah 42:5).
+
+The same book calls him "the holy one, the true one" (3:7), and the rider on the white horse is "called Faithful and True," and "his name is called the Word of God" (19:11, 13), the name John 1:1 gives to the one who "was God." The souls under the altar cry to "the Master, holy and true" (6:10). The last phrase, "the beginning of the creation of God," is not explained here; Colossians 1:18 also calls him "the beginning."
+
+### John 14:15-17
+tags: spirit, true, with, father
+key: 16-17
+On the night before he dies Jesus promises that the Father will give his disciples another advocate to be with them forever: the spirit of truth, which the world cannot receive, but which remains with them.
+
+> 16 And I will make a request of the Father, and he will give you another advocate, so that he may be with you forever,
+> 17 the spirit of truth, which the world cannot receive, because it does not see it or know it; you know it, because it remains with you and will be in you.
+
+"The spirit of truth" is named three times that night (14:17; 15:26; 16:13): the spirit "comes out from the Father" and "will testify about me" (15:26), and "will guide you in all the truth, for he will not speak from himself" (16:13), as Jesus speaks only what he has heard from the one who sent him (8:26).
+
+"Another advocate" implies a first. John's letter gives the same word to Jesus: "we have an advocate with the Father, Jesus Christ, the righteous one" (1 John 2:1). The letter also names "the spirit of truth and the spirit of error" (1 John 4:6), and says, "the spirit is the truth" (1 John 5:6, the linked entry that follows).
+
+### 1 John 5:6-8
+tags: linked, true, spirit
+Linked: God is spirit (John 4:24), and the spirit is the truth (1 John 5:6), so God is truth; no verse says it in those words, but Jeremiah 10:10, John 14:6 and 1 John 5:20 say it directly.
+
+No single verse says "God is truth." Both links are in John's writings and use the same Greek word for spirit, but not in the same way. In John 4:24, "God is spirit" has no article: "spirit" says what God is, as "love" and "light" do (1 John 4:8; 1:5). In 1 John 5:6, "the spirit" has the article and is someone who acts: "the spirit is the one that testifies" about Jesus, beside the water and the blood (5:6-8). "The truth" has the article too: the verse does not say only that the spirit is true, but that it is the truth.
+
+So the chain holds only if the spirit who testifies is God, and 1 John 5:6 does not say that in so many words. John comes close: in the same breath as "God is spirit," Jesus says that God must be worshiped "in spirit and truth" (John 4:23-24); the letter speaks of "the spirit of God" (1 John 4:2) and "the spirit of truth" (4:6); and the spirit of truth "comes out from the Father" (John 15:26). Peter treats lying to the holy spirit as lying to God (Acts 5:3-4).
+
+What the chain reaches, other verses state, and they rank above it: "Yahweh is the true God" (Jeremiah 10:10), "God of truth" (Psalm 31:5), the Son's "I am the way and the truth and the life" (John 14:6), and "This is the true God and eternal life" (1 John 5:20). The noun "truth" is said of the Son (John 14:6), of the spirit (1 John 5:6) and of God's word (John 17:17; Psalm 119:160); of God himself Scripture says "true" and "God of truth."
 
 ### Psalms 50:7-15
 tags: needs, creator, merciful
@@ -1241,6 +1314,21 @@ Peter reminds his readers that with the Lord one day is like a thousand years an
 Scoffers were asking, "Where is the promise of his coming?" (3:4). Peter answers with two things God is. He is not measured by time: Psalm 90:4 is taken up and turned both ways. And what looks like delay is patience.
 
 The reason for the patience is what God wants: "not wanting any to perish, but all to come to repentance" (3:9). The next verse says the day will still come "like a thief" (3:10).
+
+### 1 Corinthians 13:4-7
+tags: linked, love, patient, good, merciful
+Linked: God is love (1 John 4:8), and love is patient, kind and does not count wrong (1 Corinthians 13:4-5); Scripture says each of these of God, in words from the same Greek roots (2 Peter 3:9; Luke 6:35; 2 Corinthians 5:19).
+
+> 4 Love is patient, love is kind, love is not jealous; it does not boast, it is not puffed up;
+> 5 it does not act shamefully, it does not seek its own, it is not provoked, it does not count the wrong;
+> 6 it does not rejoice at unrighteousness, but rejoices with the truth;
+> 7 it bears all things, believes all things, hopes all things, endures all things.
+
+Paul writes to a church proud of its gifts (chapters 12 and 14), and these verses say what love does among people. He is not describing God here, and he is a different writer from John. But the word is the one in "God is love" (1 John 4:8), and John ties the two loves himself: "if God loved us in this way, we ourselves also ought to love one another" (1 John 4:11).
+
+Three of Paul's words for love are said of God elsewhere, in the same Greek words or their roots. Love "is patient" (13:4), and "the Lord ... is patient toward you" (2 Peter 3:9), the same verb. Love "is kind" (13:4), a verb made from the word in "he himself is kind to the ungrateful and evil" (Luke 6:35), and Paul uses the nouns of both words for God's "kindness" and "patience" (Romans 2:4). Love "does not count the wrong" (13:5), and God was in Christ "reconciling the world to himself, not counting their trespasses against them" (2 Corinthians 5:19), the same verb as "blessed is the man whose sin the Lord will not count" (Romans 4:8, from Psalm 32:2).
+
+The chain is drawn only where the word and its sense are the same. "Love is not jealous" (13:4) is not laid beside the jealous God of Exodus 20:5: Paul uses this word for the rivalry among the Corinthians (3:3), and also for a good zeal (12:31), even "a jealousy of God" (2 Corinthians 11:2), so it does not carry one sense here that could be set against God's. The phrase "does not count the wrong" (13:5) can also be read "does not think evil"; the link to 2 Corinthians 5:19 holds on the first reading.
 
 ### Ezekiel 33:10-11
 tags: love, merciful, life
@@ -2078,7 +2166,7 @@ Those who have overcome sing the song of Moses and of the Lamb: great and wonder
 > 3 And they sing the song of Moses, the servant of God, and the song of the Lamb, saying, "Great and wonderful are your works, Lord God the Almighty; righteous and true are your ways, King of the ages.
 > 4 Who will not fear, Lord, and glorify your name? For you alone are holy; for all the nations will come and worship before you, for your righteous acts have been revealed."
 
-The song joins Moses' song by the sea (Exodus 15:11) with the Lamb. "You alone are holy" uses a Greek word for holiness that means devout and right, and it is said of God alone. Many copies read "King of the nations" in 15:3.
+The song joins Moses' song by the sea (Exodus 15:11) with the Lamb. "You alone are holy" uses a Greek word for holiness that means devout and right, and it is said of God alone. Many copies read "King of the nations" in 15:3. The altar answers in the next chapter, "Yes, Lord God the Almighty, true and righteous are your judgments" (16:7), and the crowd in heaven says the same (19:2).
 
 ### Zephaniah 3:1-5
 tags: righteous, judge, faithful
@@ -2703,10 +2791,12 @@ Ezekiel's book ends with the measurements of the restored city and its name from
 The book had shown the glory of Yahweh leaving the temple (Ezekiel 10:18-19; 11:23). It ends with a city named for his presence. Isaiah gives a child the name Immanuel, "God is with us" (Isaiah 7:14; 8:10), and Matthew 1:23 says it of Jesus.
 
 ## What Scripture says
-Scripture says that God is love (1 John 4:8), light (1 John 1:5) and spirit (John 4:24), a consuming fire and a jealous God (Deuteronomy 4:24), and "your life" (Deuteronomy 30:20). He calls out his own name as compassionate and gracious, slow to anger, abounding in faithful love and truth, forgiving, yet not holding the guilty innocent (Exodus 34:6-7), repeated again and again (Psalm 103:8). He says, "I am Yahweh" (Exodus 6:2), "I am he" (Isaiah 43:10), "the first and the last" (Isaiah 44:6), "the Alpha and the Omega" (Revelation 21:6), and swears by his own life (Deuteronomy 32:40).
+Scripture says that God is love (1 John 4:8), light (1 John 1:5) and spirit (John 4:24), a consuming fire and a jealous God (Deuteronomy 4:24), and "your life" (Deuteronomy 30:20). He is the true God (Jeremiah 10:10), the God of truth (Psalm 31:5), who cannot lie (Hebrews 6:18), and the Son says, "I am the truth" (John 14:6). He calls out his own name as compassionate and gracious, slow to anger, abounding in faithful love and truth, yet not holding the guilty innocent (Exodus 34:6-7). He says, "I am Yahweh" (Exodus 6:2), "I am he" (Isaiah 43:10) and "the first and the last" (Isaiah 44:6).
 
-Around these, Scripture says he is one (Deuteronomy 6:4), holy (Isaiah 6:3), from everlasting to everlasting (Psalm 90:2), unchanging (Malachi 3:6), unable to lie (Hebrews 6:18), knowing every heart (Psalm 139:1-6), filling heaven and earth (Jeremiah 23:24), able to do anything (Mark 10:27), needing nothing (Acts 17:25), and unseen (1 Timothy 6:16). Toward his world he is creator, king, judge, father, shepherd, rock and refuge, near to the brokenhearted (Psalm 34:18), good to all (Psalm 145:9), kind to the ungrateful (Luke 6:35). The unseen God is made known in the Son, his image (Colossians 1:15; John 14:9).
+He is also one (Deuteronomy 6:4), holy (Isaiah 6:3), everlasting (Psalm 90:2), unchanging (Malachi 3:6), knowing every heart (Psalm 139:1-6), filling heaven and earth (Jeremiah 23:24), able to do anything (Mark 10:27), and unseen (1 Timothy 6:16). Toward his world he is creator, king, judge, father, shepherd, rock and refuge. The unseen God is known in the Son, his image (Colossians 1:15; John 14:9).
 
-Scripture gives its own tests: to know him is to know one who does faithful love, justice and righteousness (Jeremiah 9:24); whoever does not love has not known God (1 John 4:8).
+Two linked entries join verses as chains: God is spirit and the spirit is the truth (John 4:24; 1 John 5:6), said outright in Jeremiah 10:10 and 1 John 5:20; and the love that God is, Paul calls patient and kind (1 Corinthians 13:4), as Scripture calls God (2 Peter 3:9; Luke 6:35).
 
-The tensions remain. God is not a man that he should regret, and in the same chapter he regrets (1 Samuel 15:11, 29, 35); Joel and Jonah count changing his mind about harm as part of his name. No one has seen God, and the elders, Jacob, Moses and Isaiah saw him (Exodus 24:10; Genesis 32:30; Numbers 12:8; Isaiah 6:1). He is light, and he creates darkness and evil (Isaiah 45:7). He tempts no one, and he tests Abraham, sends a lying spirit and incites David (Genesis 22:1; 1 Kings 22:22; 2 Samuel 24:1). He is love, and he hates (Malachi 1:3; Psalm 5:5). He fills heaven and earth, and hides his face (Psalm 10:1). He visits the fathers' guilt on children, and each soul bears its own (Exodus 20:5; Ezekiel 18:20). He knows all, and says, "now I know" (Genesis 22:12). The Son and the Father are one, and the Father is greater and alone knows the hour (John 10:30; 14:28; Mark 13:32). Scripture keeps both sides without explaining every join.
+Scripture's own tests: to know him is to know one who does faithful love, justice and righteousness (Jeremiah 9:24); whoever does not love has not known God (1 John 4:8).
+
+Tensions remain. God is not a man that he should regret, and in the same chapter he regrets (1 Samuel 15:11, 29, 35); Joel and Jonah count his relenting as part of his name. No one has seen God, and Jacob and Isaiah saw him (Genesis 32:30; Isaiah 6:1). He is light, and he creates darkness and evil (Isaiah 45:7). He tempts no one and cannot lie, and he tests Abraham, sends a lying spirit and incites David (Genesis 22:1; 1 Kings 22:22; 2 Samuel 24:1). He is love, and he hates (Malachi 1:3; Psalm 5:5). He visits the fathers' guilt on children, and each soul bears its own (Exodus 20:5; Ezekiel 18:20). He knows all, and says, "now I know" (Genesis 22:12). The Son and the Father are one, and the Father is greater (John 10:30; 14:28). Scripture keeps both sides without explaining every join.
