@@ -1089,6 +1089,17 @@ def covered(path):
             if at:
                 b, c, a, z = at
                 entries.setdefault((b["name"], c), set()).update(range(a, z + 1))
+    for g in groups.values():   # "(43:25)" inside an entry means the entry's own book
+        for e in g:
+            at = resolve(e["ref"], False)
+            if not at:
+                continue
+            for para in e["paras"]:
+                for m in re.finditer(r"(?<![\d:])(\d+):(\d+)(?:-(\d+))?", para):
+                    if re.search(r"(%s|Psalm) $" % NAMES, para[max(0, m.start() - 30):m.start()]):
+                        continue
+                    a = int(m.group(2))
+                    named.setdefault((at[0]["name"], int(m.group(1))), set()).update(range(a, int(m.group(3) or a) + 1))
     for m in PROSE_REF.finditer(open(path, encoding="utf-8").read()):
         book = "Psalms" if m.group(1) == "Psalm" else m.group(1)
         a = int(m.group(3))

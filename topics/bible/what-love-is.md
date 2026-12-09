@@ -2,7 +2,7 @@
 title: What love is
 question: What does Scripture say love is? | What does Scripture say love does and does not do?
 tags: god = God's love; neighbor = Love for others; forGod = Love for God; enemy = Love for enemies; marriage = Love between husband and wife; false = What looks like love but is not
-searched: love, the one who loves, desire and setting the heart on, friend and neighbor, faithful love and loyalty, compassion and pity, cling, cover and hate in the Hebrew; both Greek verbs for love and their nouns, brotherly love, love of strangers, of money, of self and of pleasure, compassion, mercy, kindness, patience, gentleness, friend, kiss and hate in the Greek; then the stories where those words are missing or carry less than the story (Ruth and Naomi, Jonathan and David, Judah and Benjamin, the mother before Solomon, David sparing Saul, Elisha feeding the raiders, the Samaritan, the father of the son who came home, the washing of feet, the woman at the Pharisee's table, Judas's kiss); then the theme index of all 1,189 chapters (love, friendship, compassion, kindness, loyalty, mercy, love of enemies, self-sacrifice, forgiveness, hatred, jealousy, lust)
+searched: love, the one who loves, desire and setting the heart on, friend and neighbor, faithful love and loyalty, compassion and pity, cling, cover and hate in the Hebrew; both Greek verbs for love and their nouns, brotherly love, love of strangers, of money, of self and of pleasure, compassion, mercy, kindness, patience, gentleness, friend, kiss and hate in the Greek; then the stories where those words are missing or carry less than the story (Ruth and Naomi, Jonathan and David, Judah and Benjamin, the mother before Solomon, David sparing Saul, Elisha feeding the raiders, the Samaritan, the father of the son who came home, the washing of feet, the woman at the Pharisee's table, Judas's kiss); then the theme index of all 1,189 chapters (love, friendship, compassion, kindness, loyalty, mercy, love of enemies, self-sacrifice, forgiveness, hatred, jealousy, lust); then, in a second check, each repeated phrase to all its places (love your neighbor as yourself, love Yahweh with all your heart, those who love him, compassionate and gracious and abounding in faithful love, his faithful love is forever, my beloved Son), love for God's law, the other gods called lovers, and Jesus' compassion
 ---
 The best-known list is in 1 Corinthians 13: love is patient and kind, and does not envy, brag or seek its own. Gentle is not on that list; it stands beside love in Galatians 5:22-23 and Ephesians 4:2. This study gathers what the rest of Scripture says love is, found in the Hebrew and Greek: God's love for his people and for the world, love for God, love for neighbor, stranger, friend and enemy, and love between husband and wife. It also gathers what Scripture calls love but shows to be something else, and the passages that pull against the simple picture: love and hate side by side, love commanded, love that disciplines, and love that can grow cold.
 
@@ -21,7 +21,7 @@ The list has fifteen items. Love is patient and kind. It is not jealous, does no
 
 The chapter stands between Paul's chapters on spiritual gifts (chapters 12 and 14). Several of the "nots" are what he had already found among them: "puffed up" is his word for them (4:6, 18-19; 5:2; 8:1), he named their jealousy and strife (3:3), and he had told them, "Let no one seek his own, but that of the other" (10:24). In Greek every item is a verb: love is described by what it does and does not do.
 
-The frame matters as much as the list. Even prophecy, all knowledge, faith that moves mountains, giving away everything and handing over one's body are worth nothing without love (13:1-3). So love is not the same as generous or costly acts; they can be done without it. Prophecy and knowledge are partial and will end, but love does not (13:8-10), and of the three that remain it is the greatest (13:13). The next line is "Pursue love" (14:1).
+The frame matters as much as the list. Even prophecy, all knowledge, faith that moves mountains, giving away everything and handing over one's body are worth nothing without love (13:1-3). So love is not the same as generous or costly acts; they can be done without it. Prophecy and knowledge are partial and will end, but love does not (13:8-10), and of the three that remain it is the greatest (13:13). The next line is "Pursue love" (14:1). Faith, hope and love stand together in other letters too (1 Thessalonians 1:3; 5:8; Colossians 1:4-5), and near the end of this one Paul writes, "Let all that you do be done in love" (1 Corinthians 16:14).
 
 ### 1 John 4:7-12
 tags: god, neighbor
@@ -38,6 +38,14 @@ John says again that God is love, that there is no fear in love and complete lov
 Three more things are said of love here. First, it has no fear in it. The fear John means is fear of the day of judgment, "because fear has punishment" (4:17-18). Love "made complete" gives boldness before God instead. Second, love is an answer: "We ourselves love, because he himself first loved us" (4:19).
 
 Third, love for God cannot be separated from love for people. "The one who does not love his brother, whom he has seen, cannot love God, whom he has not seen" (4:20). John calls the man who claims one without the other a liar, and he gives it as a single commandment: "the one who loves God should love his brother also" (4:21).
+
+### 1 John 3:1-2
+tags: god
+John tells believers to see what kind of love the Father has given them, that they should be called children of God, and they are; and he says that when he is revealed they will be like him.
+
+Love here is a gift, and what it gives is a name and a family: "so that we should be called children of God, and we are" (3:1). God's love does not stay a feeling toward people; it makes them his children. The world does not know them for the same reason that it did not know him.
+
+The love also has a future. "What we will be has not yet been revealed," but "we will be like him, because we will see him just as he is" (3:2). The next line draws the duty from it: everyone who has this hope "purifies himself" (3:3). Later in the chapter John says how love was known: "that one laid down his life for us" (3:16).
 
 ### 1 John 3:16-18
 tags: neighbor
@@ -63,11 +71,13 @@ The love runs in a chain: "Just as the Father has loved me, I also have loved yo
 
 Love here is joined to obedience on both sides: "If you keep my commandments, you will remain in my love, just as I have kept my Father's commandments and remain in his love" (15:10). It is also open-handed: love turns slaves into friends by telling them what the master knows (15:15), and it starts with the one who loves: "You did not choose me, but I chose you" (15:16).
 
+The same measure is in the good shepherd, who "lays down his life for the sheep": "For this reason the Father loves me, because I lay down my life" (John 10:11, 17). And God calls Abraham "the one who loves me," a word that also means a friend (Isaiah 41:8; 2 Chronicles 20:7); James says he "was called a friend of God" (James 2:23).
+
 ### John 3:16-17
 tags: god
-Jesus tells Nicodemus that God loved the world in this way, that he gave the only Son so that everyone who believes in him might not perish but have eternal life, and that he sent the Son to save the world, not to judge it.
+Jesus tells Nicodemus that God loved the world in this way (or "so much") that he gave the only Son, so that everyone who believes in him might not perish but have eternal life, and sent him to save the world.
 
-What God loved was "the world," the word John uses for what does not know God and lies in the evil one (John 1:10; 1 John 5:19). God's love here is not a reward for being lovable. Its measure is what was given, "the only Son," and its aim is that people "might not perish" (3:16) and that "the world might be saved" (3:17).
+The Greek word for "in this way" can also mean "so much"; either way the next words say what the love did: it gave. What God loved was "the world," the word John uses for what does not know God and lies in the evil one (John 1:10; 1 John 5:19). God's love here is not a reward for being lovable. Its measure is what was given, "the only Son," and its aim is that people "might not perish" (3:16) and that "the world might be saved" (3:17).
 
 The same passage shows the other side of the same verb: "human beings loved the darkness rather than the light, for their works were evil" (3:19). God loves the world in order to save it; 1 John 2:15 forbids loving the world in the way that wants what it offers (Challenges).
 
@@ -122,7 +132,7 @@ Asked which commandment in the law is great, Jesus answers: love the Lord your G
 
 The question came from a lawyer "testing him" (22:35). Jesus answers with two verses from different books, Deuteronomy 6:5 and Leviticus 19:18, and says the second is "like" the first. Love is not set beside the law as something extra; the law and the prophets hang on it.
 
-In Mark's account the scribe answers that loving God with all the heart and the neighbor as oneself "is more than all the burnt offerings and sacrifices," and Jesus tells him, "You are not far from the kingdom of God" (Mark 12:33-34).
+Mark gives the same two commands (Mark 12:28-31). In his account the scribe answers that loving God with all the heart and the neighbor as oneself "is more than all the burnt offerings and sacrifices," and Jesus tells him, "You are not far from the kingdom of God" (Mark 12:33-34).
 
 ### Deuteronomy 6:4-9
 tags: forGod
@@ -134,9 +144,9 @@ Moses tells Israel that Yahweh their God is one, that they must love him with al
 > 6 And these words that I am commanding you today are to be on your heart.
 > 7 And you are to teach them carefully to your children and talk about them when you sit in your house and when you walk on the road, and when you lie down and when you get up.
 
-This is the command Jesus calls the first (Matthew 22:37-38). Love for God is commanded, and it is total: "all" is said three times. The first line can also be read "Yahweh is our God, Yahweh alone"; either way the love asked for is undivided.
+This is the command Jesus calls the first (Matthew 22:37-38; Mark 12:29-30; Luke 10:27). Love for God is commanded, and it is total: "all" is said three times. The first line can also be read "Yahweh is our God, Yahweh alone"; either way the love asked for is undivided.
 
-It is not only a feeling. It is kept "on your heart," taught to children, and talked about all day (6:6-9). Elsewhere in Deuteronomy loving Yahweh goes with fearing him, walking in his ways, keeping his commandments, listening to his voice and clinging to him (10:12-13, 20; 13:4; 30:16, 20).
+It is not only a feeling. It is kept "on your heart," taught to children, and talked about all day (6:6-9). Elsewhere in Deuteronomy loving Yahweh goes with fearing him, walking in his ways, keeping his commandments, listening to his voice and clinging to him (10:12-13, 20; 13:4; 30:16, 20). Deuteronomy repeats the command to love him (11:1, 13, 22; 19:9), Joshua presses it on the tribes (Joshua 22:5; 23:11), and of one king it is said that he turned to Yahweh "with all his heart and with all his soul and with all his strength" (2 Kings 23:25).
 
 ### Leviticus 19:17-18
 tags: neighbor
@@ -144,7 +154,7 @@ In a chapter of laws for a holy people, Yahweh forbids hating a brother in the h
 
 The command to love the neighbor is the end of a sentence about being wronged. Before it come "You must not take vengeance, and you must not hold a grudge" (19:18). So love here is first what a person does with an injury: he does not pay it back and he does not keep it.
 
-It is not silence. The verse before says, "You must not hate your brother in your heart. You are certainly to rebuke your fellow" (19:17). Hate kept hidden is set against an open rebuke, and the rebuke belongs to love (compare Proverbs 27:5). The measure, "as yourself," takes for granted that people care for themselves; Ephesians 5:28-29 uses the same measure. It is quoted in Matthew 22:39, Romans 13:9, Galatians 5:14 and James 2:8.
+It is not silence. The verse before says, "You must not hate your brother in your heart. You are certainly to rebuke your fellow" (19:17). Hate kept hidden is set against an open rebuke, and the rebuke belongs to love (compare Proverbs 27:5). The measure, "as yourself," takes for granted that people care for themselves; Ephesians 5:28-29 uses the same measure. It is quoted in Matthew 5:43; 19:19; 22:39; Mark 12:31, 33; Luke 10:27; Romans 13:9; Galatians 5:14 and James 2:8, more than any other verse of the Law.
 
 ### Leviticus 19:33-34
 tags: neighbor
@@ -196,7 +206,7 @@ Jesus tells his hearers to love their enemies, do good to those who hate them, b
 > 35 But love your enemies, and do good, and lend, expecting nothing in return; and your reward will be great, and you will be sons of the Most High, because he himself is kind to the ungrateful and evil.
 > 36 Be compassionate, just as your Father is compassionate.
 
-Luke spells out what enemy love does: "do good to those who hate you, bless those who curse you, pray for those who mistreat you" (6:27-28), offer the other cheek, give to everyone who asks (6:29-30). Every item is a deed toward someone who gives nothing back.
+Luke spells out what enemy love does: "do good to those who hate you, bless those who curse you, pray for those who mistreat you" (6:27-28), offer the other cheek, give to everyone who asks (6:29-30). Every item is a deed toward someone who gives nothing back. Jesus gives the same rule for a feast: invite the poor, the crippled, the lame and the blind, "because they cannot repay you" (Luke 14:12-14).
 
 The reason is God's own character. He "is kind to the ungrateful and evil" (6:35), and "kind" here is from the same Greek root as "love is kind" in 1 Corinthians 13:4. Those who love this way "will be sons of the Most High" (6:35).
 
@@ -288,7 +298,7 @@ Paul tells God's chosen people, holy and loved, to put on compassion, kindness, 
 
 The picture is of clothes. The readers are "loved" before they are told to love (3:12). Love is put on last, "over all these," and it is what ties the rest together. "Completeness" is from the same root as "complete love" in 1 John 4:18.
 
-The list beside love is the one of Galatians 5:22-23 and Ephesians 4:2 again: kindness, gentleness, patience. Love also bears with others and forgives, and the pattern for forgiving is the Lord's (3:13).
+The list beside love is the one of Galatians 5:22-23 and Ephesians 4:2 again: kindness, gentleness, patience. Love also bears with others and forgives, and the pattern for forgiving is the Lord's (3:13). Peter's list climbs the same way, from faith through godliness and brotherly love, and ends in love (2 Peter 1:5-7).
 
 ### Ephesians 5:1-2
 tags: god, neighbor
@@ -431,6 +441,8 @@ God's love here gives no reason outside itself. Israel was not chosen for its si
 
 The same passage sets love and faithfulness together, God keeping "the covenant and the faithful love" (7:9), and goes straight on to say that he repays "those who hate him" (7:10). The same chapter commands Israel to show the nations of the land no mercy (7:2); that is under Challenges.
 
+"Those who love him" is the phrase of the commandments themselves, "showing faithful love to thousands of those who love me" (Exodus 20:6; Deuteronomy 5:10). It returns in prayer (Nehemiah 1:5; Daniel 9:4) and in the New Testament's promises to "those who love God" (Romans 8:28; 1 Corinthians 2:9; James 1:12; 2:5). Moses gives the same reason for the choosing of the fathers: "because he loved your fathers, he chose their offspring after them" (Deuteronomy 4:37).
+
 ### Deuteronomy 10:12-19
 tags: god, forGod, neighbor
 key: 14-19
@@ -468,7 +480,7 @@ Yahweh says that when Israel was a boy he loved him and called his son out of Eg
 
 God's love is pictured as a parent with a small child: teaching him to walk, holding him up, bending down to feed him. The love comes first and is not returned (11:2-3): "they did not know that I healed them."
 
-"Drew" is the verb of Jeremiah 31:3, "I have drawn you with faithful love." The cords are "of a human being," and he was to them "like those who lift the yoke from their jaws."
+"Drew" is the verb of Jeremiah 31:3, "I have drawn you with faithful love." The cords are "of a human being," and he was to them "like those who lift the yoke from their jaws." Jesus says the same over Jerusalem: "How often I wanted to gather your children together, as a hen gathers her chicks under her wings, and you were not willing" (Matthew 23:37; Luke 13:34).
 
 ### Hosea 11:8-9
 tags: god
@@ -478,6 +490,8 @@ After saying Israel deserves to be given up, Yahweh cries out, "How can I give y
 > 9 I will not carry out my burning anger; I will not again destroy Ephraim; for I am God and not a man, the Holy One in your midst, and I will not come into the city.
 
 Admah and Zeboiim are cities that Yahweh "overturned" with Sodom and Gomorrah (Deuteronomy 29:23). Here the same verb is turned on God himself: instead of Ephraim being overturned, "my heart is overturned within me." "Stirred" is the word for Joseph's compassion for his brother (Genesis 43:30) and the mother's for her child before Solomon (1 Kings 3:26).
+
+Jeremiah hears the same of the same people: "Is Ephraim a dear son to me, a child of delight? ... therefore my insides are in turmoil for him; I will surely have compassion on him" (Jeremiah 31:20).
 
 The reason he gives is not Israel's worth but his own nature: "for I am God and not a man." The chapter does not cancel judgment (11:5-7), and Hosea 9:15 says the opposite (Challenges); here his compassion turns away his burning anger (11:9).
 
@@ -502,7 +516,7 @@ When Zion says Yahweh has abandoned and forgotten her, Yahweh asks whether a wom
 > 15 Can a woman forget her nursing child, so as to have no compassion on the son of her womb? Even these may forget, but I will not forget you.
 > 16 Look, I have engraved you on the palms of my hands; your walls are continually before me.
 
-God's love is compared to a mother's, and said to be stronger, since even a mother may forget. In Hebrew the verb "have compassion" is close kin to the word for womb. The love answers a complaint: Zion feels abandoned, and God does not argue with the feeling but answers it with a promise.
+God's love is compared to a mother's, and said to be stronger, since even a mother may forget. In Hebrew the verb "have compassion" is close kin to the word for womb. The love answers a complaint: Zion feels abandoned, and God does not argue with the feeling but answers it with a promise. Later the picture returns: "As one whom his mother comforts, so I will comfort you" (Isaiah 66:13).
 
 ### Isaiah 54:7-10
 tags: god
@@ -527,11 +541,11 @@ The love is "everlasting," said to a people who will be gathered back (31:8), an
 
 ### Zephaniah 3:17
 tags: god
-Zephaniah tells Jerusalem that Yahweh her God is in her midst, a mighty one who saves, who will rejoice over her with gladness, be silent in his love, and exult over her with a shout of joy.
+Zephaniah tells Jerusalem that Yahweh her God is in her midst, a mighty one who saves, who will rejoice over her with gladness, be silent in his love (also read "quiet you with his love"), and exult over her with a shout of joy.
 
 > 17 Yahweh your God is in your midst, a mighty one who saves. He will rejoice over you with gladness; he will be silent in his love; he will exult over you with a shout of joy.
 
-God's love here is joy in the one he loves. Between two lines of loud rejoicing stands "he will be silent in his love." The text does not explain the silence. Just before, Zephaniah says, "Yahweh has taken away the judgments against you" (3:15).
+God's love here is joy in the one he loves. Between two lines of loud rejoicing stands "he will be silent in his love." The text does not explain the silence. The verb can also mean to make someone quiet, "he will quiet you in his love," though the Hebrew does not write "you." Just before, Zephaniah says, "Yahweh has taken away the judgments against you" (3:15).
 
 ### Psalms 103:8-18
 tags: god
@@ -545,7 +559,7 @@ David calls Yahweh compassionate and gracious, abounding in faithful love, who d
 > 12 As far as the east is from the west, so far has he removed our offenses from us.
 > 13 As a father has compassion on his children, so Yahweh has compassion on those who fear him.
 
-Verse 8 repeats God's own words about himself (Exodus 34:6). Love here is patience and forgiveness: not repaying, not keeping anger, putting offenses out of reach. Its picture is a father.
+Verse 8 repeats God's own words about himself (Exodus 34:6). Other psalms measure his faithful love by the heavens as verse 11 does (Psalms 36:5; 57:10; 108:4). Love here is patience and forgiveness: not repaying, not keeping anger, putting offenses out of reach. Its picture is a father.
 
 It knows its object: "he knows how we are formed; he remembers that we are dust" (103:14). Human life is grass, but "the faithful love of Yahweh is from everlasting to everlasting on those who fear him" (103:15-17), and the psalm names them as those who keep his covenant (103:18).
 
@@ -563,6 +577,8 @@ God's love is told here as a history. Creation (136:5-9), the way out of Egypt, 
 
 The psalm also counts as faithful love the striking of Egypt's firstborn and the killing of kings (136:10, 17-20). Love for his people is told here partly through acts against their enemies.
 
+The line is the song of Israel's great days. It is sung when the ark is brought to Jerusalem (1 Chronicles 16:34, 41), when the glory fills the temple (2 Chronicles 5:13; 7:3, 6), by singers who go out ahead of an army (2 Chronicles 20:21), when the second temple's foundation is laid (Ezra 3:11), and in the promise that it will be heard again in a ruined land (Jeremiah 33:11). It opens and closes other psalms (Psalms 100:5; 106:1; 107:1; 118:1-4, 29).
+
 ### Exodus 34:6-7
 tags: god
 Yahweh passes before Moses and proclaims his name: compassionate and gracious, slow to anger, abounding in faithful love and truth, keeping faithful love for thousands and forgiving, yet not holding the guilty innocent.
@@ -570,6 +586,8 @@ Yahweh passes before Moses and proclaims his name: compassionate and gracious, s
 This is God's own description of himself, given after the golden calf. He calls himself compassionate, gracious, slow to anger, abounding in faithful love and truth, keeping faithful love, forgiving guilt, offense and sin. It returns again and again (Psalm 103:8; 145:8; Jonah 4:2).
 
 In the same breath he "will certainly not hold the guilty innocent." Love and justice are given as one name, and the text does not set them against each other.
+
+No other description of God is repeated so often. Moses holds it up to God when he pleads for the people after the spies, "forgive ... according to the greatness of your faithful love," and Yahweh answers, "I have forgiven" (Numbers 14:18-20). It is prayed (Nehemiah 9:17, 31; Psalm 86:15), sung (Psalms 103:8; 111:4; 145:8), and preached as a call to come back "with all your heart": "tear your hearts and not your garments" (Joel 2:12-13; also 2 Chronicles 30:9). Jonah throws it back at God (Jonah 4:2), and Nahum keeps the other half, "slow to anger and great in power, and he will certainly not hold the guilty innocent" (Nahum 1:3). David asks for forgiveness on the same ground, "according to your faithful love" (Psalm 51:1), and James says, "the Lord is full of compassion and merciful" (James 5:11).
 
 ### Luke 15:11-32
 tags: god
@@ -595,7 +613,7 @@ The woman asks to be set as a seal on her beloved's heart, for love is strong as
 
 This is the Song's own statement of what love is. It is strong as death: it does not let go. It is exclusive, a seal on one heart, and its "jealousy" is the noun of the word in "a jealous God" (Deuteronomy 5:9). Floods cannot put it out, and money cannot buy it.
 
-"The flame of Yah" ends with the short form of God's name; it can also be read simply as "a mighty flame." Elsewhere the Song says love belongs both ways: "My beloved is mine, and I am his" (2:16), and "I am my beloved's, and his longing is for me" (7:10), with the word "longing" that is said of the woman in Genesis 3:16.
+"The flame of Yah" ends with the short form of God's name; it can also be read simply as "a mighty flame." Elsewhere the Song says "his banner over me was love" (2:4), and the woman searches the city at night for "the one my soul loves" (3:1-4). It also says love belongs both ways: "My beloved is mine, and I am his" (2:16), and "I am my beloved's, and his longing is for me" (7:10), with the word "longing" that is said of the woman in Genesis 3:16.
 
 ### Ephesians 5:25-33
 tags: marriage
@@ -610,7 +628,7 @@ Paul tells husbands to love their wives as Christ loved the church and gave hims
 
 A husband's love is given the measure of Christ's: he "gave himself up" (5:25), and he did it for her good (5:26-27). The second measure is the old one, "as yourself": a man feeds and cherishes his own body, and his wife is "one flesh" with him (5:31, quoting Genesis 2:24).
 
-"Cherishes" is the word Paul uses of a nursing mother warming her children (1 Thessalonians 2:7). The passage ends, "let each one of you love his wife as himself, and the wife is to respect her husband" (5:33). Colossians 3:19 says it more briefly: "Husbands, love your wives, and do not be bitter toward them."
+"Cherishes" is the word Paul uses of a nursing mother warming her children (1 Thessalonians 2:7). The passage ends, "let each one of you love his wife as himself, and the wife is to respect her husband" (5:33). Colossians 3:19 says it more briefly: "Husbands, love your wives, and do not be bitter toward them." Older women are to teach the young women "to love their husbands, to love their children" (Titus 2:4), with two words built on the other Greek verb for love.
 
 ### Hebrews 12:5-11
 tags: god
@@ -688,7 +706,7 @@ At a Pharisee's table a woman known as a sinner wets Jesus' feet with tears, wip
 > 46 You did not anoint my head with oil, but she has anointed my feet with perfume.
 > 47 For this reason I tell you, her sins, which are many, have been forgiven, because she loved much; but the one who is forgiven little loves little."
 
-Love is shown here in lavish acts, set against the host's cool welcome. Jesus first tells a story of two debtors who are both let off; the one let off more "will love him more" (7:41-43). So the love grows out of being forgiven.
+Love is shown here in lavish acts, set against the host's cool welcome. Jesus first tells a story of two debtors who are both let off; the one let off more "will love him more" (7:41-43). So the love grows out of being forgiven. Just before the meal, Jesus says he is called "a friend of tax collectors and sinners" (7:34).
 
 "Because she loved much" can be read as the reason she was forgiven or as the proof that she has been; the story before it and the line after it ("the one who is forgiven little loves little") put the forgiveness first. Jesus ends, "Your faith has saved you; go in peace" (7:50).
 
@@ -698,7 +716,7 @@ Micah says God has told people what is good: to do justice, to love loyalty, and
 
 > 8 He has told you, human, what is good; and what does Yahweh require of you but to do justice, and to love loyalty, and to walk humbly with your God?
 
-"Loyalty" is the word that, said of God, is "faithful love": the steady kindness owed to those one is bound to. What God asks of people is to love the very thing he is "abounding in" (Exodus 34:6). The verses before it refuse offerings, even a firstborn child, as a substitute (6:6-7).
+"Loyalty" is the word that, said of God, is "faithful love": the steady kindness owed to those one is bound to. What God asks of people is to love the very thing he is "abounding in" (Exodus 34:6). The verses before it refuse offerings, even a firstborn child, as a substitute (6:6-7). Micah ends his book with God himself: "he delights in faithful love" (Micah 7:18). Zechariah gives the same charge: "show loyalty and compassion each to his brother" (Zechariah 7:9).
 
 ### 1 Thessalonians 4:9-10
 tags: neighbor
@@ -713,7 +731,7 @@ Love is something God teaches, as Jesus said, "they will all be taught by God" (
 tags: enemy
 The law tells Israel that if they come upon an enemy's stray ox or donkey they must bring it back, and if the donkey of one who hates them is lying under its load they must help free it.
 
-The word "love" is not here, but the deed is. Love for an enemy is already in the Law, in the plainest terms: his lost animal returned, his fallen animal lifted. The verse even names the wish to hold back, "and would hold back from setting it free for him," and overrules it.
+The word "love" is not here, but the deed is. Love for an enemy is already in the Law, in the plainest terms: his lost animal returned, his fallen animal lifted. The verse even names the wish to hold back, "and would hold back from setting it free for him," and overrules it. Deuteronomy gives the same law for a brother's straying or fallen animal (Deuteronomy 22:1-4).
 
 ### Proverbs 25:21-22
 tags: enemy
@@ -757,7 +775,7 @@ When Naomi urges her widowed daughters-in-law to go home, Orpah kisses her goodb
 
 Ruth does not use the word love; she acts it. "Clung" is the verb of Genesis 2:24, "a man ... clings to his wife," and of Israel clinging to Yahweh (Deuteronomy 10:20; 30:20). Her love chooses Naomi, her people and her God over going home, and it binds itself by oath.
 
-Others name it later. Boaz calls it her loyalty (3:10), and the women of Bethlehem call her "your daughter-in-law who loves you, who is better to you than seven sons" (4:15).
+Others name it later. Boaz calls it her loyalty (3:10), and the women of Bethlehem call her "your daughter-in-law who loves you, who is better to you than seven sons" (4:15). Ittai, a foreigner from Gath, says nearly the same to David in his flight: "wherever my lord the king is, whether for death or for life, there your servant will be" (2 Samuel 15:21).
 
 ## Challenges
 ### Luke 14:25-27
@@ -770,7 +788,7 @@ Jesus turns to the crowds following him and says that anyone who does not hate h
 
 The word is the ordinary Greek word for hate, the one in "everyone who hates his brother is a murderer" (1 John 3:15). Yet the same Scripture commands honor for father and mother (Deuteronomy 5:16) and says that "no one ever hated his own flesh" (Ephesians 5:29).
 
-Matthew gives the saying as a comparison: "Whoever holds father or mother dear more than me is not worthy of me" (Matthew 10:37). Genesis uses "hated" of the wife who was loved less (Genesis 29:30-31). Luke's wording itself does not say "less," and the text does not soften it.
+Matthew gives the saying as a comparison: "Whoever holds father or mother dear more than me is not worthy of me" (Matthew 10:37). Genesis uses "hated" of the wife who was loved less (Genesis 29:30-31). Luke's wording itself does not say "less," and the text does not soften it. John gives a saying in the same direction, "The one who loves his life loses it, and the one who hates his life in this world will keep it for eternal life" (John 12:25), and Revelation praises those who "did not love their lives even to death" (Revelation 12:11).
 
 ### Malachi 1:2-3
 tags: god
@@ -794,7 +812,7 @@ Paul says that before Jacob and Esau were born or had done good or bad, it was s
 
 Paul uses Malachi's words to say that God's choosing did not depend on deeds. That is close to Deuteronomy 7:7-8, where God loved Israel for no reason in Israel. Here the same freedom is shown in a love for one and a hatred for the other, before either was born.
 
-Paul asks the question himself, "Is there injustice with God?", answers "By no means," and quotes, "I will have mercy on whom I have mercy" (9:14-15). Two chapters later he writes that God "has shut up all in disobedience, so that he may have mercy on all" (11:32). The tension is left in the text.
+Paul asks the question himself, "Is there injustice with God?", answers "By no means," and quotes, "I will have mercy on whom I have mercy" (9:14-15), the words Yahweh spoke to Moses just before he proclaimed himself "compassionate and gracious" (Exodus 33:19; 34:6). Of the Israelites who have not believed he says, "as regards the choosing, they are loved for the sake of the fathers" (11:28). Two chapters later he writes that God "has shut up all in disobedience, so that he may have mercy on all" (11:32). The tension is left in the text.
 
 ### Psalms 139:19-24
 tags: enemy
@@ -826,6 +844,18 @@ David says that in return for his love his accusers attack him, and then asks Go
 The speaker had loved and was paid with hatred (109:4-5). Then he curses at length, down to "let there be no one who extends faithful love to him" (109:12). His reason is that the man "did not remember to show loyalty" and "loved cursing" (109:16-17). Peter applies verse 8 to Judas (Acts 1:20).
 
 Jesus says, "bless those who curse you" (Luke 6:28). The psalm asks God to curse the one who cursed. Both are in Scripture, and neither is softened.
+
+### 2 Chronicles 19:1-3
+tags: enemy
+When Jehoshaphat comes home from fighting beside Ahab, the seer Jehu son of Hanani meets him and asks, "Should you help the wicked and love those who hate Yahweh?", and says wrath is on him, though good things are found in him.
+
+> 1 And Jehoshaphat king of Judah returned to his house in peace, to Jerusalem.
+> 2 And Jehu son of Hanani the seer went out to meet him and said to King Jehoshaphat, "Should you help the wicked and love those who hate Yahweh? Because of this, wrath is on you from before Yahweh.
+> 3 But good things are found in you, for you have burned away the Asherahs from the land and have set your heart to seek God."
+
+Jehoshaphat had joined his house to Ahab's by marriage and told him, "I am as you are, and my people as your people, and we are with you in the war" (18:1-3). Ahab had just put Yahweh's prophet Micaiah in prison for speaking against him (18:25-27). The love the seer rebukes is that alliance.
+
+The words are plain: love for those who hate Yahweh brought wrath. They stand beside "love your enemies and pray for those who persecute you" (Matthew 5:44) and Elisha's feast for the raiders (2 Kings 6:21-23). What Jehoshaphat gave was help in a war and a joined household, not bread to a hungry enemy, but the text uses the word love and does not draw the line between them.
 
 ### Deuteronomy 7:1-5
 tags: enemy, god
@@ -860,7 +890,7 @@ A psalm says that Yahweh tests the righteous, but his soul hates the wicked and 
 > 6 He will rain snares on the wicked; fire and sulfur and a scorching wind will be the portion of their cup.
 > 7 For Yahweh is righteous; he loves righteous deeds; the upright will see his face.
 
-Beside "God is love" (1 John 4:8), Scripture says plainly that God hates people: "his soul hates" the one who loves violence, and "you hate all who do harm" (Psalm 5:5). What God loves here is righteousness.
+Beside "God is love" (1 John 4:8), Scripture says plainly that God hates people: "his soul hates" the one who loves violence, and "you hate all who do harm" (Psalm 5:5). What God loves here is righteousness. Scripture says it often: Yahweh loves justice (Psalms 33:5; 37:28; 99:4; Isaiah 61:8) and the righteous (Psalm 146:8), and of the king, "you have loved righteousness and hated wickedness" (Psalm 45:7; Hebrews 1:9).
 
 Jesus says the Father sends sun and rain on the evil and the good (Matthew 5:45), and Paul that God showed his love while we were sinners (Romans 5:8). Both kinds of passages stand, and Scripture does not say how they fit.
 
@@ -948,6 +978,20 @@ She uses the language of love, but she is offering adultery while her husband is
 
 Proverbs 5:18-20 sets the other love beside it: rejoice in the wife of your youth, "why be intoxicated with a stranger?"
 
+### Hosea 2:5-13
+tags: false
+key: 5-8
+Yahweh pictures Israel as an unfaithful wife who says, "I will go after my lovers, who give me my bread and my water," not knowing that he gave her the grain, wine and oil, until she went after her lovers and forgot him.
+
+> 5 For their mother has played the prostitute; she who conceived them has brought shame, for she said, "I will go after my lovers, who give me my bread and my water, my wool and my flax, my oil and my drinks."
+> 6 Therefore, look, I am putting a hedge of thorns across your way, and I will wall her up with a wall, so that she cannot find her paths.
+> 7 And she will pursue her lovers but not overtake them, and seek them but not find them. Then she will say, "I will go and return to my first husband, for it was better for me then than now."
+> 8 But she did not know that it was I who gave her the grain and the new wine and the oil, and multiplied silver for her, and gold, which they used for Baal.
+
+"Lovers" is a form of the ordinary Hebrew verb to love. What she loves them for is what they give: bread, water, wool, flax, oil and drink (2:5). It is love for the gifts, and it does not know the giver (2:8). Its end is that she "went after her lovers, and me she forgot" (2:13).
+
+The same picture of other gods as lovers fills Jeremiah 2:25, 33 and 3:1, Ezekiel 16:33-37 and 23:5-9, 22, and Lamentations 1:2, where "among all her lovers she has no one to comfort her." God's answer in this chapter is not only punishment: he will lead her into the wilderness, "speak to her heart," and betroth her to himself in faithful love and compassion (2:14-20, Related).
+
 ### Genesis 37:3-4
 tags: neighbor
 Israel loves Joseph more than all his sons and makes him a long tunic, and his brothers, seeing that their father loves him more than all of them, hate him and cannot speak peaceably to him.
@@ -988,7 +1032,7 @@ Paul tells Timothy that in the last days people will be lovers of self, lovers o
 
 Five of these words are built on the Greek word for love: lovers of self, of money, of pleasure, of God, and "not lovers of good." The list turns on what is loved. Several of the other words are the opposite of what 1 Corinthians 13:4-7 says love is: boastful, arrogant, conceited, unforgiving.
 
-The people described are religious: they have "a form of godliness" (3:5). Love turned toward self can wear the clothes of devotion.
+The people described are religious: they have "a form of godliness" (3:5). Love turned toward self can wear the clothes of devotion. John names one such man in a church, Diotrephes, "who loves to be first" (3 John 1:9).
 
 ### 2 Timothy 4:10
 tags: false
@@ -1006,6 +1050,17 @@ John says that many even among the rulers believed in Jesus but did not confess 
 > 43 for they loved the glory of people more than the glory of God.
 
 These people believed, and still their love was ranked wrongly. Love is shown here by what a person will not risk. Jesus had already asked, "How can you believe, receiving glory from one another, and you do not seek the glory that is from the only God?" (John 5:44), and said that people "loved the darkness rather than the light" (John 3:19).
+
+### Luke 11:42-43
+tags: false
+Jesus pronounces woe on the Pharisees, who give a tenth even of their garden herbs but pass by justice and the love of God, and who love the front seats in the synagogues and greetings in the marketplaces.
+
+> 42 But woe to you Pharisees, because you give a tenth of mint and rue and every garden plant, and pass by justice and the love of God; these you ought to have done, without leaving the others undone.
+> 43 Woe to you Pharisees, because you love the front seat in the synagogues and the greetings in the marketplaces.
+
+Care over the smallest command can stand where love is missing. Jesus does not set the tenth against love: "these you ought to have done, without leaving the others undone" (11:42). But justice and the love of God are what was passed by. "The love of God" can mean love for God or God's own love; the Greek leaves it open.
+
+The same verb comes at once with another object: they "love the front seat." It is the love of honor of John 12:43 (above). Matthew's account names "justice and mercy and faithfulness" as what was left (Matthew 23:23), and the love of "the place of honor at feasts" (23:6).
 
 ### Luke 22:47-48
 tags: false
@@ -1128,7 +1183,7 @@ Love makes a heavy cost light: seven years "were in his eyes like a few days, be
 tags: neighbor
 Judah, who once proposed selling Joseph, pleads with Joseph to let him stay as a slave in place of Benjamin, because their father's soul is bound up with the boy's and losing him would kill their father.
 
-Judah had proposed selling the favored son (37:26-27). Now he accepts that his father loves another son more, "his soul is bound up with the boy's soul" (44:30), and offers himself in the boy's place out of love for his father: "how can I go up to my father when the boy is not with me?" (44:34). Love here is putting oneself in another's place.
+Judah had proposed selling the favored son (37:26-27). Now he accepts that his father loves another son more, "his soul is bound up with the boy's soul" (44:30), and offers himself in the boy's place out of love for his father: "how can I go up to my father when the boy is not with me?" (44:34). Love here is putting oneself in another's place. Moses asks to be blotted out of God's book if the people are not forgiven (Exodus 32:32), and Paul says he could wish himself accursed for the sake of his own people (Romans 9:3).
 
 ### 1 Samuel 1:5-8
 tags: marriage
@@ -1147,12 +1202,12 @@ A father tells his son to rejoice in the wife of his youth and be intoxicated al
 > 18 Let your fountain be blessed, and rejoice in the wife of your youth,
 > 19 a loving doe, a graceful mountain goat; let her breasts satisfy you at all times; be intoxicated always with her love.
 
-Love in marriage is delight here, and it lasts: "at all times," "always." The next verse uses the same verb, "Why be intoxicated, my son, with a stranger?" (5:20). Love for one's own wife is set against the stolen love of Proverbs 7:18.
+Love in marriage is delight here, and it lasts: "at all times," "always." The next verse uses the same verb, "Why be intoxicated, my son, with a stranger?" (5:20). Love for one's own wife is set against the stolen love of Proverbs 7:18. The Teacher says the same: "Enjoy life with the wife you love" (Ecclesiastes 9:9).
 
 ### Malachi 2:13-16
 tags: marriage
 key: 14
-Malachi tells men whose offerings Yahweh no longer accepts that Yahweh was witness between them and the wife of their youth, whom they have betrayed, though she is their companion and their wife by covenant.
+Malachi tells men whose offerings Yahweh no longer accepts that he was witness between them and the wife of their youth, whom they have betrayed; the verse often read "he hates divorce" can also be read of the man who hates and divorces.
 
 > 14 And you say, "Why?" Because Yahweh has been a witness between you and the wife of your youth, whom you have betrayed, though she is your companion and the wife of your covenant.
 
@@ -1167,6 +1222,8 @@ Yahweh says he will lead unfaithful Israel into the wilderness and speak to her 
 > 20 And I will betroth you to me in faithfulness, and you will know Yahweh.
 
 God's love is pictured as a man winning back his bride. "Speak to her heart" (2:14) is the phrase used when Joseph comforts his brothers (Genesis 50:21). The gifts of betrothal are God's own qualities, and the goal is that she will "know Yahweh."
+
+The children's names are turned too. The daughter named "No Compassion" and the son named "Not My People" (1:6, 9) are answered: "I will have compassion on No Compassion, and I will say to Not My People, 'You are my people'" (2:23). Paul quotes it of those who were not God's people, "her who was not loved I will call 'Loved'" (Romans 9:25-26), and Peter too (1 Peter 2:10). Before this comes the love that went after other "lovers" (2:5-13, Challenges).
 
 ### Ezekiel 16:4-8
 tags: god
@@ -1190,6 +1247,19 @@ Yahweh tells Jacob not to fear, for he has redeemed him and called him by name, 
 > 4 Because you are precious in my eyes, honored, and I love you, I give people in your place and peoples in exchange for your life.
 
 Love here gives worth: "precious," "honored." It is also costly, and the cost is paid with other nations. The love that redeems one people is told in terms of exchange.
+
+### Isaiah 63:7-9
+tags: god
+key: 7-9
+The prophet recalls Yahweh's faithful love and compassion to Israel, and says that he became their savior, and that in his love and in his pity he redeemed them and lifted them up and carried them all the days of old.
+
+> 7 I will call to mind Yahweh's acts of faithful love, the praises of Yahweh, according to all that Yahweh has bestowed on us, and the great goodness to the house of Israel that he has bestowed on them according to his compassion and according to the abundance of his acts of faithful love.
+> 8 And he said, "Surely they are my people, sons who will not deal falsely," and he became their savior.
+> 9 In all their distress he was no foe, and the angel of his presence saved them; in his love and in his pity he himself redeemed them, and he lifted them up and carried them all the days of old.
+
+Love is named here as the reason for the rescue: "in his love and in his pity he himself redeemed them" (63:9). Its picture is a parent carrying a child for years, as in Deuteronomy 1:31, "as a man carries his son." It also trusts: "Surely they are my people, sons who will not deal falsely" (63:8).
+
+The written Hebrew of 63:9 says that in their distress "he was no foe"; the Hebrew as it is read aloud says "he was distressed," sharing their distress. The next verse tells how the love was answered: "they rebelled and grieved his holy spirit, so he turned to be their enemy" (63:10). Later the prophet pleads, "The stirring of your insides and your compassion are held back from me" (63:15).
 
 ### Jeremiah 2:2
 tags: forGod
@@ -1266,14 +1336,41 @@ In the wilderness David tells God that his faithful love is better than life, so
 
 Love for God rises out of being loved by him. David's soul "thirsts" for God (63:1), and the reason is that God's faithful love is worth more than life itself.
 
+### Psalms 23:1-6
+tags: god
+David calls Yahweh his shepherd, who feeds, leads and restores him and is with him in the valley of the shadow of death, and says that goodness and faithful love will pursue him all the days of his life.
+
+> 1 A psalm of David. Yahweh is my shepherd; I lack nothing.
+> 2 In grassy pastures he makes me lie down; beside waters of rest he leads me.
+> 3 He brings back my soul; he guides me in paths of righteousness for his name's sake.
+> 4 Even when I walk in the valley of the shadow of death, I fear no evil, for you are with me; your rod and your staff, they comfort me.
+> 5 You set a table before me in front of my foes; you have anointed my head with oil; my cup overflows.
+> 6 Surely goodness and faithful love will pursue me all the days of my life, and I will return to the house of Yahweh for length of days.
+
+The word for love comes only at the end, but the whole psalm shows it in the picture of a shepherd: he feeds, gives rest, leads, brings back, and stays near in the dark. It is care for one who cannot care for himself.
+
+"Pursue" is the verb used of Pharaoh's army chasing Israel (Exodus 14:4, 8). Here what chases the speaker is goodness and faithful love. "I will return" can also be read "I will dwell"; the Hebrew letters allow both. Jesus calls himself the good shepherd who lays down his life for the sheep (John 10:11).
+
 ### Psalms 116:1-2
 tags: forGod
-A psalmist says he loves because Yahweh hears his voice and his pleas and has turned his ear to him.
+A psalmist says "I love" (often read "I love Yahweh") because Yahweh hears his voice and his pleas and has turned his ear to him.
 
 > 1 I love, because Yahweh hears my voice, my pleas.
 > 2 Because he has turned his ear to me, I will call on him all my days.
 
 The Hebrew has no object for "I love": it can mean "I love Yahweh, because he hears" or "I love it that Yahweh hears." Either way, love answers being heard, as in "we love, because he first loved us" (1 John 4:19). Psalm 18:1, "I love you, Yahweh, my strength," uses a verb that elsewhere means to have compassion.
+
+### Psalms 91:14-16
+tags: forGod
+At the end of a psalm about shelter in God, God speaks of the one who loves him: "Because he has set his heart on me, I will bring him out safe," and promises to answer him and be with him in trouble.
+
+> 14 Because he has set his heart on me, I will bring him out safe; I will set him on high, because he knows my name.
+> 15 He will call on me, and I will answer him; I am with him in trouble; I will rescue him and honor him.
+> 16 With length of days I will satisfy him, and I will show him my salvation.
+
+Here God answers love for him in his own voice. "Set his heart on" is the verb Deuteronomy uses of Yahweh's love for Israel: "Yahweh set his heart on you" (Deuteronomy 7:7; 10:15). The love God gave first is returned to him in the same word.
+
+The promise is not that trouble will not come but "I am with him in trouble" (91:15), as in Romans 8:35-39. Jesus says the same of the one who loves him: "my Father will love him, and we will come to him" (John 14:23).
 
 ### Psalms 97:10
 tags: forGod
@@ -1281,7 +1378,23 @@ A psalm tells those who love Yahweh to hate evil, for he guards the lives of his
 
 > 10 You who love Yahweh, hate evil. He guards the souls of his faithful ones; he rescues them from the hand of the wicked.
 
-Love for God includes a hatred: of evil. Paul says the same of love for people: "Let love be without pretense. Hate what is evil" (Romans 12:9).
+Love for God includes a hatred: of evil. Paul says the same of love for people: "Let love be without pretense. Hate what is evil" (Romans 12:9). Amos gives it as a command, "Hate evil and love good" (Amos 5:15), Zechariah says "love truth and peace" (Zechariah 8:19), and Micah accuses rulers who "hate good and love evil" (Micah 3:2).
+
+### Psalms 119:97-104
+tags: forGod
+key: 97-102
+A psalmist cries, "How I love your law!", says it is what he thinks on all day, keeps his feet from every evil path to keep God's word, finds God's sayings sweeter than honey, and so hates every false path.
+
+> 97 How I love your law! All day long it is what I think on.
+> 98 Your commandments make me wiser than my enemies, for they are mine forever.
+> 99 I have more insight than all my teachers, for your testimonies are what I think on.
+> 100 I understand more than the elders, for I have kept your precepts.
+> 101 From every evil path I have kept back my feet, so that I may keep your word.
+> 102 From your judgments I have not turned aside, for you yourself have taught me.
+
+Love for God is also love for what he has said. The psalm says it again and again: "your commandments, which I love" (119:47-48), "I love your commandments more than gold, more than fine gold" (119:127), "I hate and detest falsehood; your law I love" (119:163), "Great peace have those who love your law" (119:165), "I love them very much" (119:167).
+
+This love is shown by keeping: he keeps back his feet "so that I may keep your word" (119:101), as Jesus says, "If you love me, you will keep my commandments" (John 14:15). It is also delight, "How sweet your sayings are to my taste, sweeter than honey to my mouth!" (119:103), and it has a hatred in it: "therefore I hate every false path" (119:104), like "You who love Yahweh, hate evil" (Psalm 97:10).
 
 ### Deuteronomy 13:3-4
 tags: forGod
@@ -1321,7 +1434,7 @@ Jesus prays that the world may know the Father loved his disciples as he loved h
 > 25 Righteous Father, the world did not know you, but I knew you, and these knew that you sent me.
 > 26 And I made your name known to them and will make it known, so that the love with which you loved me may be in them, and I in them."
 
-Love was there before the world: "you loved me before the foundation of the world." It is the Father's love for the Son (John 3:35), and Jesus prays that the same love will be in his disciples (17:26). Their unity is meant to show the world that they are loved (17:23).
+Love was there before the world: "you loved me before the foundation of the world." It is the Father's love for the Son (John 3:35), which the Father says aloud at Jesus' baptism, "This is my Son, the beloved" (Matthew 3:17; Mark 1:11; Luke 3:22), and again on the mountain (Matthew 17:5; Mark 9:7; 2 Peter 1:17). Jesus prays that the same love will be in his disciples (17:26). Their unity is meant to show the world that they are loved (17:23).
 
 ### Galatians 2:20
 tags: god
@@ -1368,6 +1481,17 @@ Looking at a rich man who said he had kept the commandments from his youth, Jesu
 > 22 But he was gloomy at the word and went away grieving, for he had many possessions.
 
 This is the only time Mark says that Jesus loved someone. The love speaks the hardest word to him, and it does not chase him when he leaves.
+
+### Matthew 9:35-36
+tags: god, neighbor
+Jesus goes through all the towns and villages teaching, proclaiming and healing, and when he sees the crowds he has compassion on them, because they are harassed and thrown down like sheep without a shepherd.
+
+> 35 And Jesus went around all the towns and the villages, teaching in their synagogues and proclaiming the good news of the kingdom and healing every disease and every sickness.
+> 36 And when he saw the crowds, he had compassion on them, because they were harassed and thrown down, like sheep that have no shepherd.
+
+"Had compassion" is the verb used of the Samaritan and of the father who sees his son (Luke 10:33; 15:20); it is built on the word for the inner parts. The Gospels use it of Jesus again and again, and each time it moves him to act: he heals the sick (Matthew 14:14), feeds a hungry crowd (Matthew 15:32; Mark 8:2), touches the eyes of two blind men (Matthew 20:34), teaches (Mark 6:34), and tells a widow whose only son has died, "Do not weep," and raises him (Luke 7:13-15).
+
+Here the compassion turns to prayer: "The harvest is great, but the workers are few; so ask the Lord of the harvest to send out workers into his harvest" (9:37-38).
 
 ### 2 Corinthians 5:14-15
 tags: god, neighbor
@@ -1526,7 +1650,7 @@ Paul reminds the Thessalonians that he and his companions were gentle among them
 > 7 though we could have been a burden as apostles of Christ. But we became gentle among you, as a nursing mother cherishes her own children.
 > 8 So, longing for you, we were pleased to share with you not only the good news of God but also our own lives, because you had become dear to us.
 
-Here "gentle" stands with love in a picture: a nursing mother. It is a different Greek word from the "gentleness" of Galatians 5:23, and some old copies read "little children" for "gentle." "Cherishes" is the verb of Ephesians 5:29. Love gives not only a message but one's own life.
+Here "gentle" stands with love in a picture: a nursing mother. It is a different Greek word from the "gentleness" of Galatians 5:23, and some old copies read "little children" for "gentle." "Cherishes" is the verb of Ephesians 5:29. Love gives not only a message but one's own life. To the Corinthians Paul writes, "I will most gladly spend and be spent for your souls. If I love you more, am I to be loved less?" (2 Corinthians 12:15).
 
 ### Hebrews 13:1-3
 tags: neighbor
@@ -1548,10 +1672,10 @@ Peter tells believers to be of one mind, sympathetic, loving as brothers, compas
 The love among brothers and the answer to enemies are in one sentence. Peter's list of what love looks like adds "sympathetic," feeling with another.
 
 ## What Scripture says
-Love begins with God. "God is love," and love was shown not in our loving him but in his loving us and sending his Son (1 John 4:8-10; John 3:16). He loved Israel for no reason in Israel (Deuteronomy 7:7-8), loved sinners and enemies (Romans 5:8, 10), and loves the foreigner with bread and clothing (Deuteronomy 10:18). His love is compassionate, gracious, slow to anger and forgiving (Exodus 34:6-7), like a mother's and a father's (Isaiah 49:15; Hosea 11:1-4; Luke 15:20), everlasting and outlasting his anger (Jeremiah 31:3; Isaiah 54:8-10); it rejoices (Zephaniah 3:17) and disciplines (Hebrews 12:6).
+Love begins with God. "God is love," and love was shown not in our loving him but in his loving us and sending his Son (1 John 4:8-10; John 3:16). He loved Israel for no reason in Israel (Deuteronomy 7:7-8), loved sinners and enemies (Romans 5:8, 10), and loves the foreigner (Deuteronomy 10:18). His love is compassionate, gracious, slow to anger and forgiving (Exodus 34:6-7), like a mother's and a father's (Isaiah 49:15; Hosea 11:1-4), everlasting, outlasting his anger (Jeremiah 31:3; Isaiah 54:8-10); it rejoices (Zephaniah 3:17), makes people his children (1 John 3:1) and disciplines (Hebrews 12:6).
 
-What love is and does: it is patient and kind; it is not jealous, does not brag, is not puffed up, does not act shamefully, does not seek its own, is not provoked, keeps no count of wrong, takes no joy in wrong; it rejoices with the truth, bears, believes, hopes and endures all things, and never falls (1 Corinthians 13:4-8). It is without pretense and hates evil (Romans 12:9), gentle and forbearing (Galatians 5:22-23; Ephesians 4:2). It covers offenses (Proverbs 10:12) and rebukes openly (Leviticus 19:17). It does no harm to a neighbor (Romans 13:10), builds up (1 Corinthians 8:1) and serves (John 13:14). It is shown in deed, by sharing goods and laying down one's life (1 John 3:16-18). It keeps God's commandments (John 14:15) and throws out fear (1 John 4:18). It is loyal to death (Ruth 1:16-17). It reaches the foreigner and the enemy, expecting nothing back (Leviticus 19:34; Luke 6:35). Love for God and for people cannot be separated (1 John 4:20). It is commanded, and it is given (Deuteronomy 30:6; Romans 5:5).
+What love is and does: it is patient and kind, not jealous or puffed up, does not seek its own, keeps no count of wrong, rejoices with the truth, endures all things and never falls (1 Corinthians 13:4-8). It is without pretense and hates evil (Romans 12:9), gentle and forbearing (Galatians 5:22-23; Ephesians 4:2). It covers offenses and rebukes openly (Proverbs 10:12; Leviticus 19:17), does no harm to a neighbor, builds up and serves (Romans 13:10; 1 Corinthians 8:1; John 13:14). It is shown in deeds: sharing goods, laying down one's life (1 John 3:16-18). It keeps God's commandments and loves his word (John 14:15; Psalm 119:97) and throws out fear (1 John 4:18). It is loyal to death (Ruth 1:16-17). It reaches the foreigner and the enemy, expecting nothing back (Leviticus 19:34; Luke 6:35). Love for God and for people cannot be separated (1 John 4:20). It is commanded, and it is given (Deuteronomy 30:6; Romans 5:5).
 
-Some things called love are not: Amnon's, which took and then hated; Delilah's demand; love of money, self and the present age (2 Samuel 13:15; Judges 16:15; 2 Timothy 3:2-4; 4:10).
+Some things called love are not: Amnon's, which took and then hated; Delilah's demand; love for the gifts that forgets the giver; love of money, self and the present age (2 Samuel 13:15; Judges 16:15; Hosea 2:5-13; 2 Timothy 3:2-4; 4:10).
 
-The tensions remain. God is love, and his soul hates the one who loves violence (Psalm 11:5); "Jacob I loved, Esau I hated" (Malachi 1:2-3). His love is everlasting, and "I will love them no more" (Hosea 9:15). Jesus says to love enemies, and a psalm hates God's enemies with complete hatred (Psalm 139:22). A disciple must hate father and mother (Luke 14:26). Love never falls, and it can grow cold (Matthew 24:12). Love uses the rod, and Paul sets the rod against love (Proverbs 13:24; 1 Corinthians 4:21). Scripture keeps both sides.
+The tensions remain. God is love, and his soul hates the one who loves violence (Psalm 11:5); "Jacob I loved, Esau I hated" (Malachi 1:2-3). His love is everlasting, and "I will love them no more" (Hosea 9:15). Jesus says to love enemies; a psalm hates God's enemies, and a seer rebukes love for "those who hate Yahweh" (Psalm 139:22; 2 Chronicles 19:2). A disciple must hate father and mother (Luke 14:26). Love never falls, and it can grow cold (Matthew 24:12). Love uses the rod, and Paul sets the rod against love (Proverbs 13:24; 1 Corinthians 4:21). Scripture keeps both sides.

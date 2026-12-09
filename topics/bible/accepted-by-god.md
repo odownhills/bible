@@ -2,7 +2,7 @@
 title: Accepted by God: the blameless or the forgiven?
 question: Does God accept those who are blameless? | Does God accept those who are forgiven?
 tags: blameless = Accepted as blameless; forgiven = Accepted as forgiven
-searched: blameless, whole, upright and righteous beside accept, delight and favor in the Hebrew; forgive, carry away guilt, cover, wipe out, make atonement, cleanse and count in the Hebrew; blameless, without blemish, righteous, declare righteous, forgive, count, grace and mercy in the Greek; then the stories where those words do not appear (Cain and Abel, the tax collector, the son who came home, the criminal on the cross, Saul's confession); then the theme index of all 1,189 chapters (forgiveness, blameless, integrity, acceptance by God, no one is righteous, counted as righteousness, justified, sacrifice without obedience, and their neighbors)
+searched: blameless, whole, upright and righteous beside accept, delight and favor in the Hebrew; forgive, carry away guilt, cover, wipe out, make atonement, cleanse and count in the Hebrew; blameless, without blemish, righteous, declare righteous, forgive, count, grace and mercy in the Greek; then the stories where those words do not appear (Cain and Abel, the tax collector, the son who came home, the criminal on the cross, Saul's confession); then the theme index of all 1,189 chapters (forgiveness, blameless, integrity, acceptance by God, no one is righteous, counted as righteousness, justified, sacrifice without obedience, and their neighbors); then a fresh check from an expected list: God's own words on whom he favors and accepts, every place of "compassionate and gracious", of "counted as righteousness", of Leviticus 18:5, Habakkuk 2:4, Hosea 6:6 and Psalm 40:6-8, the sins not forgiven, declaring the wicked in the right, the pictures of a cancelled debt, a goat sent away and a wedding garment, and reconciliation, wiping out and making complete in the Greek
 ---
 Scripture calls Noah and Job blameless, tells Abraham to walk before God and be blameless, and asks who may stay in God's tent: the one who walks blamelessly. It also calls happy the one whose rebellion is carried away and whose guilt God does not count, and it sends a tax collector home declared righteous rather than a man who kept the law. This study follows both lines through the Hebrew and Greek: where God accepts the upright, the whole-hearted and those who keep his commands, and where he accepts the guilty by forgiving, covering, cleansing and counting them righteous. It also gathers the passages where the two pull against each other, and leaves them standing.
 
@@ -65,7 +65,7 @@ Childless Abram is shown the stars and told that his offspring will be as many; 
 
 Here righteousness is counted to Abram for trusting what God said, before any law is given to him in the story and before circumcision (Genesis 17). "Count" is a word of reckoning, the same verb as in Psalm 32:2, "the person to whom Yahweh does not count guilt." Abram's righteousness in this verse is something credited to him.
 
-The verse does not set trust against obedience. Abram had already left his country at God's word (Genesis 12:1-4). Paul builds on this verse to say that righteousness is counted "apart from works" (Romans 4:3-6), and James quotes the same verse to say that Abraham was declared righteous by works when he offered Isaac (James 2:21-23). Romans 4 is the next entry and James 2 is under Challenges; both start from this verse.
+The verse does not set trust against obedience. Abram had already left his country at God's word (Genesis 12:1-4). Paul builds on this verse to say that righteousness is counted "apart from works" (Romans 4:3-6; Galatians 3:6), and James quotes the same verse to say that Abraham was declared righteous by works when he offered Isaac (James 2:21-23). Romans 4 is the next entry and James 2 is under Challenges; both start from this verse.
 
 ### Romans 4:1-8
 tags: forgiven
@@ -82,6 +82,31 @@ Paul reads Genesis 15:6 and Psalm 32:1-2 together: Abraham's faith was counted a
 Paul's picture is a wage. If Abraham had earned his standing, he would have something to boast of (4:2), and what he received would be owed to him. Instead God "declares the ungodly righteous" (4:5), and Paul calls this being counted righteous "apart from works" (4:6).
 
 The two quotations explain each other. Being counted righteous is described in David's words as having lawless deeds forgiven, sins covered and sin not counted. On this side of the question, acceptance is not a clean record. It is a record that God does not count against the person. James 2:21-24 reads the same verse of Genesis another way, under Challenges.
+
+### 2 Corinthians 5:17-21
+tags: blameless, forgiven
+key: 18-21
+Paul says that God was in Christ reconciling the world to himself, not counting their trespasses against them, and that God made the one who did not know sin to be sin for us, so that we might become God's righteousness in him.
+
+> 18 And all things are from God, who reconciled us to himself through Christ and gave us the service of reconciliation:
+> 19 that God was in Christ reconciling the world to himself, not counting their trespasses against them, and has put in us the word of reconciliation.
+> 20 So we are ambassadors for Christ, as though God were pleading through us; we beg you on Christ's behalf, be reconciled to God.
+> 21 The one who did not know sin he made sin for our sake, so that we might become the righteousness of God in him.
+
+"Not counting" is the verb of Psalm 32:2 and Romans 4:8, "the man whose sin the Lord will not count." The world is reconciled while its trespasses are not counted against it. Then the second answer turns into the first: the one "who did not know sin" is made sin, so that those whose trespasses are not counted "might become the righteousness of God" (5:21).
+
+The reconciliation is told as done (5:18-19), and the hearers are still begged, "be reconciled to God" (5:20). A few verses earlier Paul says, "we must all appear before the judgment seat of Christ, so that each one may receive what is due for what he has done in the body, whether good or bad" (5:10).
+
+### Habakkuk 2:1-4
+tags: blameless, forgiven
+key: 4
+Waiting for God's answer, Habakkuk is told to write the vision and wait for it: the one puffed up is not upright, but the righteous will live by his faithfulness, words that Paul and Hebrews quote as "will live by faith."
+
+> 4 Look, his soul is puffed up; it is not upright within him. But the righteous will live by his faithfulness.
+
+Habakkuk has asked why God is silent "when the wicked swallows up one more righteous than he" (1:13), and he stands at his watchpost for an answer (2:1). The answer is a vision to be written plainly and waited for: "if it delays, wait for it, for it will surely come" (2:3). Then two kinds of people are set side by side: one whose soul is puffed up and not upright, and the righteous, who "will live by his faithfulness" (2:4).
+
+The Hebrew word is the steadiness of someone who holds on, the word used when Moses' hands were held steady (Exodus 17:12). Paul quotes the verse as "the righteous will live by faith," with no "his" (Romans 1:17; Galatians 3:11), and Hebrews quotes it with the words that follow: "my righteous one will live by faith, and if he shrinks back, my soul takes no pleasure in him" (Hebrews 10:38). Read either way, the verse promises life to the righteous, and Scripture itself reads it both ways.
 
 ### Genesis 6:5-9
 tags: blameless
@@ -162,7 +187,21 @@ Ezekiel says that a wicked man who turns from his sin and does justice will live
 
 Both answers are given at once, and both turn on the present course of a life. The wicked man's past is wiped: "none of the rebellions he has done will be remembered against him" (18:22). That is forgiveness apart from the record. But he lives "for his righteousness that he has done"; the turning shows in deeds. The righteous man's past does not protect him either (18:24). The people say, "The way of the Lord is not fair," and God answers that it is their ways that are not fair (18:25, 29).
 
-The chapter ends with a call: "Cast away from you all your rebellions that you have committed, and make yourselves a new heart and a new spirit. Why should you die, house of Israel?" (18:31). In Ezekiel 36:26 God says that he himself will give the new heart.
+The chapter ends with a call: "Cast away from you all your rebellions that you have committed, and make yourselves a new heart and a new spirit. Why should you die, house of Israel?" (18:31). In Ezekiel 36:26 God says that he himself will give the new heart. Ezekiel 33:10-20 gives the same teaching again and names the danger on the righteous man's side: if he "trusts in his righteousness and does wrong," none of his righteousness will be remembered (33:13).
+
+### Luke 15:1-10
+tags: blameless, forgiven
+key: 4-7
+When the Pharisees grumble that Jesus welcomes sinners, he tells of a shepherd who leaves ninety-nine sheep to find one, and says there is more joy in heaven over one sinner who repents than over ninety-nine righteous who need no repentance.
+
+> 4 "What man among you who has a hundred sheep and has lost one of them does not leave the ninety-nine in the wilderness and go after the lost one until he finds it?
+> 5 And when he has found it, he puts it on his shoulders, rejoicing.
+> 6 And when he comes home, he calls together his friends and his neighbors, saying to them, 'Rejoice with me, for I have found my sheep that was lost.'
+> 7 I tell you that in the same way there will be more joy in heaven over one sinner who repents than over ninety-nine righteous people who have no need of repentance.
+
+The complaint is about acceptance itself: "This man welcomes sinners and eats with them" (15:2). Two short parables answer it before the parable of the two sons (15:11-32). The shepherd goes after the sheep and carries it home; the sheep does nothing but get found. A woman lights a lamp and sweeps the house for one coin (15:8-10).
+
+Verse 7 names both kinds of people. "Ninety-nine righteous people who have no need of repentance" may be meant plainly, or of people who think they need none, like "the righteous" of Matthew 9:13; the text does not say. Either way the ninety-nine are not cast off, and the joy in heaven is over the one who repents.
 
 ### Luke 15:11-32
 tags: blameless, forgiven
@@ -191,32 +230,47 @@ Cornelius was a Roman centurion, "devout and fearing God with all his household,
 
 The same speech ends on the other side: "To him all the prophets testify, that everyone who believes in him receives forgiveness of sins through his name" (10:43). Peter does not set the two against each other. The God-fearing man who does righteousness is the man to whom forgiveness is now announced, and while Peter is still speaking the holy spirit falls on all who hear (10:44).
 
+Peter tells it again in Jerusalem: God "made no distinction between us and them, cleansing their hearts by faith," and "we believe that we are saved through the grace of the Lord Jesus, in the same way as they are" (Acts 15:9-11). Long before, Isaiah had said that foreigners who join themselves to Yahweh and hold fast to his covenant would have their offerings "accepted on my altar" (Isaiah 56:6-7).
+
+### Acts 13:38-39
+tags: forgiven
+In the synagogue at Pisidian Antioch, Paul announces that through Jesus forgiveness of sins is proclaimed, and that everyone who believes is declared righteous from everything from which the law of Moses could not declare them righteous.
+
+> 38 So let it be known to you, brothers, that through this man forgiveness of sins is proclaimed to you, and from everything from which you could not be declared righteous by the law of Moses,
+> 39 by him everyone who believes is declared righteous.
+
+The two words of this study stand in one sentence: "forgiveness of sins" and "declared righteous." The law of Moses is not called wrong, but there were things from which it could not declare a person righteous (13:38), and the one who believes is declared righteous from "everything."
+
+The same announcement runs through Acts: "Repent, and let each of you be baptized in the name of Jesus Christ for the forgiveness of your sins" (Acts 2:38); "repent, then, and turn back, so that your sins may be wiped out" (Acts 3:19); and Paul is sent so that the nations "may receive forgiveness of sins and a share among those made holy by faith in me" (Acts 26:18).
+
 ### Leviticus 1:1-9
 tags: blameless, forgiven
 key: 3-4
-The first law of offerings says that a man brings a male without blemish, lays his hand on its head, and it is accepted for him, to make atonement for him.
+The first law of offerings says that a man brings a male without defect, lays his hand on its head, and it is accepted for him, to make atonement for him.
 
-> 3 If his offering is a burnt offering from the herd, he must offer a male without blemish. He must bring it to the entrance of the tent of meeting, so that he may be accepted before Yahweh.
-> 4 And he must lay his hand on the head of the burnt offering, and it will be accepted for him, to make atonement for him.
+Here the two questions meet in one rite. The animal must be "without defect," the same Hebrew word that is "blameless" when it is said of Noah, and close kin to the word said of Job. The man who brings it is not called blameless. The offering is "for his acceptance before Yahweh" (1:3), and "it will be accepted for him, to make atonement for him" (1:4). The phrase in 1:3 can also be read "of his own will," but 1:4 says plainly that the offering is accepted for him.
 
-Here the two questions meet in one rite. The animal must be "without blemish," the same Hebrew word that is "blameless" when it is said of Noah, and close kin to the word said of Job. The man who brings it is not called blameless. The offering is accepted "for him," "to make atonement for him" (1:4). The phrase in 1:3 can also be read "of his own will," but 1:4 says plainly that the offering is accepted for him.
+The law says it again with the same two words side by side: "for your acceptance it is to be without defect," and anything with a blemish "will not be for acceptance for you" (Leviticus 22:19-21). Malachi hears God refuse the blind and lame animals brought to him: "I will not accept an offering from your hand" (Malachi 1:8-10). And the high priest wears "Holy to Yahweh" on his forehead and bears the guilt of the people's holy gifts, "for their acceptance before Yahweh" (Exodus 28:36-38).
 
 "Accept" is the verb used for God being pleased with a person or an offering (Psalm 51:16; Micah 6:7; Job 33:26). In this rite God accepts a person through a blameless animal under his hand. The prophets later say that such offerings are refused from those who go on doing evil (Isaiah 1:11-15; Amos 5:22), so the rite was never only the animal.
 
 ### Leviticus 4:27-35
 tags: forgiven
 key: 27-31
-An ordinary Israelite who sins unintentionally brings a female goat without blemish, lays his hand on it, and the priest makes atonement for him, and he is forgiven.
+An ordinary Israelite who sins unintentionally brings a female goat without defect, lays his hand on it, and the priest makes atonement for him, and he is forgiven.
 
-> 27 And if any one person of the people of the land sins unintentionally by doing any one of the things that Yahweh has commanded not to be done, and becomes guilty,
-> 28 or his sin that he has sinned is made known to him, he must bring as his offering a female goat without blemish, for his sin that he has sinned.
-> 29 And he must lay his hand on the head of the sin offering and slaughter the sin offering in the place of the burnt offering.
-> 30 And the priest must take some of its blood with his finger and put it on the horns of the altar of burnt offering, and he must pour out all the rest of its blood at the base of the altar.
-> 31 And he must remove all its fat, just as the fat is removed from the sacrifice of peace offering, and the priest must burn it on the altar as a soothing aroma to Yahweh. And the priest will make atonement for him, and he will be forgiven.
+The refrain of these chapters is "the priest is to make atonement for him, and he will be pardoned" (4:20, 26, 31, 35; 5:10, 13, 16, 18). The laws assume that people of every rank sin: the anointed priest, the whole community, a leader, an ordinary person (4:3, 13, 22, 27). Forgiveness is provided by God, through a blameless animal, for the guilty.
 
-The refrain of these chapters is "the priest will make atonement for him, and he will be forgiven" (4:20, 26, 31, 35; 5:10, 13, 16, 18). The laws assume that people of every rank sin: the anointed priest, the whole community, a leader, an ordinary person (4:3, 13, 22, 27). Forgiveness is provided by God, through a blameless animal, for the guilty.
+Once a year all of it was gathered up: "on this day atonement will be made for you, to cleanse you; from all your sins before Yahweh you will be clean" (Leviticus 16:30). These offerings are for unintentional sin; Numbers 15:30-31 names no offering for sin done defiantly (Challenges).
 
-Once a year all of it was gathered up: "on this day atonement will be made for you, to make you clean; from all your sins you will be clean before Yahweh" (Leviticus 16:30). These offerings are for unintentional sin; Numbers 15:30-31 names no offering for sin done defiantly (Challenges).
+### Leviticus 16:20-30
+tags: forgiven
+key: 21-22
+On the Day of Atonement Aaron lays both hands on the live goat for Azazel (or "the goat that goes away"), confesses Israel's guilty deeds over it, and sends it off carrying them, so the people are clean from all their sins.
+
+Here the guilt is not only covered but carried off. Aaron confesses over the goat "all the guilty deeds of the sons of Israel and all their offenses, in all their sins," and puts them on its head, and "the goat will carry on itself all their guilty deeds to a land cut off" (16:21-22). "Carry" is the verb of Psalm 32:1 and Exodus 34:7. No one in the nation is called blameless; the whole of it is laid on the animal.
+
+The day is for the whole people, "the native or the resident foreigner," who are to afflict themselves on it (16:29). Its end is a clean people: "on this day atonement will be made for you, to cleanse you; from all your sins before Yahweh you will be clean" (16:30). Psalm 103:12 gives the distance: "As far as the east is from the west."
 
 ### Psalms 130:1-8
 tags: forgiven
@@ -233,16 +287,20 @@ The reason given is surprising: "so that you may be feared." Forgiveness here do
 ### Exodus 34:1-9
 tags: forgiven
 key: 6-9
-After the golden calf, Yahweh passes before Moses proclaiming himself compassionate and gracious, carrying away guilt, rebellion and sin, yet not holding the guilty innocent; Moses asks him to forgive a stiff-necked people.
+After the golden calf, Yahweh passes before Moses proclaiming himself a compassionate and gracious God, forgiving guilt and offense and sin, yet not holding the guilty innocent; Moses asks him to pardon a stiff-necked people.
 
-> 6 And Yahweh passed by before him and called out, "Yahweh, Yahweh, a God compassionate and gracious, slow to anger, and great in faithful love and faithfulness,
-> 7 keeping faithful love for thousands, carrying away guilt and rebellion and sin; yet he will certainly not hold the guilty innocent, punishing the children and the children's children for the guilt of the fathers, to the third and the fourth generation."
-> 8 And Moses quickly bowed to the ground and worshiped.
-> 9 And he said, "If now I have found favor in your eyes, Lord, let the Lord go among us, for it is a stiff-necked people, and forgive our guilt and our sin, and take us as your inheritance."
+This is God's own description of his name, given right after Israel's great sin (Exodus 32). Forgiving is part of who he says he is: "forgiving guilt and offense and sin" (34:7). The verb is the "carry away" of Psalm 32:1, and the three nouns are the three words for wrong in Psalm 32:1-2. But in the same sentence, "he will certainly not hold the guilty innocent." The text holds both and does not say how they fit.
 
-This is God's own description of his name, given right after Israel's great sin (Exodus 32). Forgiving is part of who he says he is: "carrying away guilt and rebellion and sin," all three of the words of Psalm 32:1-2. But in the same sentence, "he will certainly not hold the guilty innocent." The text holds both and does not say how they fit.
+Moses' plea rests on God's favor, not on Israel's merit: "if I have found favor in your eyes" (34:9). His words about the people can be read "though it is a stiff-necked people" or "for it is a stiff-necked people"; read the second way, the reason they need pardon is the reason he asks. The words of 34:6-7 return again and again: when Moses pleads in Numbers 14:18, in Nehemiah's prayer ("a God of forgiveness, gracious and compassionate," Nehemiah 9:17), in the Psalms (Psalm 86:5, 15; 103:8; 145:8), in the calls to return of Hezekiah and Joel (2 Chronicles 30:9; Joel 2:13), in Micah 7:18, and in Jonah's complaint that God spared Nineveh (Jonah 4:2).
 
-Moses' plea rests on God's favor, not on Israel's merit. He gives as his reason "for it is a stiff-necked people" (34:9): the reason they need forgiving is the reason he asks. These words of 34:6-7 return when Moses pleads again (Numbers 14:18) and in the Psalms and Prophets (Psalm 103:8; Micah 7:18).
+### Exodus 33:12-19
+tags: forgiven
+key: 17-19
+Moses pleads that he has found favor in Yahweh's eyes and asks to see his glory, and Yahweh answers that he will be gracious to whom he will be gracious and have compassion on whom he will have compassion.
+
+The scene stands between the golden calf and the proclaiming of the name (Exodus 32; 34). "Found favor" runs through it (33:12, 13, 16, 17): Moses' standing, and the people's with him, rests on God's favor, and Yahweh agrees to go with them "for you have found favor in my eyes" (33:17).
+
+Then God gives the ground of his favor, and it is in himself: "I will be gracious to whom I will be gracious, and I will have compassion on whom I will have compassion" (33:19). Paul quotes it and draws the conclusion that it "does not depend on the one who wills or the one who runs, but on God who shows mercy" (Romans 9:15-16). Noah, too, "found favor in the eyes of Yahweh" before he is called blameless (Genesis 6:8-9).
 
 ### Micah 6:6-8
 tags: blameless
@@ -266,7 +324,7 @@ Micah ends his book praising a God without equal, who carries away guilt and pas
 
 A few verses earlier Micah says, "The loyal man has perished from the earth, and there is no upright one among people" (7:2). The book that asked for justice and loyalty (6:8) ends with a nation that has neither, and a God who forgives.
 
-The pictures say that the sin is gone, not merely overlooked: trodden underfoot, thrown into the sea. The reason is in God: "because he delights in faithful love."
+The pictures say that the sin is gone, not merely overlooked: trodden underfoot, thrown into the sea. The reason is in God: "because he delights in faithful love." Other passages use pictures of the same kind: "you carried away the guilt of your people; you covered all their sin" (Psalm 85:2), and Hezekiah's "you have thrown all my sins behind your back" (Isaiah 38:17).
 
 ### Isaiah 6:1-8
 tags: forgiven
@@ -292,7 +350,7 @@ Yahweh tells Israel that they have not called on him or honored him with offerin
 
 This is forgiveness with no record to stand on. God lists what Israel failed to do and what it did instead. Then, with no "if" and no "because you," he says, "I, I am he who wipes out your rebellions for my own sake." The reason is in God.
 
-The next lines invite Israel to argue its case "so that you may be proved right," and answer at once, "Your first father sinned, and your spokesmen rebelled against me" (43:26-27).
+The next lines invite Israel to argue its case "so that you may be proved right," and answer at once, "Your first father sinned, and your spokesmen rebelled against me" (43:26-27). The next chapter says it again, and puts the forgiving before the return: "I have wiped out your rebellions like a cloud, and your sins like a mist; return to me, for I have redeemed you" (Isaiah 44:22).
 
 ### Isaiah 53:4-12
 tags: forgiven
@@ -304,7 +362,7 @@ Yahweh's servant is pierced for the rebellions of others; Yahweh lays on him the
 
 The passage turns on an exchange. "He was pierced for our rebellions, crushed for our guilty deeds" (53:5); "we all like sheep have gone astray ... and Yahweh has laid on him the guilt of us all" (53:6). The servant is the one person here of whom no wrong is told: "he had done no violence, and there was no deceit in his mouth" (53:9).
 
-So the two questions meet in him. The blameless one carries the guilt, and the guilty are made righteous: "my righteous servant will make the many righteous" (53:11). The verb "carry" in 53:12 is the one used for God carrying away sin (Exodus 34:7; Psalm 32:1).
+So the two questions meet in him. The blameless one carries the guilt, and the guilty are made righteous: "my righteous servant will make the many righteous" (53:11). The verb "carry" in 53:12 is the one used for God carrying away sin (Exodus 34:7; Psalm 32:1). Peter reads the passage of Jesus: "he committed no sin, and no deceit was found in his mouth," and "he himself carried our sins in his body on the tree, so that we, having died to sins, might live for righteousness" (1 Peter 2:22-24).
 
 ### Jeremiah 31:31-34
 tags: blameless, forgiven
@@ -316,7 +374,22 @@ God promises a new covenant, unlike the one Israel broke: he will write his law 
 
 The old covenant failed on the people's side: "my covenant that they broke" (31:32). The new one promises both things this study asks about: obedience from within, with the law written on the heart, and forgiveness, with sin remembered no more. The last line gives the ground of the rest: "For I will forgive." Knowing God rests on being forgiven.
 
-Hebrews 10:16-17 quotes these words and adds, "where there is forgiveness of these, there is no longer an offering for sin" (Hebrews 10:18).
+Hebrews 10:16-17 quotes these words and adds, "where there is forgiveness of these, there is no longer an offering for sin" (Hebrews 10:18). At his last meal Jesus speaks of "my blood of the covenant, which is poured out for many for the forgiveness of sins" (Matthew 26:28). Jeremiah says it twice more: God will cleanse them from all their guilt and forgive it (Jeremiah 33:8), and "the guilt of Israel will be searched for, and there will be none ... for I will forgive those I leave" (Jeremiah 50:20). There the forgiven are searched and no guilt is found.
+
+### Hebrews 10:1-18
+tags: blameless, forgiven
+key: 14-18
+Hebrews says that the law's yearly sacrifices could never make complete those who came near, since the blood of bulls and goats cannot take away sins, but that by one offering Christ has made complete forever those who are being made holy.
+
+> 14 For by one offering he has made complete forever those who are being made holy.
+> 15 And the holy spirit also testifies to us; for after saying,
+> 16 "This is the covenant that I will make with them after those days, says the Lord: putting my laws on their hearts, I will also write them on their minds,"
+> 17 "and their sins and their lawless deeds I will remember no more."
+> 18 Now where there is forgiveness of these, there is no longer an offering for sin.
+
+The writer grants what the law's sacrifices themselves show: they were offered "year by year," and in them is "a reminder of sins," for "it is impossible for the blood of bulls and goats to take away sins" (10:1-4). He quotes Psalm 40:6-8, "Sacrifice and offering you did not want ... Look, I have come to do your will" (10:5-9). Where the Hebrew of the psalm has "ears you have dug for me," Hebrews has "a body you prepared for me." It is by that will, done, that "we have been made holy through the offering of the body of Jesus Christ once for all" (10:10).
+
+Both answers are in 10:14. Those who come near are "made complete," what the law could not do (10:1), and it is done "by one offering," not by their record; and they "are being made holy," still on the way. Hebrews 9:14 says that Christ "offered himself without blemish to God" to "cleanse our conscience from dead works to serve the living God." The warning of 10:26-31, under Challenges, follows a few verses later.
 
 ### Ezekiel 36:25-27
 tags: blameless, forgiven
@@ -328,7 +401,7 @@ God promises exiled Israel that he will sprinkle clean water on them and cleanse
 
 In Ezekiel 18:31 Israel was told, "make yourselves a new heart." Here God says that he will give it. The order is cleansing first (36:25), then a new heart and spirit (36:26), then a life that keeps his statutes (36:27). The God who forgives also makes the forgiven walk in his ways.
 
-He says twice that he does it "not for your sake" (36:22, 32), and once why: "for my holy name" (36:22). The new obedience is his gift, not their claim.
+He says twice that he does it "not for your sake" (36:22, 32), and once why: "for my holy name" (36:22). The new obedience is his gift, not their claim. Moses had said the same of Israel's return from exile: "Yahweh your God will circumcise your heart and the heart of your offspring, to love Yahweh your God with all your heart and with all your soul, so that you may live" (Deuteronomy 30:6).
 
 ### Zechariah 3:1-7
 tags: blameless, forgiven
@@ -341,7 +414,7 @@ In a vision the high priest Joshua stands in filthy clothes with the accuser at 
 > 6 And the angel of Yahweh charged Joshua, saying,
 > 7 "This is what Yahweh of armies says: If you walk in my ways and keep my charge, then you will also govern my house and also guard my courts, and I will give you access among these who are standing here."
 
-The accuser stands at Joshua's right hand "to accuse him" (3:1). Yahweh answers not by denying the charge but by rebuking the accuser: "Is not this a brand snatched from the fire?" (3:2). The filthy clothes are not explained away. They are taken off, and the angel says what that means: "I have taken your guilt away from you" (3:4).
+The accuser stands at Joshua's right hand "to accuse him" (3:1). Yahweh answers not by denying the charge but by rebuking the accuser: "Is not this a brand snatched from the fire?" (3:2). The filthy clothes are not explained away. They are taken off, and the angel says what that means: "I have taken your guilt away from you" (3:4). Isaiah uses the same picture: "he has clothed me with garments of salvation; he has wrapped me in a robe of righteousness" (Isaiah 61:10).
 
 Then comes the "if": "If you walk in my ways and keep my charge" (3:7). In the vision the cleansing comes first and has no condition; walking in God's ways follows and decides his service. "Keep my charge" is what Abraham did (Genesis 26:5).
 
@@ -407,7 +480,7 @@ A proverb says that the crooked in heart are an abomination to Yahweh, but those
 
 > 20 The crooked in heart are an abomination to Yahweh, but those blameless in their way are his delight.
 
-"Delight" is the noun used of an offering "accepted" before Yahweh (Leviticus 1:3). Proverbs uses it the same way of prayer: "The sacrifice of the wicked is an abomination to Yahweh, but the prayer of the upright is his delight" (Proverbs 15:8). God accepts the person, and the offering only with the person.
+"Delight" is the noun that Leviticus uses when an offering is brought "for his acceptance before Yahweh" (Leviticus 1:3). Proverbs uses it the same way of prayer: "The sacrifice of the wicked is an abomination to Yahweh, but the prayer of the upright is his delight" (Proverbs 15:8). God accepts the person, and the offering only with the person. A psalm says the same with the word "blameless": Yahweh "does not hold back good from those who walk blamelessly" (Psalm 84:11).
 
 The wisdom books state the first answer as a fixed rule. The same book also asks, "Who can say, 'I have made my heart pure'?" (Proverbs 20:9, under Challenges).
 
@@ -440,7 +513,7 @@ Moses tells parents to answer their children that Yahweh brought them out of Egy
 
 Set beside Genesis 15:6, where trust was "counted ... as righteousness," this verse says that doing the whole commandment "will be righteousness for us." It is the first answer in the words of the law itself.
 
-The order of the answer to the child matters. First, "We were slaves to Pharaoh in Egypt, and Yahweh brought us out of Egypt with a strong hand" (6:21); then the commands, given "for our good" (6:24). The rescue comes before the law, and righteousness here is the life of a people already rescued.
+The order of the answer to the child matters. First, "We were slaves to Pharaoh in Egypt, and Yahweh brought us out of Egypt with a strong hand" (6:21); then the commands, given "for our good" (6:24). The rescue comes before the law, and righteousness here is the life of a people already rescued. The same words are said of a single act of mercy: giving a poor man back his pledged cloak at sunset "will be righteousness for you before Yahweh your God" (Deuteronomy 24:13).
 
 ### Genesis 18:22-33
 tags: blameless, forgiven
@@ -463,6 +536,22 @@ Hosea tells Israel to return to Yahweh with words and say, "Carry away all guilt
 The offering here is words: confession in place of bulls (14:2). The people bring nothing but a request that God carry away their guilt, and a promise to stop trusting Assyria, horses and idols (14:3).
 
 God's answer has no condition left in it: "I will heal ... I will love them freely" (14:4). Earlier the same prophet said, "I delight in loyalty and not sacrifice, and in the knowledge of God more than burnt offerings" (Hosea 6:6).
+
+### Jonah 3:4-10
+tags: forgiven
+key: 5-10
+Jonah proclaims that Nineveh will be overturned in forty days; its people put their trust in God, fast and turn from their evil and violence, and God sees what they do and changes his mind about the harm.
+
+> 5 And the people of Nineveh put their trust in God, and they called a fast and put on sackcloth, from the greatest of them to the least of them.
+> 6 And the word reached the king of Nineveh, and he rose from his throne, took off his robe, covered himself with sackcloth and sat in the ashes.
+> 7 And he had it cried out in Nineveh: "By the decree of the king and his nobles: Let neither man nor beast, herd nor flock, taste anything; let them not graze, and let them not drink water.
+> 8 Let man and beast be covered with sackcloth, and let them call out to God with strength, and let them turn back, each from his evil way and from the violence that is in their hands.
+> 9 Who knows? God may turn and change his mind, and turn back from his burning anger, so that we do not perish."
+> 10 And God saw their deeds, that they turned back from their evil way, and God changed his mind about the harm that he had said he would do to them, and he did not do it.
+
+Jonah's message has no "if" in it: "Forty more days, and Nineveh will be overturned" (3:4). The city is foreign, and its sin is named: "the violence that is in their hands" (3:8). No offering is brought. They trust God, humble themselves and turn, without knowing whether it will help: "Who knows?" (3:9). God sees "their deeds, that they turned back" (3:10), and spares them.
+
+Jonah's complaint quotes Yahweh's own words to Moses: "I knew that you are a gracious and compassionate God, slow to anger and abounding in faithful love, and one who changes his mind about harm" (Jonah 4:2; Exodus 34:6). Jesus says that the people of Nineveh "will rise up at the judgment with this generation and condemn it, because they repented at the preaching of Jonah" (Matthew 12:41).
 
 ### 2 Chronicles 30:13-20
 tags: blameless, forgiven
@@ -489,7 +578,7 @@ At the temple's dedication Solomon prays that when Israel sins, for there is no 
 
 The words set apart in 8:46, "there is no one who does not sin," are the plainest statement in the history books that no one is sinless, and they stand in the prayer that opens the temple. The temple is presented as a place to pray toward for forgiveness: "hear in the place where you live, in the heavens, and hear and forgive" (8:30).
 
-The forgiveness is asked for people who "return to you with all their heart and with all their soul" (8:48). Yahweh answers in the parallel account: "if my people who are called by my name humble themselves and pray and seek my face and turn from their evil ways, then I will hear from heaven and forgive their sin and heal their land" (2 Chronicles 7:14).
+The forgiveness is asked for people who "return to you with all their heart and with all their soul" (8:48). Yahweh answers in the parallel account: "if my people who are called by my name humble themselves and pray and seek my face and turn from their evil ways, then I will hear from heaven and forgive their sin and heal their land" (2 Chronicles 7:14). The law had already said it: if they "confess their guilt and the guilt of their fathers" and their uncircumcised heart is humbled, God will remember his covenant (Leviticus 26:40-42).
 
 ### 2 Samuel 12:1-14
 tags: forgiven
@@ -501,6 +590,18 @@ Nathan's story of a rich man who took a poor man's one lamb makes David condemn 
 David had struck down Uriah with the sword and taken his wife (12:9). Hearing the story, he said of the rich man, "As Yahweh lives, the man who did this deserves to die" (12:5). Then, "You are the man" (12:7). Two Hebrew words of confession, and the sentence on himself is lifted: "you will not die." The verb "taken away" is the one used of Joshua's guilt (Zechariah 3:4).
 
 Forgiveness did not undo every consequence: "the sword will never turn away from your house" (12:10), and "the son born to you will certainly die" (12:14). Forgiven and punished are said of the same man in the same scene, as Exodus 34:7 said they could be. Psalm 51 is set at this moment (Psalm 51:1).
+
+### 2 Chronicles 33:10-16
+tags: forgiven
+key: 12-13
+Manasseh, the king who built altars and set an idol in Yahweh's house, is taken captive to Babylon; in his distress he seeks Yahweh's favor and humbles himself greatly, and God grants his plea and brings him back to his kingdom.
+
+> 12 And when he was in distress, he sought the favor of Yahweh his God and humbled himself greatly before the God of his fathers.
+> 13 And he prayed to him, and he granted his plea and heard his request for favor, and brought him back to Jerusalem to his kingdom. And Manasseh knew that Yahweh is God.
+
+His evil is told at length: Manasseh rebuilt the high places, built altars in Yahweh's house, made his sons pass through the fire, practiced divination and sorcery, and set an idol in God's house (33:2-7); he led Judah to do more evil "than the nations whom Yahweh had destroyed" (33:9). Captive, he humbles himself, and God hears him. Back in Jerusalem he removes the foreign gods and restores Yahweh's altar (33:15-16).
+
+The account in Kings tells none of the turning, and says that for the innocent blood Manasseh shed, Yahweh "was not willing to forgive" (2 Kings 24:3-4). The two accounts stand side by side: a sinner heard when he humbled himself, and a guilt that the land still bore. Ahab, too, is spared the disaster in his own days, "because he has humbled himself before me" (1 Kings 21:29).
 
 ### Job 33:23-30
 tags: forgiven
@@ -545,6 +646,22 @@ The Pharisee thinks that a prophet would know "who and what sort of woman this i
 
 "Because she loved much" can be read two ways: her love as the reason for the forgiveness, or as the sign that she had been forgiven. The story of the two debtors puts the love after the forgiving, and the last words name her faith: "Your faith has saved you" (7:50).
 
+### Mark 2:1-12
+tags: forgiven
+key: 5-10
+When four men lower a paralyzed man through a roof, Jesus sees their faith and tells him his sins are forgiven; scribes ask who but God can forgive sins, and Jesus heals the man to show he has authority to forgive.
+
+> 5 And when Jesus saw their faith, he said to the paralyzed man, "Child, your sins are forgiven."
+> 6 Now some of the scribes were sitting there, reasoning in their hearts,
+> 7 "Why does this man speak like this? He is blaspheming. Who can forgive sins except one, God?"
+> 8 And at once Jesus, knowing in his spirit that they were reasoning like this within themselves, said to them, "Why are you reasoning about these things in your hearts?
+> 9 Which is easier, to say to the paralyzed man, 'Your sins are forgiven,' or to say, 'Get up, take your mat and walk'?
+> 10 But so that you may know that the Son of Man has authority on earth to forgive sins"—he said to the paralyzed man,
+
+The man is carried in, and nothing is said of what he had done or of anything he said. Jesus sees "their faith," the faith of those who brought him, and his first word is forgiveness, before any healing (2:5). The scribes' question says what the rest of Scripture says, that forgiving sins belongs to God (Exodus 34:7; Isaiah 43:25).
+
+Jesus answers by healing the man "so that you may know that the Son of Man has authority on earth to forgive sins" (2:10-12). Matthew and Luke tell the same (Matthew 9:2-8; Luke 5:17-26), and in all three the call of the tax collector and the meal with sinners follow at once.
+
 ### Luke 23:39-43
 tags: forgiven
 Crucified beside Jesus, one criminal says he is receiving what his deeds deserve and asks Jesus to remember him in his kingdom, and Jesus promises that today he will be with him in paradise.
@@ -569,7 +686,7 @@ Jesus calls Matthew from the tax booth and eats with tax collectors and sinners;
 
 Jesus sends the Pharisees back to Hosea 6:6, "I delight in loyalty and not sacrifice." The God of that verse wants mercy shown, and Jesus is at table with the people the Pharisees object to (9:10-11).
 
-"The righteous" here may mean people who think themselves righteous, like those of Luke 18:9, or may be meant plainly; the text does not say. Either way the call goes to those who know they are sick.
+"The righteous" here may mean people who think themselves righteous, like those of Luke 18:9, or may be meant plainly; the text does not say. Either way the call goes to those who know they are sick. Mark and Luke tell the same meal, and Luke has "to call ... sinners to repentance" (Mark 2:17; Luke 5:32). Matthew has Jesus quote Hosea 6:6 a second time, over his disciples picking grain on the Sabbath: "if you had known what this means, 'I want mercy and not sacrifice,' you would not have condemned the guiltless" (Matthew 12:7).
 
 ### Romans 3:21-28
 tags: forgiven
@@ -584,6 +701,49 @@ Paul says that all have sinned and fall short of God's glory, and are declared r
 The "all" of 3:23 is the end of Paul's case in 3:9-20 that no one is righteous. God's answer is not to lower the standard. He is "righteous" while he declares righteous (3:26), and the sins he had "passed over" before are now shown not to have been ignored. The word "atonement" is the one Hebrews 9:5 uses for the cover of the ark. "The faith of Jesus" can be read as faith in Jesus or as Jesus' own faithfulness; the Greek leaves it open.
 
 "Where then is boasting? It is excluded," and "a person is declared righteous by faith apart from works of law" (3:27-28). Paul adds at once, "Do we then cancel the law through faith? By no means! We uphold the law" (3:31). He says the same to the Galatians: "a person is not declared righteous by works of law but through the faith of Jesus Christ" (Galatians 2:16).
+
+### Romans 5:6-11
+tags: blameless, forgiven
+key: 6-10
+Paul says that Christ died for the ungodly while we were still weak, that God shows his love in Christ dying for us while we were still sinners, and that, declared righteous by his blood, we were reconciled to God while we were enemies.
+
+> 6 For while we were still weak, at the right time, Christ died for the ungodly.
+> 7 For hardly will anyone die for a righteous man; though for the good man perhaps someone would even dare to die.
+> 8 But God shows his own love for us in this: while we were still sinners, Christ died for us.
+> 9 Much more, then, having now been declared righteous by his blood, we will be saved through him from the anger.
+> 10 For if, while we were enemies, we were reconciled to God through the death of his Son, much more, having been reconciled, we will be saved by his life.
+
+Paul measures it against what people would do: someone might die for a righteous or good man (5:7). God's love is shown in a death for people who were neither: "the ungodly" (5:6), "sinners" (5:8), "enemies" (5:10). The acceptance comes first, while they were still these things. The chapter opens with the result: "having been declared righteous by faith, we have peace with God" (5:1).
+
+Later in the chapter the first answer returns in another form. One man's disobedience made the many sinners, and "through the obedience of the one, the many will be made righteous" (5:19). The obedience that counts here is not theirs.
+
+### Romans 10:1-10
+tags: blameless, forgiven
+key: 2-5
+Paul says that Israel has a zeal for God but, not knowing God's righteousness and seeking to establish their own, did not submit to it; for Christ is the end of the law for righteousness to everyone who believes.
+
+> 2 For I testify about them that they have a zeal for God, but not according to knowledge.
+> 3 For not knowing the righteousness of God, and seeking to establish their own, they did not submit to the righteousness of God.
+> 4 For Christ is the end of the law for righteousness to everyone who believes.
+> 5 For Moses writes of the righteousness that is from the law, that the person who does it will live by it.
+
+Just before, Paul puts it as a surprise: nations that did not pursue righteousness took hold of it, "the righteousness that is by faith," while Israel, pursuing a law of righteousness, did not reach it, "because it was not by faith but as if by works" (9:30-32). Israel's failing is not a lack of effort; it is zeal "not according to knowledge" (10:2). Seeking "their own" righteousness is what kept them from God's (10:3).
+
+He sets Leviticus 18:5 (10:5) beside Deuteronomy 30:12-14 as he quotes it, "The word is near you, in your mouth and in your heart" (10:6-8), and ends, "if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved" (10:9). "End" in 10:4 can mean the goal the law was heading for, or the point where it stops; the Greek word carries both. Either way, righteousness comes "to everyone who believes."
+
+### Ephesians 1:3-8
+tags: blameless, forgiven
+key: 4-7
+Paul blesses God, who chose us before the world was founded to be holy and without blemish before him, freely favored us in the beloved one (words also put as "made us accepted in the beloved"), and gave us forgiveness of trespasses.
+
+> 4 just as he chose us in him before the foundation of the world, to be holy and without blemish before him in love,
+> 5 having marked us out beforehand for adoption as sons through Jesus Christ, for himself, according to the good pleasure of his will,
+> 6 to the praise of the glory of his grace, with which he favored us in the beloved one,
+> 7 in whom we have redemption through his blood, the forgiveness of trespasses, according to the riches of his grace.
+
+Both answers stand in one sentence. The end God chose them for is to be "holy and without blemish before him" (1:4), the word said of an offering (Hebrews 9:14) and of the blameless (Colossians 1:22; Jude 1:24). The way there is "redemption through his blood, the forgiveness of trespasses" (1:7). And the choosing comes "before the foundation of the world" (1:4), before any record.
+
+The favor is "in the beloved one" (1:6): it rests on them because they are in him. The verb of 1:6 is made from the word "grace" and means to show grace to someone; it can be put "favored us" or "made us accepted." The next chapter goes on to the good works prepared for them (Ephesians 2:10).
 
 ### Ephesians 2:1-10
 tags: blameless, forgiven
@@ -609,6 +769,15 @@ Paul tells the Colossians that they were enemies in their evil works, but God re
 The blameless state is the goal: "holy and without blemish and beyond reproach before him." The starting point is "enemies ... by your evil works" (1:21), and the means is Christ's death, not their record. "Without blemish" is the word for an offering without defect, here said of people.
 
 Then comes the "if": "if indeed you continue in the faith" (1:23). Being presented blameless is tied to holding on.
+
+### Colossians 2:13-14
+tags: forgiven
+Paul tells the Colossians that when they were dead in their trespasses, God made them alive with Christ, forgave them all their trespasses, and wiped out the handwritten record that stood against them, nailing it to the cross.
+
+> 13 And you, who were dead in your trespasses and the uncircumcision of your flesh, he made alive together with him, having forgiven us all our trespasses,
+> 14 having wiped out the handwritten record against us, with its decrees, which stood opposed to us; and he has taken it out of the way, nailing it to the cross.
+
+This is the picture of a debt cancelled. The "handwritten record" stood "against us," like a note of what is owed (compare Philemon 1:19, "I, Paul, write this with my own hand: I will repay"), and it is wiped out and nailed to the cross. "Wiped out" is the verb of Acts 3:19, and it is the Hebrew picture of Psalm 51:1 and Isaiah 43:25. The word for "forgave" means to give freely, the word of the creditor who let off two debtors who could not pay (Luke 7:42); Matthew 18:23-27 tells the same picture of a debt let go.
 
 ### Titus 3:3-7
 tags: forgiven
@@ -636,7 +805,7 @@ The next lines hold both together: "I am writing these things to you so that you
 tags: blameless, forgiven
 Jude closes by giving glory to the one who can guard believers from stumbling and make them stand without blemish in the presence of his glory, through Jesus Christ.
 
-"Without blemish" is the same Greek word as in Colossians 1:22, and it is the end of the road. It is God's doing: he "can guard you from stumbling and make you stand." The readers stand blameless because they are kept.
+"Without blemish" is the same Greek word as in Colossians 1:22, and it is the end of the road. It is God's doing: he "can guard you from stumbling and make you stand." The readers stand blameless because they are kept. Paul prays the same for his readers, that their hearts be made firm "blameless in holiness" at the Lord's coming, and adds, "The one who calls you is faithful, and he will do it" (1 Thessalonians 3:13; 5:23-24; compare 1 Corinthians 1:8). Christ gave himself for the church, cleansing it by the washing of water, so that it might be "holy and without blemish" (Ephesians 5:25-27).
 
 Just before, Jude tells them, "keep yourselves in the love of God, looking forward to the mercy of our Lord Jesus Christ into eternal life" (1:21), and to have mercy on those who doubt (1:22). They keep themselves, God keeps them, and what they wait for is mercy.
 
@@ -686,7 +855,7 @@ Paul gathers words from the Psalms and Prophets to show that Jews and Greeks are
 > 11 there is no one who understands; there is no one who seeks God.
 > 12 All have turned aside; together they have become worthless; there is no one who does kindness, there is not even one."
 
-This is the hardest word in this study against the first question. Paul builds it from Scripture itself (Psalm 14:1-3 among others) and draws the conclusion: "so that every mouth may be stopped and the whole world may be accountable to God" (3:19), "for by works of law no flesh will be declared righteous before him; for through law comes knowledge of sin" (3:20).
+This is the hardest word in this study against the first question. Paul builds it from Scripture itself (Psalm 14:1-3, said again in Psalm 53:1-3, among others) and draws the conclusion: "so that every mouth may be stopped and the whole world may be accountable to God" (3:19), "for by works of law no flesh will be declared righteous before him; for through law comes knowledge of sin" (3:20).
 
 It stands against the many passages that call people righteous and blameless: Noah, Job, Zechariah and Elizabeth. Psalm 14 itself holds both. It says that Yahweh looked down to see whether anyone seeks God, and "there is no one who does good, not even one" (Psalm 14:2-3), and two verses later, "God is with the generation of the righteous" (Psalm 14:5). The text keeps both: there are righteous people, and no one is righteous in a way that would stand before God by works of law.
 
@@ -704,12 +873,33 @@ Set next to Romans 4, this is the sharpest tension in the study. Both writers qu
 
 What each one argues against is different. James answers a faith that says to a hungry brother, "Go in peace, be warmed and filled," and gives nothing (2:15-16), and a faith that demons also have (2:19). Paul answers works claimed as a wage and a ground for boasting (Romans 4:2-4). James's own example is a deed done because God was believed: "faith was working together with his works" (2:22). Read side by side, the two sentences still face opposite ways, and Scripture leaves them both.
 
+### Exodus 23:6-8
+tags: forgiven
+In the laws for judging, Yahweh forbids putting to death the innocent and the one in the right, and gives his own way as the reason: "I will not declare the one in the wrong to be in the right."
+
+The law speaks of a court. A judge must keep far from a lying word, must not take a bribe, and must not kill the innocent, and God gives himself as the reason: "for I will not declare the one in the wrong to be in the right" (23:7). Proverbs says, "Whoever declares the one in the wrong to be in the right and whoever condemns the one in the right are both an abomination to Yahweh" (Proverbs 17:15), and Isaiah pronounces woe on those "who declare the one in the wrong to be in the right for a bribe" (Isaiah 5:23; compare Deuteronomy 25:1).
+
+Against this stands Paul's description of God as "the one who declares the ungodly righteous" (Romans 4:5). Paul answers it himself: God set forth Christ as an atonement "to show his righteousness at the present time, so that he may be righteous and the one who declares righteous" (Romans 3:25-26). The law of the court and the gospel's verdict stand side by side, and the text gives Paul's answer, that God's righteousness is shown and not set aside.
+
+### Psalms 106:28-31
+tags: blameless
+When Israel joined itself to Baal of Peor and a plague broke out, Phinehas stood up and intervened, the plague stopped, and it was counted to him as righteousness forever: the words of Genesis 15:6, said of a deed.
+
+> 28 And they joined themselves to Baal of Peor and ate sacrifices of the dead.
+> 29 And they provoked him with their deeds, and a plague broke out among them.
+> 30 Then Phinehas stood up and intervened, and the plague was stopped.
+> 31 And it was counted to him as righteousness, from generation to generation, forever.
+
+The phrase is the one said of Abram: "he counted it to him as righteousness" (Genesis 15:6). Here it is said of Phinehas, whose deed is told in Numbers 25:7-13: he took a spear and killed an Israelite man and the Midianite woman, and the plague was stopped. God gives him "my covenant of peace" because "he was zealous for his God and made atonement for the sons of Israel" (Numbers 25:12-13).
+
+So Scripture uses "counted ... as righteousness" for a man's trust and for a man's act. The verb in Psalm 106:30 can be read "intervened," "carried out judgment" or "prayed"; the story in Numbers tells a deed. Paul reads Genesis 15:6 as righteousness counted "apart from works" (Romans 4:6), and this psalm does not say how its words fit with that.
+
 ### Job 9:1-22
 tags: blameless
 key: 20-22
 Job agrees that a mortal cannot be righteous with God: even if he is blameless his own mouth would declare him crooked, and God makes an end of the blameless and the wicked alike.
 
-Job does not deny that he is blameless. He says "I am blameless" twice (9:20-21). What he denies is that being blameless helps before God: "how can a mortal be righteous with God?" (9:2); "though I am righteous, I could not answer him; I would plead with my judge" (9:15). And "he makes an end of the blameless and the wicked" (9:22), the opposite of what his friend had just said (Job 8:20).
+Job does not deny that he is blameless. He says "I am blameless" twice (9:20-21). What he denies is that being blameless helps before God: "how can a mortal be righteous with God?" (9:2); "though I am righteous, I could not answer him; I would plead with my judge" (9:15). And "he makes an end of the blameless and the wicked" (9:22), the opposite of what his friend had just said (Job 8:20). His friends ask the same question in nearly the same words: "Can a mortal be righteous before God?" (Job 4:17); "What is a mortal, that he should be pure?" (Job 15:14); "how can a mortal be righteous with God?" (Job 25:4).
 
 At the end God says that Job has spoken rightly of him and the friends have not (Job 42:7). Yet from the storm God also asks him, "Will you condemn me so that you may be righteous?" (Job 40:8). The blameless man is upheld, and his claim against God is not.
 
@@ -722,7 +912,7 @@ David asks God to answer him in his faithfulness and righteousness and not to en
 
 The same David who sang, "Yahweh repaid me according to my righteousness" (Psalm 18:20), asks here not to be judged at all. He appeals to God's righteousness and faithfulness, not his own.
 
-"No one living is righteous before you" is the line that Paul's "no flesh will be declared righteous before him" (Romans 3:20) echoes. It is also Job's question, "how can a mortal be righteous with God?" (Job 9:2).
+"No one living is righteous before you" is the line that Paul's "no flesh will be declared righteous before him" (Romans 3:20; Galatians 2:16) echoes. It is also Job's question, "how can a mortal be righteous with God?" (Job 9:2).
 
 ### Ecclesiastes 7:20
 tags: blameless
@@ -767,7 +957,7 @@ Paul says that as to the righteousness in the law he was blameless, yet he count
 > 8 More than that, I count all things to be loss because of the surpassing worth of knowing Christ Jesus my Lord, for whose sake I have lost all things, and I count them as rubbish, so that I may gain Christ
 > 9 and be found in him, not having a righteousness of my own that is from the law, but the one that is through the faith of Christ, the righteousness from God that depends on faith.
 
-Paul uses the word "blameless" of himself, and he does not take it back. But in the same list he puts "persecuting the church" (3:6). His blamelessness by the law did not keep him from fighting God's people; elsewhere he calls himself "a blasphemer and a persecutor" who "was shown mercy" (1 Timothy 1:13).
+Paul uses the word "blameless" of himself, and he does not take it back. But in the same list he puts "persecuting the church" (3:6). His blamelessness by the law did not keep him from fighting God's people; elsewhere he calls himself "a blasphemer and a persecutor" who "was shown mercy" (1 Timothy 1:13). Of his conscience he says, "I am not aware of anything against myself, but I am not declared righteous by this; the one who judges me is the Lord" (1 Corinthians 4:4).
 
 He counts the whole record as loss and wants another righteousness, "from God" (3:9). This is the strongest challenge to the first question from inside it: a man blameless by the law's own measure sets that righteousness aside. As in Romans 3:26, "the faith of Christ" can be read as faith in Christ or as Christ's faithfulness.
 
@@ -837,7 +1027,7 @@ The law provides atonement and forgiveness for anyone, native or stranger, who s
 > 30 But the person who acts defiantly, whether native or stranger, is reviling Yahweh, and that person will be cut off from among his people.
 > 31 Because he has despised the word of Yahweh and broken his commandment, that person will certainly be cut off; his guilt remains on him.
 
-Forgiveness through an offering is freely given for unintentional sin (15:28), for the stranger as for the Israelite (15:29). But for the one who sins defiantly, literally "with a raised hand," no offering is named, and "his guilt remains on him" (15:31).
+Forgiveness through an offering is freely given for unintentional sin (15:28), for the stranger as for the Israelite (15:29). But for the one who sins defiantly, literally "with a raised hand," no offering is named, and "his guilt remains on him" (15:31). God says of Eli's house that its guilt "will not be atoned for by sacrifice or offering forever" (1 Samuel 3:14).
 
 David's sin with Uriah's wife was not unintentional, yet he was told, "Yahweh also has taken away your sin" (2 Samuel 12:13), and in Psalm 51:16 he says, "you do not delight in sacrifice, or I would give it." The law's limit stands beside a case where God forgives beyond it, and the text does not reconcile them.
 
@@ -849,23 +1039,58 @@ Hebrews warns that if we go on sinning willfully after receiving the knowledge o
 > 26 For if we go on sinning willfully after receiving the knowledge of the truth, there no longer remains a sacrifice for sins,
 > 27 but a fearful expectation of judgment, and a fury of fire that will consume the adversaries.
 
-A few verses earlier the same chapter said that by one offering Christ "has perfected forever those who are being made holy," and that God will remember their sins "no more" (10:14, 17). Now it warns that for willful sin after knowing the truth, "there no longer remains a sacrifice."
+A few verses earlier the same chapter said that by one offering Christ "has made complete forever those who are being made holy," and that God will remember their sins "no more" (10:14, 17). Now it warns that for willful sin after knowing the truth, "there no longer remains a sacrifice."
 
-The willful sinner is described as one who "has trampled underfoot the Son of God, and counted the blood of the covenant by which he was made holy as common" (10:29). It is Numbers 15:30-31 carried forward. The warning is spoken to "us" (10:26), and the text does not say that any of its readers have done it.
+The willful sinner is described as one who "has trampled underfoot the Son of God, and counted the blood of the covenant by which he was made holy as common" (10:29). It is Numbers 15:30-31 carried forward. The warning is spoken to "us" (10:26), and the text does not say that any of its readers have done it. Hebrews 6:4-6 says the same of those who have tasted the heavenly gift and then fall away: it is impossible "to renew them again to repentance."
+
+### Joshua 24:14-24
+tags: blameless, forgiven
+key: 19-24
+Joshua tells Israel to serve Yahweh in blamelessness and truth, and when they promise to, he answers, "You cannot serve Yahweh, for he is a holy God; he is a jealous God; he will not forgive your offenses or your sins."
+
+> 19 And Joshua said to the people, "You cannot serve Yahweh, for he is a holy God; he is a jealous God; he will not forgive your offenses or your sins.
+> 20 If you abandon Yahweh and serve foreign gods, he will turn and do you harm and make an end of you, after he has done you good."
+> 21 And the people said to Joshua, "No, but we will serve Yahweh."
+> 22 And Joshua said to the people, "You are witnesses against yourselves that you have chosen Yahweh for yourselves, to serve him." And they said, "Witnesses."
+> 23 "Now then, put away the foreign gods that are among you, and turn your heart to Yahweh, the God of Israel."
+> 24 And the people said to Joshua, "Yahweh our God we will serve, and his voice we will listen to."
+
+The call is the first answer: "fear Yahweh and serve him in blamelessness and in truth" (24:14), the word said of Noah. The people promise at once (24:16-18). Joshua's reply cuts against both answers together: they are not able, and the God they promise to serve "will not forgive your offenses or your sins" (24:19). The angel sent before Israel was spoken of in the same words: "he will not forgive your offense, for my name is within him" (Exodus 23:21).
+
+The warning is tied to abandoning him: "If you abandon Yahweh and serve foreign gods" (24:20). Deuteronomy says the same of the man who tells himself he will be safe though he walks in the stubbornness of his heart: "Yahweh will not be willing to forgive him" (Deuteronomy 29:19-20). Against these stand Exodus 34:7 and the passages under Supports. The text does not soften Joshua's words, and the people still choose to serve (24:21-24).
+
+### Matthew 12:31-32
+tags: forgiven
+After Pharisees say that he casts out demons by Beelzebul, Jesus says that every sin and blasphemy will be forgiven people, but blasphemy against the spirit will not be forgiven, either in this age or in the one to come.
+
+> 31 For this reason I tell you, every sin and blasphemy will be forgiven people, but the blasphemy against the spirit will not be forgiven.
+> 32 And whoever speaks a word against the Son of Man, it will be forgiven him; but whoever speaks against the holy spirit, it will not be forgiven him, either in this age or in the one to come.
+
+The width of the forgiveness is stated first: "every sin and blasphemy" (12:31), even a word against the Son of Man himself (12:32). Then one thing is excepted, and the setting shows what it was: the Pharisees had seen a man freed of a demon and said, "This man does not cast out demons except by Beelzebul, the ruler of demons" (12:24). Mark adds the reason Jesus spoke: "because they were saying, 'He has an unclean spirit'" (Mark 3:28-30).
+
+It stands beside the sin done "with a raised hand" (Numbers 15:30-31) and the warning of Hebrews 10:26. The text does not say that anyone in particular had committed it.
+
+### Hebrews 12:14-17
+tags: blameless, forgiven
+Hebrews tells its readers to pursue peace and the holiness without which no one will see the Lord, and warns them by Esau, who sold his birthright and afterward was rejected, finding no place for repentance though he sought it with tears.
+
+> 14 Pursue peace with everyone, and the holiness without which no one will see the Lord,
+> 15 watching that no one falls short of the grace of God, that no root of bitterness springs up and causes trouble, and through it many are defiled,
+> 16 that no one is sexually immoral or unholy like Esau, who for a single meal sold his birthright.
+> 17 For you know that afterward, when he wanted to inherit the blessing, he was rejected, for he found no place for repentance, though he sought it with tears.
+
+Verse 14 asks for holiness as a condition: "without which no one will see the Lord." It is the question of Psalm 24:3-4 again, and Jesus' "Happy are the pure in heart, for they will see God" (Matthew 5:8). The same sentence warns against falling short "of the grace of God" (12:15): the holiness is pursued by people who live by grace.
+
+Esau is the example of a door that closed. "He sought it with tears" can mean that he sought the blessing or that he sought repentance; the Greek allows both, and Genesis 27:34-38 tells him weeping for the blessing. The verse does not say that God turned away a man who repented; it says that Esau "found no place" for it.
 
 ### Exodus 32:30-35
 tags: forgiven
 key: 31-34
-After the golden calf, Moses asks Yahweh to carry away the people's sin or else wipe him out of his book; Yahweh answers that he will wipe out of his book whoever has sinned against him, and that he will punish.
+After the golden calf, Moses asks Yahweh to forgive the people's sin or else wipe him from his book; Yahweh answers that he will wipe from his book whoever has sinned against him, and that he will punish.
 
-> 31 And Moses returned to Yahweh and said, "Oh, this people has sinned a great sin; they have made for themselves gods of gold.
-> 32 But now, if you will carry away their sin; and if not, wipe me, please, out of your book that you have written."
-> 33 And Yahweh said to Moses, "Whoever has sinned against me, him I will wipe out of my book.
-> 34 But now go, lead the people to the place I have told you about. Look, my angel will go before you. But on the day I punish, I will punish them for their sin."
+Moses goes up hoping, "perhaps I can make atonement for your sin" (32:30), and asks to be wiped from God's book himself if God will not forgive them (32:32). God refuses the exchange: "Whoever has sinned against me, I will wipe him from my book" (32:33), and a plague follows (32:35).
 
-Moses goes up hoping, "perhaps I can make atonement for your sin" (32:30), and asks to be wiped out of God's book himself if God will not forgive them (32:32). God refuses the exchange: each one who sinned answers for himself (32:33), and a plague follows (32:35).
-
-Yet God goes on with the people, sends his angel before them, and two chapters later proclaims himself the one "carrying away guilt and rebellion and sin" (Exodus 34:7). The same God says, "whoever has sinned against me, him I will wipe out," and forgives. Isaiah 53:12 later speaks of one who does carry "the sin of many."
+Yet God goes on with the people, sends his angel before them (32:34), and two chapters later proclaims himself the one "forgiving guilt and offense and sin" (Exodus 34:7). The same God says, "Whoever has sinned against me, I will wipe him from my book," and forgives. Isaiah 53:12 later speaks of one who does carry "the sin of many."
 
 ### Numbers 14:11-25
 tags: forgiven
@@ -923,6 +1148,22 @@ The same letter that says "by works of law no flesh will be declared righteous" 
 
 Paul even speaks of Gentiles who "do by nature the things of the law," showing "the work of the law written on their hearts" (2:14-15), words that recall Jeremiah 31:33. The tension lies within one argument, a chapter apart, and these verses do not stop to resolve it.
 
+### Matthew 25:31-46
+tags: blameless
+key: 35-40
+Jesus says that when the Son of Man comes he will separate the nations like sheep from goats, welcoming those who fed, clothed and visited the least of his brothers and sending away those who did not; the righteous go into eternal life.
+
+> 35 For I was hungry and you gave me something to eat; I was thirsty and you gave me something to drink; I was a stranger and you took me in;
+> 36 I was naked and you clothed me; I was sick and you looked after me; I was in prison and you came to me.'
+> 37 Then the righteous will answer him, saying, 'Lord, when did we see you hungry and feed you, or thirsty and give you something to drink?
+> 38 And when did we see you a stranger and take you in, or naked and clothe you?
+> 39 And when did we see you sick or in prison and come to you?'
+> 40 And the King will answer and say to them, 'Amen, I say to you, as much as you did it to one of these least of my brothers, you did it to me.'
+
+This is the first answer in Jesus' own words about the end. Those welcomed are those who showed mercy, and they are called "the righteous" (25:37, 46); the others are sent away for what they did not do (25:41-45). No one in the scene is asked about forgiveness or faith.
+
+Yet the righteous do not know what they did: "Lord, when did we see you hungry?" (25:37). They are not pleading a record. And the kingdom was "prepared for you from the foundation of the world" (25:34), before any deed. Earlier Jesus said that not everyone who says "Lord, Lord" will enter, "but the one who does the will of my Father," and that some who did mighty works in his name will hear, "I never knew you" (Matthew 7:21-23).
+
 ### 1 John 3:4-10
 tags: blameless, forgiven
 key: 6-9
@@ -940,9 +1181,11 @@ Paul says that all who rely on works of law are under a curse, since the law cur
 > 11 And that no one is declared righteous before God by the law is clear, because "the righteous will live by faith."
 > 12 But the law is not of faith; rather, "the one who does them will live by them."
 
-Paul sets two verses side by side. Habakkuk 2:4: "the righteous will live by his faithfulness." Leviticus 18:5: "You must keep my statutes and my judgments, which, if a person does them, he will live by them. I am Yahweh." Both are Scripture, both promise life, and both use the word "live." Leviticus offers life to the doer; Paul adds that the curse falls on anyone who does not do all of it (3:10).
+Paul sets two verses side by side. Habakkuk 2:4: "the righteous will live by his faithfulness." Leviticus 18:5: "And you are to keep my statutes and my judgments; the person who does them will live by them. I am Yahweh." Both are Scripture, both promise life, and both use the word "live." Leviticus offers life to the doer; Paul adds that the curse falls on anyone who does not do all of it (3:10).
 
 The Hebrew of Habakkuk has "his faithfulness," the steadiness of the righteous man himself; Paul quotes it as "by faith," with no "his." The two promises of life are both kept in Scripture, and the reader is left to hold them together.
+
+Leviticus 18:5 is heard again and again. Ezekiel and Nehemiah repeat it of the commands Israel did not keep (Ezekiel 20:11, 13, 21; Nehemiah 9:29). Jesus tells a teacher of the law who has named the two great commands, "Do this, and you will live," and the man, "wanting to declare himself righteous," asks who his neighbor is (Luke 10:28-29). Paul quotes it once more for "the righteousness that is from the law" (Romans 10:5). The curse he quotes in 3:10 is the last of the curses of Deuteronomy 27:26, and James says the same of the whole law: "whoever keeps the whole law but stumbles in one point has become guilty of all of it" (James 2:10).
 
 ### Proverbs 20:9
 tags: blameless
@@ -964,6 +1207,22 @@ Jesus says that he came not to abolish the Law and the Prophets but to fulfill t
 This raises the first answer rather than lowering it. The Pharisees were known for keeping the law (Luke 18:11-12; Philippians 3:5-6), and Jesus asks for more. The chapter ends, "You therefore must be complete, as your heavenly Father is complete" (Matthew 5:48), the same word he uses to the rich young man (Matthew 19:21).
 
 The same Jesus says that he came "not to call the righteous, but sinners" (Matthew 9:13). The standard is not lowered for the forgiven, and the forgiven are the ones he calls.
+
+### Matthew 22:1-14
+tags: blameless, forgiven
+key: 9-14
+In a parable the invited guests refuse a king's wedding feast for his son, so his servants gather everyone they find, bad and good; but a man found without wedding clothes is thrown out, for many are called but few are chosen.
+
+> 9 So go to the places where the roads go out, and invite to the wedding feast as many as you find.'
+> 10 And those servants went out into the roads and gathered all whom they found, both bad and good, and the wedding hall was filled with guests.
+> 11 But when the king came in to look at the guests, he saw there a man who was not dressed in wedding clothes.
+> 12 And he said to him, 'Friend, how did you get in here without wedding clothes?' But he was silent.
+> 13 Then the king said to the servants, 'Bind his feet and hands and throw him out into the outer darkness; there will be weeping and grinding of teeth.'
+> 14 For many are called, but few are chosen."
+
+The guests are gathered with no test of their past: "both bad and good" (22:10). The first ones invited were "not worthy" because they would not come and mistreated the servants (22:3-8). So far it is the second answer: the hall is filled with whoever comes.
+
+Then one guest is thrown out for what he is not wearing, and he has nothing to say (22:12). The parable does not say what the wedding clothes are. Elsewhere Scripture pictures clothing given to the guilty (Zechariah 3:4-5) and fine linen that is both given and "the righteous deeds of the holy ones" (Revelation 19:8); the parable leaves it open.
 
 ### John 5:24-29
 tags: blameless, forgiven
@@ -1041,7 +1300,7 @@ God tells Jeremiah to search Jerusalem's streets for one man who does justice an
 
 Abraham asked for ten (Genesis 18:32); here God asks for one. A single person who does justice would bring forgiveness to a whole city.
 
-The verse joins the two answers in the other direction from Ezekiel 14: here one righteous man is enough for many to be forgiven.
+The verse joins the two answers in the other direction from Ezekiel 14: here one righteous man is enough for many to be forgiven. Jeremiah looks among the poor and then among the great and finds that all have broken the yoke (5:4-5), and God asks, "How can I forgive you for this? Your children have abandoned me and sworn by what are not gods" (Jeremiah 5:7).
 
 ### 2 Kings 20:1-6
 tags: blameless
@@ -1079,6 +1338,18 @@ A psalm of praise says that guilty deeds were too strong for the speaker, but Go
 
 Psalm 15 asked who may live on God's holy mountain. Here is another answer: the one God brings near after he himself has made atonement. The verb is the one of Leviticus 4:31, with God as the one who does it.
 
+### Ezekiel 20:40-44
+tags: forgiven
+key: 41-44
+After recounting Israel's rebellion, God says that on his holy mountain he will accept them like a soothing aroma; remembering their ways, they will loathe themselves, and know him when he deals with them for his name's sake, not by their ways.
+
+> 41 As a soothing aroma I will accept you, when I bring you out from the peoples and gather you from the lands where you have been scattered, and I will show myself holy among you in the eyes of the nations.
+> 42 And you will know that I am Yahweh, when I bring you to the land of Israel, to the land that I lifted my hand to give to your fathers.
+> 43 And there you will remember your ways and all your deeds by which you made yourselves unclean, and you will loathe yourselves for all the evil things that you have done.
+> 44 And you will know that I am Yahweh, when I deal with you for the sake of my name, not according to your evil ways or your corrupt deeds, house of Israel, declares the Lord Yahweh.
+
+The chapter is the history of a people who did not keep the statutes "which, if a person does them, he will live by them" (20:11, 13, 21). Its end is not their record but God's acceptance: "I will accept you" (20:41), the verb of the offering accepted in Leviticus 1:4, with the people themselves as the soothing aroma. Their shame at their own deeds comes after the acceptance (20:43), and God names the reason: "for the sake of my name, not according to your evil ways" (20:44).
+
 ### Amos 5:21-24
 tags: blameless
 Yahweh says that he hates Israel's festivals and will not accept their offerings or listen to their songs, but wants justice to roll on like water and righteousness like a stream that never fails.
@@ -1088,7 +1359,7 @@ Yahweh says that he hates Israel's festivals and will not accept their offerings
 > 23 Take away from me the noise of your songs; and the music of your harps I will not hear.
 > 24 But let justice roll on like water, and righteousness like a stream that never fails.
 
-Offerings that Leviticus says are "accepted" (Leviticus 1:4) are refused with the same verb (5:22) when justice is missing. The first answer is set here against worship without righteousness.
+Offerings that Leviticus says are "accepted" (Leviticus 1:4) are refused with the same verb (5:22) when justice is missing. The first answer is set here against worship without righteousness. Hosea and Jeremiah use the same verb in the same words: "Yahweh does not accept them; now he will remember their guilt and punish their sins" (Hosea 8:13; Jeremiah 14:10).
 
 ### Jeremiah 7:21-23
 tags: blameless
@@ -1138,6 +1409,8 @@ The high and holy God, who lives forever, says that he lives in the holy place a
 
 Psalm 15 asked who may live on God's holy mountain. Here God says that he lives in the holy place and with the crushed, like the "broken and crushed heart" that he will not despise (Psalm 51:17).
 
+He says it again at the end of the book: "to this one I will look: to the one who is afflicted and crushed in spirit, and trembles at my word" (Isaiah 66:2). And a psalm: "Yahweh is pleased with those who fear him, those who wait for his faithful love" (Psalm 147:11), with the verb of the offering "accepted" in Leviticus 1:4.
+
 ### Psalms 101:1-6
 tags: blameless
 key: 2
@@ -1158,7 +1431,7 @@ Luke introduces the priest Zechariah and his wife Elizabeth as both righteous be
 
 "Before God": the narrator says that God sees them so. "Blamelessly" is the Greek word Paul uses of his own record under the law (Philippians 3:6). Their childlessness is not blamed on them (1:7).
 
-Yet Zechariah doubts and is made silent "because you did not believe my words" (1:20). A blameless man is still corrected, and the promise is kept anyway.
+Yet Zechariah doubts and is made silent "because you did not believe my words" (1:20). A blameless man is still corrected, and the promise is kept anyway. When his son is born, Zechariah sings that the child will give God's people "knowledge of salvation in the forgiveness of their sins" (1:77). The blameless priest's song is about forgiveness.
 
 ### Philippians 2:14-16
 tags: blameless
@@ -1182,6 +1455,22 @@ Paul says that he was once a blasphemer, a persecutor and a violent man but was 
 
 The man who was "blameless" by the law (Philippians 3:6) calls himself the first of sinners. He gives two reasons for the mercy: that he acted in ignorance (1:13), and that he was to be an example of patience to those who would believe (1:16).
 
+### Luke 19:1-10
+tags: forgiven
+key: 5-10
+Jesus invites himself to the house of Zacchaeus, a rich chief tax collector, while the crowd grumbles that he has gone to stay with a sinner; Zacchaeus speaks of giving half to the poor and repaying fourfold, and Jesus says salvation has come.
+
+> 5 And when he came to the place, Jesus looked up and said to him, "Zacchaeus, hurry and come down, for today I must stay at your house."
+> 6 And he hurried and came down and welcomed him with joy.
+> 7 And when they saw it, they all grumbled, saying, "He has gone in to stay with a sinful man."
+> 8 But Zacchaeus stood and said to the Lord, "Look, half of my possessions, Lord, I give to the poor, and if I have extorted anything from anyone, I pay back four times as much."
+> 9 And Jesus said to him, "Today salvation has come to this house, because he too is a son of Abraham.
+> 10 For the Son of Man came to seek and to save the lost."
+
+Jesus comes to the man first, before Zacchaeus says anything (19:5), and the crowd names what he is: "a sinful man" (19:7). Zacchaeus's words in 19:8 are in the Greek present, "I give ... I pay back": they can be a promise made on the spot, or what he already does. Read the first way he turns; read the second way he answers the charge with his record. The text does not settle it.
+
+Jesus' verdict rests on other ground: "because he too is a son of Abraham," and "the Son of Man came to seek and to save the lost" (19:9-10), the word of the lost sheep (Luke 15:4-6).
+
 ### Romans 8:1-4
 tags: blameless, forgiven
 Paul says that there is no condemnation for those in Christ Jesus, because God sent his Son and condemned sin in the flesh, so that the law's righteous requirement might be fulfilled in those who walk by the spirit.
@@ -1193,7 +1482,7 @@ Paul says that there is no condemnation for those in Christ Jesus, because God s
 
 Both answers stand in one sentence: "no condemnation," and then "so that the righteous requirement of the law might be fulfilled in us." The forgiven are not excused from the law's demand; it is to be fulfilled in them.
 
-"To deal with sin" is literally "concerning sin," words that can also mean "as an offering for sin." Either way the law's failure is put down to the flesh, not to the law (8:3).
+"To deal with sin" is literally "concerning sin," words that can also mean "as an offering for sin." Either way the law's failure is put down to the flesh, not to the law (8:3). The chapter ends in a courtroom: "Who will bring a charge against God's chosen ones? God is the one who declares righteous. Who is the one who condemns? Christ is the one who died, and more than that, was raised ... who also intercedes for us" (8:33-34).
 
 ### Revelation 14:1-5
 tags: blameless
@@ -1234,8 +1523,8 @@ Two kinds of book are opened in one scene: books of works, and the book of life.
 Moses asked to be wiped out of God's book in place of the people, and God answered that whoever sinned would be wiped out of it (Exodus 32:32-33). The text gives both books and does not say how they relate.
 
 ## What Scripture says
-Scripture answers both questions yes. God accepts the blameless. He asks who may stay in his tent and answers, the one who walks blamelessly (Psalm 15:1-2; 24:3-4). He calls Noah and Job blameless (Genesis 6:9; Job 1:8), commands Abraham and Israel to be so (Genesis 17:1; Deuteronomy 18:13), and in every nation whoever fears him and does righteousness is acceptable to him (Acts 10:35). God accepts the forgiven. Happy is the one whose rebellion is carried away and whose guilt is not counted (Psalm 32:1-2). The tax collector, the son who came home, the woman at the Pharisee's table and the criminal on the cross are received with nothing but confession and trust (Luke 18:14; 15:20-24; 7:48-50; 23:43). Righteousness is counted to the one who believes (Genesis 15:6; Romans 4:5).
+Scripture answers both questions yes. God accepts the blameless. The one who walks blamelessly may stay in his tent (Psalm 15:1-2; 24:3-4). He calls Noah and Job blameless (Genesis 6:9; Job 1:8), commands Abraham and Israel to be so (Genesis 17:1; Deuteronomy 18:13), and in every nation whoever fears him and does righteousness is acceptable to him (Acts 10:35). God accepts the forgiven. Happy is the one whose rebellion is carried away and whose guilt is not counted (Psalm 32:1-2). The tax collector, the son who came home, the woman at the Pharisee's table and the criminal on the cross are received with nothing but confession and trust (Luke 18:14; 15:20-24; 7:48-50; 23:43). Righteousness is counted to the one who believes (Genesis 15:6; Romans 4:5), and God is gracious to whom he will be gracious (Exodus 33:19).
 
-The two meet. The blameless still need mercy: Job asks to be forgiven (Job 7:21), David's record is right "except in the matter of Uriah" (1 Kings 15:5), Daniel pleads compassion (Daniel 9:18), and "there is no one who does not sin" (1 Kings 8:46). The forgiven are made blameless: the offering is without blemish (Leviticus 1:3-4); God cleanses, gives a new heart and makes his people walk in his statutes (Ezekiel 36:25-27); the forgiven are created for good works and presented without blemish (Ephesians 2:10; Colossians 1:22; Jude 1:24). Scripture's own tests are a heart that stops covering its sin (Psalm 32:5; Proverbs 28:13), a broken spirit rather than a sacrifice (Psalm 51:17), justice and loyalty rather than offerings (Micah 6:8; 1 Samuel 15:22), and forgiving others (Matthew 6:14-15).
+The two meet. The blameless still need mercy: Job asks to be forgiven (Job 7:21), David's record is right "except in the matter of Uriah" (1 Kings 15:5), Daniel pleads compassion (Daniel 9:18), and "there is no one who does not sin" (1 Kings 8:46). The forgiven are made blameless: the offering is without defect (Leviticus 1:3-4); God cleanses them and gives a new heart (Ezekiel 36:25-27); he chose them to be without blemish and forgave their trespasses (Ephesians 1:4-7); by one offering they are made complete (Hebrews 10:14). Scripture's own tests are a heart that stops covering its sin (Psalm 32:5; Proverbs 28:13), a broken spirit rather than a sacrifice (Psalm 51:17), justice and loyalty rather than offerings (Micah 6:8; 1 Samuel 15:22), and forgiving others (Matthew 6:14-15).
 
-The tensions remain. "There is no one righteous" (Romans 3:10) stands beside people God calls righteous. "Declared righteous by works and not by faith alone" (James 2:24) stands beside faith counted as righteousness to one who does not work (Romans 4:5), and "the doers of the law will be declared righteous" (Romans 2:13) beside "by works of law no flesh will be declared righteous" (Romans 3:20). God carries away guilt and does not hold the guilty innocent (Exodus 34:7); he forgives and still bars a generation from the land (Numbers 14:20-23). Forgiveness is taken back from the unforgiving (Matthew 18:34), and none is named for defiant sin (Numbers 15:30-31; Hebrews 10:26). The one born from God cannot sin, and whoever says he has no sin leads himself astray (1 John 3:9; 1:8). Scripture keeps both and leaves these joins open.
+The tensions remain. "There is no one righteous" (Romans 3:10) stands beside people God calls righteous. "Declared righteous by works and not by faith alone" (James 2:24) stands beside faith counted as righteousness (Romans 4:5), and a deed was counted as righteousness too (Psalm 106:31). God will "not declare the one in the wrong to be in the right" (Exodus 23:7), and he declares the ungodly righteous (Romans 4:5). He carries away guilt and does not hold the guilty innocent (Exodus 34:7); he forgives and still bars a generation from the land (Numbers 14:20-23). Forgiveness is taken back from the unforgiving (Matthew 18:34), and none is promised for defiant sin, for abandoning him, or for blasphemy against the spirit (Numbers 15:30-31; Joshua 24:19-20; Matthew 12:31-32). Scripture keeps both and leaves these joins open.

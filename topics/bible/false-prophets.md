@@ -2,7 +2,7 @@
 title: False prophets
 question: Where does Scripture call a prophet false? | Where is someone tested by a false prophet?
 tags: false = False prophet; tested = Someone tested
-searched: prophet and prophesy beside lie, emptiness, deceive, divination and dream in the Hebrew; false prophet, false christ, lead astray and lie in the Greek; then the stories where those words do not appear (Balaam, the old prophet of Bethel, Micaiah, Hananiah, Shemaiah, Bar-Jesus, Jezebel); then the theme index of all 1,189 chapters (false prophets, lying visions and dreams, divination, false teachers, spirits that lead astray, a prophet's word comes true, a true word from an outsider, calling a true prophet a liar, and their neighbors)
+searched: prophet and prophesy beside lie, emptiness, deceive, divination and dream in the Hebrew; false prophet, false christ, lead astray and lie in the Greek; then the stories where those words do not appear (Balaam, the old prophet of Bethel, Micaiah, Hananiah, Shemaiah, Bar-Jesus, Jezebel); then the theme index of all 1,189 chapters (false prophets, lying visions and dreams, divination, false teachers, spirits that lead astray, a prophet's word comes true, a true word from an outsider, calling a true prophet a liar, and their neighbors); then a fresh check from the question alone: every place of "I did not send them", "spoke rebellion" and "peace" with no peace, lead astray in the Greek, watchmen, adding to God's words, prophets killed, a word turned back by prayer, claimed visions, and the marks of a true messenger
 ---
 John writes, "test the spirits, whether they are from God, because many false prophets have gone out into the world" (1 John 4:1). This study follows that warning through the whole Bible: where Scripture says a prophet is false, how it says to tell, and the stories of people who were tested by one. It also gathers the passages that make the picture harder: true words from unlikely mouths, prophecies that did not happen as spoken, and God himself sending a deceiving spirit.
 
@@ -29,7 +29,7 @@ God promises a prophet like Moses, and then gives the test for a false one: he s
 > 21 And if you say in your heart, "How will we know the word that Yahweh has not spoken?"
 > 22 When the prophet speaks in the name of Yahweh, and the word does not happen and does not come about, that is the word that Yahweh has not spoken. The prophet has spoken it presumptuously. You must not be afraid of him.
 
-Just before this, Moses lists what Israel must not do: divination, omens, sorcery, calling up the dead (18:10-11). The nations listen to those; Israel will have a prophet instead, one in whose mouth God puts his words (18:18). The false prophet is the counterfeit of that promise.
+Just before this, Moses lists what Israel must not do: divination, omens, sorcery, calling up the dead (18:10-11). The nations listen to those; Israel will have a prophet instead, one in whose mouth God puts his words (18:18). The false prophet is the counterfeit of that promise. Peter and Stephen both apply the promise of a prophet like Moses to Jesus (Acts 3:22-23; 7:37).
 
 Two marks are given. He speaks in God's name what God did not command, or he speaks for other gods. And his word does not come about. Deuteronomy 13 adds that a word that does come about is still not enough. Read together, the message and the outcome both have to be true. The last line matters too: "you must not be afraid of him." A false prophet's power is fear.
 
@@ -83,7 +83,7 @@ Four hundred prophets tell King Ahab to go to war and win, while Micaiah, presse
 
 King Jehoshaphat of Judah hears four hundred prophets agree and still asks, "Is there not another prophet of Yahweh here?" (22:7). Agreement by a crowd did not settle it for him. Ahab admits why he avoids Micaiah: "he does not prophesy good about me, but bad" (22:8). The test is on the king: does he want the truth or the answer he likes?
 
-Micaiah first repeats the crowd's words, and even Ahab can tell he does not mean them (22:16). Then he speaks the real word. Zedekiah, one of the four hundred, strikes him (22:24), and Micaiah stakes everything on Deuteronomy's test: "If you really return in peace, Yahweh has not spoken by me" (22:28). Ahab dies in the battle (22:37). How the four hundred came to be wrong is the hardest part of the story (22:19-23, under Challenges).
+Micaiah first repeats the crowd's words, and even Ahab can tell he does not mean them (22:16). Then he speaks the real word. Zedekiah, one of the four hundred, strikes him (22:24), and Micaiah stakes everything on Deuteronomy's test: "If you really return in peace, Yahweh has not spoken by me" (22:28). Ahab dies in the battle (22:37). How the four hundred came to be wrong is the hardest part of the story (22:19-23, under Challenges). The same account is told in 2 Chronicles 18.
 
 ### Matthew 24:4-28
 tags: false, tested
@@ -95,7 +95,7 @@ Jesus warns that false christs and false prophets will arise and do great signs 
 > 25 Look, I have told you beforehand.
 > 26 So if they say to you, "Look, he is in the wilderness," do not go out. "Look, he is in the inner rooms," do not believe it.
 
-The chapter opens with "Watch that no one leads you astray" (24:4) and repeats the warning about false prophets twice (24:11, 24). The danger he names is the one in Deuteronomy 13: signs and wonders that really happen and are used to lead people astray. Mark 13:22 gives the same words.
+The chapter opens with "Watch that no one leads you astray" (24:4) and repeats the warning about false prophets twice (24:11, 24). The danger he names is the one in Deuteronomy 13: signs and wonders that really happen and are used to lead people astray. Mark 13:5-6 and 13:21-23 give the same words, and Luke 21:8 adds what such deceivers will say: "I am he," and "The time has come near." "Do not go after them."
 
 "I have told you beforehand" (24:25) is itself the defense. Those who know the warning are not surprised by the sign. Jesus also gives a practical rule: do not go chasing a hidden christ in the wilderness or in inner rooms, because his coming will be as plain as lightning across the sky (24:27).
 
@@ -145,7 +145,9 @@ Peter says that just as false prophets arose among Israel, false teachers will c
 > 2 And many will follow their debauchery, and because of them the way of the truth will be slandered.
 > 3 And in greed they will exploit you with made-up words. Their judgment from long ago is not idle, and their destruction is not asleep.
 
-Peter draws a straight line from the false prophets of Israel's history to false teachers in the church. They come in quietly ("bring in"), they are followed by many, and they are moved by greed. That joins Micah's prophets who speak for money (Micah 3:11) and Balaam, who "loved the wages of unrighteousness" (2:15).
+Peter draws a straight line from the false prophets of Israel's history to false teachers in the church. They come in quietly ("bring in"), they are followed by many, and they are moved by greed. That joins Micah's prophets who speak for money (Micah 3:11) and Balaam, who "loved the wages of unrighteousness" (2:15). Paul uses the same picture of "false brothers secretly brought in" (Galatians 2:4).
+
+The verses just before set out what true prophecy is: "no prophecy was ever brought by the will of a human being, but people spoke from God, carried along by holy spirit" (1:21). Then he turns: "But false prophets also arose among the people" (2:1).
 
 The marks he gives are moral as much as doctrinal: denying the Master, debauchery, greed, and invented words. It is Jesus' "by their fruits" (Matthew 7:16) in another form.
 
@@ -236,7 +238,7 @@ A man named Shemaiah tells Nehemiah to hide in the temple to escape murder, and 
 
 This is a personal test, and Nehemiah passes it by knowing God's law. As a layman, entering the temple building to save his life would have been a sin (6:11; Numbers 18:7). A word that pushed him to break what God had already said could not be from God.
 
-The motive was fear and money. Nehemiah adds that the prophetess Noadiah and other prophets also tried to frighten him (6:14). It is what Deuteronomy 18:22 says not to give a false prophet: "you must not be afraid of him."
+The motive was fear and money. Sanballat had already accused Nehemiah of appointing prophets to proclaim him king (6:7). Nehemiah adds that the prophetess Noadiah and other prophets also tried to frighten him (6:14). It is what Deuteronomy 18:22 says not to give a false prophet: "you must not be afraid of him."
 
 ### 1 Kings 13:1-34
 tags: false, tested
@@ -335,7 +337,7 @@ From prophet to priest everyone deals falsely, Jeremiah says, healing the people
 
 Jeremiah repeats these words almost exactly in 8:10-11, so they are a refrain. The false prophet is like a doctor who covers a deep wound and calls it healed.
 
-The next verse says they were not even ashamed (6:15). "Peace" when there is no peace is the false prophet's message in Jeremiah, Ezekiel (13:10) and Micah (3:5).
+The next verse says they were not even ashamed (6:15). "Peace" when there is no peace is the false prophet's message in Jeremiah, Ezekiel (13:10) and Micah (3:5). Paul warns of the same message at the end: "When they are saying, 'Peace and safety,' then sudden destruction comes on them" (1 Thessalonians 5:3).
 
 ### Jeremiah 5:30-31
 tags: false, tested
@@ -428,7 +430,7 @@ It fits Jeremiah 5:31, "my people love it so." In Scripture the false prophet is
 ## Challenges
 ### 1 Kings 22:19-23
 tags: false
-Micaiah says he saw Yahweh in his council ask who would entice Ahab, and a spirit offered to be a spirit of lies in the mouth of all his prophets, and Yahweh sent it.
+Micaiah says he saw Yahweh in his council ask who would entice Ahab, and a spirit offered to be a lying spirit, a spirit of lies, in the mouth of all his prophets, and Yahweh sent it.
 
 > 19 And he said, "Therefore hear the word of Yahweh. I saw Yahweh sitting on his throne, and all the army of the heavens standing beside him, on his right and on his left.
 > 20 And Yahweh said, 'Who will entice Ahab, so that he goes up and falls at Ramoth-gilead?' And one said this, and another said that.
@@ -443,7 +445,7 @@ Two things in the story keep it from being a trap with no way out. Micaiah tells
 ### Ezekiel 14:1-11
 tags: false, tested
 key: 9-10
-God says that if a prophet is enticed into speaking a word to someone who comes with idols in his heart, it is God who enticed that prophet, and both prophet and inquirer will bear their guilt.
+God says that if a prophet is enticed (or deceived) into speaking a word to someone who comes with idols in his heart, it is God who enticed that prophet, and both prophet and inquirer will bear their guilt.
 
 > 9 And the prophet, if he is enticed and speaks a word, I, Yahweh, have enticed that prophet, and I will stretch out my hand against him and destroy him from among my people Israel.
 > 10 And they will bear their guilt; the guilt of the one who seeks will be like the guilt of the prophet.
@@ -510,12 +512,12 @@ Balaam, hired to curse Israel, can only bless, and says, "God is not a man, that
 
 Every oracle Balaam speaks in Numbers 23-24 is true, and some of the most beautiful words about Israel come from his mouth. He keeps saying, "the word that God puts in my mouth, that is what I will speak" (22:38). By the test of Deuteronomy 18, he looks like a true prophet.
 
-Yet Scripture condemns him: for his counsel at Peor (Numbers 31:16), for wanting to curse (Deuteronomy 23:4-5 says God "would not listen to Balaam" and turned the curse into a blessing), and for loving wages (2 Peter 2:15; Jude 1:11). True words did not make him a true man. The heart and the life were tested as well as the words.
+Yet Scripture condemns him: for his counsel at Peor (Numbers 31:16), for wanting to curse (Deuteronomy 23:4-5 says God "would not listen to Balaam" and turned the curse into a blessing), and for loving wages (2 Peter 2:15; Jude 1:11). True words did not make him a true man. The heart and the life were tested as well as the words. Joshua 24:9-10 and Nehemiah 13:2 tell of the hired curse the same way, and Micah 6:5 calls Israel to remember what Balaam answered Balak.
 
 ### Jonah 3:4-10
 tags: false
 key: 10
-Jonah announces that Nineveh will be overturned in forty days, the city repents, and God regrets the disaster and does not do it, so the word did not happen as spoken.
+Jonah announces that Nineveh will be overturned in forty days, the city repents, and God regrets (relents from) the disaster and does not do it, so the word did not happen as spoken.
 
 > 10 And God saw their deeds, that they turned back from their evil way, and God regretted the disaster that he had said he would do to them, and he did not do it.
 
@@ -535,6 +537,34 @@ God tells Jeremiah that when he speaks disaster against a nation and it turns fr
 This is God's own rule for how prophecy works, and it complicates the test of "did it come true?" Many words of disaster or of good have an unspoken condition. A prophecy may fail to happen because it worked.
 
 That is why the false prophets were not judged only by outcomes. In Jeremiah 26:13 Jeremiah uses this very rule in his defense. The difference between a true warning that is called off and a false promise is the message: the true prophet calls people to turn (Jeremiah 23:22), the false one tells them they need not.
+
+### 2 Kings 20:1-6
+tags: false
+Isaiah tells the sick King Hezekiah, "This is what Yahweh says: you are dying, and you will not live," and before Isaiah has gone far, Yahweh sends him back to say he has heard the prayer and will add fifteen years.
+
+> 1 In those days Hezekiah became sick to the point of death. And Isaiah son of Amoz, the prophet, came to him and said to him, "This is what Yahweh says: 'Give orders to your house, for you are dying, and you will not live.'"
+> 2 And he turned his face to the wall and prayed to Yahweh, saying,
+> 3 "Please, Yahweh, remember now how I have walked before you in truth and with a whole heart, and have done what is good in your eyes." And Hezekiah wept with great weeping.
+> 4 And Isaiah had not yet gone out of the middle of the city when the word of Yahweh came to him, saying,
+> 5 "Go back and say to Hezekiah, the leader of my people, 'This is what Yahweh, the God of David your father, says: I have heard your prayer; I have seen your tears. Look, I am healing you. On the third day you will go up to the house of Yahweh.
+> 6 And I will add fifteen years to your days, and I will rescue you and this city from the hand of the king of Assyria, and I will defend this city for my own sake and for the sake of David my servant.'"
+
+A true prophet speaks in Yahweh's name, with no condition stated, and before he is out of the city the word is turned around. The first word was Yahweh's, and Isaiah is not rebuked for it. What changed was Hezekiah's prayer: "I have heard your prayer; I have seen your tears" (20:5). Isaiah 38:1-6 tells it the same way.
+
+Scripture records other words like it. Elijah announced disaster on Ahab's house, and when Ahab humbled himself, Yahweh said, "I will not bring the disaster in his days" (1 Kings 21:21, 27-29). Micah said Zion would be plowed like a field (Micah 3:12), and the elders in Jeremiah's day remembered that Hezekiah sought Yahweh's favor, "and Yahweh regretted the disaster that he had spoken against them" (Jeremiah 26:18-19). By a bare reading of Deuteronomy 18:22 these words did not come about. Scripture counts them as true words, and Jeremiah 18:8 gives the reason.
+
+### Ezekiel 29:17-20
+tags: false
+Years after Ezekiel said the king of Babylon would besiege Tyre and its wealth would be plundered, God tells him the king's army labored hard against Tyre and got no pay from it, and gives him Egypt as its pay instead.
+
+> 17 And it happened in the twenty-seventh year, in the first month, on the first of the month, that the word of Yahweh came to me, saying,
+> 18 "Son of man, Nebuchadrezzar king of Babylon worked his army hard against Tyre. Every head was made bald, and every shoulder was rubbed raw, and there was no pay for him or for his army from Tyre for the work that he did against it.
+> 19 Therefore this is what the Lord Yahweh says: Look, I am giving the land of Egypt to Nebuchadrezzar king of Babylon, and he will carry off its wealth and take its spoil and seize its plunder, and it will be the pay for his army.
+> 20 As the reward for his work that he did against it, I have given him the land of Egypt, because they did it for me, declares the Lord Yahweh."
+
+In Ezekiel 26:7-12, dated sixteen years earlier (26:1), God says he will bring the king of Babylon against Tyre, that the king will build siege works and trample its streets, and that "they will plunder your wealth". Here God says the army labored until every head was bald and got nothing from Tyre. Both words came to the same prophet, and the book sets them side by side.
+
+The text does not call the first word false, and it does not say whether Tyre was taken. It says the army was not paid from Tyre, and God himself pays it with Egypt. Chapter 26 had also said "many nations" would come against Tyre like the waves of the sea (26:3), so that oracle is not about one king only. The passage belongs beside Deuteronomy 18:22 because Scripture itself records the outcome, and it ends with a promise to the prophet: "I will give you an opening of the mouth among them" (29:21).
 
 ### Ezekiel 12:21-28
 tags: false, tested
@@ -614,7 +644,7 @@ Pharaoh Necho, a foreign king, tells Josiah that God has sent him and to stop op
 
 Of all people, an Egyptian king who did not know Israel's God speaks a true word, and the writer calls it "from the mouth of God." Josiah, a faithful king, treats it as a lie and dies.
 
-This cuts against judging a message only by who brings it. The opposite case is 2 Kings 18:25 (next). Scripture holds both: a foreigner who really carried God's word, and one whose claim to it was twisted.
+This cuts against judging a message only by who brings it. The opposite case is 2 Kings 18:25 (next). Scripture holds both: a foreigner who really carried God's word, and one whose claim to it was twisted. Huldah had told Josiah that he would be gathered to his grave in peace and that his eyes would not see the disaster coming on Jerusalem (2 Kings 22:20; 2 Chronicles 34:28). He was brought back dead from Megiddo, before that disaster came; the text sets the two side by side without comment.
 
 ### 2 Kings 18:17-35
 tags: false, tested
@@ -652,12 +682,12 @@ Two men, Eldad and Medad, prophesy in the camp instead of at the tent, Joshua wa
 
 Joshua's instinct is to stop anyone prophesying outside the expected place. Moses refuses. The spirit was really on them, and Moses welcomes it.
 
-So suspicion of prophets has a danger of its own. Testing is commanded, but so is not quenching. Paul says both in one breath (1 Thessalonians 5:19-21, under Related). John the apostle had Joshua's instinct once, and Jesus corrected him the same way (Mark 9:38-40).
+So suspicion of prophets has a danger of its own. Testing is commanded, but so is not quenching. Paul says both in one breath (1 Thessalonians 5:19-21, under Related). John the apostle had Joshua's instinct once, and Jesus corrected him the same way (Mark 9:38-40). Joel 2:28-29 promises the day Moses wished for: "your sons and your daughters will prophesy."
 
 ### Amos 7:10-17
 tags: tested
 key: 12-15
-The priest of Bethel tells Amos to go prophesy for a living in Judah, and Amos answers that he is not a prophet or a prophet's son but a herdsman whom Yahweh took and sent.
+The priest of Bethel tells Amos to go prophesy for a living in Judah, and Amos answers that he is not (or was not) a prophet or a prophet's son, but a herdsman whom Yahweh took and sent.
 
 > 12 And Amaziah said to Amos, "Seer, go, flee to the land of Judah, and eat bread there, and prophesy there.
 > 13 But at Bethel do not prophesy again, for it is the king's holy place and the house of the kingdom."
@@ -666,7 +696,7 @@ The priest of Bethel tells Amos to go prophesy for a living in Judah, and Amos a
 
 Amaziah treats Amos as a professional prophet who should go earn his bread elsewhere, the very charge made against false prophets who prophesy for food (Micah 3:5, 11). Amos rejects the title. The Hebrew has no verb in "I am not a prophet," so it can also be read "I was not a prophet": either way, his authority comes from being sent, not from belonging to a prophet's guild.
 
-The test here is turned around: the official religion of the king's sanctuary tries to label a true prophet as a hired one. What makes Amos true is that Yahweh took him and said "Go."
+The test here is turned around: the official religion of the king's sanctuary tries to label a true prophet as a hired one. What makes Amos true is that Yahweh took him and said "Go." Amos had already charged Israel with telling the prophets, "Do not prophesy" (Amos 2:12), and the men of Anathoth told Jeremiah the same, on pain of death (Jeremiah 11:21).
 
 ### John 7:40-52
 tags: tested
@@ -691,7 +721,7 @@ The chief priests and Pharisees call Jesus "that deceiver" and ask Pilate to gua
 
 The leaders give Jesus the false prophet's name, a man who leads people astray, and they remember his prediction exactly. They also know the outcome test: if the word comes about, people will believe it. So they try to make sure it cannot seem to come about.
 
-The seal and the guard do not hold. On the third day the angel says, "He is not here, for he has been raised, as he said" (Matthew 28:6). Those who called him a deceiver then pay the soldiers to tell a lie (28:12-15). The man they labeled false was shown true by the very test they feared.
+The seal and the guard do not hold. On the third day the angel says, "He is not here, for he has been raised, as he said" (Matthew 28:6). Those who called him a deceiver then pay the soldiers to tell a lie (28:12-15). The man they labeled false was shown true by the very test they feared. Earlier some in the crowds had said, "He leads the crowd astray" (John 7:12; compare 7:47), the verb Jesus used of false christs and false prophets (Matthew 24:24), and at his trial the men holding him blindfolded him and mocked, "Prophesy! Who is it that struck you?" (Luke 22:63-64).
 
 ### Acts 16:16-18
 tags: tested
@@ -774,7 +804,7 @@ The reason follows: "this people draws near with its mouth and honors me with it
 ### 2 Thessalonians 2:9-12
 tags: false, tested
 key: 9-11
-Paul says the lawless one will come with power and lying signs and wonders, and that God will send a working of error to those who refused the love of the truth, so that they believe the lie.
+Paul says the lawless one will come with power and lying signs and wonders, and that God will send a working of error, a delusion, to those who refused the love of the truth, so that they believe the lie.
 
 > 9 His coming is by the working of Satan, with all power and signs and wonders of a lie,
 > 10 and with every deception of unrighteousness for those who are perishing, because they did not receive the love of the truth so as to be saved.
@@ -871,6 +901,17 @@ Paul says that if even he or an angel from heaven preaches good news other than 
 > 8 But even if we, or an angel from heaven, should announce good news to you contrary to what we announced to you, let him be cursed.
 
 This is the test the man of God in 1 Kings 13 failed. A later word claiming an angel's authority is not to be believed if it contradicts what God has already given. Paul puts even himself under the test.
+
+### Proverbs 30:5-6
+tags: false
+Every word of God is refined, says the proverb, so do not add to his words, or he will correct you and you will be proven a liar.
+
+> 5 Every word of God is refined; he is a shield to those who take refuge in him.
+> 6 Do not add to his words, or he will correct you, and you will be proven a liar.
+
+This is the false prophet's sin in one line: saying more than God said, under God's name. "Be proven a liar" is from the same Hebrew root as the "lying divination" of the prophets who said "Declares Yahweh" when he had not spoken (Ezekiel 13:6-9; 22:28).
+
+Moses gave the same command just before the law on the prophet whose sign comes true: "You must not add to it and you must not take away from it" (Deuteronomy 12:32; also 4:2), and the very next words are Deuteronomy 13:1-3. The book of Revelation closes the same way: whoever adds to the words of its prophecy, God will add to him its plagues (Revelation 22:18-19).
 
 ### Isaiah 8:16-20
 tags: tested
@@ -1097,6 +1138,19 @@ These prophets are not called liars; they are drunk, and it affects what they se
 
 Micah 2:11 imagines the preacher this people wants, one who preaches "about wine and strong drink". Here the prophets themselves are full of it.
 
+### Isaiah 56:9-12
+tags: false
+Isaiah calls Israel's watchmen blind and mute dogs that cannot bark, sleepy and greedy shepherds who each turn to their own gain and say over their wine, "Tomorrow will be like this day."
+
+> 9 All you animals of the field, come to eat, all you animals in the forest.
+> 10 His watchmen are blind, all of them; they do not know. All of them are mute dogs; they cannot bark. They lie there dreaming, loving to slumber.
+> 11 And the dogs are fierce in appetite; they do not know when they have had enough. And they are shepherds who do not know how to understand. All of them have turned to their own way, each one to his dishonest gain, every last one.
+> 12 "Come, let me get wine, and let us drink our fill of strong drink, and tomorrow will be like this day, great beyond all measure."
+
+The text does not use the word "prophet" here. But "watchman" is the name God gives his prophet: "Son of man, I have made you a watchman for the house of Israel" (Ezekiel 3:17; 33:7), and Hosea calls the prophet "the watchman of Ephraim" (Hosea 9:8). A watchman's one task is to see danger and warn. These are blind, and they cannot bark.
+
+Ezekiel says what that silence costs: if the watchman sees the sword coming and does not blow the trumpet, the people are taken, but their blood is required from the watchman's hand (Ezekiel 33:6). Isaiah's watchmen carry the marks of the false prophets elsewhere: greed, each "to his dishonest gain" (Micah 3:11), strong drink (Isaiah 28:7), and the promise that nothing will change, "tomorrow will be like this day" (compare Jeremiah 23:17, "No disaster will come on you").
+
 ### Hosea 9:7-9
 tags: false, tested
 key: 7-8
@@ -1108,6 +1162,19 @@ Hosea says that when the days of punishment come Israel will know it: the prophe
 These verses can be read two ways that matter here. "The prophet is a fool" may be what Israel will come to know about its own prophets when punishment arrives, so that those who promised otherwise are exposed (compare Micah 3:6-7). Or it may be what the people say about the true prophet, calling him a fool and a madman because their guilt is great; the next verse speaks of a trap set on the prophet's ways and hostility against him. The text does not settle it.
 
 A true prophet is called mad elsewhere: Jehu's companions call the prophet "this madman" (2 Kings 9:11), and Shemaiah writes of "every man who is mad and prophesies" to have Jeremiah locked up (Jeremiah 29:26).
+
+### Matthew 23:29-36
+tags: tested
+key: 29-31
+Jesus tells the scribes and Pharisees that they build the prophets' graves and say they would never have joined in killing them, yet they are the sons of the killers and will kill the prophets he sends.
+
+> 29 Woe to you, scribes and Pharisees, hypocrites, because you build the graves of the prophets and decorate the tombs of the righteous,
+> 30 and you say, "If we had lived in the days of our fathers, we would not have been their partners in the blood of the prophets."
+> 31 So you testify about yourselves that you are sons of those who murdered the prophets.
+
+The builders of the tombs are sure they would not have joined in killing the prophets (23:30). Jesus answers that honoring dead prophets proves nothing: "Look, I am sending you prophets and wise men and scribes. Some of them you will kill and crucify, and some of them you will flog in your synagogues and persecute from city to city" (23:34). He ends, "Jerusalem, Jerusalem, who kills the prophets and stones those sent to her" (23:37). Luke gives the same words (Luke 11:47-51; 13:34).
+
+This is the other side of the false prophet. In Luke 6:23 and 26 the fathers treated the true prophets badly and spoke well of the false ones; here the sons do the same while condemning their fathers. Scripture records the pattern from the start: "they kept mocking the messengers of God and despising his words and scoffing at his prophets, until there was no healing" (2 Chronicles 36:16); "they killed your prophets" (Nehemiah 9:26); and Stephen asks, "Which of the prophets did your fathers not persecute?" (Acts 7:52).
 
 ### Exodus 7:8-13
 tags: tested
@@ -1164,6 +1231,30 @@ Paul tells the church in Rome to watch out for people who cause divisions agains
 The marks are familiar from the prophets. These people serve "their own belly", as Micah's prophets cried "Peace" to those who fed them (Micah 3:5), and they win hearts with smooth talk, like the "smooth things" Isaiah's people asked for (Isaiah 30:10).
 
 The measure again is "the teaching that you learned". Paul wants them "wise toward what is good and innocent toward what is evil" (16:19), and promises that "the God of peace will soon crush Satan under your feet" (16:20; compare Genesis 3:15).
+
+### 1 Thessalonians 2:3-6
+tags: false
+Paul reminds the Thessalonians that his message did not come from error, impurity or deceit, or with flattery, a cover for greed, or a search for glory from people, because God tested him and tests the heart.
+
+> 3 For our appeal does not come from error or from impurity, nor is it made with deceit,
+> 4 but just as we have been tested by God to be entrusted with the good news, so we speak, not as pleasing people, but God, who tests our hearts.
+> 5 For we never came with a word of flattery, as you know, or with a pretext for greed, God is witness,
+> 6 nor seeking glory from people, either from you or from others.
+
+Paul names, one by one, the marks Scripture gives the false prophet and teacher, and says none of them was in him: error and deceit, flattery (Romans 16:18), greed (Micah 3:11; 2 Peter 2:3), and seeking glory from people (John 5:44). He appeals to what they saw for themselves: "as you know" (2:5), "you remember" (2:9).
+
+"Tested" in 2:4 is the word of 1 John 4:1 and 1 Thessalonians 5:21. Before the church tests a messenger, God has tested him, and he goes on testing "our hearts". Paul says the same elsewhere: "we are not like the many, peddling the word of God" (2 Corinthians 2:17), and he and his companions were treated "as deceivers, and yet true" (2 Corinthians 6:8).
+
+### Colossians 2:18-19
+tags: tested
+Paul warns the Colossians not to let anyone disqualify them who delights in humility and the worship of angels and takes his stand on things he has seen (some copies read "has not seen"), puffed up and not holding fast to the head.
+
+> 18 Let no one disqualify you, delighting in humility and the worship of angels, taking his stand on the things he has seen, puffed up for nothing by the mind of his flesh,
+> 19 and not holding fast to the head, from whom the whole body, supplied and held together through its joints and ligaments, grows with the growth that is from God.
+
+The man Paul describes claims authority from what he has seen, as the prophets of Jeremiah's day spoke "a vision of their own heart" (Jeremiah 23:16) and Ezekiel's followed their own spirit "and have seen nothing" (Ezekiel 13:3). The verb Paul uses can mean "taking his stand on" or "going into" the things he has seen. Either way, what he has seen is made the measure by which others are disqualified (compare 2:16, "let no one judge you").
+
+Paul does not argue about whether the visions happened. His test is whether the man holds fast to the head, which is Christ (1:18), from whom the whole body grows (2:19). Like 1 John 4:2, it measures a spiritual claim by what it does with Jesus.
 
 ### Acts 5:33-39
 tags: tested
@@ -1252,11 +1343,11 @@ Eliphaz tells Job of a night vision in which a spirit passed before him and spok
 
 Eliphaz's vision has all the trappings of revelation: night, dread, a spirit, a voice. He uses it to suggest that Job's suffering must have a cause in Job (4:17; 22:5).
 
-At the end of the book God says to Eliphaz, "My anger burns against you and your two friends, because you have not spoken to me what is right, as my servant Job has" (Job 42:7). Eliphaz is never called a prophet. But his story shows a claimed word from the unseen world, spoken with confidence, used to wound a suffering man, and judged wrong by God.
+At the end of the book God says to Eliphaz, "My anger burns against you and your two friends, because you have not spoken to me what is right, as my servant Job has" (Job 42:7). Job had already charged the friends with it: "Is it for God that you speak injustice, and for him that you speak deceit?" and warned that God would correct them (Job 13:7-10). Eliphaz is never called a prophet. But his story shows a claimed word from the unseen world, spoken with confidence, used to wound a suffering man, and judged wrong by God.
 
 ## What Scripture says
-Scripture calls a prophet false when he speaks in God's name what God did not command, or speaks for other gods (Deuteronomy 18:20). It gives several ways to know him. His word does not come about (Deuteronomy 18:22; Jeremiah 28:9). Even if it does, he leads away from God (Deuteronomy 13:1-3). He was not sent, but ran (Jeremiah 23:21). He speaks from his own heart and calls it a vision (Jeremiah 14:14; Ezekiel 13:2). He says "Peace" and leaves sin uncovered, where a true word would turn people back from evil (Jeremiah 23:22; Lamentations 2:14). He is moved by money and praise (Micah 3:5, 11; 2 Peter 2:3; Luke 6:26). His life bears bad fruit (Matthew 7:16; Jeremiah 29:23). And in the New Testament he does not confess Jesus Christ as having come in the flesh (1 John 4:2-3).
+Scripture calls a prophet false when he speaks in God's name what God did not command, or speaks for other gods (Deuteronomy 18:20). It gives several marks. His word does not come about (Deuteronomy 18:22; Jeremiah 28:9). Even if it does, he leads away from God (Deuteronomy 13:1-3). He was not sent, but ran (Jeremiah 23:21). He speaks from his own heart and calls it a vision (Jeremiah 14:14; Ezekiel 13:2). He says "Peace" and leaves sin uncovered, where a true word would turn people back from evil (Jeremiah 23:22; Lamentations 2:14). He is moved by money and praise (Micah 3:5, 11; 2 Peter 2:3; Luke 6:26). His life bears bad fruit (Matthew 7:16; Jeremiah 29:23). And in the New Testament he does not confess Jesus Christ as having come in the flesh (1 John 4:2-3).
 
-The people tested by false prophets are kings (Ahab, Josiah), a whole nation (Carmel, Jeremiah's Jerusalem), exiles, a governor (Acts 13), churches (Ephesus, Thyatira), and single faithful men (Nehemiah, the man of God from Judah). Those who passed held on to what God had already said (Nehemiah 6; Galatians 1:8), tested against Scripture (Acts 17:11; Isaiah 8:20), and were not moved by fear (Deuteronomy 18:22). Those who failed believed a newer word over an old command (1 Kings 13), or wanted the pleasant message (1 Kings 22:8; Jeremiah 5:31; Isaiah 30:10; 2 Timothy 4:3).
+The people tested by false prophets are kings (Ahab, Josiah), a whole nation, exiles, a governor (Acts 13), churches (Ephesus, Thyatira), and single faithful men (Nehemiah, the man of God from Judah). Those who passed held on to what God had already said (Nehemiah 6; Galatians 1:8), tested against Scripture (Acts 17:11; Isaiah 8:20), and were not moved by fear (Deuteronomy 18:22). Those who failed believed a newer word over an old command (1 Kings 13), or wanted the pleasant message (1 Kings 22:8; Jeremiah 5:31; Isaiah 30:10; 2 Timothy 4:3).
 
-The hard passages stay hard. God himself is said to test his people by false prophets (Deuteronomy 13:3), to entice a prophet (Ezekiel 14:9), to shut the prophets' eyes (Isaiah 29:10), and to send a lying spirit or a working of error, always on people who had already turned from the truth (1 Kings 22:22; 2 Thessalonians 2:10-11). True words come from Balaam, pagan diviners, a fortune-teller's spirit and Caiaphas. Warnings like Jonah's do not happen because people turn (Jeremiah 18:8), and a true word can be slow (Ezekiel 12:25). Nathan spoke his own wish until God corrected him (2 Samuel 7:3-5). True prophets are judged false (Jeremiah 26:11; 43:2; Amos 7:12; Matthew 27:63). No single test settles every case. Scripture's answer is to test the spirits, hold fast to what is good, and not quench the spirit (1 John 4:1; 1 Thessalonians 5:19-21), measuring every word by the message God has already given and by whether it leads to loving him with all the heart.
+The hard passages stay hard. God himself is said to test his people by false prophets (Deuteronomy 13:3), to entice a prophet (Ezekiel 14:9), to shut the prophets' eyes (Isaiah 29:10), and to send a lying spirit or a working of error, always on people who had already turned from the truth (1 Kings 22:22; 2 Thessalonians 2:10-11). True words come from Balaam, pagan diviners, a fortune-teller's spirit and Caiaphas. Warnings like Jonah's and Isaiah's are turned back by repentance and prayer (Jeremiah 18:8; 2 Kings 20:5), and a true word can be slow (Ezekiel 12:25). Nathan spoke his own wish until corrected (2 Samuel 7:3-5). True prophets are judged false or killed (Jeremiah 26:11; 43:2; Amos 7:12; Matthew 23:34; 27:63). No single test settles every case. Scripture's answer is to test the spirits, hold fast to what is good, and not quench the spirit (1 John 4:1; 1 Thessalonians 5:19-21), measuring every word by the message God has already given and by whether it leads to loving him with all the heart.
