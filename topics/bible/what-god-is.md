@@ -41,9 +41,9 @@ The sentence does not stop at mercy: "but he will certainly not hold the guilty 
 
 ### Exodus 3:11-15
 tags: with, eternal
-When Moses asks God's name at the burning bush, God answers, "I will be who I will be," sends him in the name "I Will Be," and gives the name Yahweh as his name forever.
+When Moses asks God's name at the burning bush, God answers, "I will be who I will be" (it can also be read "I am who I am"), sends him in the name "I Will Be" ("I Am"), and gives Yahweh as his name forever.
 
-Moses' first question is "Who am I?" and God's first answer is not about Moses: "I will be with you" (3:12). When Moses asks what to say if Israel asks God's name, the answer uses the same verb: "I will be who I will be" (3:14). The Hebrew verb can also be read "I am who I am", and the published chapter gives that as its alternate. Either way God names himself by being, not by a likeness of anything.
+Moses' first question is "Who am I?" and God's first answer is not about Moses: "I will be with you" (3:12). When Moses asks what to say if Israel asks God's name, the answer uses the same verb: "I will be who I will be" (3:14). The Hebrew verb can also be read "I am who I am", and the published chapter gives that as its alternate. Either way God names himself by being, not by a likeness of anything. This is the place where God says "I am who I am"; elsewhere he says "I am he" (Deuteronomy 32:39; Isaiah 41:4; 43:10; 48:12), and Jesus says "before Abraham came to be, I am" (John 8:58).
 
 Then he gives the name Yahweh, which sounds like a form of the same verb, and says, "This is my name forever, and this is how I am to be remembered, generation after generation" (3:15). The God who is, or will be, is also the God of particular people, "the God of Abraham, the God of Isaac, and the God of Jacob." On this reading, what God first says he is, is present: "I will be with you."
 
@@ -682,6 +682,28 @@ Yahweh calls Israel his witnesses so that they may know he is the one: before hi
 These chapters of Isaiah are set like a court case between Yahweh and the gods of the nations (43:9). The gods are asked to bring witnesses; Yahweh's witnesses are Israel. What they testify to is that "I am he," the phrase of Deuteronomy 32:39.
 
 Three claims stand together. God is first and last in time: no god was "formed" before him (gods that are formed are idols) and none after. He alone saves: "besides me there is no savior." And no one can undo what he does (43:13), which is the last line of Deuteronomy 32:39 again.
+
+### Isaiah 41:1-4
+tags: eternal, one
+key: 4
+Yahweh calls the coastlands to court and asks who has stirred up a conqueror from the east and called the generations from the beginning, and answers, "I, Yahweh, the first, and with the last I am he."
+
+> 4 Who has worked and done it, calling the generations from the beginning? I, Yahweh, the first, and with the last, I am he.
+
+This is one of Isaiah's court scenes between Yahweh and the nations (41:1). The question is who rules history: who raised up a conqueror and gave nations into his hand (41:2-3). The answer is a name and a short sentence: "I am he," two words in the Hebrew, "I" and "he."
+
+Here God is "the first" and is "with the last," present at the end as he was at the start. Isaiah 44:6 and 48:12 sharpen it to "I am the first and I am the last," and in Revelation the one who speaks in 1:17 and 22:13 is "the first and the last," beside the Lord God's "the Alpha and the Omega" (Revelation 1:8).
+
+### Isaiah 48:12-13
+tags: eternal, one, creator
+Yahweh tells Jacob, the Israel he called, to listen: "I am he; I am the first, and I am also the last," whose hand founded the earth and whose right hand spread out the heavens.
+
+> 12 Listen to me, Jacob, and Israel whom I called: I am he; I am the first, and I am also the last.
+> 13 Also my hand founded the earth, and my right hand spread out the heavens; I call to them, and they stand up together.
+
+Here the words "I am he" stand alone as a sentence, followed by "first" and "last" with nothing between them. God's being before and after all things is tied to his making them: heaven and earth stand up when he calls (48:13).
+
+The chapter around it is a rebuke to a stubborn people (48:4, 8). God tells them he announced events long before they happened so that they could not credit an idol (48:5). Who God is, "I am he," is given as the reason to listen.
 
 ### Isaiah 44:6-8
 tags: one, eternal, rock, king, knows
