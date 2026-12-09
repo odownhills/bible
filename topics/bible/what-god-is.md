@@ -2,7 +2,7 @@
 title: What God is
 question: What does Scripture say God is? | What does God say about himself?
 tags: love = Love; light = Light; spirit = Spirit; life = Life; fire = Consuming fire; jealous = Jealous; one = One; holy = Holy; eternal = Eternal; unchanging = Unchanging; true = True; faithful = Faithful; merciful = Merciful and gracious; patient = Slow to anger; good = Good; righteous = Righteous; judge = Judge; anger = Angry at evil; hates = Hates; unseen = Unseen; knows = Knows all; sees = Sees; everywhere = Everywhere; near = Near; with = With his people; power = All-powerful; wise = Wise; beyond = Beyond searching out; incomparable = None like him; great = Great; high = Most High; king = King; creator = Creator; needs = Needs nothing; provides = Provider; father = Father; shepherd = Shepherd; rock = Rock; refuge = Refuge; savior = Savior; keeper = Keeper; comfort = Comforter; heals = Healer; tempts = Tempts no one; son = Shown in the Son
-searched: "God is" and "I am" sentences and the names God gives himself in the Hebrew, Aramaic and Greek; love, light, spirit, life and the living God, fire, jealous, one and "no other", holy, everlasting, change and regret, see and unseen, know and search, fill, near and far, hide the face, power and "too hard", faithful, true and lie, compassionate and gracious with slow to anger (every place that repeats Exodus 34:6-7), good, wise, righteous and judge, hate, king, creator, father, shepherd, rock and refuge; then the stories where those words do not appear (Abraham's visitors, Jacob at the Jabbok, the elders on the mountain, Uzzah, Micaiah's vision, Jonah's flight); then the theme index of all 1,189 chapters (God is light, God is one, God is eternal, God does not change, God relents, none like Yahweh, no one has seen God, seeing God, God sees everything, God knows the heart, God is good, God is righteous, the living God, God is a rock, God as father, God as shepherd, Yahweh is king, God hides his face, what God hates, a jealous God, God is near, God is faithful, power of God, wisdom of God, God's patience, God as creator, and their neighbors)
+searched: "God is" and "I am" sentences and the names God gives himself in the Hebrew, Aramaic and Greek; love, light, spirit, life and the living God, fire, jealous, one and "no other", holy, everlasting, change and regret, see and unseen, know and search, fill, near and far, hide the face, power and "too hard", faithful, true and lie, compassionate and gracious with slow to anger (every place that repeats Exodus 34:6-7), good, wise, righteous and judge, hate, king, creator, father, shepherd, rock and refuge; then the stories where those words do not appear (Abraham's visitors, Jacob at the Jabbok, the elders on the mountain, Uzzah, Micaiah's vision, Jonah's flight); then the theme index of all 1,189 chapters (God is light, God is one, God is eternal, God does not change, God relents, none like Yahweh, no one has seen God, seeing God, God sees everything, God knows the heart, God is good, God is righteous, the living God, God is a rock, God as father, God as shepherd, Yahweh is king, God hides his face, what God hates, a jealous God, God is near, God is faithful, power of God, wisdom of God, God's patience, God as creator, and their neighbors); then, in a second check, every place of the exact Hebrew phrases "I am he", "you are he", "I am Yahweh", "Yahweh, he is God", "as I live" and "compassionate and gracious", and of "I am" in the Greek, with the theme index again (God speaks of himself, I am Yahweh, names of God, God's oath, the living God, God is a shield, God dwells among his people, Yahweh is king, God is a rock, God as father)
 ---
 John writes, "God is love" (1 John 4:8), and a few pages earlier, "God is light" (1 John 1:5). Jesus says, "God is spirit" (John 4:24). Moses calls him "a consuming fire, a jealous God" (Deuteronomy 4:24) and says, "he is your life" (Deuteronomy 30:20). God calls out his own name as compassionate and gracious, slow to anger (Exodus 34:6). This study gathers what Scripture says God is, searched in the Hebrew, Aramaic and Greek: his words about himself, the names he is given, and what the Son is said to show of him. It also gathers the passages that complicate the picture, such as the God who does not change and yet regrets, and leaves them standing.
 
@@ -37,7 +37,7 @@ On the mountain Yahweh passes before Moses and calls out his own name: compassio
 
 This is the fullest description of God that God himself gives in Scripture, and it is given at a moment of failure, right after the golden calf (Exodus 32). Moses had asked, "Please show me your glory" (33:18); the answer was a passing presence and a list of what Yahweh is. He is compassionate and gracious, slow to anger, abounding in faithful love and truth, keeping faithful love for thousands, and forgiving guilt, offense and sin.
 
-The sentence does not stop at mercy: "but he will certainly not hold the guilty innocent, punishing the children and the children's children for the guilt of the fathers, the third and the fourth generation" (34:7). Mercy and judgment are both part of the name, and the text sets them side by side. These words are repeated, whole or in part, again and again in the Old Testament (Numbers 14:18; Nehemiah 9:17; Psalm 86:15; 103:8; 145:8; Joel 2:13; Jonah 4:2; Nahum 1:3), and several of those places are below. The children and the fathers are taken up under Challenges (Ezekiel 18:1-20).
+The sentence does not stop at mercy: "but he will certainly not hold the guilty innocent, punishing the children and the children's children for the guilt of the fathers, the third and the fourth generation" (34:7). Mercy and judgment are both part of the name, and the text sets them side by side. These words are repeated, whole or in part, again and again in the Old Testament (Numbers 14:18; 2 Chronicles 30:9; Nehemiah 9:17, 31; Psalm 86:15; 103:8; 111:4; 145:8; Joel 2:13; Jonah 4:2; Nahum 1:3), and several of those places are below. Psalm 112:4 gives "gracious and compassionate" to the person who fears him. The children and the fathers are taken up under Challenges (Ezekiel 18:1-20).
 
 ### Exodus 3:11-15
 tags: with, eternal
@@ -46,6 +46,17 @@ When Moses asks God's name at the burning bush, God answers, "I will be who I wi
 Moses' first question is "Who am I?" and God's first answer is not about Moses: "I will be with you" (3:12). When Moses asks what to say if Israel asks God's name, the answer uses the same verb: "I will be who I will be" (3:14). The Hebrew verb can also be read "I am who I am", and the published chapter gives that as its alternate. Either way God names himself by being, not by a likeness of anything. This is the place where God says "I am who I am"; elsewhere he says "I am he" (Deuteronomy 32:39; Isaiah 41:4; 43:10; 48:12), and Jesus says "before Abraham came to be, I am" (John 8:58).
 
 Then he gives the name Yahweh, which sounds like a form of the same verb, and says, "This is my name forever, and this is how I am to be remembered, generation after generation" (3:15). The God who is, or will be, is also the God of particular people, "the God of Abraham, the God of Isaac, and the God of Jacob." On this reading, what God first says he is, is present: "I will be with you."
+
+### Exodus 6:2-8
+tags: faithful, savior, power
+key: 2-7
+God tells Moses, "I am Yahweh": he appeared to the fathers as God Almighty but did not make himself known to them by his name Yahweh, and now he will bring Israel out so that they will know he is Yahweh.
+
+The passage opens and closes with the same two Hebrew words, "I am Yahweh" (6:2, 8), and says them twice more in between (6:6, 7). Each time the name is followed by what he will do: bring them out, rescue them, redeem them "with an outstretched arm," take them as his people and be God to them (6:6-7). It comes right after Moses' complaint that since he went to Pharaoh in God's name, "you have certainly not rescued your people" (5:23).
+
+God says the fathers knew him "as God Almighty" (Genesis 17:1; 35:11), "but by my name Yahweh I did not make myself known to them" (6:3), though the name is spoken to them in their stories (Genesis 15:7; 28:13). The text does not explain this. Its weight falls on "make myself known," and what will make him known is what he is about to do.
+
+"You will know that I am Yahweh" (6:7) becomes a refrain. Egypt will know it (Exodus 7:5; 14:4), Israel will know it (Exodus 16:12; 29:46), and in Ezekiel it closes God's words more than sixty times (Ezekiel 6:7; 36:23; 37:13-14), once as "I am Yahweh, the Holy One in Israel" (Ezekiel 39:7). In Leviticus "I am Yahweh" closes command after command (Leviticus 18:5; 19:18, 37). The God who names himself is known by what he does.
 
 ### Deuteronomy 6:4-5
 tags: one, love
@@ -186,7 +197,7 @@ After saying that Christ Jesus came into the world to save sinners, of whom he i
 
 > 17 Now to the King of the ages, immortal, invisible, the only God, be honor and glory forever and ever. Amen.
 
-Four things are said of God in one breath. He is King, not of a land but "of the ages." He is "immortal," a word that means beyond decay. He is "invisible," the plain Greek word for what cannot be seen. And he is "the only God."
+Four things are said of God in one breath. He is King, not of a land but "of the ages." He is "immortal," a word that means beyond decay. He is "invisible," the plain Greek word for what cannot be seen. And he is "the only God," as at the close of Romans, "the only wise God" (Romans 16:27), and of Jude, "the only God, our savior" (Jude 25).
 
 The praise comes out of mercy: Paul has just said he was "a blasphemer and a persecutor" who "received mercy" so that Christ could show "all his patience" in him (1:13-16). The invisible King is known to Paul by what he did for a sinner.
 
@@ -325,7 +336,7 @@ In Athens Paul tells the council that the God who made the world does not live i
 
 Paul speaks to people who know nothing of Moses, so he starts with what God is. He is maker of the world and "Lord of heaven and earth." Because of that, no temple holds him (as 1 Kings 8:27) and no one supplies him (as Psalm 50:12). The giving runs the other way: "he himself gives to all life and breath and all things."
 
-The great God is also close: "he is not far from each one of us," and "in him we live and move and are." Paul's speech ends with judgment: God "has set a day on which he is going to judge the world in righteousness" by a man he raised from the dead (17:31).
+The great God is also close: "he is not far from each one of us," and "in him we live and move and are." Hebrews says that whoever comes to God "must believe that he is, and that he rewards those who seek him" (Hebrews 11:6). Paul's speech ends with judgment: God "has set a day on which he is going to judge the world in righteousness" by a man he raised from the dead (17:31).
 
 ### Romans 1:18-23
 tags: unseen, power, eternal, creator, anger
@@ -391,6 +402,22 @@ After a rich man goes away grieving, Jesus says a camel could pass through a nee
 
 The other Gospels give the same saying (Matthew 19:26; Luke 18:27), and the angel tells Mary that no word from God will be impossible (Luke 1:37). Some things, though, Scripture says God cannot do: lie (Hebrews 6:18; Titus 1:2), deny himself (2 Timothy 2:13), be tempted by evil (James 1:13). Those are not limits on his power but on what is in him.
 
+### Psalms 115:2-8
+tags: power, life, incomparable
+key: 3-8
+When the nations ask, "Where is their God?", the psalm answers that our God is in the heavens and does whatever he pleases, while their idols have mouths that do not speak, eyes that do not see and feet that do not walk.
+
+> 3 But our God is in the heavens; all that he pleases, he does.
+> 4 Their idols are silver and gold, the work of human hands.
+> 5 They have a mouth, but they do not speak; they have eyes, but they do not see;
+> 6 they have ears, but they do not hear; they have a nose, but they do not smell;
+> 7 their hands, but they do not feel; their feet, but they do not walk; they make no sound in their throat.
+> 8 Those who make them will become like them, everyone who trusts in them.
+
+The taunt in 115:2 is that Israel's God cannot be pointed to. The answer is that he is in the heavens, and that he is not idle there: "all that he pleases, he does." The idols can be pointed to, and they have every part of a body and the use of none. The God who showed Israel no form (Deuteronomy 4:12) is the one who acts.
+
+Another psalm says it again: "Yahweh is great, and our Lord is above all gods. All that Yahweh pleases he does, in the heavens and on the earth, in the seas and all the deeps" (Psalm 135:5-6), and the same list of idols follows (135:15-18). The last line here says that those who make idols and trust in them will become like them (115:8).
+
 ### Job 42:1-6
 tags: power, knows, unseen
 After Yahweh has spoken from the storm, Job answers that he knows God can do everything and that no purpose of his can be stopped; he had heard of him, but now his eye has seen him.
@@ -447,7 +474,7 @@ At the end of his song Moses has Yahweh say, "See now that I, I am he, and there
 
 The song has just mocked the gods Israel turned to: "Where are their gods, the rock in which they took refuge?" (32:37). God's answer is a statement of himself. "I, I am he" (the pronoun is doubled) is the phrase that Isaiah takes up again and again (Isaiah 41:4; 43:10, 13; 46:4).
 
-Life and death are both in his hand, and so are wounding and healing; nothing here is outside him. Then he swears an oath, and since there is no one greater to swear by, he swears by himself: "As I live forever." Hebrews 6:13 makes the same point about God's oath to Abraham. Under Challenges, Isaiah 45:7 takes "I kill and I make alive" further.
+Life and death are both in his hand, and so are wounding and healing; nothing here is outside him. Then he swears an oath, and since there is no one greater to swear by, he swears by himself: "As I live forever." Hebrews 6:13 makes the same point about God's oath to Abraham. "As I live" is God's oath more than twenty times, most often over a word of judgment (Numbers 14:21, 28; Jeremiah 22:24; Ezekiel 5:11; Zephaniah 2:9), once as "As I live, declares the King, whose name is Yahweh of armies" (Jeremiah 46:18), and once over the wicked he does not want to die (Ezekiel 33:11, below). He also swears "by myself" (Genesis 22:16; Isaiah 45:23) and "by his holiness" (Amos 4:2). Under Challenges, Isaiah 45:7 takes "I kill and I make alive" further.
 
 ### Deuteronomy 7:7-10
 tags: love, faithful, judge
@@ -469,7 +496,7 @@ After warning the Corinthians from Israel's failures in the wilderness, Paul say
 
 > 13 No testing has taken hold of you except what is common to humankind. And God is faithful: he will not let you be tested beyond what you are able, but with the testing he will also make the way out, so that you are able to endure it.
 
-"God is faithful" is three words in Greek and a sentence Paul uses more than once (1 Corinthians 1:9; 2 Corinthians 1:18; compare 1 Thessalonians 5:24). Here the faithfulness is specific. It is about limits on testing, and a way out that is made along with it.
+"God is faithful" is three words in Greek and a sentence Paul uses more than once (1 Corinthians 1:9; 2 Corinthians 1:18; compare 1 Thessalonians 5:24). Peter tells those who suffer to entrust themselves "to a faithful creator" (1 Peter 4:19). Here the faithfulness is specific. It is about limits on testing, and a way out that is made along with it.
 
 The setting is sobering: Israel ate the same spiritual food and still fell in the desert (10:1-5), and "these things happened to them as examples" (10:11). Paul has just said, "let the one who thinks he stands watch out that he does not fall" (10:12). God's faithfulness is the reason not to despair, and the warning is the reason not to presume.
 
@@ -496,7 +523,7 @@ In the middle of his grief over Jerusalem's fall, the poet says that Yahweh's fa
 > 25 Yahweh is good to those who wait for him, to the soul that seeks him.
 > 26 It is good that one should wait quietly for the salvation of Yahweh.
 
-These lines stand at the center of a book of ruins. The chapter begins, "I am the man who has seen affliction by the rod of his wrath" (3:1), and the poet says God has walled him in and made his teeth grind on gravel (3:7, 16). Then, with nothing outside changed, he remembers what God is: faithful love, compassion, faithfulness, good.
+These lines stand at the center of a book of ruins. The chapter begins, "I am the man who has seen affliction by the rod of his wrath" (3:1), and the poet says God has walled him in and made his teeth grind on gravel (3:7, 16). Then, with nothing outside changed, he remembers what God is: faithful love, compassion, faithfulness, good. In 3:22 the Hebrew says that "we" have not come to an end; that the compassion itself does not fail is said in the next words.
 
 A few verses later he says why the suffering does not have the last word: "For the Lord will not cast off forever. For if he causes grief, he will have compassion according to the abundance of his faithful love. For he does not afflict from his heart or grieve the children of humankind" (3:31-33). The Hebrew of 3:33 says "from his heart": affliction is something God does, but it is not what is in his heart.
 
@@ -615,7 +642,7 @@ tags: jealous, love, one, judge
 key: 5-6
 In the ten words God forbids other gods and carved images, because he is a jealous God, punishing the guilt of fathers on children of those who hate him, and showing faithful love to thousands of those who love him.
 
-The commandment against images gives as its reason what God is: "for I, Yahweh your God, am a jealous God" (20:5). The jealousy is the jealousy of a covenant partner who will not share his people with other gods. Moses later says that his name is Jealous (Exodus 34:14).
+The commandment against images gives as its reason what God is: "for I, Yahweh your God, am a jealous God" (20:5). The jealousy is the jealousy of a covenant partner who will not share his people with other gods. Moses later says that his name is Jealous (Exodus 34:14), and he repeats the commandment, the opening "I am Yahweh your God" included, in Deuteronomy 5:6-10.
 
 The two sides are set out of balance on purpose: guilt is visited on "the third and the fourth generation of those who hate me," but faithful love is shown "to thousands of those who love me" (20:5-6). Under Challenges, Ezekiel 18 takes up the children and the fathers.
 
@@ -681,7 +708,7 @@ Yahweh calls Israel his witnesses so that they may know he is the one: before hi
 
 These chapters of Isaiah are set like a court case between Yahweh and the gods of the nations (43:9). The gods are asked to bring witnesses; Yahweh's witnesses are Israel. What they testify to is that "I am he," the phrase of Deuteronomy 32:39.
 
-Three claims stand together. God is first and last in time: no god was "formed" before him (gods that are formed are idols) and none after. He alone saves: "besides me there is no savior." And no one can undo what he does (43:13), which is the last line of Deuteronomy 32:39 again.
+Three claims stand together. God is first and last in time: no god was "formed" before him (gods that are formed are idols) and none after. He alone saves: "besides me there is no savior." And no one can undo what he does (43:13), which is the last line of Deuteronomy 32:39 again. The same chapter has "For I am Yahweh your God, the Holy One of Israel, your savior" (43:3), and "I, I am he who wipes out your rebellions for my own sake, and I will not remember your sins" (43:25). "I am he" returns in "I, I am he who comforts you" (51:12) and "my people will know my name ... that I am he who speaks: here I am" (52:6). Hosea says it too: "I am Yahweh your God from the land of Egypt; you know no God but me, and there is no savior besides me" (Hosea 13:4).
 
 ### Isaiah 41:1-4
 tags: eternal, one
@@ -715,7 +742,7 @@ Yahweh, the King of Israel and its redeemer, says he is the first and the last a
 
 "The first and the last" is the Old Testament source of a name that Revelation uses (Revelation 1:17; 22:13). God is before all and after all. What proves it here is knowledge of the future: he told it beforehand (44:7-8), which idols cannot do.
 
-The last line has God speaking of himself in the words of Deuteronomy 32: "There is no Rock; I know of none." The rest of the chapter describes a man who cuts a tree, burns half to warm himself and bows down to the other half (44:9-20).
+The last line has God speaking of himself in the words of Deuteronomy 32: "There is no Rock; I know of none." Later in the chapter he says, "I am Yahweh, who makes all things, who alone stretched out the heavens" (44:24). The rest of the chapter describes a man who cuts a tree, burns half to warm himself and bows down to the other half (44:9-20).
 
 ### Isaiah 45:18-25
 tags: one, righteous, savior, creator, true
@@ -895,7 +922,7 @@ Moses asks whether any people ever heard the voice of God speaking from fire and
 > 38 to drive out before you nations greater and mightier than you, to bring you in and give you their land as an inheritance, as it is this day.
 > 39 So know today and take it to heart that Yahweh, he is God in the heavens above and on the earth beneath; there is no other.
 
-Twice in five verses Moses says "there is no other" (4:35, 39). This is the plainest statement in the Law that Yahweh alone is God, and it is reached from history: a voice heard from fire, a people taken out of Egypt, nations driven out.
+Twice in five verses Moses says "there is no other" (4:35, 39). This is the plainest statement in the Law that Yahweh alone is God, and it is reached from history: a voice heard from fire, a people taken out of Egypt, nations driven out. On Carmel, when the fire falls, the people say the same words twice: "Yahweh, he is God" (1 Kings 18:39). Solomon prays that all the peoples of the earth may know it (1 Kings 8:60), and Manasseh comes to know it in exile (2 Chronicles 33:13).
 
 Again what Israel had of God was a voice, not a form: "you heard his words from the midst of the fire" (4:36), as 4:12 says. And the reason behind all of it is love: "because he loved your fathers" (4:37). A few verses earlier Moses calls him "a compassionate God" who "will not let you go or destroy you" (4:31).
 
@@ -963,7 +990,7 @@ Hagar, fleeing from her mistress into the desert, is found by the angel of Yahwe
 
 Hagar is a slave, a foreigner and a pregnant runaway, and she is the first person in Scripture to give God a name. The angel tells her that "Yahweh has heard your affliction" (16:11), and she answers by naming him for what he did: "You are a God of seeing" (16:13).
 
-Her explanation can be read two ways, and the published chapter gives both: she has "seen the back of the one who sees me," or she has gone on seeing after the one who sees her. Either way, she was seen first. The well is named for it, Beer-Lahai-Roi, "the well of the Living One who sees me" (16:14).
+Her explanation can be read two ways, and the published chapter gives both: she has "seen the back of the one who sees me," or she has gone on seeing after the one who sees her. Either way, she was seen first. The well is named for it, Beer-Lahai-Roi, "the well of the Living One who sees me" (16:14). Abraham later names the mountain of the ram with the same verb, "Yahweh Will See to It" (Genesis 22:14).
 
 ### Hebrews 4:12-13
 tags: knows, sees, judge
@@ -1051,7 +1078,7 @@ God tells his people that he needs no bull from their house, since every animal 
 
 The psalm is a court scene: God summons heaven and earth to judge his people (50:1-6). The charge is not that they failed to sacrifice. It is that they thought he needed it. Everything they could give already belongs to him.
 
-What he asks instead is thanks and trust: "Offer to God a sacrifice of thanksgiving ... and call on me in the day of distress; I will rescue you, and you will honor me" (50:14-15). The God who needs nothing wants to be called on.
+What he asks instead is thanks and trust: "Offer to God a sacrifice of thanksgiving ... and call on me in the day of distress; I will rescue you, and you will honor me" (50:14-15). The God who needs nothing wants to be called on. To the wicked he says, "you thought that I was altogether like you" (50:21).
 
 ### 1 Corinthians 8:4-6
 tags: one, father, creator, son
@@ -1077,7 +1104,7 @@ A scribe asks Jesus which commandment is first, and Jesus answers with "Hear, Is
 
 Jesus begins the greatest commandment with the statement of God's oneness, not only the command to love. In Mark's Greek, with "Lord" standing for Yahweh, the line can only be read "the Lord is one."
 
-The scribe repeats it in the words of Deuteronomy 4:35, "there is no other besides him," and adds that loving God and neighbor is more than all burnt offerings (12:33). Jesus tells him, "You are not far from the kingdom of God" (12:34).
+The scribe repeats it in the words of Deuteronomy 4:35, "there is no other besides him," and adds that loving God and neighbor is more than all burnt offerings (12:33). Jesus tells him, "You are not far from the kingdom of God" (12:34). James takes the same sentence another way: "You believe that God is one; you do well. Even the demons believe, and shudder" (James 2:19). For James, believing it without deeds is not enough (2:20).
 
 ### Ephesians 4:1-6
 tags: one, father, everywhere
@@ -1235,7 +1262,21 @@ John greets the churches from the one who is and who was and who is coming, and 
 
 Alpha and Omega are the first and last letters of the Greek alphabet: this is Isaiah's "I am the first and I am the last" (Isaiah 44:6) said in Greek letters. The three-part name, "who is and who was and who is coming," sets God across all time, and "the Almighty" names his power over all.
 
-In 1:4-5 grace comes "from him who is and who was and who is coming," from the seven spirits before his throne, "and from Jesus Christ." Later in the book the risen Jesus says, "I am the first and the last" (1:17), and "I am the Alpha and the Omega, the first and the last, the beginning and the end" (22:13).
+In 1:4-5 grace comes "from him who is and who was and who is coming," from the seven spirits before his throne, "and from Jesus Christ." Later in the book the risen Jesus says, "I am the first and the last" (1:17), and "I am the Alpha and the Omega, the first and the last, the beginning and the end" (22:13). In 11:17 and 16:5 the name is said with its last part left off, "who is and who was," the first time with the reason, "because you have taken your great power and have begun to reign" (11:17).
+
+### Revelation 21:3-7
+tags: with, eternal, life, comfort
+key: 3-6
+A voice from the throne says that the tent of God is with human beings and God himself will wipe away every tear, and the one on the throne says, "I am the Alpha and the Omega, the beginning and the end."
+
+> 3 And I heard a loud voice from the throne saying, "Look, the tent of God is with human beings, and he will pitch his tent with them, and they will be his peoples, and God himself will be with them.
+> 4 And he will wipe away every tear from their eyes, and death will be no more, and there will be no more mourning or crying or pain; the first things have passed away."
+> 5 And the one who sits on the throne said, "Look, I am making all things new." And he says, "Write, for these words are faithful and true."
+> 6 And he said to me, "They have come to pass. I am the Alpha and the Omega, the beginning and the end. To the one who is thirsty I will give from the spring of the water of life as a gift.
+
+At the end of Scripture what is said first about God is where he will be: with people. "The tent of God" takes up the tent where he lived in Israel's midst (Exodus 29:45-46) and the Word who "pitched his tent among us" (John 1:14). "God himself will be with them" is what Ezekiel's city is named for, "Yahweh is there" (Ezekiel 48:35).
+
+Then he names himself as in 1:8, "the Alpha and the Omega," and adds "the beginning and the end." The one who is the beginning and the end of all things is the one who wipes away tears and gives the water of life "as a gift." He ends with the covenant words of Exodus 6:7 and 2 Samuel 7:14: "I will be his God, and he will be my son" (21:7).
 
 ### Psalms 93:1-5
 tags: king, eternal, power, holy
@@ -1249,7 +1290,7 @@ A psalm proclaims that Yahweh reigns, robed in majesty and strength; his throne 
 
 Kingship and eternity go together here: "Your throne is established from of old; you are from everlasting" (93:2). The throne did not begin at some point; neither did the King.
 
-The rivers roar and the sea breaks, and God on high is mightier. The psalm ends with God's word, which is "very sure," and his holiness.
+The rivers roar and the sea breaks, and God on high is mightier. The psalm ends with God's word, which is "very sure," and his holiness. The psalms that follow say it again: "Yahweh is a great God, and a great King above all gods" (Psalm 95:3); "all the gods of the peoples are idols, but Yahweh made the heavens" (Psalm 96:5); "Yahweh reigns" (Psalm 97:1).
 
 ### Psalms 23:1-6
 tags: shepherd, with, good, love
@@ -1264,7 +1305,7 @@ David says that Yahweh is his shepherd, so he lacks nothing; God leads him to re
 
 David, who had been a shepherd (1 Samuel 17:34-35), uses the picture for God: leading, feeding, restoring, guarding. The psalm turns from "he" to "you" at the darkest point: "for you are with me" (23:4).
 
-The word for goodness and faithful love "following" is the verb for pursuing an enemy. God's goodness hunts him down. Jacob had called God "the God who has shepherded me all my life" (Genesis 48:15), and Jesus says, "I am the good shepherd" (John 10:11).
+The word for goodness and faithful love "following" is the verb for pursuing an enemy. God's goodness hunts him down. Jacob had called God "the God who has shepherded me all my life" (Genesis 48:15), Isaiah says, "Like a shepherd he will tend his flock; he will gather the lambs in his arm" (Isaiah 40:11), and Jesus says, "I am the good shepherd" (John 10:11).
 
 ### Ezekiel 34:11-16
 tags: shepherd, judge, merciful
@@ -1362,7 +1403,7 @@ Elihu ends his speeches saying that God is clothed in fearsome splendor, and tha
 
 Elihu's last words before Yahweh speaks join two things. "The Almighty, we have not found him" (37:23): God is beyond human reach. And "he is great in strength, and he does not violate justice and abundant righteousness." Power and justice are not set against each other.
 
-Just before, he says, "Look, God is great, and beyond our knowing; the number of his years cannot be searched out" (36:26). Job himself had said that what people see of God is only "the edges of his way" and "a whisper of a word" (26:14). The book does not say that Elihu was wrong, as it says of the three friends (42:7).
+Just before, he says, "Look, God is great, and beyond our knowing; the number of his years cannot be searched out" (36:26). Job himself had said that what people see of God is only "the edges of his way" and "a whisper of a word" (26:14), and Zophar had asked, "Can you find what is to be searched out in God?" (11:7). Elihu also says, "far be wickedness from God ... the Almighty does not pervert justice" (34:10, 12). The book does not say that Elihu was wrong, as it says of the three friends (42:7).
 
 ### Psalms 121:1-8
 tags: keeper, creator, with
@@ -1408,7 +1449,7 @@ Before the whole assembly David blesses Yahweh, the God of Israel their father, 
 
 The people have just given gold and silver for the temple (29:1-9), and David's prayer says that it was never theirs: "everything in the heavens and on the earth is yours." A few verses later, "all this abundance ... is from your hand and is all your own" (29:16).
 
-In 29:10 "our father" most naturally goes with Israel, that is, Jacob, so the verse is not clearly calling God Father. What it says of God is a list of everything that belongs to a king, and all of it is said to be his.
+In 29:10 "our father" most naturally goes with Israel, that is, Jacob, so the verse is not clearly calling God Father. What it says of God is a list of everything that belongs to a king, and all of it is said to be his. A psalm of David says, "The earth is Yahweh's and all that fills it" (Psalm 24:1), and asks, "Who is this King of glory? Yahweh, strong and mighty" (24:8).
 
 ### Isaiah 42:5-8
 tags: creator, life, jealous, one
@@ -1430,7 +1471,7 @@ The Levites call the people to bless Yahweh, and begin their prayer, "You are Ya
 
 > 6 You are Yahweh, you alone. You made the heavens, the highest heavens and all their army, the earth and everything on it, the seas and everything in them; and you give life to them all, and the army of the heavens bows down to you.
 
-The great prayer of Nehemiah 9 begins where Scripture begins, with creation, before it tells the story of Israel. God is first named as the only one ("you alone"), then as maker of everything, then as the one who keeps it alive.
+The great prayer of Nehemiah 9 begins where Scripture begins, with creation, before it tells the story of Israel. God is first named as the only one ("you alone"), then as maker of everything, then as the one who keeps it alive. The Hebrew begins "You are he, Yahweh," and the next verse begins the same way (9:7). It is how others pray to him: "you are he, God, you alone, of all the kingdoms of the earth" (2 Kings 19:15); "you are he, God, and your words are truth" (2 Samuel 7:28); "Are you not he, Yahweh our God?" (Jeremiah 14:22), asked of the God who gives rain where idols cannot; and "you are he" (Psalm 102:27, above).
 
 "You give life to them all" is a present tense: not only did God make the world, he keeps it alive. The stars, which other nations worshiped, are here the army that worships him.
 
@@ -1570,7 +1611,7 @@ Yahweh says that he is Yahweh and there is no other, who forms light and creates
 
 The words are spoken to Cyrus, a foreign king (45:1), and the point is that there is no second power beside Yahweh. Light and darkness, peace and evil: both halves of each pair are his work. "Creates" is the verb of Genesis 1:1.
 
-The Hebrew word for "evil" here is the ordinary word for what is bad. It is used of wickedness (Genesis 6:5), and it is also used of disaster and harm, like the "harm" God changed his mind about (Exodus 32:14). Here it is set against "peace," which suggests disaster rather than sin. Even so, the verse stands beside "God is light, and in him there is no darkness at all" (1 John 1:5) and "God cannot be tempted by evil" (James 1:13). Lamentations 3:38 and Amos 3:6 say the same as this verse.
+The Hebrew word for "evil" here is the ordinary word for what is bad. It is used of wickedness (Genesis 6:5), and it is also used of disaster and harm, like the "harm" God changed his mind about (Exodus 32:14). Here it is set against "peace," which suggests disaster rather than sin. Even so, the verse stands beside "God is light, and in him there is no darkness at all" (1 John 1:5) and "God cannot be tempted by evil" (James 1:13). Lamentations 3:38 and Amos 3:6 say the same as this verse. To Moses God says, "Who makes one mute or deaf or seeing or blind? Is it not I, Yahweh?" (Exodus 4:11).
 
 ### Lamentations 3:37-39
 tags: good, power, judge
@@ -1961,7 +2002,7 @@ On the night before his death Jesus tells his disciples that if they loved him t
 
 The same evening Jesus says, "the one who has seen me has seen the Father" (14:9), and earlier, "I and the Father are one" (John 10:30). Here he says, "the Father is greater than I."
 
-John records all three and does not reconcile them. In this verse "greater" is given as a reason for the disciples to rejoice that he is going to the Father. The Gospel keeps the Son's oneness with the Father and the Father's being greater side by side.
+John records all three and does not reconcile them. Paul says that at the end "the Son himself will be subjected to the one who subjected all things to him, so that God may be all in all" (1 Corinthians 15:28). In this verse "greater" is given as a reason for the disciples to rejoice that he is going to the Father. The Gospel keeps the Son's oneness with the Father and the Father's being greater side by side.
 
 ### Mark 6:1-6
 tags: power, son
@@ -2125,6 +2166,21 @@ Paul says that if God is for us no one can be against us, and that nothing in al
 
 The list covers time, space and every power, and ends with "any other created thing." Only the creator is left out, and he is the one who loves. Just before, Paul asks, "He who did not spare his own Son but gave him up for us all, how will he not also with him freely give us all things?" (8:32).
 
+### Luke 15:1-10
+tags: love, merciful, father, shepherd
+key: 3-7
+When the Pharisees and scribes grumble that Jesus welcomes sinners and eats with them, he tells of a man who leaves ninety-nine sheep to search for one that is lost, and says there will be joy in heaven over one sinner who repents.
+
+> 3 And he told them this parable, saying,
+> 4 "Which man of you, having a hundred sheep and having lost one of them, does not leave the ninety-nine in the wilderness and go after the lost one until he finds it?
+> 5 And when he has found it, he lays it on his shoulders, rejoicing.
+> 6 And when he comes home, he calls together his friends and neighbors, saying to them, 'Rejoice with me, for I have found my sheep that was lost.'
+> 7 I tell you that in the same way there will be joy in heaven over one sinner who repents, more than over ninety-nine righteous people who have no need of repentance."
+
+The three stories of Luke 15 answer one complaint: "This man welcomes sinners and eats with them" (15:2). The first two end in heaven: "joy in heaven" (15:7) and "joy before the angels of God" (15:10). They say what heaven is glad of, and the one who searches does the work: he goes "until he finds it." In Ezekiel 34:11 God says, "I myself will search for my sheep."
+
+The third story is of a father whose younger son wastes his share and comes home: "while he was still far off, his father saw him and was moved with compassion, and ran and fell on his neck and kissed him" (15:20). The story does not name the father as God; it is told in the same answer to the same complaint.
+
 ### Psalms 30:4-5
 tags: anger, merciful
 key: 5
@@ -2134,6 +2190,17 @@ David calls the faithful to praise Yahweh, for his anger is for a moment, his fa
 
 God's anger is real here, and it is short. The proportion is the same as Isaiah 54:7-8: a moment against a lifetime.
 
+### Jeremiah 3:12-13
+tags: merciful, patient, love
+key: 12
+Yahweh sends Jeremiah to call to Israel, who turned away, to return, for he will not look on them in anger: "for I am faithful, declares Yahweh; I will not keep anger forever"; only let them know their guilt.
+
+> 12 Go and call out these words toward the north, and say, "Return, Israel, you who turned away, declares Yahweh. I will not let my face fall on you, for I am faithful, declares Yahweh; I will not keep anger forever."
+
+Here God says what he is in one word, in the first person: "for I am faithful." The word is formed from "faithful love," the word of Exodus 34:6, and Psalm 145:17 says it of him too. "I will not keep anger forever" uses the verb of Psalm 103:9, "he will not keep his anger forever."
+
+The mercy asks one thing back: "Only know your guilt, that you have rebelled against Yahweh your God" (3:13). God speaks of himself this way in a few other short clauses. Of a poor man whose cloak is taken in pledge, "when he cries out to me, I will hear, for I am gracious" (Exodus 22:27); and, "I, Yahweh, love justice; I hate robbery with wrongdoing" (Isaiah 61:8).
+
 ### Psalms 68:4-6
 tags: father, judge, with
 key: 5
@@ -2141,7 +2208,15 @@ A psalm calls on people to sing to God, who rides through the deserts, a father 
 
 > 5 A father of the fatherless and a judge for the widows is God in his holy dwelling.
 
-The God who rides through the deserts (68:4) is named by what he is to those who have no one. "Judge" here means one who takes up a case and sees justice done. The next verse adds, "God settles the lonely in a home" (68:6).
+The God who rides through the deserts (68:4) is named by what he is to those who have no one. "Judge" here means one who takes up a case and sees justice done. The next verse adds, "God settles the lonely in a home" (68:6). Psalm 146:7-9 lists the same care: Yahweh gives bread to the hungry, sets prisoners free, opens the eyes of the blind, watches over strangers, and holds up the fatherless and the widow.
+
+### Proverbs 3:11-12
+tags: father, love
+A father tells his son not to reject Yahweh's discipline, for Yahweh corrects the one he loves, like a father the son he is pleased with.
+
+Here God's correcting is a sign of his love, and the picture is a father's. Moses says the same: "as a man disciplines his son, Yahweh your God disciplines you" (Deuteronomy 8:5).
+
+Hebrews 12:5-11 quotes these verses to readers who are suffering and draws out the picture: God is "the Father of spirits," who disciplines "for our good, so that we may share in his holiness" (Hebrews 12:9-10).
 
 ### Psalms 34:15-18
 tags: near, sees, savior
@@ -2151,6 +2226,20 @@ David says that the eyes of Yahweh are on the righteous and his ears open to the
 > 18 Yahweh is near to the brokenhearted, and he saves those who are crushed in spirit.
 
 The same psalm says, "Taste and see that Yahweh is good" (34:8). God's nearness here is not to the strong but to the broken, as in Isaiah 57:15.
+
+### Psalms 73:1-28
+tags: good, near, rock
+key: 25-28
+Asaph begins, "Surely God is good to Israel," tells how he nearly slipped when he envied the wicked, and ends that God is the rock of his heart and his portion forever, and that nearness to God is his good.
+
+> 25 Whom have I in the heavens? And besides you I desire nothing on the earth.
+> 26 My flesh and my heart fail; God is the rock of my heart and my portion forever.
+> 27 For look, those far from you will perish; you destroy everyone who prostitutes himself away from you.
+> 28 But as for me, nearness to God is my good; I have made the Lord Yahweh my refuge, to tell of all your works.
+
+The first line is a statement of what God is, "Surely God is good to Israel, to those who are pure in heart" (73:1), and the rest of the psalm tests it. The speaker saw the wicked at ease and nearly let it go (73:2-14), until he went into God's sanctuary and understood their end (73:17).
+
+What he finds at the end is not an explanation but God himself. "Good," the word of the first line, returns in the last: "nearness to God is my good" (73:28). God is "my portion," as in Lamentations 3:24, and "the rock of my heart" (73:26).
 
 ### Deuteronomy 4:5-8
 tags: near, incomparable
@@ -2187,17 +2276,46 @@ Melchizedek, king of Salem and priest of God Most High, blesses Abram by God Mos
 
 "God Most High" is first used here by a king who is not of Abram's family, and Abram takes it up and joins it to the name Yahweh (14:22). "Owner of heaven and earth" says that everything belongs to him, which is why Abram will take nothing from the king of Sodom (14:23).
 
+### Genesis 15:1-7
+tags: refuge, faithful
+key: 1
+In a vision Yahweh tells Abram not to be afraid, "I am a shield to you," and after Abram puts his trust in him, he says, "I am Yahweh, who brought you out of Ur of the Chaldeans to give you this land."
+
+These are the first places in Scripture where God says what he is, and both are about what he is to one man. Abram has just refused the king of Sodom's goods (14:22-23), and the next words of God to him are, "I am a shield to you; your reward will be very great" (15:1). The shield is a picture used again and again of him (Psalm 18:2; 84:11; 115:9-11).
+
+The second names him by what he has already done: "I am Yahweh, who brought you out of Ur" (15:7), the pattern of "I am Yahweh your God, who brought you out of the land of Egypt" (Exodus 20:2). Between them stands Abram's answer: "he put his trust in Yahweh, and he counted it to him as righteousness" (15:6).
+
 ### Genesis 17:1-2
 tags: power
 Yahweh appears to Abram at ninety-nine and says, "I am God Almighty; walk before me and be blameless."
 
-The name "God Almighty" is given just when Abram and Sarah are past the age of children, and it is tied to the promise of many descendants. God later tells Moses that he appeared to the fathers "as God Almighty, but by my name Yahweh I did not make myself known to them" (Exodus 6:3).
+The name "God Almighty" is given just when Abram and Sarah are past the age of children, and it is tied to the promise of many descendants, as it is again to Jacob: "I am God Almighty. Be fruitful and multiply" (Genesis 35:11). God later tells Moses that he appeared to the fathers "as God Almighty, but by my name Yahweh I did not make myself known to them" (Exodus 6:3).
 
 ### Genesis 21:33
 tags: eternal
 Abraham plants a tamarisk at Beersheba and calls there on the name of Yahweh, the Everlasting God.
 
 The name "Everlasting God" is the word of Psalm 90:2, "from everlasting to everlasting." Abraham names God this way after making a lasting treaty over a well (21:22-32): the God he calls on outlasts every agreement.
+
+### Genesis 28:10-17
+tags: with, keeper, everywhere
+key: 13-17
+Jacob dreams of a stairway reaching the heavens, and Yahweh says, "I am Yahweh, the God of Abraham your father ... I am with you"; Jacob wakes and says, "Surely Yahweh is in this place, and I did not know it."
+
+Jacob is alone at night, on his way out of the land, with a stone at his head (28:11). God names himself first by Jacob's fathers, "the God of Abraham your father and the God of Isaac" (28:13), and then by a promise: "I am with you, and I will watch over you wherever you go ... for I will not abandon you" (28:15). Isaac had heard the same, "I am the God of Abraham your father. Do not be afraid, for I am with you" (Genesis 26:24), and Jacob hears it again on his way down to Egypt: "I myself will go down with you" (Genesis 46:3-4). Later God calls himself by the name Jacob gave this place: "I am the God of Bethel" (Genesis 31:13).
+
+Jacob's waking words say that God was there before Jacob knew it: "Surely Yahweh is in this place, and I did not know it" (28:16). His next words are fear: "How fearsome this place is!" (28:17). Jesus takes up the angels "going up and coming down" and says that they will be seen on the Son of Man (John 1:51).
+
+### Malachi 1:6-14
+tags: father, king, great
+key: 14
+Yahweh asks the priests who despise his name, "If I am a father, where is my honor? And if I am a master, where is the fear of me?" and says, "I am a great King, and my name is feared among the nations."
+
+> 14 Cursed is the cheat who has a male in his flock and makes a vow, and sacrifices a damaged animal to the Lord; for I am a great King, says Yahweh of armies, and my name is feared among the nations.
+
+The priests are bringing blind, lame and sick animals to the altar, and God tells them to offer one to their governor and see whether he is pleased (1:8). His answer names what he is to them, in his own words: "A son honors his father, and a servant his master. If I am a father, where is my honor? And if I am a master, where is the fear of me?" (1:6).
+
+The name they treat with contempt is great elsewhere: "from the rising of the sun to its setting my name is great among the nations" (1:11). The chapter calls him father, master and King in the first person, and Malachi 2:10 asks, "Do we not all have one father?"
 
 ### Malachi 2:10
 tags: father, one, creator
@@ -2214,7 +2332,7 @@ James tells believers not to speak against one another, for there is one lawgive
 
 > 12 There is one lawgiver and judge, the one who is able to save and to destroy; but who are you to judge your neighbor?
 
-God's being the only judge is a reason not to judge others. He is described by what he can do: "save and destroy."
+God's being the only judge is a reason not to judge others. He is described by what he can do: "save and destroy." Isaiah says, "Yahweh is our judge, Yahweh is our lawgiver, Yahweh is our king; he will save us" (Isaiah 33:22).
 
 ### Proverbs 15:3
 tags: sees, everywhere, knows
@@ -2222,7 +2340,7 @@ The eyes of Yahweh are in every place, watching the evil and the good.
 
 > 3 The eyes of Yahweh are in every place, watching the evil and the good.
 
-A short line with "every place" and both "the evil and the good." A few verses later: "Sheol and Destruction are before Yahweh; how much more the hearts of the children of humankind!" (15:11). If the place of the dead is open to him, the human heart is too.
+A short line with "every place" and both "the evil and the good." A seer tells King Asa the same: "the eyes of Yahweh range over all the earth, to show himself strong for those whose heart is whole toward him" (2 Chronicles 16:9). A few verses later: "Sheol and Destruction are before Yahweh; how much more the hearts of the children of humankind!" (15:11). If the place of the dead is open to him, the human heart is too.
 
 ### 1 Samuel 16:6-7
 tags: knows, sees
@@ -2240,7 +2358,7 @@ Jeremiah says that the heart is more deceitful than all things and sick, and ask
 > 9 The heart is more deceitful than all things, and it is sick; who can know it?
 > 10 I, Yahweh, search the heart and test the inner parts, to give to each according to his ways, according to the fruit of his deeds.
 
-What a person cannot know of himself, God knows. His knowledge serves his judgment: "to give to each according to his ways."
+What a person cannot know of himself, God knows. His knowledge serves his judgment: "to give to each according to his ways." David tells Solomon, "Yahweh searches all hearts" (1 Chronicles 28:9), and in Revelation the risen Jesus says, "I am the one who searches kidneys and hearts, and I will give to each of you according to your works" (Revelation 2:23).
 
 ### Matthew 10:28-31
 tags: knows, father, keeper
@@ -2274,6 +2392,17 @@ All creatures wait for Yahweh to give them their food in its time; when he hides
 
 "Breath" and "spirit" are the same Hebrew word in 104:29 and 104:30: their breath is taken, his spirit is sent. Life in every creature is, on this psalm, God's gift moment by moment.
 
+### Jeremiah 2:11-13
+tags: life, true
+key: 13
+Yahweh says that no nation has exchanged its gods, though they are not gods, but his people have exchanged their glory: they have abandoned him, the fountain of living water, and hewn out broken cisterns that cannot hold water.
+
+> 13 For my people have done two evils: they have abandoned me, the fountain of living water, to hew out cisterns for themselves, broken cisterns that cannot hold the water.
+
+God names himself with a picture from a dry land: a spring that runs of itself, against a cistern that people must cut out of the rock and that leaks. "Living water" is water that flows. The same words return in Jeremiah 17:13: "they have abandoned Yahweh, the fountain of living water."
+
+"Fountain" is the word of Psalm 36:9, "with you is the fountain of life," and the passage stands beside "he is your life" (Deuteronomy 30:20) and the "living water" Jesus offers (John 4:10). The false gods are "what does not profit" (2:11).
+
 ### Exodus 15:22-26
 tags: heals
 key: 26
@@ -2286,7 +2415,7 @@ tags: life, son, judge
 key: 26-27
 Jesus says that as the Father has life in himself, he has given the Son to have life in himself, and has given him authority to judge.
 
-Life "in himself" means life that is not received from anything else. Jesus says the Father has it, and has given the Son to have it too. In the same passage: "just as the Father raises the dead and makes them alive, in this way the Son also makes alive those whom he wants" (5:21), and the Father "has given all judgment to the Son" (5:22).
+Life "in himself" means life that is not received from anything else. Jesus says the Father has it, and has given the Son to have it too. In the same passage: "just as the Father raises the dead and makes them alive, in this way the Son also makes alive those whom he wants" (5:21), and the Father "has given all judgment to the Son" (5:22). Later Jesus says, "I am the resurrection and the life" (John 11:25).
 
 ### Matthew 22:29-32
 tags: life
@@ -2314,6 +2443,15 @@ John says, "See what kind of love the Father has given us, that we should be cal
 
 The love of the Father is shown in a name: "children of God, and we are" (3:1). And what no one has seen is promised: "we will see him just as he is" (3:2). Jesus says, "Happy are the pure in heart, for they will see God" (Matthew 5:8).
 
+### Job 19:23-27
+tags: life, savior, unseen
+key: 25-27
+In the depth of his suffering Job says, "I know that my redeemer lives, and at the last he will rise on the dust," and that from his flesh he will gaze on God with his own eyes.
+
+Job has just wished that his words were cut into rock forever (19:23-24), and this is what he wants carved. A redeemer is the next of kin who buys back what the family has lost (Leviticus 25:25). Job's own family and friends have turned from him (19:13-19), and he says that his redeemer "lives."
+
+These verses do not say who the redeemer is, but they say what Job will see: "from my flesh I will gaze on God, whom I myself will gaze on for myself, and my eyes will see, and not a stranger" (19:26-27). At the end of the book he says, "now my eye has seen you" (Job 42:5), and Isaiah calls Yahweh Israel's redeemer (Isaiah 44:6).
+
 ### Revelation 22:3-5
 tags: unseen, light, king
 In the new city the throne of God and of the Lamb is there, his servants will serve him and see his face, and there will be no night, for the Lord God will give them light.
@@ -2324,6 +2462,17 @@ In the new city the throne of God and of the Lamb is there, his servants will se
 
 What was impossible for Moses (Exodus 33:20) is promised at the end: "they will see his face." And God himself is the light of the city, as in 1 John 1:5. The last pages of Scripture answer the "no one has seen God" of the first pages of John.
 
+### Psalms 27:1-6
+tags: light, savior, refuge
+key: 1
+David says, "Yahweh is my light and my salvation; whom shall I fear? Yahweh is the stronghold of my life," and asks for one thing: to live in Yahweh's house and gaze on his beauty.
+
+> 1 Of David. Yahweh is my light and my salvation; whom shall I fear? Yahweh is the stronghold of my life; of whom shall I be afraid?
+
+This is the Old Testament's plainest "Yahweh is my light," and it is said by a man with armies camped against him (27:3). Light here goes with salvation and safety. Other places say the same: "Yahweh God is a sun and a shield" (Psalm 84:11); "though I sit in darkness, Yahweh is a light to me" (Micah 7:8); "Yahweh will be your everlasting light" (Isaiah 60:19), which Revelation 21:23 and 22:5 say of the city to come.
+
+What David asks is to "gaze on the beauty of Yahweh" (27:4). Later he prays, "Do not hide your face from me," and says, "For my father and my mother have abandoned me, but Yahweh will take me in" (27:9-10).
+
 ### Ezekiel 1:26-28
 tags: unseen, king
 At the end of his vision of living creatures and wheels, Ezekiel sees above the vault the likeness of a throne, and on it a likeness like a human being, with brightness like a rainbow: the likeness of the glory of Yahweh.
@@ -2333,6 +2482,31 @@ At the end of his vision of living creatures and wheels, Ezekiel sees above the 
 > 28 Like the appearance of the bow that is in the cloud on a day of rain, so was the appearance of the brightness all around. This was the appearance of the likeness of the glory of Yahweh. And I saw, and I fell on my face, and I heard a voice speaking.
 
 Ezekiel piles up careful words: "likeness," "appearance," "something like." He does not say he saw Yahweh; he says he saw "the appearance of the likeness of the glory of Yahweh." The words themselves show the distance between seeing and seeing God himself, beside Exodus 24:10 and Isaiah 6:1.
+
+### Daniel 7:9-14
+tags: eternal, king, judge, fire
+key: 9-10
+In a night vision Daniel sees thrones set in place and one ancient of days sit down, his clothing white as snow and his hair like clean wool, his throne flames of fire, with myriads serving him; the court sits and books are opened.
+
+> 9 I was watching until thrones were set in place, and one ancient of days sat down; his clothing was white like snow, and the hair of his head like clean wool; his throne was flames of fire, its wheels burning fire.
+> 10 A river of fire was flowing and coming out from before him; a thousand thousands served him, and ten thousand times ten thousand stood before him; the court sat, and books were opened.
+
+Four beasts have come up from the sea, each a kingdom (7:3, 17), and the last horn speaks great things (7:8). Then Daniel sees a throne. The one on it is not named but described by his age: "one ancient of days." Against kingdoms that rise and fall he is old, and what is seen of him is white clothing, white hair and fire. He is seen as a judge: "the court sat, and books were opened."
+
+He gives "one like a son of man," who comes with the clouds of the heavens, a rule that will not pass away (7:13-14), and later "the Ancient of Days came, and judgment was given for the holy ones of the Most High" (7:22). In Revelation the risen Jesus is seen with hair "white like wool, as white as snow" (Revelation 1:14). The chapter is in Aramaic.
+
+### 1 Kings 19:9-13
+tags: unseen, near
+key: 11-13
+At Horeb Elijah is told to stand before Yahweh as he passes by: a great wind, an earthquake and a fire come, but Yahweh is not in them; then comes a sound of thin silence (the words can also be read "a still, small voice").
+
+> 11 And he said, "Go out and stand on the mountain before Yahweh." And look, Yahweh was passing by, and a great and strong wind was tearing the mountains and breaking the rocks in pieces before Yahweh, but Yahweh was not in the wind. And after the wind an earthquake, but Yahweh was not in the earthquake.
+> 12 And after the earthquake a fire, but Yahweh was not in the fire. And after the fire a sound of thin silence.
+> 13 And when Elijah heard it, he wrapped his face in his cloak and went out and stood at the entrance of the cave. And look, a voice came to him and said, "What are you doing here, Elijah?"
+
+Elijah has fled to Horeb, the mountain where Yahweh came down in fire and the whole mountain trembled (Exodus 19:18), and where Moses stood in the cleft of the rock as Yahweh passed by (Exodus 33:22). The same verb, "pass by," is used here. Wind, earthquake and fire come, and each time the text says, "Yahweh was not in" it.
+
+Then comes "a sound of thin silence." The three Hebrew words can mean "voice" or "sound," "silence" or "stillness," and "thin" or "small," so the phrase can be read either way, and the text does not say whether it was a voice or a hush. Elijah covers his face, as Moses hid his (Exodus 3:6). The passage does not say that God is never in fire (Exodus 3:2; 19:18); it says that this time he was not.
 
 ### Isaiah 9:6-7
 tags: son, power, eternal, father
@@ -2350,7 +2524,7 @@ When the crowd asks how he could have seen Abraham, Jesus answers, "Truly, truly
 
 > 58 Jesus said to them, "Truly, truly, I say to you, before Abraham came to be, I am."
 
-Jesus does not say "I was," but "I am," set against Abraham's "came to be." The crowd's answer was to take up stones (8:59). The words "I am" are those God uses of himself in Isaiah ("I am he," Isaiah 43:10), and John records them without comment.
+Jesus does not say "I was," but "I am," set against Abraham's "came to be." The crowd's answer was to take up stones (8:59). The words "I am" are those God uses of himself in Isaiah ("I am he," Isaiah 43:10), and John records them without comment. Earlier in the chapter Jesus says, "unless you believe that I am, you will die in your sins" (8:24), and "when you lift up the Son of Man, then you will know that I am" (8:28); he says it again before his betrayal (13:19), and when he answers the soldiers, "I am," they draw back and fall to the ground (18:5-6). In Mark, to the high priest's question whether he is the Christ, he answers, "I am" (Mark 14:62).
 
 ### John 10:27-33
 tags: son, one, keeper
@@ -2510,6 +2684,15 @@ At Lystra, when the crowd tries to sacrifice to them, Paul and Barnabas tell the
 
 To people who know nothing of Israel, God's goodness is shown in rain and harvest. His "witness" to all nations is his doing good. He is "a living God," against idols called "empty things."
 
+### Exodus 29:42-46
+tags: with, holy
+key: 43-46
+At the altar of the daily burnt offering Yahweh says that he will meet Israel there, make the tent holy by his glory, and live in their midst, and that he brought them out of Egypt so that he might live among them.
+
+God gives the reason for the exodus in his own words: he is "Yahweh their God, who brought them out of the land of Egypt so that I might live in their midst" (29:46). Bringing them out was for being with them. The verb "live" is the one from which the word for his dwelling comes, the verb of Isaiah 57:15. Among the blessings of Leviticus 26 is the same promise: "I will walk about in your midst, and I will be God to you, and you will be my people" (Leviticus 26:12).
+
+The God who lives among them is holy. The tent "will be made holy by my glory" (29:43), and when it was finished his glory filled it so that Moses could not go in (Exodus 40:34-35). The last pages of Scripture make the same promise: "the tent of God is with human beings" (Revelation 21:3).
+
 ### Ezekiel 48:30-35
 tags: with
 key: 35
@@ -2517,12 +2700,12 @@ Ezekiel's book ends with the measurements of the restored city and its name from
 
 > 35 All around, eighteen thousand cubits. And the name of the city from that day will be, "Yahweh is there."
 
-The book had shown the glory of Yahweh leaving the temple (Ezekiel 10:18-19; 11:23). It ends with a city named for his presence.
+The book had shown the glory of Yahweh leaving the temple (Ezekiel 10:18-19; 11:23). It ends with a city named for his presence. Isaiah gives a child the name Immanuel, "God is with us" (Isaiah 7:14; 8:10), and Matthew 1:23 says it of Jesus.
 
 ## What Scripture says
-Scripture says what God is in a few short sentences: God is love (1 John 4:8), light (1 John 1:5) and spirit (John 4:24), a consuming fire and a jealous God (Deuteronomy 4:24), and "your life" (Deuteronomy 30:20). His own description of himself is a name: compassionate and gracious, slow to anger, abounding in faithful love and truth, forgiving, yet not holding the guilty innocent (Exodus 34:6-7). The line is repeated again and again (Numbers 14:18; Psalm 103:8; Joel 2:13; Jonah 4:2; Nahum 1:3).
+Scripture says that God is love (1 John 4:8), light (1 John 1:5) and spirit (John 4:24), a consuming fire and a jealous God (Deuteronomy 4:24), and "your life" (Deuteronomy 30:20). He calls out his own name as compassionate and gracious, slow to anger, abounding in faithful love and truth, forgiving, yet not holding the guilty innocent (Exodus 34:6-7), repeated again and again (Psalm 103:8). He says, "I am Yahweh" (Exodus 6:2), "I am he" (Isaiah 43:10), "the first and the last" (Isaiah 44:6), "the Alpha and the Omega" (Revelation 21:6), and swears by his own life (Deuteronomy 32:40).
 
-Around these, Scripture says he is one (Deuteronomy 6:4; Isaiah 45:21-22), holy (Isaiah 6:3), from everlasting to everlasting (Psalm 90:2), unchanging (Malachi 3:6), unable to lie (Hebrews 6:18), knowing every heart (Psalm 139:1-6; 1 John 3:20), filling heaven and earth (Jeremiah 23:24; 1 Kings 8:27), able to do anything (Genesis 18:14; Mark 10:27), needing nothing (Acts 17:25), and unseen (1 Timothy 6:16; John 1:18). Toward his world he is creator, king, judge, father, shepherd, rock and refuge, near to the brokenhearted (Psalm 34:18), good to all (Psalm 145:9), kind to the ungrateful (Luke 6:35). The unseen God is made known in the Son, his image (Colossians 1:15; John 14:9).
+Around these, Scripture says he is one (Deuteronomy 6:4), holy (Isaiah 6:3), from everlasting to everlasting (Psalm 90:2), unchanging (Malachi 3:6), unable to lie (Hebrews 6:18), knowing every heart (Psalm 139:1-6), filling heaven and earth (Jeremiah 23:24), able to do anything (Mark 10:27), needing nothing (Acts 17:25), and unseen (1 Timothy 6:16). Toward his world he is creator, king, judge, father, shepherd, rock and refuge, near to the brokenhearted (Psalm 34:18), good to all (Psalm 145:9), kind to the ungrateful (Luke 6:35). The unseen God is made known in the Son, his image (Colossians 1:15; John 14:9).
 
 Scripture gives its own tests: to know him is to know one who does faithful love, justice and righteousness (Jeremiah 9:24); whoever does not love has not known God (1 John 4:8).
 
