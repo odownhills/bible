@@ -15,6 +15,8 @@ Finding (no network and no model; reads sources/words/, written by scripts/topic
     python3 scripts/topic.py english "false prophet"       the published English of both translations
     python3 scripts/topic.py themes prophet deceive        the theme index: sections of chapters about these ideas,
                                                            best first (themes/, see TOPIC_RULES.md)
+    python3 scripts/topic.py gaps <study.md> find H1931     the same searches, leaving out what the study already has
+    python3 scripts/topic.py gaps <study.md> themes ...     (entries, and verses it names; --named keeps the named)
     python3 scripts/topic.py theme-todo [N]                the next chapters with no themes yet
     python3 scripts/topic.py theme-vocab [MIN]             the themes used so far, most used first
     python3 scripts/topic.py theme-check themes/genesis    must print OK
@@ -169,7 +171,8 @@ def terms_of(args):
     return out
 
 
-def search(sources, args, label):
+def search(sources, args, label, skip=None):
+    """skip(name, chapter, verse) -> True leaves a verse out (used by gaps)."""
     terms = terms_of(args)
     if not terms:
         raise SystemExit("Give at least one term.")
@@ -181,6 +184,8 @@ def search(sources, args, label):
         rows = verses_of(src)
         found = {}
         for c, v, ws in rows:
+            if skip and skip(name, c, v):
+                continue
             for text, keys in ws:
                 for i, m in enumerate(ms):
                     if m(text, keys):
@@ -654,7 +659,7 @@ def theme_check(path):
     return ["%s: %s" % (rel, e) for e in errs]
 
 
-def cmd_themes(args):
+def cmd_themes(args, skip=None):
     """Rank sections of tagged chapters by how many of the words their themes, events and lines contain."""
     words = [a.lower() for a in args if not a.startswith("--")]
     if not words:
@@ -679,6 +684,8 @@ def cmd_themes(args):
         if b["slug"] not in books:
             continue
         for sec in d["sections"]:
+            if skip and skip(b["name"], c, span(sec["verses"])):
+                continue
             tags = [t.lower() for t in sec["themes"] + sec["events"]]
             text = " ".join(tags + [sec["about"].lower(), " ".join(sec["people"]).lower()])
             found = [w for w in words if re.search(r"\b" + re.escape(w), text)]
@@ -1063,6 +1070,55 @@ def build(out, page):
     return len(all_)
 
 
+# ---------------------------------------------------------------- gaps
+
+PROSE_REF = None
+
+
+def covered(path):
+    """What a study already has: {(book name, chapter): set of verses} in its entries, and the same for
+    verses it only names in its prose (full addresses like "Isaiah 43:10" or "Psalm 103:8-13")."""
+    global PROSE_REF
+    if PROSE_REF is None:
+        PROSE_REF = re.compile(r"\b(%s|Psalm) (\d+):(\d+)(?:-(\d+))?" % NAMES)
+    meta, opening, groups, closing = parse(path)
+    entries, named = {}, {}
+    for g in groups.values():
+        for e in g:
+            at = resolve(e["ref"], False)
+            if at:
+                b, c, a, z = at
+                entries.setdefault((b["name"], c), set()).update(range(a, z + 1))
+    for m in PROSE_REF.finditer(open(path, encoding="utf-8").read()):
+        book = "Psalms" if m.group(1) == "Psalm" else m.group(1)
+        a = int(m.group(3))
+        named.setdefault((book, int(m.group(2))), set()).update(range(a, int(m.group(4) or a) + 1))
+    return entries, named
+
+
+def cmd_gaps(args):
+    """The search hits a study does not have: run find or themes with the verses already in the study's
+    entries left out. Verses the study only names in its prose are left out too unless --named is given."""
+    if len(args) < 3 or args[1] not in ("find", "themes"):
+        raise SystemExit("Use: gaps topics/bible/<study>.md find <terms> [find options]  |  gaps <study> themes <words>")
+    entries, named = covered(args[0])
+    keep_named = "--named" in args
+    rest = [a for a in args[2:] if a != "--named"]
+
+    def has(book, c, vs):
+        vs = vs if isinstance(vs, (set, range, list)) else {vs}
+        inside = entries.get((book, c), set()) | (set() if keep_named else named.get((book, c), set()))
+        return all(v in inside for v in vs)
+
+    n = sum(len(v) for v in entries.values())
+    print("Leaving out the %d verses in the study's entries%s." % (n, "" if keep_named else
+          " and the %d it names in its prose (--named keeps those)" % sum(len(v) for v in named.values())))
+    if args[1] == "find":
+        search([(b["name"], b) for b in where(rest)], rest, "chapters", skip=lambda name, c, v: has(name, c, v))
+    else:
+        cmd_themes(rest, skip=lambda name, c, vs: has(name, c, set(vs)))
+
+
 def main(argv):
     if not argv:
         print(__doc__)
@@ -1084,6 +1140,8 @@ def main(argv):
         return max(check(p) for p in args)
     elif cmd == "themes":
         cmd_themes(args)
+    elif cmd == "gaps":
+        cmd_gaps(args)
     elif cmd == "theme-todo":
         cmd_theme_todo(args)
     elif cmd == "theme-vocab":
