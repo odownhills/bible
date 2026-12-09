@@ -27,29 +27,52 @@ These rules are improved over time. Lines marked (Obay, date) are his decisions.
 1. Frame the question. Write the topic as Obay put it, as one or two plain questions (`question:` in the
    front matter, separated by `|`). If he asked two things, give each a tag (`tags:`), and tag each
    entry with the question it answers.
-2. Find the words. `python3 scripts/topic.py lex <English words>` lists the Hebrew and Greek words whose
+2. Write the expected list, before any search (Obay, 2026-12-08, after Exodus 3:14 was hard to find in "What
+   God is"). List the passages a reader would expect to find: every one the asker names, the passages best known
+   on the topic, and the passages other Scripture quotes or repeats about it. Keep it beside your notes (not in
+   the study). At the end, each one is either in the study or has a stated reason it was left out.
+3. List every way the topic is spoken of, and search each one: what is said about it; its own voice (for God,
+   what God says of himself: "I am" sayings, the names he gives himself, his oaths "as I live"; for a person
+   or a virtue, what they say of themselves); the names and titles it is given; the stories that show it
+   without naming it; the pictures used for it (rock, fire, shepherd); the commands about it; and its
+   opposite (what it is not, what is called by its name but is not it).
+4. Find the words. `python3 scripts/topic.py lex <English words>` lists the Hebrew and Greek words whose
    meaning touches the topic, with how often each occurs (Strong's dictionary is a finding aid only,
    never evidence). Pick the roots that carry the idea, and their neighbors: for "false prophet",
    prophet and prophesy with lie, deceive, emptiness, divination, dreams, signs, and "speak in my name".
-3. Search. `python3 scripts/topic.py find <terms> [--all --within N] [--ot|--nt] [--verses]` ranks every
+5. Search. `python3 scripts/topic.py find <terms> [--all --within N] [--ot|--nt] [--verses]` ranks every
    chapter where they occur; terms joined by commas count as one ("H5030,H5012"), and `--all` keeps only
    verses where every term is near. Run several searches, narrow and wide. For the Quran,
    `python3 scripts/topic.py quran find <root>` by Arabic root or lemma.
-4. Add the stories the words miss. A topic often appears without its words (Balaam, the old prophet of
+6. Follow every key phrase to all its places. When a phrase carries the topic ("I am he", "compassionate and
+   gracious, slow to anger", "love your neighbor as yourself"), search its exact Hebrew or Greek wording across
+   the whole Bible and read every place it occurs; each one goes into the study (in its own entry or named in
+   another's paragraph) or is left out for a reason. Do the same with quotations: when one passage quotes
+   another, read both ends.
+7. Add the stories the words miss. A topic often appears without its words (Balaam, the old prophet of
    Bethel, Hananiah). List every story or passage known to bear on the topic, then confirm each by
    reading it, the same as a search result.
-5. Read in the original. `python3 scripts/topic.py read <slug> <chapter>` prints the chapter in Hebrew or
+8. Read in the original. `python3 scripts/topic.py read <slug> <chapter>` prints the chapter in Hebrew or
    Greek (and in the published English when there is one). Read every candidate around its hits, and
    whole stories for stories. Keep only what the text itself says. Leave out a passage that only shares
    a word.
-6. Sort and rank. Supports, Challenges, Related; most relevant first in each. A challenge is a real
+9. Sort and rank. Supports, Challenges, Related; most relevant first in each. A challenge is a real
    tension in the text (a true word from an unlikely mouth, a prophecy that did not happen as spoken,
    God himself sending a deceiving spirit), stated fairly, not explained away.
-7. Write `topics/bible/<topic>.md` (and `topics/quran/<topic>.md`), in the format below.
-8. `python3 scripts/topic.py check topics/<bible|quran>/<topic>.md` must print OK. Then reread every
+10. Write `topics/bible/<topic>.md` (and `topics/quran/<topic>.md`), in the format below.
+11. `python3 scripts/topic.py check topics/<bible|quran>/<topic>.md` must print OK. Then reread every
    entry against the original and against the passage it quotes, and take out anything the text does not
    say.
-9. `python3 scripts/study.py` rebuilds `site-study/` (Topics included). Commit `Add topic: <title>`, pull
+12. Clear the gap report. Run your main searches again through
+   `python3 scripts/topic.py gaps topics/<bible|quran>/<topic>.md find <terms> ...` and
+   `... gaps <study> themes <words>`: they list only the hits the study does not have yet. Go through the
+   strongest of each and either add the passage or be able to say why it was left out (it only shares a word).
+   Check the expected list (step 2) the same way.
+13. A fresh gap check. A second writer (Opus, high effort), who has not seen the search, is given only the
+   question. It writes its own expected list from Scripture first, then reads the study and the gap report,
+   and adds what is missing by these same rules (or says why a passage stays out). The passages left out on
+   purpose, with their reasons, go in the commit message.
+14. `python3 scripts/study.py` rebuilds `site-study/` (Topics included). Commit `Add topic: <title>`, pull
    with rebase, and push.
 
 ## Writing
@@ -66,6 +89,9 @@ These rules are improved over time. Lines marked (Obay, date) are his decisions.
   and the settled wordings in `GLOSSARY.md` (`QURAN_RULES.md` and `QURAN_GLOSSARY.md` for the Quran),
   main text only, with no brackets. This is the analysis site's one exception to "only Fable
   translates": these quotes are written by the study's writer.
+- When a passage has two readings and the other one is the wording a reader is likely to look for (Exodus
+  3:14, "I will be who I will be" or "I am who I am"), the one-sentence summary names both, so that a
+  reader skimming the list finds it (Obay, 2026-12-08).
 - Never present a reading the text does not force. Where a passage can be read two ways that matter to the
   topic, say so in a sentence.
 - "What Scripture says" (at most 400 words): what the passages say together, the tests Scripture
