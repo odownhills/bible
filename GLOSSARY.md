@@ -4130,3 +4130,19 @@ closed. Close calls go in the chapter's decision log instead.
 - anash (17:26; 21:11) "fine", as at Exod 21:22; lo-tov with an infinitive (17:26; 18:5) "It is not good to".
 - yodea da'at (17:27) "has knowledge", the cognate not shown; qar-ruach, the Ketiv (17:27) "with a cool spirit" [alt at 17:27: the Qere, a precious spirit] (decision log, call: clear).
 - atam with lips (17:28; of the ear, 21:13) "close", leaving "shut" for atsah (16:30); hecherish (17:28) "keep silent".
+
+## Settled in Proverbs 18
+- novea (18:4) "gushing": nachal novea "a gushing torrent", beside hibbia "pour out"; meqor chokhmah "the fountain of wisdom" [alt at 18:4: a gushing torrent, a fountain of wisdom] (decision log, call: close).
+- chafets be- with understanding (18:2) "wish for", chafets "wish" as in Job; "delight in" stays of a person (Gen 34:19).
+- mahalumot (18:6) "beatings", kept apart from nega "blows" and makkah "blow"; the word returns at 19:29.
+- mitlahamim (18:8) "tasty bites": only here and at 26:22, which repeats 18:8 word for word; the sense is drawn from the second line.
+- hitrappah (18:9) "be lax", leaving "slack" for remiyyah (it returns at 24:10); ba'al mashchit (18:9) "the one who brings ruin", the idiom translated by its meaning and shachat "ruin" as listed.
+- nisgav (18:10) "raised high", sagav as in Job; chomah nisgavah (18:11) "a wall raised high", so that the two verses are heard together (the verb returns at 29:25); migdal-oz "a strong tower", as qiryat oz "a strong town".
+- maskit of what a person pictures (18:11) "imagination" (compare Ps 73:7), beside even maskit "figured stone".
+- heshiv davar of an answer (18:13) "reply", leaving "answer" for anah and ma'aneh (24:26); "bring back word" stays at Gen 37:14.
+- kilkel with sickness (18:14) "endure"; nasa with a stricken spirit "bear".
+- riv of a case between two people (18:17) "dispute", and tsaddiq there "in the right"; riv stays "strife" at 18:6.
+- hifrid ben (18:18) "separate ... from one another".
+- nifsha (18:19) "offended": only here, beside pesha "offense"; armon (18:19) "citadel".
+- tachanunim (18:23) "pleas"; azzot (18:23) "with strong words": the root of oz in "strong tower" and "strong town" (18:10, 11, 19), leaving "harshly" for qashot.
+- ish re'im lehitroea (18:24) "A man of friends is to be broken" [alt at 18:24: There are friends to keep company with] (decision log, call: ask); ohev beside re'im (18:24) "one who loves", leaving "friend" for rea.
