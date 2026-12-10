@@ -3914,3 +3914,23 @@ closed. Close calls go in the chapter's decision log instead.
 - satah el (7:25) "turn aside to", beside satah me'al "turn away from" (4:15); ta'ah be- "wander in".
 - hippil chalalim (7:26) "fell the slain", chalal "slain" beside harugim "those killed"; atsum beside rabbim (7:26) "numerous" [alt at 7:26: powerful] (decision log, call: close); "powerful" stays at Exod 1:9 and for 18:18; 30:26.
 - chadre mawet (7:27) "the chambers of death", cheder "chamber" as at Job 9:9.
+
+## Settled in Proverbs 8
+- qeret (8:3; 9:3, 14; 11:11) "town", leaving "city" for ir; lefi-qaret "at the opening of the town" (the word is "mouth"); mevo petachim "the way in through the entrances"; bet netivot (8:2) "where the pathways meet".
+- ishim (8:4) "men", beside bene adam (8:4, 31) "human beings": "sons of" is translated by its meaning.
+- hevin lev (8:5) "understand sense": lev as in chasar-lev "lack sense"; hevin with an object "understand".
+- negidim of what is spoken (8:6) "princely things"; nagid of a person (28:16) is left to that chapter.
+- nakoach (8:9; 24:26) "straightforward", beside nokhach "in front of", leaving "straight" for yishsher.
+- ge'ah (8:13; only here) "arrogance", beside ga'on "pride" (Job 38:11).
+- rozen (8:15; 31:4) "ruler"; choqeq of rulers (8:15) "decree"; sarar (8:16) "be a prince": sarim yasoru "princes are princes", the echo kept.
+- shofte tsedeq (8:16) "righteous judges" [alt at 8:16: the judges of the earth, other Hebrew copies and the old Greek] (decision log, call: clear).
+- ateq (8:18; only here) "lasting": hon ateq "lasting wealth", beside ataq "grow old".
+- paz (8:19) "fine gold", as at Job 28:17; nivchar of silver or gold (8:10, 19; 10:20) "choice".
+- yesh as a noun (8:21) "substance"; hinchil "make inherit"; otsar of a person's wealth (8:21; 10:2; 15:16; 21:6, 20) "treasury", leaving "storehouse" for asam.
+- qanah of Yahweh and wisdom (8:22) "acquire" [alt at 8:22: bring into being] (decision log, call: ask), the same English as at 4:5, 7 and Gen 4:1; reshit darko "the beginning of his way"; qedem mif'alav "the earliest of his works" [alt: before his works] (call: close); me'az "long ago".
+- nasakh in the niphal (8:23) "be set up" [alt: be woven] (decision log, call: close), as nasakh of a king (Ps 2:6); me'olam (8:23) "from of old", olam as at Gen 6:4; merosh "from the first", leaving "beginning" for reshit.
+- hotba of mountains (8:25) "be sunk in place", as "sunk" at Job 38:6; nikhbadde-mayim (8:24) "heavy with water".
+- chaqaq with a circle or foundations (8:27, 29) "mark out"; choq of the sea (8:29) "limit", as at Job 38:10; avar pi (8:29) "go beyond the command of": the idiom ("pass his mouth") is translated by its meaning; azaz (8:28) "grow strong"; ayin of water (8:28) "spring", sharing its English with ma'yan (8:24).
+- amon (8:30) "a child in his care" [alt: a craftsman] (decision log, call: ask); sha'ashu'im (8:30, 31; Ps 119:24; Isa 5:7; Jer 31:20) "delight"; sicheq (8:30, 31) "play", as at Job 40:20; tevel artso (8:31) "his inhabited earth", as at Job 37:12.
+- ratson from Yahweh (8:35; 12:2; 18:22) "favor": it shares its English with chen.
+- chata with a person as its direct object, set against matsa (8:36) "fail to find" [alt: sin against] (decision log, call: close); chamas nafsho "do violence to himself".
