@@ -4052,3 +4052,29 @@ closed. Close calls go in the chapter's decision log instead.
 - hadarah (14:28) "majesty", leaving "splendor" for hod; razon (14:28) "ruler", read as a form of rozen; efes with a people "where ... is lacking".
 - marpe with lev (14:30) "healing" [alt at 14:30: calm] (decision log, call: close), the bracket not to be repeated at 15:4.
 - dachah (14:32) "thrust down", kept apart from niddach "be driven away".
+
+## Settled in Proverbs 15
+- ma'aneh (15:1, 23; 16:1) "answer"; rakh of an answer (15:1; 25:15) "soft" ("tender" stays of a child, "gentle" for la'at); devar-etsev (15:1) "a painful word", etsev "pain"; he'elah af "make anger rise".
+- hetiv with an object (15:2, 13; 17:22) "make good": tetiv da'at "makes knowledge good"; hetiv panim (15:13) "make the face cheerful" and tov-lev (15:15) "with a cheerful heart", the idiom translated by its meaning, as panim ra'im "sad faces" (Gen 40:7).
+- hibbia with folly or evil things (15:2, 28) "pour out", as at 1:23.
+- tsafah with a direct object (15:3) "watch" ("watch for" stays at Job 15:22).
+- shever beruach (15:4) "a break in the spirit", shever as at Lev 24:20; marpe lashon "a healing tongue".
+- he'erim (15:5; 19:25) "become shrewd", beside arum "shrewd"; shamar tokhachat (15:5) "keep correction".
+- chosen (15:6; 27:24) "store": chosen rav "a great store", leaving "treasury" for otsar and "wealth" for hon; ne'karet (15:6) "trouble", beside akhar "bring trouble on".
+- zerah of lips (15:7) "scatter"; lo-khen (15:7) "is not so" [alt at 15:7: is not right] (decision log, call: close).
+- musar ra (15:10) "harsh discipline" [alt at 15:10: Discipline seems evil to the one who abandons the path] (decision log, call: ask).
+- neke'ah of the spirit (15:13; 17:22; 18:14) "stricken"; atsevet-lev (15:13) "pain of heart".
+- ra'ah with folly as its object (15:14) "feed on"; the Ketiv "the face of fools" is followed and the Qere "the mouth of fools" is the alt (decision log, call: close).
+- mehumah (15:16) "turmoil".
+- aruchah (15:17) "meal"; yaraq "vegetables"; avus "fattened" (its echo with evus "manger" is not shown); sin'ah "hatred".
+- gerah madon (15:18; 28:25; 29:22) "stir up discord": it shares its English with orer (10:12); ish chemah "a man of wrath"; hishqit riv "quiet strife".
+- mesukhah (15:19) "hedge"; chedeq (15:19; Mic 7:4) "thorns"; selulah (15:19) "a built-up road", with "road" supplied: the root of salsel (4:8).
+- kesil adam (15:20; 21:20) "a foolish human being".
+- yishsher lekhet (15:21) "make one's walk straight".
+- sod of those who plan together (15:22) "close counsel", as at 3:32; qum of plans (15:22; 19:21) "stand".
+- lema'lah, mattah (15:24) "upward", "below".
+- nasach with no "from" (15:25) "tear away"; hitsiv gevul (15:25; Deut 32:8) "set up the boundary".
+- hagah of the heart (15:28; 24:2) "ponder" ("utter" stays of the tongue).
+- shemu'ah tovah (15:30; 25:25) "good news"; dishshen etsem (15:30) "richly feed the bone", beside dushshan "be richly fed".
+- lin (15:31) "lodge".
+- anawah (15:33; 18:12; 22:4) "humility", beside anaw "humble"; 18:12b repeats 15:33b ("and before honor comes humility").
