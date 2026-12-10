@@ -4032,3 +4032,23 @@ closed. Close calls go in the chapter's decision log instead.
 - nir (13:23; Jer 4:3; Hos 10:12) "newly plowed ground"; belo mishpat (13:23; 16:8) "without justice"; rashim "the poor".
 - shichar with a suffix and musar (13:24) "search for ... with discipline", shichar "search for" as listed; chasakh shevet "hold back one's rod".
 - chaser of the belly (13:25) "be in want", beside machsor "want"; lesova nafsho "until his soul has its fill".
+
+## Settled in Proverbs 14
+- elef, alafim (14:4) "cattle": it shares its English with baqar, leaving "ox" for shor beside it; evus (14:4) "manger"; bar there "clean" [alt at 14:4: grain] (decision log, call: close).
+- choter (14:3) "rod": a twig or stick; it shares its English with shevet ("shoot" may fit Isa 11:1).
+- naqal (14:6) "be easy".
+- hit'arev be- (14:10) "share in".
+- hifriach of a tent (14:11) "flourish" ("bud" stays of plants); nishmad (14:11) "be destroyed".
+- yashar of a way (14:12; 16:25) "straight", as yishsher "make straight"; lifne ish "before a man", the picture kept. 16:25 repeats 14:12 word for word.
+- sechoq set against pain (14:13) "laughter" ("play" stays at 10:23).
+- sug lev (14:14) "one whose heart draws back", leaving "turn back" for shuv and "turn away" for sur; me'alav (14:14) "of what is his own".
+- hit'abber (14:16; 20:2; 26:17) "be furious", beside evrah "fury"; boteach beside it (14:16) "feel secure".
+- qetsar appayim (14:17) "quick to anger", beside erekh appayim "slow to anger"; qetsar ruach (14:29) "impatient", as at Job 21:4; ish mezimmot (14:17) "a man of schemes", as at 12:2.
+- hikhtir (14:18) "wear as a crown": it shares its English with atarah "crown" (14:24).
+- chonen, mechonen of a person toward the poor (14:21, 31; 19:17; 28:8) "have pity on", as chanan between people (Job 19:21); "be gracious to" stays of God.
+- motar (14:23; 21:5) "surplus", beside hotir "leave over"; devar sefatayim (14:23) "the talk of the lips"; akh le- "leads only to", with "leads" supplied.
+- ed emet (14:25) "a true witness", beside ed emunim "a truthful witness" (14:5).
+- mivtach-oz (14:26) "strong trust"; machseh "refuge", beside chasah "take refuge" (14:32).
+- hadarah (14:28) "majesty", leaving "splendor" for hod; razon (14:28) "ruler", read as a form of rozen; efes with a people "where ... is lacking".
+- marpe with lev (14:30) "healing" [alt at 14:30: calm] (decision log, call: close), the bracket not to be repeated at 15:4.
+- dachah (14:32) "thrust down", kept apart from niddach "be driven away".
