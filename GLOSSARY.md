@@ -4192,3 +4192,17 @@ closed. Close calls go in the chapter's decision log instead.
 - sa'ad of a throne (20:28) "uphold".
 - bachurim (20:29) "young men": it shares its English with ne'arim; hadar zeqenim "the grandeur of old men".
 - himriq, the Ketiv (20:30) "scour away", beside moraq "be scoured" (Lev 6:28); chabburot petsa "the bruises of a wound".
+
+## Settled in Proverbs 21
+- nir (21:4) "newly plowed ground", as at 13:23 [alt at 21:4: lamp] (decision log, call: ask); rechav-lev (21:4; Ps 101:5) "a proud heart": the idiom ("broad of heart") is translated by its meaning, since "a broad heart" would be heard as generosity; it shares its English with ge'eh (rechav-nefesh, 28:25, is for that chapter).
+- mevaqshe-mawet (21:6) "those who ... seek death", with "those who do it" supplied [alt at 21:6: the snares of death, other Hebrew copies and the ancient versions] (decision log, call: clear); po'al otsarot "making treasuries".
+- garar (21:7; Hab 1:15) "drag away"; shod resha'im (21:7) "the destruction of the wicked", left as open as the Hebrew.
+- hafakhpakh (21:8; only here) "perverse", beside tahpukhot "perverse things"; wazar (21:8) "and strange" [alt at 21:8: guilty] (decision log, call: close); zakh of a person (21:8) "the pure man", po'olo "what he does", as at 20:11.
+- eshet midyanim, eshet medonim (21:9, 19; 25:24) "a woman of discord", with "with" supplied; shevet, lashevet there "to live"; bet chaver (21:9; 25:24) "a shared house"; ka'as beside discord (21:19) "vexation", as at 17:25. 25:24 repeats 21:9 word for word.
+- yuchan be'ene (21:10) "find pity in the eyes of", chanan between people as listed.
+- haskil le- with a wise man (21:11) "give insight to", in the passive "be given insight"; maskil le- (21:12) "have insight into", as haskil al (16:20); mesallef lara (21:12) "overthrow into harm"; tsaddiq there "The righteous man" [alt at 21:12: The Righteous One] (decision log, call: ask).
+- kafah (21:14; only here) "subdue"; chemah azzah "strong wrath".
+- oz mivtechah (21:22) "the power it trusts in", oz "power" as in Job; alah with a city as its object "go up against".
+- yahir (21:24; Hab 2:5) "insolent", leaving "arrogant" for zed, "haughty" for ram and "proud" for ge'eh; evrat zadon "the fury of arrogance".
+- bezimmah of a sacrifice (21:27) "with a depraved purpose": the one word is "purpose" (Job 17:11) and "depravity" (Lev 18:17; Prov 10:23); ed kezavim (21:28) "a witness of falsehoods", beside ed shaqer "a lying witness".
+- yakhin derakhav, the Ketiv (21:29) "establishes his ways" [alt: the Qere, understands his way] (decision log, call: close); leneged YHWH (21:30) "against Yahweh"; hatteshu'ah laYHWH (21:31) "salvation belongs to Yahweh".
