@@ -3948,3 +3948,25 @@ closed. Close calls go in the chapter's decision log instead.
 - hodia le- with no object (9:9) "let know"; chakham and tsaddiq alone, of one person (9:8, 9) "a wise man", "a righteous man".
 - kisse of an ordinary person (9:14) "seat" ("throne" stays of a king).
 - qeru'im (9:18) "guests", qara le- "invite" as at Job 1:4; imqe she'ol "the depths of Sheol"; lechem setarim (9:17) "bread eaten in secret", with "eaten" supplied; na'em (9:17) "be pleasant".
+
+## Settled in Proverbs 10
+- tsaddiq and rasha in the sayings (10:3-32) singular "the righteous man", "the wicked man"; plural "the righteous", "the wicked": the Hebrew changes number from line to line and the English shows it, as at 3:33.
+- ben kesil (10:1; 17:25; 19:13) "a foolish son", beside ben chakham "a wise son"; simmach (10:1; 15:20) "make rejoice"; tugah (10:1; 14:13; 17:21) "grief".
+- hawwah of what a person wants (10:3; 11:6; Mic 7:3) "craving"; "ruin" stays at Job 6:2.
+- remiyyah set against charutsim (10:4; 12:24, 27; 19:15) "slack": kaf-remiyyah "a slack palm"; charutsim of people (10:4; 12:24, 27; 13:4; 21:5) "the diligent", not charuts "gold"; rash (10:4) "become poor", "poor".
+- nirdam (10:5) "sleep deeply"; ben mevish (10:5; 17:2; 19:26) "a son who brings shame"; ben maskil "a son who has insight".
+- kissah in Proverbs (10:6, 11, 12, 18; 11:13; 12:16, 23; 17:9; 28:13) "cover", kissah al (10:12) "cover over", leaving "conceal" for kichad.
+- zekher (10:7) "memory", as at Exod 17:14; raqav, the verb (10:7) "rot".
+- ewil sefatayim (10:8, 10) "the one with a fool's lips"; nilbat (10:8, 10; Hos 4:14) "be thrown down": it shares its English with hishlikh (Job 18:7).
+- noda of a person (10:9) "be found out"; natan atsevet (10:10) "give pain", leaving "cause pain" for hikh'iv.
+- pesha in Proverbs (10:12, 19; 17:9; 19:11; 28:13) "offense"; orer with discord (10:12) "stir up"; gew (10:13; 19:29; 26:3) "back".
+- mechittah (10:14, 15, 29; 13:3; 14:28; 18:7; 21:15) "ruin": it shares its English with hawwah (Job 6:2); qiryat uzzo (10:15; 18:11) "his strong town" (18:11 repeats 10:15a).
+- pe'ullah (10:16; 11:18) "wages"; tevu'ah of what a person brings in (10:16; 15:6) "yield".
+- dibbah by itself (10:18; 25:10) "slander": hotsi dibbah "spread slander"; "report" stays at Gen 37:2; chasakh with lips (10:19; 17:27) "hold back".
+- kim'at of worth (10:20) "worth little"; ra'ah of lips (10:21) "shepherd"; bachasar-lev (10:21) "for lack of sense".
+- sechoq (10:23) "play", beside sicheq "play" (8:30); asah zimmah (10:23) "do what is depraved", zimmah as at Lev 18:17.
+- megorah (10:24) "what one shrinks from", beside yagor "shrink from" (Job 3:25); ta'avah of what a person wants (10:24; 11:23; 13:12, 19) "desire", "what ... desire"; "delight" stays at Gen 3:6.
+- yesod olam (10:25) "an everlasting foundation"; chomets (10:26) "vinegar"; qatsar of years (10:27) "be shortened".
+- tochelet beside tiqwah in one verse (10:28; 11:7) "what ... wait for", beside yichel "wait"; "hope" stays for tiqwah.
+- ma'oz (10:29) "stronghold"; mot, the niphal (10:30; 12:3) "be shaken"; nuv (10:31) "bear as fruit"; leshon tahpukhot (10:31) "the perverse tongue".
+- ratson of what lips know (10:32) "what finds favor"; "favor" stays for ratson from Yahweh (8:35).
