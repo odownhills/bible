@@ -4013,3 +4013,22 @@ closed. Close calls go in the chapter's decision log instead.
 - hetir (12:26) "guide" [alt: have the advantage over] (decision log, call: ask); merea (12:26; 19:7) "friend"; hit'ah (12:26) "make wander", beside ta'ah "wander", leaving "lead astray" for hishgah.
 - charakh (12:27; only here) "roast"; tsayid of a hunter (12:27) "game"; charuts by itself (12:27) "diligence".
 - al-mawet (12:28) "no death" [alt: to death, many Hebrew copies and the ancient versions] (decision log, call: ask).
+
+## Settled in Proverbs 13
+- ge'arah (13:1, 8; 17:10) "rebuke": lo shama ge'arah "does not listen to rebuke" (13:1) and "hears no rebuke" [alt at 13:8: does not listen to rebuke] (decision log, call: ask).
+- pasaq sefatayim (13:3) "open one's lips wide"; mechittah-lo "ruin is his".
+- hiv'ish beside hechpir (13:5) "make a stench", "bring humiliation": ba'ash "stink" and chafer "be humiliated" as listed (19:26 has mevish umachpir, from bosh).
+- sillef with a person as its object (13:6; 21:12) "overthrow", as the Job 12 line planned ("twist" stays with words, Exod 23:8); chatta't there "the sinner": the word is "sin", said of the person, as tam-darekh "the one whose way is blameless" is; rish'ah "wickedness", the same English as resha.
+- hit'ashsher, hitroshesh (13:7) "pretend to be rich", "pretend to be poor" [alt: make oneself rich, make oneself poor] (decision log, call: close); en kol "nothing at all".
+- matstsah (13:10; 17:19) "fighting", beside nitstsah "fight", leaving "strife" for riv and "discord" for madon; no'atsim (13:10) "those who take counsel"; raq-bezadon "Only by arrogance" [alt: By arrogance ... only] (decision log, call: close).
+- hon mehevel (13:11) "wealth from a breath", hevel as at Job 7:16; al-yad (13:11) "by hand", left as open as the Hebrew (little by little, or by one's own work); ma'at (13:11) "dwindle".
+- tochelet by itself (13:12) "waiting" ("what ... wait for" beside tiqwah, 10:28; 11:7); memushshakh "drawn out"; ta'avah ba'ah (13:12) "a desire that has come", ta'avah nihyah (13:19) "a desire that has come true".
+- nechbal le- (13:13) "be in debt to" [alt: be ruined] (decision log, call: close), chaval "take pledges from" as listed.
+- torat chakham (13:14) "the teaching of a wise man": torah of a parent or a wise man "teaching", sharing its English with leqach; moqshe mawet (13:14; 14:27) "the snares of death"; lasur min "to turn away from". 14:27 repeats 13:14 with "the fear of Yahweh".
+- etan of a way (13:15) "unyielding" [alt: the old Greek, ends in destruction] (decision log, call: clear); natan chen with no "in the eyes of" (13:15) "give favor".
+- tsir (13:17; 25:13) "envoy", beside mal'akh "messenger"; emunim (13:17; 14:5; 20:6) "truthful", beside emunah "truthfulness"; nafal bera (13:17; 17:20; 28:14) "fall into harm", ra as at 11:15.
+- ro'eh with people (13:20; 28:7; 29:3) "one who keeps company with", leaving "companion" for alluf; yeroa "come to harm", with one bracketed sound note at 13:20.
+- hinchil with no thing named (13:22) "leave an inheritance to"; bene vanim (13:22; 17:6) "the sons of his sons"; chote (13:22) "the sinner", as at 11:31.
+- nir (13:23; Jer 4:3; Hos 10:12) "newly plowed ground"; belo mishpat (13:23; 16:8) "without justice"; rashim "the poor".
+- shichar with a suffix and musar (13:24) "search for ... with discipline", shichar "search for" as listed; chasakh shevet "hold back one's rod".
+- chaser of the belly (13:25) "be in want", beside machsor "want"; lesova nafsho "until his soul has its fill".
