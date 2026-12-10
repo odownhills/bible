@@ -3855,3 +3855,21 @@ closed. Close calls go in the chapter's decision log instead.
 - af'appayim (4:25; 6:4, 25; 30:13) "eyelids"; lenokhach (4:25) "directly ahead"; heyshir (4:25) "look straight".
 - palles with a track or a path (4:26; 5:6, 21) "make level" [alt at 4:26: weigh] (decision log, call: close), the bracket not to be repeated at 5:6 or 5:21.
 - yachid (4:3) "an only child"; rakh of a child "tender", as at Gen 33:13.
+
+## Settled in Proverbs 5
+- nofet (5:3; 24:13; 27:7; Ps 19:10; Song 4:11) "honey": it shares its English with devash; where the two stand together (24:13; Ps 19:10) that chapter must tell them apart. nataf of lips "drip".
+- chek of a person's speech (5:3; 8:7) "palate", as at Job 6:30; la'anah (5:4; Deut 29:18; Lam 3:15) "wormwood"; cherev piyyot (5:4) "a two-edged sword".
+- acharit of a person in Proverbs 5 (5:4, 11) "end", the same English both times, so that "her end" is heard against "your end"; "latter days" stays at Job 8:7 and Gen 49:1.
+- nua of tracks (5:6) "waver", kept apart from ta'ah "wander".
+- pen in Proverbs 5 (5:6, 9, 10) "so that ... not", as at Exod 20:19; it governs 5:9-12, so "not" is repeated in 5:10 and 5:11.
+- sur min of sayings (5:7) "turn away from", as the Proverbs 4 line has it.
+- akhzari (5:9; 11:17; 12:10; 17:11) "cruel", "one who is cruel"; hod of a man (5:9) "splendor", as in Job.
+- atsavim of what a man has worked for (5:10) "toils"; etsev of labor (10:22; 14:23) can be "toil".
+- naham of a person (5:11; Ezek 24:23) "groan"; she'er beside basar (5:11; Ps 73:26) "body" ("kin" stays for a relative); kalah of flesh and body "fail", as of eyes.
+- kim'at before a perfect (5:14) "almost" [alt at 5:14: soon] (decision log, call: close); qahal we'edah (5:14) "the assembly and the community".
+- Water in 5:15-18, five words kept distinct: bor "cistern", be'er "well", nozelim "flowing water", ma'yan "spring", maqor "fountain"; palge-mayim "streams of water"; puts of water (5:16) "be scattered"; chutsah "outside".
+- ayyelet ahavim (5:19) "a doe of love"; ya'alat chen "a mountain goat of grace", chen as in liwyat chen; dad (5:19; Ezek 23:3) "breasts".
+- rawah, the piel (5:19) "quench the thirst of": the verb is to give drink to the full, kept apart from sava "have one's fill of" (5:10); the qal with dodim (7:18) is for that chapter.
+- shagah be- (5:19, 20, 23; 20:1): of a wife's love (5:19) "be carried away", with one bracketed note; "go astray" at 5:20 and 5:23, as listed.
+- cheq of a woman who is embraced (5:20) "breast", singular; "the fold of one's garment" stays where a thing is put into it (6:27; 16:33) and "arms" where a person is given into it.
+- nokhach (5:21) "in front of", as lenokhach; hu before a finite verb (5:23) "He himself"; be'en (5:23; 11:14) "for lack of"; rov iwwalto "the greatness of his folly".
