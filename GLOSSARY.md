@@ -3992,3 +3992,24 @@ closed. Close calls go in the chapter's decision log instead.
 - qavav of what people say (11:26; 24:24) "put a curse on", as at Job 3:8, kept apart from qillel and arar "curse"; le'om (11:26; 14:28; 24:24) "people"; mashbir (11:26; Gen 42:6) "the one who sells grain".
 - laqach nefashot (11:30) "win people" [alt at 11:30: the old Greek] (decision log, call: ask); laqach nefesh elsewhere is to take a life (1:19).
 - af ki (11:31; 15:11; 17:7; 19:7, 10; 21:27) "how much more"; shullam (11:31; 13:13) "be repaid"; ba'arets (11:31) "on the earth", with no bracket (the bracket of 2:21 is not repeated).
+
+## Settled in Proverbs 12
+- ba'ar (12:1; 30:2) "stupid", leaving "fool" for ewil and kesil.
+- hirshia with Yahweh as its subject (12:2) "condemn" [alt at 12:2: act wickedly] (decision log, call: clear).
+- eshet chayil (12:4; 31:10; Ruth 3:11) "a capable woman": chayil of a person's ability; "wealth" stays of goods and "army" of a force.
+- raqav in the bones (12:4; 14:30) "rot", beside raqav "rot" (10:7); "something rotten" stays at Job 13:28.
+- machshavot in Proverbs 12 (12:5) "plans", as in Job; hafakh of the wicked (12:7) "overthrow".
+- na'aweh-lev (12:8) "the one with a warped heart", kept apart from iqqesh "crooked", naloz "devious" and selef "twistedness"; hayah lavuz "be held in contempt", as buz le-.
+- niqleh (12:9) "lightly regarded", beside qalon "disgrace"; mitkabbed "one who honors himself"; chasar-lechem "lacks bread", heard with chasar-lev "lacks sense" (12:11).
+- yada nefesh behemto (12:10) "care about the life of his animal": the idiom of Job 9:21, translated by its meaning.
+- meraddef reqim (12:11; 28:19) "the one who pursues empty things" (28:19 repeats 12:11a word for word and then this phrase).
+- metsod (12:12) "net", as at Job 19:6; natan of a root with no object (12:12) "bear fruit", with "fruit" supplied.
+- gemul yede adam (12:14) "what a human being's hands have done"; mipperi fi-ish (12:14; 13:2; 18:20) "From the fruit of his mouth a man".
+- emunah of speech and dealings (12:17, 22) "truthfulness", beside emet "truth" and ne'eman "trustworthy", leaving "faithful" for chasid; of God or of steadiness another wording may be needed. ed sheqarim (12:17; 19:5, 9) "a lying witness", the same English as ed shaqer.
+- madqerot (12:18) "thrusts"; ad-argi'ah (12:19) "only for a moment": the idiom is translated by its meaning, with one bracketed note on its sound beside la'ad "forever".
+- unnah le- (12:21) "be brought on", as innah leyado (Exod 21:13); qara of the heart (12:23) "proclaim".
+- mas (12:24) "forced labor"; remiyyah by itself (12:24, 27) "the slack hand", "the slack man".
+- de'agah (12:25) "anxiety"; hishchah (12:25) "bow down"; davar tov "a good word".
+- hetir (12:26) "guide" [alt: have the advantage over] (decision log, call: ask); merea (12:26; 19:7) "friend"; hit'ah (12:26) "make wander", beside ta'ah "wander", leaving "lead astray" for hishgah.
+- charakh (12:27; only here) "roast"; tsayid of a hunter (12:27) "game"; charuts by itself (12:27) "diligence".
+- al-mawet (12:28) "no death" [alt: to death, many Hebrew copies and the ancient versions] (decision log, call: ask).
