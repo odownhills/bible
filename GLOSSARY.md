@@ -4206,3 +4206,23 @@ closed. Close calls go in the chapter's decision log instead.
 - yahir (21:24; Hab 2:5) "insolent", leaving "arrogant" for zed, "haughty" for ram and "proud" for ge'eh; evrat zadon "the fury of arrogance".
 - bezimmah of a sacrifice (21:27) "with a depraved purpose": the one word is "purpose" (Job 17:11) and "depravity" (Lev 18:17; Prov 10:23); ed kezavim (21:28) "a witness of falsehoods", beside ed shaqer "a lying witness".
 - yakhin derakhav, the Ketiv (21:29) "establishes his ways" [alt: the Qere, understands his way] (decision log, call: close); leneged YHWH (21:30) "against Yahweh"; hatteshu'ah laYHWH (21:31) "salvation belongs to Yahweh".
+
+## Settled in Proverbs 22
+- eqev (22:4; Ps 19:11) "reward": what follows from a thing; it shares its English with sakhar.
+- tsinnim (22:5) "thorns": it shares its English with chedeq (15:19).
+- chanakh with a person (22:6) "train"; al-pi darko "according to his way", left as open as the Hebrew (the way he ought to go, or the way that is his own).
+- loweh (22:7) "borrower", beside ish malweh "the man who lends"; eved there "servant", the listed default.
+- anash in the niphal (22:3; 27:12) "be fined", as at 21:11; 27:12 repeats 22:3 nearly word for word.
+- tov-ayin (22:9) "generous": the idiom ("good of eye") is translated by its meaning; its opposite, ra ayin (23:6; 28:22), is for those chapters.
+- din beside madon (22:10) "lawsuits"; "judgment" stays elsewhere.
+- shuchah (22:14; 23:27) "pit": shuchah amuqqah "a deep pit"; it shares its English with bor; zarot (22:14) "women who are strangers".
+- za'am (22:14; 24:24; 25:23) "be indignant with": ze'um YHWH "the one Yahweh is indignant with", leaving "rage" for za'af.
+- shilshom, the Ketiv (22:20) "before now" [alt at 22:20: the Qere, noble things] (decision log, call: ask).
+- qosht (22:21) "certainty", leaving "truth" for emet; imre emet "sayings of truth" beside amarim emet "true sayings".
+- gazal with a person as its object (22:22) "rob", as at 4:16; qava (22:23; Mal 3:8, 9) "plunder", so that the two verbs stay apart.
+- riv riv (22:23; 23:11) "contend for the cause of": the noun shares "cause" with divrah; "dispute" stays at 18:17.
+- hitra'ah et (22:24) "keep company with", as ro'eh (13:20); ba'al af (22:24; 29:22) "one given to anger": the idiom is translated by its meaning; ish chemot "a man of wrath", the plural not shown.
+- alaf, the qal (22:25) "learn", beside allef "teach".
+- mashsha'ot (22:26; Deut 24:10) "loans".
+- gevul olam (22:28; 23:10) "the boundary of old", olam as at Job 22:15; asah of a boundary "set".
+- chazita ish (22:29; 29:20) "Have you observed a man", leaving "see" for ra'ah (26:12); mahir (22:29) "skilled"; hityatstsev lifne "take one's stand before"; chashukkim (only here) "obscure men".
