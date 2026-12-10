@@ -4104,3 +4104,29 @@ closed. Close calls go in the chapter's decision log instead.
 - atsah with the eyes (16:30; only here) "shut"; qarats with the lips (16:30) "purse" ("wink" stays with the eyes: the Proverbs 6 line names 16:30 under the eyes, but the verb here is with the lips); killah ra'ah (16:30) "bring evil to completion".
 - moshel berucho (16:32) "the one who governs his spirit", mashal "govern" as listed; lakad ir (16:32) "capture a city" ("catch" stays elsewhere).
 - hutal of the lot (16:33) "be cast": it shares its English with hippil goral (1:14); mishpat of the lot (16:33) "judgment".
+
+## Settled in Proverbs 17
+- pat (17:1; 23:8; 28:21) "morsel"; zivche-riv (17:1) "sacrifices with strife": the meat of sacrifices eaten as a feast (7:14), the construct put with "with" so that it answers "ease with it".
+- chalaq nachalah betokh (17:2) "share the inheritance among": "share" leaves open taking a share (Josh 18:2) or sharing it out; "portion out" stays at Job 27:17.
+- matsref (17:3; 27:21) "crucible"; kur (17:3; 27:21; Deut 4:20) "furnace"; 27:21a repeats 17:3a word for word. bachan with hearts (17:3) "test", kept apart from takan "weigh" (16:2): it shares its English with nissah.
+- mera (17:4) "evildoer"; sheqer of a person (17:4) "a liar", the abstract for the person, as chatta't (13:6); mezin (17:4) read as a short form of he'ezin "listen to"; sefat-awen, leshon hawwot (17:4) "a lip of harm", "a tongue of ruin".
+- zeqenim beside sons' sons (17:6) "old men"; tif'eret (17:6) "beauty", as at 4:9 and 16:31.
+- na'weh (17:7; 19:10; 26:1) "fitting"; af ki after "not fitting" (17:7; 19:10) "how much less" ("how much more" stays after a positive line); safah in sefat-yeter, sefat-sheqer (17:7) "speech", as at Job 12:20; yeter of speech (17:7) "excellent" [alt at 17:7: excessive] (decision log, call: clear).
+- naval as a noun (17:7, 21; 30:22) "a foolish man", as at Job 2:10, so that it is told apart from kesil "fool" beside it (17:21); nadiv of one person (17:7) "nobleman".
+- even-chen (17:8) "a stone of favor"; haskil of how a person fares (17:8; 1 Kgs 2:3; Josh 1:7) "succeed" ("have insight" stays elsewhere).
+- shanah be- (17:9) "repeat"; nachat be- (17:10) "go down into", as at Job 21:13; mevin (17:10, 24; 28:2, 7, 11) "one who understands": it shares its English with navon (17:28).
+- meri (17:11) "defiance", as at Job 23:2; shullach be- of a messenger (17:11) "be sent against" ("send on" stays of plagues and anger).
+- dov shakkul (17:12; 2 Sam 17:8; Hos 13:8) "a bear that has lost its cubs"; we'al after a wish (17:12) "rather than".
+- mush min (17:13) "depart from": it shares its English with sur min.
+- patar mayim (17:14) "let water out", kept apart from shillach "let loose"; hitgalla (17:14; 18:1; 20:3) "break out".
+- hitsdiq, hirshia of a verdict in Proverbs (17:15) "declare in the right", "declare in the wrong", with tsaddiq and rasha still "the righteous man", "the wicked man"; to'avat YHWH gam-shenehem (17:15; 20:10) "both of them alike are a detestable thing to Yahweh".
+- mechir (17:16; 27:26) "price"; lev-ayin (17:16) "he has no sense", lev as in chasar-lev.
+- orev arubbah (17:18) "become guarantor", the cognate noun not shown; lifne re'ehu "before his neighbor".
+- higbiah petach (17:19) "make one's entrance high"; nehpakh bilshono (17:20) "perverse with his tongue", beside tahpukhot "perverse things".
+- yalad of a father (17:21; 23:22, 24) "father" (verb).
+- gehah (17:22; only here; the verb at Hos 5:13) "cure", leaving "healing" for marpe; gerem (17:22; 25:15) "bone": it shares its English with etsem.
+- qetseh-arets (17:24) "the end of the earth".
+- ka'as of what a son is to his father (17:25) "vexation" ("resentment" stays in Job); memer (17:25; only here) "bitterness".
+- anash (17:26; 21:11) "fine", as at Exod 21:22; lo-tov with an infinitive (17:26; 18:5) "It is not good to".
+- yodea da'at (17:27) "has knowledge", the cognate not shown; qar-ruach, the Ketiv (17:27) "with a cool spirit" [alt at 17:27: the Qere, a precious spirit] (decision log, call: clear).
+- atam with lips (17:28; of the ear, 21:13) "close", leaving "shut" for atsah (16:30); hecherish (17:28) "keep silent".
