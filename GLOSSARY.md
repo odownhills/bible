@@ -3873,3 +3873,24 @@ closed. Close calls go in the chapter's decision log instead.
 - shagah be- (5:19, 20, 23; 20:1): of a wife's love (5:19) "be carried away", with one bracketed note; "go astray" at 5:20 and 5:23, as listed.
 - cheq of a woman who is embraced (5:20) "breast", singular; "the fold of one's garment" stays where a thing is put into it (6:27; 16:33) and "arms" where a person is given into it.
 - nokhach (5:21) "in front of", as lenokhach; hu before a finite verb (5:23) "He himself"; be'en (5:23; 11:14) "for lack of"; rov iwwalto "the greatness of his folly".
+
+## Settled in Proverbs 6
+- arav le- (6:1) "become guarantor for" [alt at 6:1: give a pledge to] (decision log, call: close); taqa kaf (6:1; 17:18; 22:26) "clasp palms in pledge", as nitqa leyad (Job 17:3), kaf "palm" kept so that it is heard with "the palm of your neighbor" (6:3).
+- noqash (6:2) "be snared" and yaqush (6:5) "the one who sets snares", one English root for both; hinnatsel (6:3, 5) "rescue oneself", beside hitstsil "rescue"; hitrappes (6:3) "humble oneself"; rahav with a person as its object (6:3) "press".
+- tenumah (6:4, 10; 24:33) "slumber", beside shenah "sleep"; chibbuq yadayim (6:10; 24:33) "folding of the hands". 24:33-34 repeat 6:10-11 nearly word for word.
+- atsel (6:6, 9; 10:26; 13:4; 15:19; 19:24; 20:4; 22:13; 24:30; 26:13-16) "lazy one", "the lazy" (not "sluggard"); nemalah (6:6; 30:25) "ant", "it".
+- qatsin (6:7; 25:15) "commander"; moshel beside it "governor", mashal "govern" as listed; agar (6:8; 10:5) "gather"; ma'akhal "food" beside lechem "bread".
+- resh (6:11; 10:15; 13:18; 24:34; 28:19; 30:8; 31:7) "poverty"; machsor (6:11; 11:24; 14:23; 21:5, 17; 22:16; 24:34; 28:27) "want"; mehallekh (6:11) "prowler": the word is "one who walks about" (24:34 has another form of it); ish magen "a man with a shield".
+- beliyya'al (6:12; 16:27; 19:28) "worthless": adam beliyya'al "a worthless human being"; it shares its English with elil. ish awen "a man of harm".
+- qarats with the eyes (6:13; 10:10; 16:30) "wink"; malal with the feet (6:13; only here) "speak", as millel "utter"; horah with the fingers (6:13) "point".
+- medanim, madon (6:14, 19; 10:12; 15:18; 16:28; 17:14; 22:10; 26:20; 28:25; 29:22) "discord", leaving "strife" and "dispute" for riv; shillach medanim (6:14, 19; 16:28) "let discord loose", shillach as at Exod 22:5.
+- peta (6:15; 29:1) "in an instant", beside pit'om "suddenly"; 29:1 repeats "he will be broken, and there will be no healing".
+- enayim ramot (6:17) "haughty eyes"; kazav beside sheqer (6:19; 14:5, 25; 19:5, 9) "falsehoods", so that ed shaqer stays "a lying witness": hefiach kezavim "breathe out falsehoods".
+- anad (6:21; Job 31:36) "fasten", beside qashar "tie"; heqits (6:22) "wake up"; siach with a suffix (6:22) "speak to", as at Job 12:8.
+- shamar min of a person (6:24; 7:5) "keep from"; eshet ra (6:24) "the evil woman" [alt at 6:24: a neighbor's wife] (decision log, call: clear); chelqat lashon "the smoothness of the tongue".
+- be'ad ishah zonah ad-kikkar lechem (6:26) "the price of a woman who is a prostitute is as much as a round loaf of bread" [alt: because of ... a man is brought down to] (decision log, call: ask); nefesh yeqarah "a precious life".
+- chatah (6:27; 25:22; Isa 30:14) "scoop"; gechalim (6:28; 25:22; 26:21) "hot coals" ("burning coals" stays where esh stands with it); nikhwah (6:28; Isa 43:2) "be scorched", leaving "burn" for saraf; bo el of a man and a woman (6:29) "go in to".
+- buz le- (6:30; 11:12; 13:13; 14:21; 23:9) "hold in contempt", beside buz "contempt"; a verb with no subject named is put in the passive.
+- chasar-lev (6:32; 7:7; 9:4, 16; 10:13; 11:12; 12:11; 15:21; 17:18; 24:30) "lack sense", "one who lacks sense": the idiom ("lacking heart") is translated by its meaning, since "lacks heart" in English is lack of courage; lev stays "heart" elsewhere.
+- nega of what a man suffers from another (6:33; Deut 17:8; 21:5) "blows" ("plague" stays elsewhere), with one bracketed note at 6:33 on naga "touch" (6:29); cherpah beside qalon (6:33) "scorn": cherpato "the scorn he bears", as at Job 19:5.
+- nasa penei kofer (6:35) "accept a ransom", nasa panim "accept" as at Gen 32:20; hirbah shochad "increase the bribe".
