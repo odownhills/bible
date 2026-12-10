@@ -3835,3 +3835,23 @@ closed. Close calls go in the chapter's decision log instead.
 - me'erah (3:33; 28:27; Deut 28:20) "curse", the noun of arar.
 - lits le- (3:34) "scoff at", beside lets "scoffer"; the Ketiv aniyyim "the afflicted" is followed where the Qere is anawim "the humble" (3:34; the same pair returns at 14:21; 16:19).
 - herim with qalon (3:35) "carry off" [alt at 3:35: disgrace lifts up fools] (decision log, call: close); at 14:29 the verb will need "lift up".
+
+## Settled in Proverbs 4
+- qanah of wisdom and understanding (4:5, 7; 16:16; 23:23) "acquire", so that it is heard with qinyan "what one has acquired" (4:7); bekhol-qinyanekha "with all that you have acquired", "with" left as open as the Hebrew (as the price, or along with it).
+- reshit chokhmah (4:7) "The beginning of wisdom is this" [alt at 4:7: Wisdom is the first thing] (decision log, call: clear): a bracket on how the sentence is put together, not the 1:7 bracket repeated; not to be repeated at 9:10.
+- salsel (4:8; only here) "hold high": the root of building up a road (Isa 57:14; 62:10; Prov 15:19), heard beside romem "raise high".
+- ateret tif'eret (4:9; 16:31; Isa 62:3) "a crown of beauty"; tif'eret elsewhere in Proverbs (17:6; 19:11; 20:29) is left to those chapters.
+- miggen with two objects (4:9) "hand" [alt at 4:9: shield] (decision log, call: clear); "deliver into the hand of" stays at Gen 14:20.
+- hidrikh (4:11) "lead"; its echo with derekh "way" is not shown.
+- ishsher be- of a way (4:14; qal 9:6) "advance in", kept apart from me'ushshar "called happy" (3:18).
+- para of a path (4:15) "leave alone" ("let go" of counsel, 1:25); satah me'al (4:15) "turn away from": it shares its English with sur; natah min and natah yamin usemol (4:5, 27) "turn aside from", "turn aside to the right or to the left".
+- hikhshil with no object (4:16) "make someone stumble", with "someone" supplied; nigzelah shenatam "they are robbed of their sleep", gazal "seize" put by its meaning.
+- lacham lechem (4:17; 9:5; 23:1, 6) "eat bread": it shares its English with akal; resha "wickedness"; yen chamasim "the wine of violence".
+- or nogah (4:18) "a shining light", beside nagah "shine"; holekh wa'or "growing brighter and brighter", as holekh we- (Exod 19:19); nekhon hayyom "the day is established", heard with yikkonu "be established" (4:26).
+- hittah ozen le- (4:20; 5:1, 13) "turn one's ear to", as hittah lev "turn the heart to" (2:2).
+- marpe (4:22; 12:18; 13:17; 16:24) "healing": it shares its English with rif'ut (3:8).
+- mikkol-mishmar (4:23) "more than anything you keep watch over"; totsa'ot (4:23) "goings out", as tset "going out" (Exod 23:16), kept apart from maqor "fountain" (10:11).
+- iqqeshut peh (4:24; 6:12) "crookedness of mouth", beside iqqesh "crooked" (2:15); lazut (4:24; only here) "deviousness", beside naloz "devious".
+- af'appayim (4:25; 6:4, 25; 30:13) "eyelids"; lenokhach (4:25) "directly ahead"; heyshir (4:25) "look straight".
+- palles with a track or a path (4:26; 5:6, 21) "make level" [alt at 4:26: weigh] (decision log, call: close), the bracket not to be repeated at 5:6 or 5:21.
+- yachid (4:3) "an only child"; rakh of a child "tender", as at Gen 33:13.
