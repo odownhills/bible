@@ -4249,3 +4249,22 @@ closed. Close calls go in the chapter's decision log instead.
 - zarot (23:33) "strange things" [alt at 23:33: women who are strangers] (decision log, call: ask); "women who are strangers" stays at 22:14.
 - lev-yam (23:34; 30:19) "the heart of the sea"; chibbel (23:34; only here) "rigging": the root of chevel "rope" (Isa 33:23 has ropes beside the mast).
 - halam (23:35) "beat", beside mahalumot "beatings" (18:6); chalah of a blow (23:35) "be hurt" ("sick" stays for choleh).
+
+## Settled in Proverbs 24
+- cheder of a house (24:4) "inner room", as at Gen 43:30 ("chamber" stays in "the chambers of the belly" and "the chambers of death").
+- ba'oz of a person (24:5) "has power", oz "power" as at 21:22; immets koach (24:5; Amos 2:14; Nah 2:1) "make strength firm" [alt at 24:5: the old Greek, better than a strong one] (decision log, call: clear).
+- ramot (24:7) "too high" [alt at 24:7: coral, the word of Job 28:18] (decision log, call: close).
+- ba'al mezimmot (24:8) "one given to schemes", as ba'al af; zimmah beside it (24:9) "scheming", so that the two verses are heard together ("purpose" and "depraved" stay elsewhere).
+- mot, the qal, of people (24:11) "stagger" (the niphal stays "be shaken"); hereg (24:11) "the killing", beside harag "kill", leaving "slaughter" for tevach; im-tachsokh (24:11) "if only you would hold them back" [alt: do not hold back from] (decision log, call: close).
+- heshiv le- ... kefo'olo (24:12, 29) "pay back according to what he has done", heshiv as at Gen 50:15, leaving "repay" for shillem; notser nafshekha (24:12) "the one who guards your life".
+- nofet beside devash (24:13; Ps 19:10) "honey from the comb", as the Proverbs 5 line asked; nofet tsufim (Ps 19:10) can be "honey from the combs".
+- revets (24:15; Isa 65:10) "the place where he beds down", ravats "bed down" as listed; rasha after the verb (24:15) "wicked man", spoken to [alt at 24:15: like a wicked man] (decision log, call: close).
+- hitchar be- (24:19; Ps 37:1, 7, 8) "burn with anger over", charah "burn" as listed.
+- shonim (24:21) "those who change" [alt at 24:21: the old Greek, do not disobey either of them] (decision log, call: clear); pid shenehem (24:22) "the misfortune from the two of them", with "from" supplied.
+- lachakhamim as a heading (24:23) "from the wise"; hikkir panim (24:23; 28:21; Deut 1:17; 16:19) "show favoritism": the idiom ("recognize faces") is translated by its meaning and shares its English with nasa panim.
+- le'ummim beside ammim (24:24) "nations", with ammim "peoples": it shares its English with goyim; le'om alone stays "people" (11:26; 14:28).
+- tsaddiq attah as a verdict (24:24) "You are in the right", as hitsdiq (17:15), with rasha still "the wicked man".
+- itted (24:27) "make ready", beside atid "ready" and hekhin "prepare".
+- pittah of a witness (24:28; Ps 78:36) "deceive" ("entice" stays of sinners, "seduce" at Exod 22:16).
+- qimmesonim (24:31; qimmos, Isa 34:13; Hos 9:6) "thistles"; charullim (24:31; Job 30:7; Zeph 2:9) "nettles"; geder avanim (24:31) "stone wall".
+- mithallekh of poverty (24:34) "prowling", beside mehallekh "prowler" (6:11); machsorekha, the plural (24:34) "your want", as at 6:11.
