@@ -3934,3 +3934,17 @@ closed. Close calls go in the chapter's decision log instead.
 - amon (8:30) "a child in his care" [alt: a craftsman] (decision log, call: ask); sha'ashu'im (8:30, 31; Ps 119:24; Isa 5:7; Jer 31:20) "delight"; sicheq (8:30, 31) "play", as at Job 40:20; tevel artso (8:31) "his inhabited earth", as at Job 37:12.
 - ratson from Yahweh (8:35; 12:2; 18:22) "favor": it shares its English with chen.
 - chata with a person as its direct object, set against matsa (8:36) "fail to find" [alt: sin against] (decision log, call: close); chamas nafsho "do violence to himself".
+
+## Settled in Proverbs 9
+- techillah (9:10) "start", leaving "beginning" for reshit (1:7; 4:7; 8:22): techillat chokhmah "the start of wisdom"; the brackets of 1:7 and 4:7 are not repeated.
+- qedoshim of God (9:10; 30:3) "the Holy One" [alt at 9:10: the holy ones] (decision log, call: clear), the bracket not to be repeated at 30:3; of others it stays "the holy ones" (Job 5:1; 15:15).
+- hokhiach in Proverbs (9:7, 8; 15:12; 19:25; 24:25; 28:23) "correct", beside tokhachat "correction"; yasar, the qal (9:7) "discipline", beside musar "discipline".
+- mum of what comes on a person from another (9:7) "blemish", as natan mum be- (Lev 24:19): mumo "a blemish on himself", with "gets" carried over from the first half of the line.
+- kesilut (9:13; only here) "foolishness", leaving "folly" for iwwelet: eshet kesilut "the foolish woman" [alt at 9:13: The woman Foolishness] (decision log, call: ask); petayyut (9:13; only here) "simple", beside peti.
+- izvu peta'im (9:6) "Abandon the simple ones" [alt: Abandon being simple] (decision log, call: close).
+- masakh yayin (9:2, 5) "mix wine"; arakh shulchan (9:2) "set a table"; lacham be-, shatah be- (9:5) "eat of", "drink of".
+- gappe (9:3; only here in this sense) "crests": al-gappe merome qaret "on the crests of the heights of the town", kept apart from rosh "top" (8:2).
+- sur hennah (9:4, 16) "turn aside here"; mi-peti "Whoever is simple".
+- hodia le- with no object (9:9) "let know"; chakham and tsaddiq alone, of one person (9:8, 9) "a wise man", "a righteous man".
+- kisse of an ordinary person (9:14) "seat" ("throne" stays of a king).
+- qeru'im (9:18) "guests", qara le- "invite" as at Job 1:4; imqe she'ol "the depths of Sheol"; lechem setarim (9:17) "bread eaten in secret", with "eaten" supplied; na'em (9:17) "be pleasant".
