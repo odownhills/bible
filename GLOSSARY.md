@@ -4226,3 +4226,26 @@ closed. Close calls go in the chapter's decision log instead.
 - mashsha'ot (22:26; Deut 24:10) "loans".
 - gevul olam (22:28; 23:10) "the boundary of old", olam as at Job 22:15; asah of a boundary "set".
 - chazita ish (22:29; 29:20) "Have you observed a man", leaving "see" for ra'ah (26:12); mahir (22:29) "skilled"; hityatstsev lifne "take one's stand before"; chashukkim (only here) "obscure men".
+
+## Settled in Proverbs 23
+- sakkin (23:2; only here) "knife"; loa (23:2; only here) "throat"; ba'al nefesh (23:2) "one given to appetite", as ba'al af "one given to anger" and nefesh of hunger "appetite" (16:26).
+- hit'awwah in Proverbs (23:3, 6; 24:1) "crave", as at Deut 5:21; lechem kezavim (23:3) "bread of falsehoods", beside lechem shaqer "bread of lies" (20:17).
+- yaga (23:4) "wear oneself out", leaving "be weary" for la'ah, "labor" for amal and "toil" for etsev; he'ashir (23:4; 28:20) "become rich"; mibbinatekha chadal (23:4) "leave your understanding alone" [alt at 23:4: because of your understanding, cease] (decision log, call: close), chadal min as at Job 7:16.
+- ra ayin (23:6; 28:22) "stingy": the idiom ("evil of eye") is translated by its meaning, the opposite of tov-ayin "generous" (22:9).
+- sha'ar, the verb (23:7; only here) "reckon" [alt at 23:7: like a hair in the throat, the old Greek] (decision log, call: close).
+- qi (23:8; 25:16) "vomit up"; shichet with words (23:8) "waste", as at Gen 38:9; ne'imim of words "pleasant".
+- yatom (23:10) "orphans": follows the settled yatom "orphan" (Job 24:3, 24:9, 31:17); plural here, yetomim, with no article.
+- alaz (23:16) "be jubilant", leaving "exult" for gil (23:24, 25) and alats (11:10); kelayot as the seat of feeling (23:16) "kidneys", as at Job 19:27.
+- acharit with yesh (23:18; 24:14, 20) "a future": "end" (5:4) would be heard as a threat here; 24:14b repeats 23:18.
+- ishsher with an object (23:19) "make advance", beside ishsher be- "advance in" (4:14).
+- sove (23:20, 21; Deut 21:20) "heavy drinker"; zolel (23:20, 21; 28:7; Deut 21:20) "one who gorges himself"; numah (23:21; only here) "drowsiness", beside tenumah "slumber"; qera'im (23:21) "rags".
+- gil, the verb (23:24, 25; 24:17) "exult", beside gil "exultation" (Job 3:22).
+- ratsah with ways, the Ketiv at 23:26, "be pleased with" [alt: the Qere, guard] (decision log, call: close).
+- tsar of a well (23:27) "narrow"; chetef (23:28; only here) "bandit", leaving "rob" for gazal.
+- avoy (23:29; only here) "sorrow": a cry like oy "woe"; chakhlilut enayim (23:29) "darkened eyes", chakhlili "dark" as at Gen 49:12.
+- me'acharim al (23:30) "linger over", beside ichar "delay"; mimsakh (23:30; Isa 65:11) "mixed wine", beside masakh "mix".
+- natan eno of wine (23:31) "give its gleam": ayin of how a thing looks (Num 11:7; Ezek 1:4); hithallekh bemesharim of wine (23:31; compare Song 7:9) "go down smoothly", its echo with mesharim "uprightness" (23:16) not shown; bakkos, the Qere (23:31) "in the cup": the Ketiv "in the bag" cannot be read of wine, so the Qere is followed with one bracketed note.
+- nashakh (23:32) "bite"; tsif'oni (23:32; Isa 11:8; 59:5; Jer 8:17) "viper"; hifrish (23:32; only here in this sense) "sting".
+- zarot (23:33) "strange things" [alt at 23:33: women who are strangers] (decision log, call: ask); "women who are strangers" stays at 22:14.
+- lev-yam (23:34; 30:19) "the heart of the sea"; chibbel (23:34; only here) "rigging": the root of chevel "rope" (Isa 33:23 has ropes beside the mast).
+- halam (23:35) "beat", beside mahalumot "beatings" (18:6); chalah of a blow (23:35) "be hurt" ("sick" stays for choleh).
