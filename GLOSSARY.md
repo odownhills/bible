@@ -3970,3 +3970,25 @@ closed. Close calls go in the chapter's decision log instead.
 - tochelet beside tiqwah in one verse (10:28; 11:7) "what ... wait for", beside yichel "wait"; "hope" stays for tiqwah.
 - ma'oz (10:29) "stronghold"; mot, the niphal (10:30; 12:3) "be shaken"; nuv (10:31) "bear as fruit"; leshon tahpukhot (10:31) "the perverse tongue".
 - ratson of what lips know (10:32) "what finds favor"; "favor" stays for ratson from Yahweh (8:35).
+
+## Settled in Proverbs 11
+- even shelemah (11:1; Deut 25:15) "a full weight": even "weight" as at Lev 19:36; shalem stays "complete" elsewhere. retsono set against to'avat YHWH (11:1, 20; 12:22; 15:8) "has his favor", ratson "favor" as at 8:35.
+- zadon (11:2; 13:10; 21:24) "arrogance", beside zid "act arrogantly": it shares its English with ge'ah (8:13). tsanua (11:2; the verb at Mic 6:8) "modest", leaving "humble" for anaw.
+- selef (11:3; 15:4) "twistedness", beside silef "twist"; shadad with people as its object (11:3) "destroy", beside shod "destruction".
+- onim (11:7) "vigor", on as at Job 18:12 [alt at 11:7: men of harm] (decision log, call: close).
+- nechelats (11:8, 9) "be delivered", beside chillets "deliver" (Job 36:15).
+- alats (11:10; 28:12) "exult"; rinnah (11:10) "a cry of joy", the same English as renanah; tuv of people (11:10) "good": betuv tsaddiqim "when the righteous have good".
+- sod of what is told in trust (11:13; 20:19; 25:9) "a confidence": gillah sod "uncover a confidence" ("secret" stays for ta'alumah); ne'eman (11:13; 25:13; 27:6) "trustworthy", beside he'emin "put trust in", leaving "faithful" for chasid.
+- teshu'ah (11:14; 24:6) "salvation", the same English as yeshu'ah; rov yo'ets "a multitude of counselors". 24:6b repeats 11:14b.
+- ra yeroa (11:15) "certainly come to harm"; toq'im with no "palm" (11:15) "clasping palms in pledge", with "palms" supplied from 6:1; boteach with no object (11:15) "secure", beside betach "security".
+- akhar (11:17, 29; 15:6, 27) "bring trouble on".
+- gamal nafsho (11:17) "do good to his own soul"; ish chesed (11:17) "a man of faithful love", set against akhzari "cruel"; she'er (11:17) "body" [alt: kin] (decision log, call: close).
+- sekher (11:18) "reward", the same English as sakhar, with one bracketed note on its sound beside sheqer; asah pe'ullah (11:18) "earn wages".
+- ken-tsedaqah (11:19) "the one who is steadfast in righteousness" [alt: So righteousness] (decision log, call: close); ra'ah set against righteousness or good (11:19, 27) "evil" ("harm" stays at 1:33).
+- yad leyad (11:21; 16:5) "A hand on it" [alt at 11:21: Though hand joins hand] (decision log, call: close), the bracket not to be repeated at 16:5; ra of a person (11:21) "an evil man".
+- sarat ta'am (11:22) "turned away from discernment", ta'am as at Job 12:20; af of a pig "snout".
+- pizzer (11:24) "scatter": it shares its English with puts; chasakh miyyosher (11:24) "hold back more than is right".
+- dushshan (11:25; 13:4; 28:25) "be richly fed", beside deshen "rich food": the word is "be made fat"; hirwah and its passive (11:25) "quench thirst", "have one's thirst quenched", as the piel (5:19).
+- qavav of what people say (11:26; 24:24) "put a curse on", as at Job 3:8, kept apart from qillel and arar "curse"; le'om (11:26; 14:28; 24:24) "people"; mashbir (11:26; Gen 42:6) "the one who sells grain".
+- laqach nefashot (11:30) "win people" [alt at 11:30: the old Greek] (decision log, call: ask); laqach nefesh elsewhere is to take a life (1:19).
+- af ki (11:31; 15:11; 17:7; 19:7, 10; 21:27) "how much more"; shullam (11:31; 13:13) "be repaid"; ba'arets (11:31) "on the earth", with no bracket (the bracket of 2:21 is not repeated).
