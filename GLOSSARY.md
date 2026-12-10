@@ -3894,3 +3894,23 @@ closed. Close calls go in the chapter's decision log instead.
 - chasar-lev (6:32; 7:7; 9:4, 16; 10:13; 11:12; 12:11; 15:21; 17:18; 24:30) "lack sense", "one who lacks sense": the idiom ("lacking heart") is translated by its meaning, since "lacks heart" in English is lack of courage; lev stays "heart" elsewhere.
 - nega of what a man suffers from another (6:33; Deut 17:8; 21:5) "blows" ("plague" stays elsewhere), with one bracketed note at 6:33 on naga "touch" (6:29); cherpah beside qalon (6:33) "scorn": cherpato "the scorn he bears", as at Job 19:5.
 - nasa penei kofer (6:35) "accept a ransom", nasa panim "accept" as at Gen 32:20; hirbah shochad "increase the bribe".
+
+## Settled in Proverbs 7
+- ishon (7:2, 9; Deut 32:10; Ps 17:8) "pupil": ishon enekha "the pupil of your eyes", plural as written; ishon laylah (7:9) "the middle of the night", with one bracketed note at 7:9 on the echo with 7:2 (the word returns at 20:20, Qere).
+- moda (7:4; Ruth 2:1 Qere) "relative", beside meyudda'ay "those I know well" (Job 19:14).
+- eshnav (7:6; Judg 5:28) "lattice"; nishqaf, the niphal (7:6) "look down", as hishqif.
+- shuq (7:8; Eccl 12:4, 5; Song 3:2) "street", leaving "outside" for chuts and "squares" for rechovot (7:12); tsa'ad, the verb (7:8) "step along", beside tsa'ad "step".
+- shit of clothing (7:10; Ps 73:6) "dress"; netsurat lev (7:10) "with a guarded heart", natsar "guard" kept.
+- homiyyah of a woman (7:11; 9:13) "noisy", as homiyyot (1:21); sorer (7:11; Deut 21:18, 20; Hos 4:16) "stubborn", leaving "rebellious" for moreh beside it in Deut 21:18.
+- he'ez panim (7:13; 21:29) "put on a bold face": the idiom ("make the face strong") is translated by its meaning.
+- alay of sacrifices and vows (7:14; Ps 56:12) "due from me"; shillem neder "pay a vow", as at Job 22:27.
+- marvaddim (7:16; 31:22) "coverings", ravad "spread"; chatuvot (7:16; only here) "colored cloths" [alt at 7:16: carved work] (decision log, call: close); etun (7:16; only here) "linen": it shares its English with bad.
+- nuf, the qal (7:17) "sprinkle" ("wave" stays for henif); mor "myrrh", ahalim "aloes", qinnamon "cinnamon".
+- rawah, the qal, with dodim (7:18) "drink deeply of", beside the piel "quench the thirst of" (5:19); dodim (7:18; Song 1:2; Ezek 16:8; 23:17) "lovemaking", kept apart from ahavim and ahavah "love"; hit'alles (7:18) "enjoy oneself", as alas "enjoy" in Job.
+- tseror hakkesef (7:20) "the bag of silver"; yom hakkese (7:20; Ps 81:3) "the day of the full moon".
+- leqach of the woman's talk (7:21) "teaching", the word of 4:2 kept; cheleq sefatayim "the smoothness of the lips"; hiddiach of leading a person wrong (7:21; Deut 13:5, 10, 13) "drive astray", beside niddach "be driven away".
+- ekhes (7:22; Isa 3:18) "ankle chains": ke'ekhes "like one in ankle chains", with "one in" supplied [alt at 7:22: the old Greek, "like a dog to bonds, or like a stag"] (decision log, call: ask).
+- benafsho (7:23; 1 Kgs 2:23) "at the cost of his life".
+- satah el (7:25) "turn aside to", beside satah me'al "turn away from" (4:15); ta'ah be- "wander in".
+- hippil chalalim (7:26) "fell the slain", chalal "slain" beside harugim "those killed"; atsum beside rabbim (7:26) "numerous" [alt at 7:26: powerful] (decision log, call: close); "powerful" stays at Exod 1:9 and for 18:18; 30:26.
+- chadre mawet (7:27) "the chambers of death", cheder "chamber" as at Job 9:9.
