@@ -4168,3 +4168,27 @@ closed. Close calls go in the chapter's decision log instead.
 - shadded, the piel, with a person (19:26; 24:15) "destroy", as shadad (11:3); hivriach (19:26) "make flee", as at Job 41:28.
 - helits with justice as its object (19:28) "scoff at", as lits le- (3:34); billa with harm (19:28) "swallow up", as in Job.
 - shefatim (19:29) "judgments"; nakhon le- (19:29) "be ready for", as at Job 18:12.
+
+## Settled in Proverbs 20
+- shekar (20:1) "strong drink"; homeh of it "noisy", as homiyyah (7:11).
+- hit'abber with a suffix (20:2) "be furious at" [alt at 20:2: make furious] (decision log, call: close); chote nafsho (20:2; Hab 2:10) "sin against his own life", chata "sin" kept.
+- shevet meriv (20:3) "stay away from strife": shevet read as the verb of 21:9, 19; 25:24, not as "cease".
+- mechoref (20:4) "From autumn on" [alt: Because of the winter] (decision log, call: close), choref "autumn" as at Job 29:4.
+- dalah of counsel (20:5) "draw out"; mayim amuqqim "deep waters", as at 18:4.
+- even wa'even, efah we'efah (20:10, 23; Deut 25:13-14) "one weight and another", "one ephah and another": the idiom for two differing measures is put by its meaning, even "weight" as at 11:1.
+- hitnakker (20:11) "make oneself known" [alt: disguise oneself] (decision log, call: ask), the bracket not to be repeated; the niphal at 26:24 is for that chapter. na'ar there "a boy".
+- niwrash (20:13; 23:21; 30:9) "come to poverty", beside resh "poverty".
+- peninim (20:15; 31:10) "pearls", as settled at Job 28:18 and kept at Proverbs 3:15 and 8:11; keli yeqar "a precious article".
+- be'ad nokhrim, the Ketiv (20:16) "on behalf of foreigners" [alt: the Qere, on behalf of a foreign woman] (decision log, call: clear); 27:13 repeats the verse with "a foreign woman" written. chaval with a suffix there "take a pledge from".
+- lechem shaqer (20:17) "bread of lies", left as open as the Hebrew; chatsats (20:17; Lam 3:16) "gravel".
+- hit'arev le- of a person (20:19; 24:21) "associate with" ("share in" stays at 14:10); poteh sefatav (20:19) "the one who opens his lips wide": it shares its English with pasaq sefatayim (13:3).
+- ishon choshekh, the Ketiv (20:20) "the middle of darkness", as ishon laylah (7:9).
+- mevohelet, the Qere (20:21) "gained in haste", with "gained" supplied; the Ketiv's word stands nowhere else, so the Qere is followed with one bracketed note.
+- qiwwah le-YHWH (20:22) "hope in Yahweh"; hoshia le- "save"; shillem ra "repay evil".
+- mits'ad (20:24; Ps 37:23) "steps", beside tsa'ad "step".
+- la'a with qodesh (20:25) "say rashly", as at Job 6:3 [alt: swallow] (decision log, call: clear); biqqer with no object (20:25) "look into it", as at Lev 27:33.
+- zerah of a king (20:8, 26) "scatter", as listed; heshiv ofan al (20:26) "bring the wheel back over".
+- nishmat adam (20:27) "the breath of a human being"; chadre vaten (20:27, 30) "the chambers of the belly".
+- sa'ad of a throne (20:28) "uphold".
+- bachurim (20:29) "young men": it shares its English with ne'arim; hadar zeqenim "the grandeur of old men".
+- himriq, the Ketiv (20:30) "scour away", beside moraq "be scoured" (Lev 6:28); chabburot petsa "the bruises of a wound".
