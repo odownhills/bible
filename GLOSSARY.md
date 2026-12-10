@@ -4078,3 +4078,29 @@ closed. Close calls go in the chapter's decision log instead.
 - shemu'ah tovah (15:30; 25:25) "good news"; dishshen etsem (15:30) "richly feed the bone", beside dushshan "be richly fed".
 - lin (15:31) "lodge".
 - anawah (15:33; 18:12; 22:4) "humility", beside anaw "humble"; 18:12b repeats 15:33b ("and before honor comes humility").
+
+## Settled in Proverbs 16
+- ma'arakh (16:1; only here) "arrangements": ma'arkhe-lev "the arrangements of the heart", beside arakh "set in order" and erekh "arrangement", leaving "plans" for machshavot (16:3).
+- takan of Yahweh with spirits or hearts (16:2; 21:2; 24:12) "weigh": it shares its English with shaqal.
+- galal el / al YHWH (16:3; Ps 22:8; 37:5) "entrust to": the idiom ("roll onto") is translated by its meaning.
+- lamma'anehu (16:4) "for what answers to it" [alt at 16:4: for his own sake] (decision log, call: ask), ma'aneh "answer" as at 16:1; yom ra'ah (16:4) "a day of harm", ra'ah of what comes on a person, while ra'ah that a person does (16:27, 30) stays "evil".
+- gevah-lev (16:5), govah ruach (16:18) "a lofty heart", "a lofty spirit", govah "loftiness" as at Job 40:10, leaving "proud" for ge'eh, "pride" for ga'on and "haughty" for ram; 18:12 has the verb with lev.
+- hishlim et (16:7) "bring to peace with", as hoshlam le- (Job 5:23).
+- chishshev, the piel, of the heart (16:9) "plan", beside machshavah "plan" ("reckon" stays in Leviticus); hekhin tsa'ad (16:9) "establish a step", as yikkon "be established" (16:3, 12).
+- qesem (16:10) "divination": the word of Deut 18:10 is kept, though it is said here of a king's verdict; ma'al with the mouth (16:10) "act unfaithfully" [alt at 16:10: must not act unfaithfully] (decision log, call: close).
+- peles (16:11; Isa 40:12) "balance"; mo'zne mishpat (16:11) "scales of justice", beside mozne tsedeq "righteous scales"; kis of weights (16:11; Deut 25:13; Mic 6:11) "bag" ("purse" stays at 1:14).
+- kipper with wrath as its object (16:14) "appease", as kipper panim (Gen 32:20); its echo with kuppar "atonement is made" (16:6) is not shown.
+- malqosh (16:15; Deut 11:14) "spring rain": the last rain of the season; av malqosh "a cloud of spring rain".
+- nivchar min (16:16; 21:3; 22:1) "to be chosen above", beside nivchar "choice" (8:10).
+- mesillah (16:17) "highway": the root of selulah "a built-up road" (15:19).
+- shever of a person's ruin (16:18; 18:12) "breaking" ("a break" would be heard as a pause); kishalon (16:18; only here) "stumbling", beside kashal "stumble".
+- haskil al-davar (16:20) "have insight into the word" [alt at 16:20: into a matter] (decision log, call: close); matsa tov (16:20; 17:20; 19:8) "find good".
+- meteq (16:21; 27:9) "sweetness"; yosif leqach (16:21, 23) "add learning", leqach "learning" as at 1:5.
+- hiskil with the mouth as its object (16:23) "give insight to".
+- tsuf-devash (16:24) "a comb of honey"; imre-no'am (15:26; 16:24) "pleasant sayings".
+- amel, amal of work (16:26) "the one who labors", "labor": Job's "misery" does not fit a worker and his food, and "toil" is left for etsev; nefesh of hunger (16:26) "appetite"; akhaf al (16:26; only here) "urge on".
+- ish beliyya'al (16:27) "a worthless man"; karah ra'ah (16:27) "dig out evil", karah as of a well or a grave; tsarevet of fire (16:27) "searing" ("scar" stays at Lev 13:23), leaving "scorch" for kawah.
+- nirgan (16:28; 18:8; 26:20, 22) "whisperer", leaving "slanderer" for rakhil and "grumble" for lun; hifrid alluf (16:28; 17:9) "separate companions".
+- atsah with the eyes (16:30; only here) "shut"; qarats with the lips (16:30) "purse" ("wink" stays with the eyes: the Proverbs 6 line names 16:30 under the eyes, but the verb here is with the lips); killah ra'ah (16:30) "bring evil to completion".
+- moshel berucho (16:32) "the one who governs his spirit", mashal "govern" as listed; lakad ir (16:32) "capture a city" ("catch" stays elsewhere).
+- hutal of the lot (16:33) "be cast": it shares its English with hippil goral (1:14); mishpat of the lot (16:33) "judgment".
