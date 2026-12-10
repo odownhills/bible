@@ -4146,3 +4146,25 @@ closed. Close calls go in the chapter's decision log instead.
 - nifsha (18:19) "offended": only here, beside pesha "offense"; armon (18:19) "citadel".
 - tachanunim (18:23) "pleas"; azzot (18:23) "with strong words": the root of oz in "strong tower" and "strong town" (18:10, 11, 19), leaving "harshly" for qashot.
 - ish re'im lehitroea (18:24) "A man of friends is to be broken" [alt at 18:24: There are friends to keep company with] (decision log, call: ask); ohev beside re'im (18:24) "one who loves", leaving "friend" for rea.
+
+## Settled in Proverbs 19
+- uts (19:2; 21:5; 28:20; 29:20) "be hasty": ats beraglayim "the one who is hasty with his feet", leaving "hurry" for mihar; chote there "miss the way" [alt at 19:2: sin] (decision log, call: close).
+- za'af (19:3, 12) "rage": yiz'af libbo al "his heart rages against", za'af melekh "the rage of a king", leaving "wrath" for chemah, "fury" for evrah and "anger" for af.
+- sillef with a way as its object (19:3) "twist" ("overthrow" stays with a person, 13:6).
+- naham of a lion (19:12; 20:2) "growl", leaving "roar" for she'agah ("groan" stays of a person, 5:11); kefir "young lion". 20:2a repeats 19:12a with "terror" for "rage".
+- ta'anug (19:10) "luxury", leaving "delight" for sha'ashu'im.
+- he'erikh appo (19:11) "make slow to anger", beside erekh appayim; avar al-pesha (19:11; Mic 7:18) "pass by an offense", avar al as at Job 9:11 ("pass over" stays for pasach); tif'eret (19:11) "beauty", as at 17:6.
+- hawwot of a son (19:13) "ruin", as at 17:4; midyene ishshah (19:13; 27:15) "a wife's discord", eshet midyanim (21:9, 19; 25:24) can be "a woman of discord"; delef tored (19:13; 27:15) "a constant dripping" [alt at 19:13: a dripping that drives a man out] (decision log, call: close), the bracket not to be repeated at 27:15.
+- ishshah maskalet (19:14) "a wife who has insight", as ben maskil; nachalat avot "an inheritance from fathers".
+- atslah (19:15) "laziness", beside atsel; hippil tardemah "make a deep sleep fall", as at Gen 2:21; nefesh remiyyah "a slack soul".
+- shomer mitswah shomer nafsho (19:16) "keeps the commandment ... keeps watch over his life", "keep" heard twice; the Ketiv "will be put to death" is followed and the Qere "will die" is the alt (decision log, call: clear).
+- malweh (19:17) "lend to"; gemulo (19:17) "what he has done", as gemul at 12:14.
+- nasa nefesh el (19:18; Deut 24:15; Ps 24:4; Hos 4:8) "set one's soul on".
+- gedol-chemah, the Qere (19:19) "a man of great wrath": the Ketiv differs by one letter and cannot be read, so the Qere is followed with one bracketed note; onesh (19:19) "fine", beside anash "fine".
+- chesed of a person's own in Proverbs (19:22; 20:6) "faithful love", as ish chesed (11:17) [alt at 19:22: disgrace] (decision log, call: ask), the bracket not to be repeated at 20:6; ish kazav (19:22) "a man of falsehood", leaving "a liar" for sheqer of a person (17:4).
+- savea (19:23) "with his fill"; nifqad with ra (19:23) "be visited by harm".
+- tsallachat (19:24; 26:15) "dish"; 26:15 repeats 19:24 nearly word for word.
+- hikkah with a scoffer (19:25) "strike"; 21:11 says nearly the same with anash "fine".
+- shadded, the piel, with a person (19:26; 24:15) "destroy", as shadad (11:3); hivriach (19:26) "make flee", as at Job 41:28.
+- helits with justice as its object (19:28) "scoff at", as lits le- (3:34); billa with harm (19:28) "swallow up", as in Job.
+- shefatim (19:29) "judgments"; nakhon le- (19:29) "be ready for", as at Job 18:12.
