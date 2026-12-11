@@ -4384,3 +4384,14 @@ closed. Close calls go in the chapter's decision log instead.
 - degel (1:52; 2:2 onward; 10:14) "standard", leaving "banner" for nes; ish al-machanehu we'ish al-diglo "each by his camp and each by his standard".
 - qetsef (1:53; 18:5) "fury", beside qatsaf al "be furious with"; shamar mishmeret mishkan ha'edut (1:53) "keep the charge of the dwelling of the testimony".
 - Names (1:5-15): Elizur, Shedeur; Shelumiel, Zurishaddai; Nethanel, Zuar; Eliab, Helon; Elishama, Ammihud; Gamaliel, Pedahzur; Abidan, Gideoni; Ahiezer, Ammishaddai; Pagiel, Ochran; Eliasaph, Deuel; Ahira, Enan. Already published and spelled the same: Nahshon, Amminadab (Exod 6:23).
+
+## Settled in Numbers 2
+- ot of the camps (2:2) "sign": be'otot levet avotam "with signs according to their fathers' houses", levet avotam worded as in the census formula.
+- minneged with saviv le- (2:2) "opposite ..., around it" [alt at 2:2: at a distance from] (decision log, call: close); minneged stays "opposite" (Gen 21:16).
+- qedmah mizrachah, temanah, yammah, tsafonah of the sides of the camp (2:3, 10, 18, 25; 3:23, 29, 35, 38) "on the east, toward the sunrise", "on the south", "on the west", "on the north" ("westward" stays where a direction is meant).
+- degel machaneh X (2:3, 10, 18, 25; 10:14-25) "the standard of the camp of X": degel stays "standard" where it names the division camped under it; ledigleihem (2:17, 31, 34) "according to their standards".
+- utseva'o ufqudehem / ufqudav (2:4-30; 10:14-27 has tseva'o alone) "And his army, those of them / those of his who were registered, are ...": the second "and" is "that is" and is put as a comma; "his" is left as open as the Hebrew (the tribe or its chieftain).
+- hachonim alav, we'alav of a tribe camped beside another (2:5, 12, 20, 27) "those who camp next to him", "next to him".
+- kol happequdim lemachaneh X (2:9, 16, 24, 31) "All those who were registered of the camp of X"; rishonah, sheniyyim, shelishim, la'acharonah with nasa' (2:9, 16, 24, 31; 10:14-25) "set out first", "second", "third", "last".
+- ish al-yado (2:17) "each in his position": the idiom ("at his hand") is translated by its meaning, leaving "place" for maqom; betokh hammachanot (2:17) "in the midst of the camps", though betokh of people stays "among" (2:33).
+- Re'u'el (2:14) "Reuel" [alt: Deuel] (decision log, call: clear); 1:14; 7:42, 47; 10:20 have Deuel, each spelled as written.
