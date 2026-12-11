@@ -4287,3 +4287,19 @@ closed. Close calls go in the chapter's decision log instead.
 - ma'yan (25:26) "spring"; nirpas (25:26) "muddied"; maqor moshchat "a ruined fountain"; mat, the qal participle (25:26) "stagger", as at 24:11.
 - ir perutsah (25:28) "a breached city", parats as at Job 16:14; ma'tsar (25:28; only here) "nothing to hold back", beside atsar be- "hold back".
 - Pictures set beside sayings in Proverbs 25-26: where the Hebrew has no "like" and no "and" (25:11, 12, 14, 18, 19, 26, 28) the picture stands first and a colon follows; where "and" joins them (25:3, 20, 23, 25) it is "As ..., so ...", as in Job 14:11-12; "Like" is kept for the Hebrew word (25:13).
+
+## Settled in Proverbs 26
+- qelalah (26:2) "a curse": qilelat chinnam "a curse for nothing"; the Ketiv lo "not" is followed [alt at 26:2: the Qere, comes to him] (decision log, call: clear). deror (26:2; Ps 84:3) "swallow", tsippor beside it "bird".
+- shot for a horse (26:3) "whip" ("scourge" and "lashing" stay in Job); meteg "bridle".
+- shawah le- (26:4) "become the equal of", shawah "equal" as at 3:15.
+- margemah (26:8; only here) "sling" [alt at 26:8: a heap of stones] (decision log, call: close); tsarar even "bind a stone".
+- rav (26:10) "archer", as at Job 16:13; mecholel there "wound" [alt at 26:10: a great one who brings everything to birth] (decision log, call: ask); sakhar "hire".
+- 26:12b returns word for word at 29:20b: "There is more hope for a fool than for him"; chakham be'enav (26:5, 12, 16; 28:11) "wise in his own eyes", as at 3:7.
+- hit'abber al (26:17) "become furious over".
+- mitlahleah (26:18; only here) "madman"; ziqqim of what is shot (26:18; Isa 50:11) "firebrands" ("chains" stays at Job 36:8).
+- shataq (26:20; Jonah 1:11, 12; Ps 107:30) "grow quiet"; be'efes (26:20) "when there is no more", beside be'en "for lack of".
+- pecham (26:21; Isa 44:12; 54:16) "charcoal"; charchar riv "kindle strife"; ish midyanim "a man of discord", as eshet midyanim "a woman of discord".
+- nikkar, the niphal (26:24) "disguise oneself" [alt at 26:24: be recognized] (decision log, call: clear).
+- chinnen qol (26:25) "make one's voice gracious", beside chanan "be gracious to"; he'emin be- of a person (26:25) "believe".
+- mashsha'on (26:26; only here) "deception", leaving "deceit" for mirmah (26:24).
+- midcheh (26:28; only here) "downfall"; dakh (26:28) "one who is crushed", beside dikka "crush".
