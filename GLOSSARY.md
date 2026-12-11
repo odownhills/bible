@@ -4409,3 +4409,15 @@ closed. Close calls go in the chapter's decision log instead.
 - peduyim (3:46, 48, 51) "ransom", the noun of padah "ransom" (Exod 13:13): kesef happeduyim "the ransom silver"; peduye hallewiyyim (3:49) "those ransomed by the Levites"; kesef happidyom (3:49) "the redemption silver", pidyom as pidyon "redemption price" (Exod 21:30).
 - behemah in 3:13, 41, 45 "beasts", as at Exod 13:2, 12, 15, which these verses take up.
 - Names: La'el (3:24) "Lael"; Tsuri'el (3:35) "Zuriel"; Avichayil (3:35) "Abihail"; Elitsafan (3:30) "Elizaphan", as written here (Exod 6:22 "Elzaphan"); the Libnites, the Shimeites, the Gershonites, the Amramites, the Izharites, the Hebronites, the Uzzielites, the Kohathites, the Mahlites, the Mushites. Already published and spelled the same: Eliasaph (1:14, another man).
+
+## Settled in Numbers 4
+- ba latsava (4:3, 30, 35, 39, 43) "come for duty"; litsvo tsava (4:23; 8:24) "do duty": tsava "duty" as at Exod 38:8, not "army" as in the census of Numbers 1.
+- beged of the coverings (4:6-13) "cloth": beged tekhelet "a cloth of blue", beged tola'at shani "a cloth of scarlet", beged argaman "a cloth of purple", with no "yarn" supplied; beged kelil tekhelet (4:6) "a cloth entirely of blue"; paras al "spread over", natan al "put on", natan el (4:10, 12) "put into".
+- kesuy (4:6, 14; only here) "covering", sharing its English with mikhseh; or tachash, singular (4:6-14) "skin of fine leather"; mikhseh hattachash (4:25) "the covering of fine leather".
+- mot (4:10, 12; 13:23) "carrying pole", leaving "poles" for baddim and "bars" for beriach, with "a" for the Hebrew article; sim baddav (4:6, 8, 11, 14) "put its poles in place".
+- shulchan happanim (4:7) "the table of the presence"; qesot hannasekh "the pitchers of the drink offering"; lechem hattamid (4:7) "the continual bread"; minchat hattamid (4:16) "the continual offering"; kele hassharet (4:12; 2 Chr 24:14) "the articles of attendance".
+- haqqodesh of what is covered, touched and seen (4:15, 20) "the holy things"; qodesh haqqodashim of what the Kohathites carry (4:4, 19) "the most holy things"; kele haqqodesh stays "the articles of the holy place" (3:31).
+- massa of the Levites (4:15-49) "burden", beside nasa "carry"; avodat avodah, avodat massa (4:47) "the service of labor", "the service of burden", avodah "labor" as at Lev 23:7.
+- billa of the holy things (4:20) "wrap up", leaving "cover" for kissah [alt at 4:20: to see the holy things even for a moment] (decision log, call: ask).
+- paqad al with a burden (4:27) "assign to"; al-pi YHWH beyad-Mosheh (4:37, 45, 49; 9:23; 10:13) "at the command of Yahweh through Moses", beyad as in tsiwwah beyad (Lev 8:36); beyad Itamar (4:28, 33; 7:8) stays "by the hand of Ithamar".
+- ish ish al-avodato we'al-massa'o (4:19, 49) "each one to his service and to his burden"; pequdav (4:49) "those of his who were registered" [alt at 4:49: what was registered to him] (decision log, call: close).
