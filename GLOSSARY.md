@@ -4325,3 +4325,20 @@ closed. Close calls go in the chapter's decision log instead.
 - rechav nefesh (28:25) "with a broad appetite": nefesh of hunger "appetite" (16:26), rachav "broad", the picture kept beside "richly fed".
 - shoqeq of a bear (28:15) "charging", as of those who rush on a city (Joel 2:9).
 - tif'eret (28:12) "beauty", as at 17:6 and 19:11; "glory" stays kavod (25:2, 27).
+
+## Settled in Proverbs 29
+- he'emid erets (29:4) "make a land stand"; ish terumot (29:4) "a man who takes contributions": "takes" is supplied and leaves open whether he levies them or accepts them as gifts.
+- hecheliq al with no object (29:5) "speak smoothly to", chalaq "smooth" as listed; pe'amim (29:5; Ps 57:6) "steps": it shares its English with tsa'ad.
+- din of a person's claim (29:7; 31:5, 8) "cause": it shares its English with riv and divrah; "judgment" stays elsewhere.
+- anshe latson (29:8; Isa 28:14) "men of scoffing", leaving "scoffers" for letsim; hefiach with a town as its object (29:8) "fan into flame": the verb is "breathe out" (6:19), and "into flame" is supplied.
+- nishpat et of two people (29:9) "go to court with"; ragaz there "get angry", as at Gen 45:24; nachat "rest", as at Job 17:16.
+- biqqesh nefesh with the upright as its subject (29:10) "look out for the life of" [alt at 29:10: and they seek the life of the upright] (decision log, call: ask); "seek the life of" stays wherever it is to kill.
+- shibbach (29:11; Ps 65:7; 89:9) "still"; be'achor (29:11) "hold back", with the verb supplied.
+- ish tekhakhim (29:13) "oppressor"; tokh (Ps 10:7; 55:11; 72:14) can be "oppression", sharing its English with lachats.
+- mappelet (29:16; Ezek 26:15; 31:16) "downfall", beside nafal "fall".
+- ma'adannim of what is given to the soul (29:17) "delights".
+- pinneq (29:21; only here) "pamper"; manon (29:21; only here) "a son" [alt at 29:21: there will be grief] (decision log, call: ask).
+- ish af (29:22) "a man of anger", as ish chemah "a man of wrath" (15:18); ba'al chemah (29:22) "one given to wrath", as ba'al af.
+- tamakh with a direct object (29:23) "take hold of"; kavod set against being brought low (29:23) "honor", as at 15:33 and 18:12.
+- cherdat adam (29:25) "trembling before a human being" [alt at 29:25: A human being's trembling] (decision log, call: close); natan moqesh "set a snare"; biqqesh pene (29:26) "seek the face of".
+- yeshar derekh (29:27) "one whose way is straight", yashar of a way as at 14:12.
