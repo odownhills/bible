@@ -4574,3 +4574,17 @@ closed. Close calls go in the chapter's decision log instead.
 - he'pil (14:44; only here) "presume": the root is "puffed up" in Hab 2:4, and Deut 1:43 tells the same act with "act arrogantly".
 - hikkat, the causing form of katat (14:45; Deut 1:44) "shatter", as katat.
 - Names: Chormah (14:45; 21:3) "Hormah"; ha'amaleqi (14:25, 43, 45) "the Amalekites", beside Amaleq "Amalek" (13:29).
+
+## Settled in Numbers 15
+- erets moshvotekhem (15:2) "the land of the places where you are to live", moshavot as at Exod 10:23; bemo'adekhem (15:3) "at your set times", mo'ed "set time" as at Lev 23:2, Num 9:2 and Num 10:10.
+- asah of an offering in Numbers 15: "offer" with an animal or wine as its object (15:5, 8, 12, 24), "make" where the object is itself "offering" (15:3, 6, 14), "do" of the procedure (15:11-14); asah bishgagah (15:29) "act by mistake"; asah beyad ramah (15:30) "act with a raised hand".
+- ha'echad after an animal in the measures (15:5, 11) "each": lakkeves ha'echad "for each lamb"; la'echad (15:12) "for each one".
+- shelishit hahin (15:6, 7) "a third of a hin"; chatsi hahin (15:9, 10) "half a hin"; shene esronim, sheloshah esronim "two tenths of an ephah", "three tenths of an ephah", with "of an ephah" supplied as with issaron.
+- haggar by itself (15:15) "who is staying"; haggar ittekhem (15:16) "who is staying with you"; kakhem kagger yihyeh (15:15) "As you are, so the resident foreigner is to be".
+- arisah (15:20, 21; Neh 10:37; Ezek 44:30) "dough": it shares its English with batseq; whether the word is dough or coarse meal cannot be settled from Scripture, and nothing is noted, since a loaf is raised from it either way; reshit arisotekhem "the first of your dough", reshit "first" left open as at Exod 23:19; terumat goren (15:20) "the contribution of the threshing floor".
+- lishgagah (15:24) "by mistake", the same English as bishgagah; hannefesh hashogeget (15:28) "the person who makes a mistake"; me'ene ha'edah (15:24) "away from the eyes of the community".
+- ez bat-shenatah (15:27) "a female goat a year old".
+- giddef (15:30; 2 Kgs 19:6, 22; Ezek 20:27) "revile", leaving "blaspheme" for naqav shem and "curse" for qillel.
+- hefer with a commandment (15:31; Ezra 9:14) "break"; avonah vah (15:31) "his guilt is on him".
+- tsitsit (15:38, 39) "tassel", and "tassels" where it is the collective of all the corners; kanaf of a garment (15:38; Deut 22:12) "corner" ("wing" stays elsewhere); petil tekhelet "a cord of blue", as at Exod 28:37.
+- tur acharei (15:39) "go exploring after", tur "explore" as in Numbers 13 and 14.
