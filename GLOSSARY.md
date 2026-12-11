@@ -4342,3 +4342,19 @@ closed. Close calls go in the chapter's decision log instead.
 - tamakh with a direct object (29:23) "take hold of"; kavod set against being brought low (29:23) "honor", as at 15:33 and 18:12.
 - cherdat adam (29:25) "trembling before a human being" [alt at 29:25: A human being's trembling] (decision log, call: close); natan moqesh "set a snare"; biqqesh pene (29:26) "seek the face of".
 - yeshar derekh (29:27) "one whose way is straight", yashar of a way as at 14:12.
+
+## Settled in Proverbs 30
+- massa of a saying (30:1; 31:1) "oracle": the word is "burden", "load" (Job 7:20; Exod 23:5), here the weighty saying a man is given to speak (Isa 13:1); as the name Massa (Gen 25:14), "the man of Massa", it would need other letters and is not noted.
+- ne'um haggever (30:1; Num 24:3, 15; 2 Sam 23:1) "the utterance of the man".
+- Names (30:1): Agur "Agur"; Yaqeh "Jakeh"; Iti'el "Ithiel" (Neh 11:7); Ukhal "Ucal".
+- imrah (30:5; Ps 12:6; 18:30) "saying", as emer in Proverbs; tsaruf "refined", beside tsoref "smith" and matsref "crucible"; chasah be- "take refuge in".
+- nikhzav (30:6) "be proved a liar", beside kizzev "lie"; devar-kazav (30:8) "a word of falsehood", leaving "a lying word" for devar-sheqer (29:12).
+- niwrash (30:9) "become poor", sharing its English with rash (10:4); tafas shem (30:9) "lay hands on the name", the picture kept; tafas of catching a creature (30:28) "grab", as at Gen 39:12.
+- hilshin (30:10; Ps 101:5) "slander": it shares its English with dibbah.
+- metalle'ot (30:14) "jaw-teeth", as at Job 29:17, beside shen "tooth"; ki teda (30:4) "since you know", as at Job 38:5; ma'akhelet (30:14) "knife", sharing its English with sakkin.
+- hon as a cry (30:15, 16) "Enough": it shares its English with rav (Gen 45:28) and day; otser racham (30:16) "a womb held back", as atsar be'ad rechem (Gen 20:18).
+- nifla min (30:18) "be too wonderful for"; ishah mena'afet (30:20) "an adulterous woman", beside no'ef "adulterer".
+- senu'ah (30:23) "a hated woman"; niv'al "be married"; gevirah "mistress"; yarash with a person as its object (30:23) "take the place of", left open between being her heir and putting her out.
+- mechukkam (30:24; Ps 58:5) "made wise"; sela (30:26) "cliff", leaving "rock" for tsur; hekhal of a king (30:28) "palace"; semamit (30:28; only here) "lizard", sharing its English with leta'ah.
+- hetiv tsa'ad, hetiv lekhet (30:29) "step well", "walk well"; tayish (30:31) "male goat"; zarzir motnayim (30:31; only here) "the one belted at the waist", the creature left unnamed as in the Hebrew.
+- naval, the verb (30:32) "be foolish"; hitnasse "lift oneself up"; zamam "scheme", beside mezimmah; yad lefeh "put your hand to your mouth", the verb supplied; mits (30:33; only here) "pressing", the same English all three times.
