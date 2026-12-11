@@ -4268,3 +4268,22 @@ closed. Close calls go in the chapter's decision log instead.
 - pittah of a witness (24:28; Ps 78:36) "deceive" ("entice" stays of sinners, "seduce" at Exod 22:16).
 - qimmesonim (24:31; qimmos, Isa 34:13; Hos 9:6) "thistles"; charullim (24:31; Job 30:7; Zeph 2:9) "nettles"; geder avanim (24:31) "stone wall".
 - mithallekh of poverty (24:34) "prowling", beside mehallekh "prowler" (6:11); machsorekha, the plural (24:34) "your want", as at 6:11.
+
+## Settled in Proverbs 25
+- he'tiq of writings (25:1) "copy": "move" stays at Job 9:5. Names: Chizqiyyah (25:1) "Hezekiah".
+- hagah (25:4, 5) "remove"; sigim (25:4; 26:23) "dross"; tsoref (25:4) "smith".
+- hithaddar (25:6) "make oneself grand", beside hadar "grandeur"; gedolim (25:6) "great men", leaving "the great" for rabbim.
+- chissed (25:10; only here) "disgrace", leaving "put to shame" for hikhlim; dibbatekha (25:10) "the slander about you", the suffix as in dibbatam (Gen 37:2).
+- tappuach (25:11) "apple"; maskiyyot kesef (25:11) "figured work of silver", as even maskit "figured stone"; al-ofnav (25:11; only here) "at its right time" (compare 15:23).
+- chali (25:12) "ornament"; ketem (25:12) "fine gold", beside zahav "gold".
+- tsinnah (25:13) "cold": tsinnat sheleg "the cold of snow"; heshiv nefesh (25:13) "restore the soul".
+- nesi'im (25:14; Jer 10:13; Ps 135:7) "clouds": not nasi "chieftain"; it shares its English with anan. mattat shaqer (25:14) "a gift that is a lie".
+- orekh appayim (25:15) "slowness to anger", beside erekh appayim "slow to anger"; puttah (25:15) "be persuaded".
+- hoqir regel min (25:17) "make one's foot rare in".
+- mefits (25:18) "club": the weapon, though the word as pointed is "one who scatters" (Nah 2:1); shanun "sharpened".
+- shen ro'ah (25:19) "a tooth that breaks"; regel mu'adet "a foot that slips", ma'ad "slip" as listed; mivtach boged "trust in a treacherous man" [alt at 25:19: what a treacherous man trusts in] (decision log, call: close).
+- he'edah beged (25:20) "take off a garment"; neter (25:20; Jer 2:22) "lye"; lev ra (25:20) "a sad heart", as panim ra'im "sad faces" (at 26:23 it will need "an evil heart").
+- cholel of the wind (25:23) "bring to birth", as cholal [alt at 25:23: drive away] (decision log, call: clear); lashon sater (25:23) "a tongue in hiding", seter as at Job 24:15; panim niz'amim "indignant faces", za'am as listed.
+- ma'yan (25:26) "spring"; nirpas (25:26) "muddied"; maqor moshchat "a ruined fountain"; mat, the qal participle (25:26) "stagger", as at 24:11.
+- ir perutsah (25:28) "a breached city", parats as at Job 16:14; ma'tsar (25:28; only here) "nothing to hold back", beside atsar be- "hold back".
+- Pictures set beside sayings in Proverbs 25-26: where the Hebrew has no "like" and no "and" (25:11, 12, 14, 18, 19, 26, 28) the picture stands first and a colon follows; where "and" joins them (25:3, 20, 23, 25) it is "As ..., so ...", as in Job 14:11-12; "Like" is kept for the Hebrew word (25:13).
