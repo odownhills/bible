@@ -4460,3 +4460,16 @@ closed. Close calls go in the chapter's decision log instead.
 - hiqriv with no object (7:2, 18) "bring near a gift", with "a gift" supplied.
 - Weights in Numbers 7: asarah zahav (7:14 onward) "ten shekels of gold", with "shekels" supplied, as at Gen 24:22; the dish's "a hundred and thirty" and the figures of 7:85-86 are left with no unit, as at Exod 30:23, since "by the holy shekel" follows.
 - nasi echad layyom, said twice (7:11) "one chieftain each day"; asarah asarah hakkaf (7:86) "each ladle ten": the doubling is the Hebrew way of saying "each", as ish ish is "any man".
+
+## Settled in Numbers 8
+- me chatta't (8:7) "water of purification from sin" [alt at 8:7: water of a sin offering] (decision log, call: close), the bracket not repeated; "purification" is supplied so that it is heard with hitchatte (8:21).
+- hitchatte of people (8:21; 19:12; 31:19) "purify oneself from sin", beside chitte "purify from sin" (Exod 29:36).
+- el-mul pene hammenorah (8:2, 3) "toward the front of the lampstand", beside al-ever paneha "on the side in front of it" (Exod 25:37).
+- he'evir ta'ar al (8:7) "pass a razor across", as avar al of a razor (6:5).
+- henif tenufah of the Levites (8:11, 13, 15, 21) "wave as a wave offering", the same English as of things.
+- netunim said once (8:19; 18:6) "those given", beside netunim netunim "wholly given".
+- pitrat kol-rechem (8:16) "what opens every womb", as peter rechem; bekhor kol mibbene Yisra'el "the firstborn of all of the sons of Israel", in the Hebrew order, beside tachat kol-bekhor (8:18; 3:12) "in place of every firstborn".
+- tseva ha'avodah (8:25) "the duty of the service", tsava "duty" as at 4:23; shuv min of it "return from", heard against bo "come" (8:24).
+- avad et-ohel mo'ed (8:15) "serve the tent of meeting", beside avad et-avodat "perform the service of".
+- sheret et-echav (8:26) "attend his brothers" [alt at 8:26: attend with his brothers] (decision log, call: clear).
+- zot asher la- (8:24) "This is what applies to"; kakhah ta'aseh le- (8:26) "This is how you are to deal with", beside koh ta'aseh le- (8:7) "this is what you are to do to".
