@@ -4558,3 +4558,19 @@ closed. Close calls go in the chapter's decision log instead.
 - hotsi dibbah (13:32; 14:36, 37) "spread a report" [alt at 13:32: a slander] (decision log, call: close), the bracket not repeated; dibbat ha'arets "a report about the land".
 - erets okhelet yoshveha (13:32) "a land that eats those who live in it"; anshe middot "men of great size".
 - Names: Shammua, Zaccur, Shaphat, Caleb, Jephunneh, Igal, Hoshea, Nun, Palti, Raphu, Gaddiel, Sodi, Gaddi, Susi, Ammiel, Gemalli, Sethur, Michael, Nahbi, Vophsi, Geuel, Machi; midbar Tsin (13:21) "the wilderness of Zin" (not the wilderness of Sin, Exod 16:1); Rehob, Hamath; Ahiman, Sheshai, Talmai, Anak; Tso'an Mitsrayim "Zoan of Egypt" (not Zoar). Already published and spelled the same: Hori (Gen 36:22), Joseph (13:7, another man), Eshcol (Gen 14:13, the man), Kadesh, Joshua the son of Nun (Exod 33:11).
+
+## Settled in Numbers 14
+- natan rosh (14:4; Neh 9:17) "appoint a head", rosh "head" as in rashe bene Yisra'el (13:3).
+- baz (14:3, 31; Deut 1:39) "plunder": hayah lavaz "become plunder"; it shares its English with qava.
+- horish with a people as its object (14:12; 32:21; 33:52) "dispossess"; with the land as its object (14:24) "take possession of", as yarash (13:30).
+- ayin be'ayin (14:14; Isa 52:8) "eye to eye", beside panim el-panim "face to face" and peh el-peh "mouth to mouth".
+- shema with a suffix (14:15; Deut 2:25) "fame": "report" stays for dibbah in this chapter.
+- mille acharei (14:24; 32:11, 12; Deut 1:36; Josh 14:8) "follow fully": the idiom ("fill after") is translated by its meaning.
+- ne'um YHWH (14:28) "declares Yahweh", as at Gen 22:16; yam suf (14:25) "the Sea of Rushes", as at Exod 13:18.
+- zenut (14:33) "prostitution", beside zanah "prostitute oneself": nasa zenut "bear prostitution", the picture kept.
+- tamam of people (14:33, 35; Deut 2:14-16) "come to an end": it shares its English with kalah.
+- tenu'ah (14:34) "my opposition": the singular with a suffix, Yahweh's own standing against them; the plural at Job 33:10 stays "grounds against me".
+- no'ad al (14:35; 16:11; 27:3) "meet together against", beside no'ad el "meet with".
+- he'pil (14:44; only here) "presume": the root is "puffed up" in Hab 2:4, and Deut 1:43 tells the same act with "act arrogantly".
+- hikkat, the causing form of katat (14:45; Deut 1:44) "shatter", as katat.
+- Names: Chormah (14:45; 21:3) "Hormah"; ha'amaleqi (14:25, 43, 45) "the Amalekites", beside Amaleq "Amalek" (13:29).
