@@ -4421,3 +4421,19 @@ closed. Close calls go in the chapter's decision log instead.
 - billa of the holy things (4:20) "wrap up", leaving "cover" for kissah [alt at 4:20: to see the holy things even for a moment] (decision log, call: ask).
 - paqad al with a burden (4:27) "assign to"; al-pi YHWH beyad-Mosheh (4:37, 45, 49; 9:23; 10:13) "at the command of Yahweh through Moses", beyad as in tsiwwah beyad (Lev 8:36); beyad Itamar (4:28, 33; 7:8) stays "by the hand of Ithamar".
 - ish ish al-avodato we'al-massa'o (4:19, 49) "each one to his service and to his burden"; pequdav (4:49) "those of his who were registered" [alt at 4:49: what was registered to him] (decision log, call: close).
+
+## Settled in Numbers 5
+- chattot ha'adam (5:6) "the sins of humankind" [alt: any sin against a human being] (decision log, call: close).
+- el hakkippurim (5:8) "the ram of atonement"; a verb with no subject named (yekhapper-bo alav) is put in the passive, "with which atonement is made for him".
+- satah (5:12, 19, 20, 29) "turn aside", as satah el (Prov 7:25); satah tum'ah (5:19) "turn aside to uncleanness"; tachat ishah (5:19, 20, 29; Ezek 23:5) "while under her husband's authority", with "authority" supplied.
+- nitma, the niphal (5:13, 14, 20, 27, 28, 29) "become unclean"; nistar of the woman (5:13) "go undetected"; nitpas (5:13) "be caught" [alt: be forced] (decision log, call: clear).
+- ruach qin'ah (5:14, 30) "a spirit of jealousy", ruach lowercase and avar al "come over" (Job 13:13); qinne et-ishto "be jealous of his wife" ("envy" stays at Gen 26:14); minchat qena'ot (5:15, 18, 25) "an offering of jealousy"; torat haqqena'ot (5:29) "the law of jealousy".
+- minchat zikkaron mazkeret avon (5:15) "an offering of remembrance, bringing guilt to remembrance", zikkaron as at Exod 17:14; qemach se'orim "barley flour".
+- keli cheres (5:17) "a clay vessel", as published at Lev 6:28; 11:33; 14:5; mayim qedoshim "holy water"; qarqa "floor".
+- me hammarim hame'arerim (5:18, 19, 24) "the water of bitterness that curses": arar "curse" as listed; hammayim hame'arerim (5:22, 24, 27) "the water that curses"; lemarim (5:24, 27) "for bitterness", so that one word is heard all through.
+- shevu'at ha'alah (5:21) "the oath of the curse"; natan le'alah welishvu'ah "make a curse and an oath"; alot (5:23) "curses"; hishbia "make swear", as listed.
+- yarekh nofelet, beten tsavah (5:21, 22, 27) "thigh fall away", "belly swell": yarekh "thigh" and nafal "fall" kept, beten "belly" beside me'ayim "stomach" (5:22); tsavah (only here) "swell".
+- niqqah, the niphal, in the oath (5:19, 28, 31) "be clear", "be clear of", as at Gen 24:8.
+- nizre'ah zera (5:28) "conceive offspring": the idiom ("be sown with seed") is translated by its meaning.
+- hishqah of the woman and the water (5:24, 26, 27) "make drink", as at Gen 19:32; henif (5:25) "wave", beside tenufah "wave offering"; machah el (5:23) "wipe away into".
+- amen amen (5:22) "Amen, amen".
