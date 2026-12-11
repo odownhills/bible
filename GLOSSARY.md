@@ -4311,3 +4311,17 @@ closed. Close calls go in the chapter's decision log instead.
 - chosen (27:24) "wealth": it shares its English with chayil and hon.
 - shit lev le- of animals in one's care (27:23) "pay attention to": the idiom is translated by its meaning; pene tson "the faces of your flock", the picture kept; adarim beside tson "herds".
 - eshet midyanim (27:15) "a woman of discord", as at 21:9 and 25:24 ("a wife's discord" stays for midyene ishshah, 19:13); nishtawah "be alike"; sagrir (only here) "steady rain".
+
+## Settled in Proverbs 28
+- torah with no owner named (28:4, 7, 9; 29:18) "the law" [alt at 28:4: teaching] (decision log, call: clear), the bracket not repeated.
+- hitgarah be- (28:4) "struggle against": its echo with gerah madon "stir up discord" (28:25) is not shown.
+- iqqesh derakhayim, ne'qash derakhayim (28:6, 18) "crooked in two ways": the dual is kept, and be'echat (28:18) answers it, "in one of them" [alt: all at once] (decision log, call: close).
+- nagid of a person (28:16) "leader", as the Proverbs 8 line left it to this chapter, leaving "prince" for sar and "governor" for moshel.
+- rav with a noun of what a person has much of (28:16, 20, 27; 29:22) "abounds in": rav ma'ashaqqot "abounds in oppressions", rav berakhot "abounds in blessings", rav me'erot "abounds in curses".
+- tamakh be- (28:17) "support" [alt at 28:17: hold back] (decision log, call: close).
+- nivhal le- (28:22) "rush after", leaving "hurry" for ats (28:20); ra ayin (28:22) "stingy": the idiom ("evil of eye") is translated by its meaning, as tov-ayin "generous" (22:9).
+- cheser (28:22) "want", beside machsor (28:27) "lack" and chasar "lacking".
+- chaver of a person (28:24) "partner", leaving "companion" for alluf.
+- rechav nefesh (28:25) "with a broad appetite": nefesh of hunger "appetite" (16:26), rachav "broad", the picture kept beside "richly fed".
+- shoqeq of a bear (28:15) "charging", as of those who rush on a city (Joel 2:9).
+- tif'eret (28:12) "beauty", as at 17:6 and 19:11; "glory" stays kavod (25:2, 27).
