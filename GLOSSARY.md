@@ -4509,3 +4509,25 @@ closed. Close calls go in the chapter's decision log instead.
 - nasa as a participle of going on (10:33) "travel", as at Gen 11:2; "set out" everywhere else in the chapter.
 - qumah YHWH (10:35) "Rise up, Yahweh"; puts in the simple form (10:35) "be scattered"; mesan'im "those who hate", as sone.
 - shuvah YHWH (10:36) "Return, Yahweh" [alt at 10:36: Bring back, Yahweh] (decision log, call: close); rivevot alfe Yisra'el "the ten thousands of the thousands of Israel", elef as at 1:16 and 10:4.
+
+## Settled in Numbers 11
+- hit'onen (11:1; Lam 3:39) "complain": it shares its English with siach; "grumble" stays for lun. ra as what they complain of (11:1) "misfortune"; ra be'ene (11:10) "be evil in the eyes of", beside yatav be'ene.
+- shaqa of fire (11:2) "sink down".
+- Names: Tav'erah (11:3; Deut 9:22) "Taberah" and Qivrot Hatta'avah (11:34, 35; 33:16; Deut 9:22) "Kibroth-hattaavah", each with one bracketed note on the name at Numbers 11; Chatserot (11:35; 12:16; 33:17) "Hazeroth"; Eldad, Medad (11:26, 27) "Eldad", "Medad".
+- asafsuf (11:4; only here) "the gathered crowd": the word is made from asaf "gather", which runs through the chapter (11:16, 22, 24, 30, 32); kept apart from erev rav "a great mixed crowd" (Exod 12:38).
+- hit'awwah ta'avah (11:4; Ps 106:14) "have a strong craving"; ta'avah beside hit'awweh "crave" (11:4, 34) "craving" ("delight" stays at Gen 3:6, "desire" in Proverbs); hammit'awwim "who had craved".
+- chatsir as food (11:5) "leeks" ("grass" elsewhere); qishshu'im "cucumbers"; avattichim "melons"; betsalim "onions"; shumim "garlic".
+- ayin of the manna (11:7) "look": eno ke'en "its look was like the look of", leaving "appearance" for mar'eh.
+- medokhah (11:8) "mortar", dukh "pound"; parur (11:8; Judg 6:19; 1 Sam 2:14) "cooking pot", leaving "pot" for sir; leshad hashamen (11:8) "rich oil" [alt: a cake made with oil] (decision log, call: clear).
+- omen (11:12; Isa 49:23) "guardian"; yoneq "nursing child"; nasa becheq of a child "carry in one's arms".
+- bakah al of people pressing someone (11:13; Judg 14:16) "weep to"; bakah lifne (11:20) "weep before".
+- atsal min (11:17, 25) "take some of"; ruach of what is on Moses and the elders "the spirit", lowercase.
+- zara (11:20; only here) "loathsome".
+- matsa le- (11:22; Judg 21:14) "be enough for"; qatsar of a hand (11:23; Isa 50:2; 59:1) "be too short"; qarah of a word (11:23) "come true for".
+- hitnabbe (11:25, 26, 27) "prophesy", as propheteuo; welo yasafu (11:25) "but they did not do so again".
+- bakketuvim (11:26) "among those written down"; kala with people as its object (11:28) "stop".
+- mibbechurav (11:28) "from his youth" [alt: one of his chosen men] (decision log, call: clear).
+- qinne le- (11:29) "be jealous for", beside qinne be- / et "be jealous of"; mi yitten (11:29) "If only", as at Exod 16:3.
+- ne'esaf el of a person going in (11:30) "withdraw to".
+- ruach of the wind that brings the quail (11:31) "wind", with one bracketed note that it is the word for "spirit"; natash al (11:31) "leave over"; hammam'it (11:32) "the one who gathered least".
+- terem yikkaret (11:33) "not yet chewed" [alt: not yet used up] (decision log, call: ask).
