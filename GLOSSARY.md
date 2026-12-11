@@ -4437,3 +4437,16 @@ closed. Close calls go in the chapter's decision log instead.
 - nizre'ah zera (5:28) "conceive offspring": the idiom ("be sown with seed") is translated by its meaning.
 - hishqah of the woman and the water (5:24, 26, 27) "make drink", as at Gen 19:32; henif (5:25) "wave", beside tenufah "wave offering"; machah el (5:23) "wipe away into".
 - amen amen (5:22) "Amen, amen".
+
+## Settled in Numbers 6
+- nazir of the one under the vow (6:2, 13, 18-21) "one set apart", as at Gen 49:26, so that it is heard with the verb and the noun; neder nazir "the vow of one set apart"; "nazirite" stands only in the section heading.
+- hizzir with no object (6:2, 3, 5, 6, 12) "keep oneself apart": with le- "for", with min "from"; it shares its English with ninzar (Lev 22:2).
+- nezer of the vow (6:4-21) "setting apart": yeme nizro "the days of his setting apart"; rosh nizro (6:9, 18) "his set-apart head"; nizro of the hair itself (6:19) "his set-apart hair", with "hair" supplied; nezer elohav al-rosho (6:7) "the setting apart to his God is on his head" [alt: the crown of his God is on his head] (decision log, call: ask).
+- mishrat anavim (6:3; only here) "juice of grapes"; chomets yayin "vinegar of wine"; lach and yavesh of grapes "fresh", "dried".
+- gefen hayyayin (6:4) "grapevine"; chartsannim, zag (6:4; both only here) "seeds", "skin".
+- ta'ar (6:5) "razor"; avar al of a razor "pass across" ("pass over" stays for pasach); gaddel pera "let grow and hang loose", pera as para rosh (Lev 10:6).
+- melot hayyamim (6:5, 13) "the days are fulfilled".
+- nafal of days that do not count (6:12) "fall away", as of the thigh (5:21).
+- zeroa of an animal (6:19; Deut 18:3) "foreleg", leaving "thigh" for shoq and "shoulder" for katef; beshelah "boiled".
+- al of what is added (6:20, 21) "in addition to", al with a basket or a sacrifice (6:17) "with"; al torat nizro (6:21) "in addition to the law of his setting apart" [alt: according to] (decision log, call: close).
+- koh tevarekhu (6:23) "This is how you are to bless"; he'ir panim el (6:25) "make one's face shine toward"; nasa panim el of Yahweh (6:26) "lift one's face toward"; sim shalom le- "give peace"; sim shem al (6:27) "put one's name on".
