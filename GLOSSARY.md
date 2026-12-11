@@ -4369,3 +4369,18 @@ closed. Close calls go in the chapter's decision log instead.
 - peri kappayim (31:16) and peri yadayim (31:31) both "the fruit of her hands", and chefets kappayim (31:13) "the delight of her hands": set phrases where "palms" would not be English, as at Job 10:3; kaf stays "palm" beside yad in 31:19-20; shillach yad (31:19, 20) "reach out one's hands", the English of shalach yad.
 - torat chesed (31:26) "the teaching of loyalty", left as open as the Hebrew; atslut (31:27; only here) "laziness"; halikhot of a household (31:27) "ways", sharing its English with derekh.
 - chen beside yofi (31:30) "charm" ("favor" stays in "find favor"); yofi "beauty"; hithallel of one whom others praise (31:30) "be praised" ("boast" stays where a person praises himself: 25:14; 27:1); yir'at YHWH of a woman (31:30) "who fears Yahweh".
+
+## Settled in Numbers 1
+- yotse tsava (1:3, 20-45; 26:2) "everyone who goes out with the army": tsava "army", as in sar tsava (Gen 21:22), with "with" supplied (compare Deut 24:5).
+- letsiv'otam (1:3, 52; 2:3 onward) "according to their armies", beside al-tsiv'otam "by their armies" (Exod 6:26): le- is "according to" all through the census formula (lemishpechotam, levet avotam).
+- legulgelotam (1:2, 18, 20, 22; 3:47) "head by head", gulgolet "a head" as at Exod 16:16; bemispar shemot "by the number of names".
+- The census formula (1:20-43; 26): toledotam "their generations", lemishpechotam "according to their families", levet avotam "according to their fathers' houses"; libne X "Of the sons of X:"; pequdehem lematteh X "those of them who were registered, of the tribe of X, were ..."; each repetition worded as its own Hebrew has it (1:20 "And the sons of", 1:22 pequdav "those of his who were registered", 1:42 with no "Of").
+- hityalled (1:18, only here) "declare one's descent"; al-mishpechotam there "by their families".
+- qeri'e ha'edah (1:16, Ketiv; 26:9) "the called ones of the community"; niqqevu beshemot (1:17) "be designated by name".
+- nesi'e mattot avotam (1:16) "the chieftains of their fathers' tribes"; lematteh avotam (1:47) "according to their fathers' tribe"; rashe alfe Yisra'el (1:16; 10:4) "the heads of the thousands of Israel", elef as in sare alafim (Exod 18:21).
+- hotpaqdu (1:47; 2:33; 26:62) "were registered"; hifqid al of the Levites (1:50) "put in charge of", as at Gen 39:4, with one bracketed note at 1:50 that it is a form of "register".
+- kelim of the dwelling (1:50) "articles"; sheret with the dwelling as its object "attend to"; horid of the dwelling (1:51; 10:17) "take down", heqim "set up", nasa' and chanah of the dwelling "set out", "camp".
+- zar of one who is not a Levite or priest (1:51; 3:10, 38; 18:7) "stranger", the published word for zar in Exod 29:33; 30:33 and Lev 22:10; hazzar haqqarev yumat "the stranger who comes near is to be put to death".
+- degel (1:52; 2:2 onward; 10:14) "standard", leaving "banner" for nes; ish al-machanehu we'ish al-diglo "each by his camp and each by his standard".
+- qetsef (1:53; 18:5) "fury", beside qatsaf al "be furious with"; shamar mishmeret mishkan ha'edut (1:53) "keep the charge of the dwelling of the testimony".
+- Names (1:5-15): Elizur, Shedeur; Shelumiel, Zurishaddai; Nethanel, Zuar; Eliab, Helon; Elishama, Ammihud; Gamaliel, Pedahzur; Abidan, Gideoni; Ahiezer, Ammishaddai; Pagiel, Ochran; Eliasaph, Deuel; Ahira, Enan. Already published and spelled the same: Nahshon, Amminadab (Exod 6:23).
