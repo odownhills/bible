@@ -4303,3 +4303,11 @@ closed. Close calls go in the chapter's decision log instead.
 - chinnen qol (26:25) "make one's voice gracious", beside chanan "be gracious to"; he'emin be- of a person (26:25) "believe".
 - mashsha'on (26:26; only here) "deception", leaving "deceit" for mirmah (26:24).
 - midcheh (26:28; only here) "downfall"; dakh (26:28) "one who is crushed", beside dikka "crush".
+
+## Settled in Proverbs 27
+- hithallel (27:1) "boast", beside hillel "praise" (27:2) and mahalal (27:21; only here) "praise"; one bracketed note at 27:2 gives the echo.
+- shakhen beside rea (27:10) "neighbor", with rea "friend" there and at 27:9, 17, so that the two words stay apart in one verse; rea stays "neighbor" at 27:14.
+- shetef af (27:4) "a rush of water", shetef as at Job 38:25; akhzeriyyut (27:4; only here) "cruel", put as an adjective like koved "heavy" and netel "weighty" (27:3).
+- chosen (27:24) "wealth": it shares its English with chayil and hon.
+- shit lev le- of animals in one's care (27:23) "pay attention to": the idiom is translated by its meaning; pene tson "the faces of your flock", the picture kept; adarim beside tson "herds".
+- eshet midyanim (27:15) "a woman of discord", as at 21:9 and 25:24 ("a wife's discord" stays for midyene ishshah, 19:13); nishtawah "be alike"; sagrir (only here) "steady rain".
