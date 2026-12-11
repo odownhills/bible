@@ -4588,3 +4588,19 @@ closed. Close calls go in the chapter's decision log instead.
 - hefer with a commandment (15:31; Ezra 9:14) "break"; avonah vah (15:31) "his guilt is on him".
 - tsitsit (15:38, 39) "tassel", and "tassels" where it is the collective of all the corners; kanaf of a garment (15:38; Deut 22:12) "corner" ("wing" stays elsewhere); petil tekhelet "a cord of blue", as at Exod 28:37.
 - tur acharei (15:39) "go exploring after", tur "explore" as in Numbers 13 and 14.
+
+## Settled in Numbers 16
+- Names (16:1): Datan "Dathan"; Aviram "Abiram"; On "On"; Pelet "Peleth". Eliav "Eliab", spelled as at 1:9 (another man).
+- qeri'e mo'ed (16:2) "called ones of the meeting": mo'ed as in ohel mo'ed "the tent of meeting", beside qeri'e ha'edah "the called ones of the community" (1:16); "set time" stays where it is a time.
+- rav lakhem (16:3, 7; Deut 3:26) "Enough from you!": rav "Enough" as at Gen 45:28, the same English both times, since Moses throws the words back.
+- edah of Korah's following (16:5, 6, 11, 16, 40; 26:9, 10; 27:3) "community", the same English as the edah of Israel, so that "his community" is heard against "the whole community"; "company" stays in Job.
+- ham'at mikkem ki (16:9) "Is it too small a thing for you that"; ham'at ki (16:13) "Is it a small thing that".
+- histarer al (16:13) "make oneself a prince over", beside sar "prince" and sarar "be a prince" (Prov 8:16).
+- niqqer enayim (16:14) "gouge out the eyes": the picture is kept.
+- he'alah, the niphal, of people (16:24, 27) "move away" ("be taken up" stays of the cloud); herom, the niphal (16:45) "get away"; hibbadel (16:21) "separate oneself", beside hivdil "separate".
+- pequddah with paqad al of what comes to all humankind (16:29) "what is assigned to", "be assigned to", paqad al "assign to" as at 4:27.
+- bara beri'ah (16:30) "create a creation": the cognate is kept, and no "new" is added.
+- nivqa of the ground (16:31) "split open" ("burst" stays of springs and a cloud).
+- chatta'im benafshotam (16:38) "who sinned at the cost of their lives", benefesh as at Prov 7:23.
+- riqqu'e fachim (16:38) "hammered-out sheets", beside riqqa "hammer out" and pach "sheet" (Exod 39:3).
+- ne'etsar of a plague (16:48, 50; 25:8) "be held back", atsar as at Job 4:2.
