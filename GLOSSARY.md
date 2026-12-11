@@ -4395,3 +4395,17 @@ closed. Close calls go in the chapter's decision log instead.
 - kol happequdim lemachaneh X (2:9, 16, 24, 31) "All those who were registered of the camp of X"; rishonah, sheniyyim, shelishim, la'acharonah with nasa' (2:9, 16, 24, 31; 10:14-25) "set out first", "second", "third", "last".
 - ish al-yado (2:17) "each in his position": the idiom ("at his hand") is translated by its meaning, leaving "place" for maqom; betokh hammachanot (2:17) "in the midst of the camps", though betokh of people stays "among" (2:33).
 - Re'u'el (2:14) "Reuel" [alt: Deuel] (decision log, call: clear); 1:14; 7:42, 47; 10:20 have Deuel, each spelled as written.
+
+## Settled in Numbers 3
+- netunim netunim (3:9; 8:16) "wholly given": a word said twice is put by its meaning; lo "to him" [alt at 3:9: to me] (decision log, call: clear).
+- paqad of Aaron and his sons (3:10) "appoint" [alt at 3:10: register] (decision log, call: close); "register" stays of every count.
+- he'emid lifne (3:6) "have stand before"; sheret with a person as its object (3:6) "attend".
+- mibben-chodesh wama'lah (3:15, 22, 28, 34, 39, 40, 43) "from a month old and upward"; bemispar kol-zakhar "by the number of every male"; nasa mispar (3:40) "take the number of".
+- nesi bet-av le- (3:24, 30, 35) "the chieftain of the father's house of", bet-av singular as written; nesi nesi'e hallewi (3:32) "the chieftain of the chieftains of the Levites".
+- shomere mishmeret haqqodesh (3:28, 32) "keeping the charge of the holy place", "those who keep the charge of the holy place", haqqodesh as at Exod 36:1; mishmeret hammiqdash (3:38) "the charge of the sanctuary".
+- pequddah of an office (3:32; 4:16) "oversight"; pequddat mishmeret (3:36) "the charge assigned to" ("care" stays at Job 10:12).
+- achare hammishkan (3:23) "behind the dwelling"; al yerekh hammishkan temanah / tsafonah (3:29, 35) "on the side of the dwelling, on the south / on the north".
+- ha'odefim al (3:46, 49) "those who are over and above"; ha'odefim bahem (3:48) "those among them who are over and above".
+- peduyim (3:46, 48, 51) "ransom", the noun of padah "ransom" (Exod 13:13): kesef happeduyim "the ransom silver"; peduye hallewiyyim (3:49) "those ransomed by the Levites"; kesef happidyom (3:49) "the redemption silver", pidyom as pidyon "redemption price" (Exod 21:30).
+- behemah in 3:13, 41, 45 "beasts", as at Exod 13:2, 12, 15, which these verses take up.
+- Names: La'el (3:24) "Lael"; Tsuri'el (3:35) "Zuriel"; Avichayil (3:35) "Abihail"; Elitsafan (3:30) "Elizaphan", as written here (Exod 6:22 "Elzaphan"); the Libnites, the Shimeites, the Gershonites, the Amramites, the Izharites, the Hebronites, the Uzzielites, the Kohathites, the Mahlites, the Mushites. Already published and spelled the same: Eliasaph (1:14, another man).
