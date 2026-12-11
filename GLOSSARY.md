@@ -4531,3 +4531,11 @@ closed. Close calls go in the chapter's decision log instead.
 - ne'esaf el of a person going in (11:30) "withdraw to".
 - ruach of the wind that brings the quail (11:31) "wind", with one bracketed note that it is the word for "spirit"; natash al (11:31) "leave over"; hammam'it (11:32) "the one who gathered least".
 - terem yikkaret (11:33) "not yet chewed" [alt: not yet used up] (decision log, call: ask).
+
+## Settled in Numbers 12
+- dibber be- with Yahweh as the speaker (12:2, 6, 8) "speak with" [alt at 12:2: speak through] (decision log, call: close); of people about a person (12:1, 8) it stays "speak against" (Job 19:18), with one bracketed note at 12:8 that the two are the same words.
+- al-odot (12:1) "on account of"; Kushit "Cushite", Cush as at Gen 10:6; laqach of Moses and the woman "marry", as at Exod 2:1.
+- anaw of Moses (12:3) "humble", as in Proverbs; mikkol ha'adam "more than any human being".
+- mar'ah (12:6) "vision", as at Gen 46:2; mar'eh beside it (12:8) "by sight", mar'eh "sight" as at Exod 3:3, so that the two words are kept apart; peh el-peh (12:8) "mouth to mouth", beside panim el-panim "face to face"; ne'eman of a person (12:7) "faithful".
+- no'al (12:11) "act foolishly"; shit chatta't al "lay a sin on", shit al as at Exod 21:22; niklam (12:14) "be in disgrace"; yaroq yaraq in a condition "had actually spit".
+- nisgar michuts lammachaneh (12:14, 15) "be shut out of the camp"; ne'esaf of the one taken back (12:14, 15; 2 Kgs 5:3 has the same verb of a leper) "be gathered in", asaf "gather" as all through Numbers 11; sur me'al of the cloud (12:10) "depart from over".
