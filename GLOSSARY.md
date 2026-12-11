@@ -4491,3 +4491,21 @@ closed. Close calls go in the chapter's decision log instead.
 - yomam walaylah of a length of time (9:21) "for a day and a night" [alt at 9:21: by day or by night] (decision log, call: clear).
 - yamim alone after "two days" and "a month" (9:22) "a year" [alt at 9:22: a longer time] (decision log, call: close).
 - al-pi YHWH beyad Mosheh (9:23; 10:13) "at the command of Yahweh through Moses".
+
+## Settled in Numbers 10
+- chatsotserah (10:2, 8, 9, 10; 31:6) "trumpet", leaving "ram's horn" for shofar and yovel; taqa be- of trumpets (10:3, 4, 8, 10) "blow"; taqa teru'ah (10:5, 6) "blow a blast"; heria of trumpets (10:7, 9) "sound a blast", heard with teru'ah "blast" ("shout aloud" stays of voices).
+- miqra ha'edah (10:2) "calling the community"; massa with an object (10:2) "the setting out of"; lemas'ehem (10:6) "for their journeys"; nasa lemas'ehem min (10:12) "set out by their stages from", as at Exod 17:1; mas'e bene Yisra'el (10:28; 33:1) "the journeys of the sons of Israel".
+- no'ad el (10:3, 4) "meet with", as at Exod 25:22, kept apart from hiqhil "assemble" (10:7): hiqhil et-haqqahal "assemble the assembly".
+- hatstsar hatstsorer etkhem (10:9) "the foe who is a foe to you", tsar and tsarar as at Exod 23:22; bo milchamah "go to war".
+- rashe chodshekhem (10:10; 28:11) "the beginnings of your months", as rosh chodashim (Exod 12:2); mo'adekhem "your set times"; zikkaron lifne "a remembrance before".
+- we'al-tseva'o X (10:14, 18, 22, 25) "and over his army was X", "his" left open as at 2:4; we'al-tseva matteh bene X "And over the army of the tribe of the sons of X was".
+- horid of the dwelling (10:17; 1:51) "take down"; nose'e hammishkan, nose'e hammiqdash (10:17, 21) "carrying the dwelling", "carrying the sanctuary".
+- me'assef (10:25; Josh 6:9, 13; Isa 52:12) "rear guard": the word is "the one who gathers up".
+- Chovav (10:29; Judg 4:11) "Hobab"; hammidyani "the Midianite".
+- hetiv le- (10:29, 32) "do good to", beside hera le- "do harm to"; hetiv im (10:32) the same English; dibber tov al "speak good concerning".
+- moledet beside erets (10:30; Gen 24:4) "relatives".
+- hayah le'enayim le- (10:31) "be eyes for": the picture is kept.
+- har YHWH (10:33) "the mountain of Yahweh"; aron berit-YHWH (10:33; 14:44) "the chest of the covenant of Yahweh"; derekh sheloshet yamim "a journey of three days"; tur with a place that is sought (10:33; Deut 1:33) "search out" ("explore" stays at Job 39:8); menuchah "resting place", heard with nuach "rest" (10:36).
+- nasa as a participle of going on (10:33) "travel", as at Gen 11:2; "set out" everywhere else in the chapter.
+- qumah YHWH (10:35) "Rise up, Yahweh"; puts in the simple form (10:35) "be scattered"; mesan'im "those who hate", as sone.
+- shuvah YHWH (10:36) "Return, Yahweh" [alt at 10:36: Bring back, Yahweh] (decision log, call: close); rivevot alfe Yisra'el "the ten thousands of the thousands of Israel", elef as at 1:16 and 10:4.
