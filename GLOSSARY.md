@@ -4358,3 +4358,14 @@ closed. Close calls go in the chapter's decision log instead.
 - mechukkam (30:24; Ps 58:5) "made wise"; sela (30:26) "cliff", leaving "rock" for tsur; hekhal of a king (30:28) "palace"; semamit (30:28; only here) "lizard", sharing its English with leta'ah.
 - hetiv tsa'ad, hetiv lekhet (30:29) "step well", "walk well"; tayish (30:31) "male goat"; zarzir motnayim (30:31; only here) "the one belted at the waist", the creature left unnamed as in the Hebrew.
 - naval, the verb (30:32) "be foolish"; hitnasse "lift oneself up"; zamam "scheme", beside mezimmah; yad lefeh "put your hand to your mouth", the verb supplied; mits (30:33; only here) "pressing", the same English all three times.
+
+## Settled in Proverbs 31
+- Lemu'el, Lemo'el (31:1, 4) "Lemuel": the name is spelled two ways in the Hebrew and one way in English, with nothing noted; melekh massa (31:1) "a king, the oracle" [alt: king of Massa] (decision log, call: ask), massa "oracle" as at 30:1.
+- chayil of a man's own vigor (31:3) "strength"; asah chayil (31:29) "do capably", heard with eshet chayil "a capable woman" (31:10; 12:4) [alt at 31:29: gain wealth] (decision log, call: close); of an army it will need "do valiantly" (Num 24:18; Ps 60:12).
+- mechuqqaq (31:5) "what has been decreed", beside choqeq "decree" (8:15); bene oni (31:5) "all who are in affliction", leaving "the afflicted" for ani (31:9, 20); bene chalof (31:8; only here) "all who are passing away": "sons of" translated by its meaning, chalaf as "pass away" (Ps 90:5-6; Isa 2:18).
+- socher (31:14) "trader" and sachar (31:18) "trade", leaving "merchant" for kena'ani (31:24).
+- pishtim of the raw fiber (31:13) "flax" ("linen" stays of cloth, Lev 13:47); kishor (31:19; only here) "distaff"; pelekh (31:19; 2 Sam 3:29) "spindle"; sadin (31:24; Judg 14:12; Isa 3:23) "linen garment"; chagor (31:24) "belt", beside chagar "belt" (31:17); marvaddim (31:22) "coverings", as at 7:16.
+- zamam in a good sense (31:16) "set one's mind on" ("scheme" stays at 30:32); choq of what a household is given (31:15) "what is allotted", as at 30:8, left open between a portion of food and a task.
+- peri kappayim (31:16) and peri yadayim (31:31) both "the fruit of her hands", and chefets kappayim (31:13) "the delight of her hands": set phrases where "palms" would not be English, as at Job 10:3; kaf stays "palm" beside yad in 31:19-20; shillach yad (31:19, 20) "reach out one's hands", the English of shalach yad.
+- torat chesed (31:26) "the teaching of loyalty", left as open as the Hebrew; atslut (31:27; only here) "laziness"; halikhot of a household (31:27) "ways", sharing its English with derekh.
+- chen beside yofi (31:30) "charm" ("favor" stays in "find favor"); yofi "beauty"; hithallel of one whom others praise (31:30) "be praised" ("boast" stays where a person praises himself: 25:14; 27:1); yir'at YHWH of a woman (31:30) "who fears Yahweh".
