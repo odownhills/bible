@@ -4539,3 +4539,22 @@ closed. Close calls go in the chapter's decision log instead.
 - mar'ah (12:6) "vision", as at Gen 46:2; mar'eh beside it (12:8) "by sight", mar'eh "sight" as at Exod 3:3, so that the two words are kept apart; peh el-peh (12:8) "mouth to mouth", beside panim el-panim "face to face"; ne'eman of a person (12:7) "faithful".
 - no'al (12:11) "act foolishly"; shit chatta't al "lay a sin on", shit al as at Exod 21:22; niklam (12:14) "be in disgrace"; yaroq yaraq in a condition "had actually spit".
 - nisgar michuts lammachaneh (12:14, 15) "be shut out of the camp"; ne'esaf of the one taken back (12:14, 15; 2 Kgs 5:3 has the same verb of a leper) "be gathered in", asaf "gather" as all through Numbers 11; sur me'al of the cloud (12:10) "depart from over".
+
+## Settled in Numbers 13
+- tur of the land (13:2, 16, 17, 21, 25, 32; 14:6, 7, 34, 36, 38) "explore", as at Job 39:8 ("search out" stays at 10:33), kept apart from riggel "spy" (Gen 42:9).
+- hahar of the region (13:17, 29; 14:40, 44, 45; Deut 1:7) "the hill country"; "mountain" stays of one mountain; alah et-hahar "go up into the hill country".
+- alah banNegev (13:17, 22) "go up into the Negev"; alu zeh "Go up here".
+- mivtsar (13:19) "fortified place" and batsur (13:28) "fortified", so that the answer is heard taking up the question; machanim beside it "camps".
+- shamen and razeh of land (13:20) "rich", "lean".
+- hitchazzeq (13:20) "show oneself strong", so that chazaq "strong" (13:18, 31) is heard.
+- bikkure anavim (13:20) "the first ripe grapes".
+- levo Chamat (13:21; 34:8) "the entrance of Hamath": the words are translated, not left as a name.
+- yelide ha'Anaq (13:22, 28; Josh 15:14) "the descendants of Anak", beside bene Anaq (13:33) "the sons of Anak"; the Hebrew article is not shown.
+- nachal Eshkol (13:23, 24; 32:9; Deut 1:24) "the torrent of Eshcol", nachal as listed, with one bracketed note at 13:24 that the name is the word for "cluster"; zemorah (13:23) "vine branch", leaving "branches" for sarigim; mot "pole".
+- qara with no subject named (13:24) "was called", as at Lev 16:32.
+- az of a people (13:28) "strong": it shares its English with chazaq, as oz does (Prov 10:15); efes ki "Only,".
+- al yad (13:29) "along".
+- hasah, causing form (13:30) "hush"; yakhol le- (13:30) "prevail over", with yakhol "be able" in both 13:30 and 13:31.
+- hotsi dibbah (13:32; 14:36, 37) "spread a report" [alt at 13:32: a slander] (decision log, call: close), the bracket not repeated; dibbat ha'arets "a report about the land".
+- erets okhelet yoshveha (13:32) "a land that eats those who live in it"; anshe middot "men of great size".
+- Names: Shammua, Zaccur, Shaphat, Caleb, Jephunneh, Igal, Hoshea, Nun, Palti, Raphu, Gaddiel, Sodi, Gaddi, Susi, Ammiel, Gemalli, Sethur, Michael, Nahbi, Vophsi, Geuel, Machi; midbar Tsin (13:21) "the wilderness of Zin" (not the wilderness of Sin, Exod 16:1); Rehob, Hamath; Ahiman, Sheshai, Talmai, Anak; Tso'an Mitsrayim "Zoan of Egypt" (not Zoar). Already published and spelled the same: Hori (Gen 36:22), Joseph (13:7, another man), Eshcol (Gen 14:13, the man), Kadesh, Joshua the son of Nun (Exod 33:11).
