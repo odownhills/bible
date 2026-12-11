@@ -4473,3 +4473,21 @@ closed. Close calls go in the chapter's decision log instead.
 - avad et-ohel mo'ed (8:15) "serve the tent of meeting", beside avad et-avodat "perform the service of".
 - sheret et-echav (8:26) "attend his brothers" [alt at 8:26: attend with his brothers] (decision log, call: clear).
 - zot asher la- (8:24) "This is what applies to"; kakhah ta'aseh le- (8:26) "This is how you are to deal with", beside koh ta'aseh le- (8:7) "this is what you are to do to".
+
+## Settled in Numbers 9
+- ohel ha'edut (9:15; 17:7, 8; 18:2) "the tent of the testimony", beside mishkan ha'edut "the dwelling of the testimony"; hammishkan le'ohel ha'edut (9:15) "the dwelling, the tent of the testimony".
+- mo'ed of the Passover (9:2, 3, 7, 13) "set time": bemo'ado "at its set time".
+- chuqqot and mishpatim of the Passover (9:3, 12, 14) "statutes" and "rules": mishpat "rule", as kammishpat of an offering (Lev 5:10); kekhol chuqqat happesach "according to the whole statute of the Passover"; chuqqah achat (9:14; 15:15) "one statute", beside torah achat "one law" (Exod 12:49).
+- tame lenefesh adam (9:6, 7) "unclean for a dead human being", beside tame lanefesh (9:10; 5:2) "unclean for a dead person".
+- nigra (9:7) "be left out": gara is "take away", said here of people taken out of the number who bring the gift ("be taken away" can stay for a name or an inheritance, 27:4; 36:3).
+- qorban YHWH (9:7, 13; 31:50) "the gift of Yahweh".
+- amad, said to people who are to wait for an answer (9:8) "stand by".
+- derekh rechoqah (9:10) "a distant journey"; bederekh (9:13) "on a journey": derekh shares "journey" with massa here.
+- chadal with la'asot (9:13) "refrain from".
+- lefi with an infinitive (9:17) "whenever".
+- shakan of the cloud (9:17, 18, 22; 10:12) "settle", "be settled on", as at Exod 24:16 and 40:35.
+- he'erikh of the cloud (9:19, 22) "linger".
+- weyesh asher (9:20, 21) "And there were times when".
+- yomam walaylah of a length of time (9:21) "for a day and a night" [alt at 9:21: by day or by night] (decision log, call: clear).
+- yamim alone after "two days" and "a month" (9:22) "a year" [alt at 9:22: a longer time] (decision log, call: close).
+- al-pi YHWH beyad Mosheh (9:23; 10:13) "at the command of Yahweh through Moses".
