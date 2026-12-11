@@ -4450,3 +4450,13 @@ closed. Close calls go in the chapter's decision log instead.
 - zeroa of an animal (6:19; Deut 18:3) "foreleg", leaving "thigh" for shoq and "shoulder" for katef; beshelah "boiled".
 - al of what is added (6:20, 21) "in addition to", al with a basket or a sacrifice (6:17) "with"; al torat nizro (6:21) "in addition to the law of his setting apart" [alt: according to] (decision log, call: close).
 - koh tevarekhu (6:23) "This is how you are to bless"; he'ir panim el (6:25) "make one's face shine toward"; nasa panim el of Yahweh (6:26) "lift one's face toward"; sim shalom le- "give peace"; sim shem al (6:27) "put one's name on".
+
+## Settled in Numbers 7
+- eglot tsav (7:3) "covered wagons": tsav stands elsewhere only at Isa 66:20, where it is a conveyance for people; agalah stays "wagon".
+- chanukkah (7:10, 11, 84, 88) "dedication": chanukkat hammizbeach "the dedication of the altar", also where it names the things brought (7:10, 84, 88), as the Hebrew does, with nothing supplied.
+- mizraq (7:13-85) "basin", beside qe'arah "dish" and kaf "ladle": it shares its English with saf (Exod 12:22), since "bowl" already serves aggan and menaqqiyyot. As at Exod 27:3; Num 4:14.
+- attud (7:17-88) "he-goat", kept distinct from se'ir izzim "male goat" in the verse before it.
+- baqar in Numbers 7: of the animals that draw the wagons (7:3-8) "oxen"; baqar shenayim of the sacrifice (7:17 onward) "two head of cattle", with "head of" supplied (7:88 calls them bulls); kol habbaqar (7:87, 88) "all the cattle".
+- hiqriv with no object (7:2, 18) "bring near a gift", with "a gift" supplied.
+- Weights in Numbers 7: asarah zahav (7:14 onward) "ten shekels of gold", with "shekels" supplied, as at Gen 24:22; the dish's "a hundred and thirty" and the figures of 7:85-86 are left with no unit, as at Exod 30:23, since "by the holy shekel" follows.
+- nasi echad layyom, said twice (7:11) "one chieftain each day"; asarah asarah hakkaf (7:86) "each ladle ten": the doubling is the Hebrew way of saying "each", as ish ish is "any man".
