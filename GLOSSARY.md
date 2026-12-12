@@ -4951,3 +4951,21 @@ closed. Close calls go in the chapter's decision log instead.
 - he'evir ba'esh, he'evir bammayim (31:23) "pass through the fire", "pass through water", as the Leviticus 18 line planned; asher yavo va'esh "that can go into the fire".
 - ets'adah (31:50; 2 Sam 1:10) "armlet"; agil (31:50; Ezek 16:12) "earring", leaving "ring" for nezem; bedil "tin"; oferet "lead"; keli ma'aseh (31:51) "worked article"; ma'aseh izzim (31:20) "everything made of goats' hair"; chatsotserot hatteru'ah (31:6; 2 Chr 13:12) "the trumpets for the blast".
 - Names: Ewi "Evi"; Reqem "Rekem"; Reva "Reba". Already published and spelled the same: Zur (25:15), Hur (Exod 17:10, another man), Phinehas, Eleazar, Balaam the son of Beor.
+
+## Settled in Numbers 32
+- heni et-lev (32:7, 9) "discourage the heart of": heni is "forbid" at 30:5, which a heart does not take; lev singular as written.
+- heni'a of a people (32:13) "make wander": it shares its English with hit'ah; "shake" stays of the head (Job 16:4).
+- tarbut (32:14; only here) "brood", beside tarbit "increase" (Lev 25:36).
+- hinniach bammidbar (32:15) "leave in the wilderness"; shichet le- (32:15) "bring ruin on", as shichet with no object (Exod 32:7).
+- gidrot tson (32:16, 36) "sheep pens"; gederot letson (32:24) "pens for flocks", leaving "sheepfolds" for mishpetayim.
+- chushim (32:17) "hurrying" [alt at 32:17: armed] (decision log, call: close), chush as at Job 20:2; chamushim stays "armed".
+- hitnachel (32:18; 33:54; 34:13) "inherit": hitnachel ish nachalato "inherit, each his inheritance", the cognate shown as at 18:23.
+- me'ever layyarden in the mouth of the tribes east of it (32:19, 32) "on the other side of the Jordan" of the west and "on this side of the Jordan" of the east: ever is a side, and the same phrase names both banks; "across the Jordan" stays in narration (22:1).
+- avar et-hayyarden (32:21, 29) "cross the Jordan", avar with no object (32:27, 30, 32) "cross over", he'evir et-hayyarden (32:5) "make cross the Jordan".
+- nikhbash (32:22, 29; Josh 18:1) "be subdued".
+- neqiyyim min with persons (32:22) "free of guilt toward": "clear of" stays of an oath (Gen 24:8).
+- no'chaz (32:30) "take holdings", heard with achuzzah "holding".
+- chatsi shevet (32:33; Deut 3:13; Josh 13:7) "half the tribe of".
+- musabbot shem (32:38) "their names being changed".
+- chawwot (32:41; Deut 3:14; Judg 10:4) "villages"; Chawwot Ya'ir "Havvoth-Jair", with one bracketed note at 32:41.
+- Names: Atarot "Ataroth"; Nimrah "Nimrah" and Bet Nimrah (32:36) "Beth-Nimrah"; El'aleh "Elealeh"; Sevam (32:3) "Sebam" and Sivmah (32:38) "Sibmah", each as written; Nevo "Nebo"; Be'on (32:3) "Beon" and Ba'al Me'on (32:38) "Baal-Meon", each as written; Qadesh Barnea "Kadesh-Barnea"; haqqenizzi (32:12) "the Kenizzite", as at Gen 15:19; Aro'er "Aroer"; Atrot Shofan "Atroth-Shophan"; Yogbehah "Jogbehah"; Bet Haran "Beth-Haran"; Qiryatayim "Kiriathaim", as in Shaveh-Kiriathaim (Gen 14:5); Ya'ir "Jair"; Novach "Nobah"; Qenat "Kenath"; Menashsheh "Manasseh". Already published and spelled the same: Dibon, Jazer, Heshbon, Gilead, Machir, Sihon, Og, Bashan, Eshcol, Caleb, Jephunneh.
