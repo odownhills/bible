@@ -4755,3 +4755,14 @@ closed. Close calls go in the chapter's decision log instead.
 - afar of the burned cow (19:17) "dust", kept apart from efer "ashes" (19:9, 10); serefat happarah, serefat hachattat (19:6, 17) "the burning of the cow", "the burning of the sin offering", serefah as at Lev 10:6.
 - keli in Numbers 19: "vessel" of a container (19:15, 17), "articles" of what is in the tent (19:18).
 - od tum'ato vo (19:13) "his uncleanness is still in him".
+
+## Settled in Numbers 20
+- sela (20:8, 10, 11) "rock": it shares its English with tsur (Exod 17:6); where the two stand side by side (Deut 32:13; Ps 18:2) sela can be "crag".
+- marah (20:10, 24; 27:14) "defy", beside meri "defiance" and leaving "rebel" for marad: hammorim "you defiant ones"; marah et-pi "defy the command of", pi as in al-pi.
+- hiqdish with Yahweh as its object (20:12; 27:14) "treat as holy"; niqdash be- (20:13) "show oneself holy through", as at Lev 10:3, the antecedent of "them" left open.
+- me merivah (20:13, 24; 27:14) "the waters of Meribah", with one bracketed note at 20:13 (Meribah and "quarreled"; "showed himself holy" and Kadesh); riv et (20:13) "quarrel with", the same English as riv im (20:3).
+- mal'akh sent by Yahweh to bring Israel out (20:16) "angel" [alt at 20:16: a messenger] (decision log, call: clear); mal'akhim sent by Moses (20:14; 21:21) "messengers".
+- derekh hammelekh (20:17; 21:22) "the king's road": derekh of a built road, so that it is not misheard; mesillah (20:19) "highway"; mekher (20:19) "price".
+- gevul (20:16, 17, 23) "border"; of the land inside it (20:21; 21:22-23) "territory".
+- am kaved (20:20) "a great many people", kaved of number as at Gen 50:9; raq en-davar (20:19) "Only—it is nothing—".
+- Hor hahar (20:22-27; 21:4; 33:37-41) "Mount Hor"; alah / he'elah with it "go up", "bring up Mount Hor".
