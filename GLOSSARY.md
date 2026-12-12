@@ -4913,3 +4913,12 @@ closed. Close calls go in the chapter's decision log instead.
 - nesekh shekar (28:7) "a drink offering of strong drink", shekar as at Prov 20:1; hassekh nesekh "pour out a drink offering".
 - shamar lehaqriv (28:2) "be careful to bring near", as shamar la'asot; reach nichochi "my soothing aroma"; lachmi le'ishshay "my food for my offerings by fire".
 - yom habbikkurim (28:26) "the day of the firstfruits"; beshavu'otekhem "at your Festival of Weeks", with "Festival of" supplied (chag shavu'ot, Exod 34:22).
+
+## Settled in Numbers 29
+- yom teru'ah (29:1) "a day of blasts": teru'ah "blast" as at Lev 23:24, a collective singular put in the plural; the bracket of Lev 23:24 is not repeated.
+- olat hachodesh (29:6) "the burnt offering of the month", beside olat chodesh bechodsho (28:14) "the burnt offering of each month in its month".
+- kemishpatam (29:6, 33) "according to their rule", beside kammishpat (29:18 onward) "according to the rule"; bemisparam (29:18 onward) "by their number".
+- issaron echad (29:4) "one tenth of an ephah", beside issaron issaron "a tenth of an ephah"; la'ayil ha'echad lishne ha'elim (29:14) "for each ram of the two rams"; lappar, la'ayil where there is one of each (29:3, 9, 37) "for the bull", "for the ram".
+- se'ir izzim echad chattat (29:5, 11, 16, 19, 25) "one male goat for a sin offering", the same English as with lechattat (28:15), beside se'ir chattat echad (29:22, 28, 31, 34, 38) "one goat for a sin offering".
+- levad min (29:39) "apart from", kept apart from milvad "besides" and al "in addition to"; bemo'adekhem (29:39) "at your set times", mo'ed as at 28:2; nedavah beside neder (29:39) "freewill offering".
+- chagag chag laYHWH (29:12) "hold a festival to Yahweh"; atseret tihyeh lakhem (29:35) "you are to have an assembly".
