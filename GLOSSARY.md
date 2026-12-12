@@ -4789,3 +4789,27 @@ closed. Close calls go in the chapter's decision log instead.
 - hesham with no object (21:30) "bring desolation", as hesham "make desolate" (Lev 26:31).
 - raggel with a place as its object (21:32) "spy on", as at Gen 42:30.
 - Names: Arad, Atharim, Oboth, Iye-Abarim, Zered, the Arnon, Waheb, Suphah, Ar, Beer, Mattanah, Nahaliel, Bamoth, Pisgah, Sihon, Jahaz, Heshbon, Chemosh, Dibon, Nophah, Medeba, Jazer, Bashan, Og, Edrei. Already published and spelled the same: Hormah (14:45), Mount Hor, the Jabbok, the Negev.
+
+## Settled in Numbers 22
+- arvot Mo'av (22:1; 26:3, 63; 31:12; 33:48-50; 35:1; 36:13; Deut 34:1, 8) "the plains of Moab": aravah of the flat land beside the Jordan shares "plain" with kikkar; "the desert" stays at Job 24:5 and 39:6.
+- yarden Yericho (22:1; 26:3, 63; 33:48, 50; 34:15; 35:1; 36:13) "the Jordan at Jericho"; me'ever leyarden Yericho (22:1) "across the Jordan from Jericho".
+- lachakh (22:4) "lick up"; yereq hassadeh "the green growth of the field".
+- erets bene-ammo (22:5) "the land of the sons of his people" [alt at 22:5: the land of the sons of Ammon, the Samaritan copy and others] (decision log, call: clear); mimmul (22:5) "in front of", mul as at Exod 34:3.
+- qara le- of Balak's sending for Balaam (22:5, 20, 37) "call".
+- qesamim (22:7) "fees for divination": the divining stands for what is paid for it, as po'al "pay" (Job 7:2) [alt at 22:7: the tools of divination] (decision log, call: clear); qesem elsewhere stays "divination" (23:23).
+- sar of Moab and of Balak (22:8-40; 23:6, 17) "prince", as at 21:18.
+- nimna min (22:16) "be kept back from", mana "keep back" as at Job 20:13 (the verb returns at 24:11).
+- avar et-pi YHWH (22:18; 24:13) "go beyond the command of Yahweh", as avar pi at Prov 8:29; qetannah o gedolah "a small thing or a great one".
+- akh (22:20) "but only" and efes (22:35; 23:13) "but nothing except", kept apart.
+- hityatsev (22:22; 23:3, 15) "take one's stand", beside nitsav "stand".
+- satan with no article, of the angel of Yahweh (22:22, 32) "an adversary": lesatan lo "as an adversary to him".
+- aton (22:21-33) "female donkey" all fourteen times, as listed, with "she" and "her".
+- mish'ol (22:24; only here) "lane"; gader (22:24) "wall", sharing its English with qir (22:25), which is the same wall; lachats of the body (22:25) "press" ("oppress" stays elsewhere).
+- zeh shalosh regalim (22:28, 32, 33) "on three occasions now": regalim as at Exod 23:14 and zeh as at Job 19:3; shalosh pe'amim (24:10) stays "three times".
+- hit'allel be- (22:29) "make sport of"; hiskin (22:30) "be in the habit of"; yarat of a way (22:32) "be reckless".
+- lu with ki attah (22:29) "If there were ..., by now I would have"; ulay with ki attah (22:33) "If she had not ..., by now I would have" [alt at 22:33: Perhaps] (decision log, call: close); ulay elsewhere stays "perhaps" (22:6, 11; 23:3, 27).
+- ir Mo'av (22:36) "the city of Moab": the words are translated, not left as a name.
+- sim davar befi (22:38; 23:5, 12, 16) "put a word in the mouth of": haddavar asher yasim Elohim befi "the word that God puts in my mouth".
+- baqar watson of animals sacrificed (22:40) "cattle and sheep", tson of the animals themselves as at Job 1:3.
+- qetseh ha'am (22:41; 23:13) "the edge of the people".
+- Names: Balaq "Balak"; Tsippor "Zippor"; Petor "Pethor"; Yericho "Jericho"; Qiryat Chutsot "Kiriath-Huzoth"; Bamot Ba'al "Bamoth-Baal", Bamoth as at 21:19. Already published and spelled the same: Balaam (Jude 11), Beor (Gen 36:32), Midian, Moab.
