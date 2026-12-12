@@ -5013,3 +5013,11 @@ closed. Close calls go in the chapter's decision log instead.
 - hechenif with the land as its object (35:33) "pollute", kept apart from timme "make unclean" (35:34); its tie to chanef "godless" is not shown.
 - rasha lamut (35:31) "guilty and is to die": rasha in a court "guilty".
 - me'ever layyarden said in the plains of Moab of the east bank (35:14) "on this side of the Jordan", as at 32:19.
+
+## Settled in Numbers 36
+- savav of an inheritance (36:7, 9) "go around": lo-tissov nachalah mimmatteh el-matteh "no inheritance is to go around from tribe to tribe", leaving "pass on" for he'evir (27:7).
+- yarash with nachalah as its object (36:8) "possess", leaving "inherit" for nachal: bat yoreshet nachalah "daughter who possesses an inheritance".
+- hayah le- ... lenashim (36:3, 6, 8, 11, 12) "become wives to"; asher tihyenah lahem of the tribe (36:3, 4) "to which they will belong"; nosaf al (36:3, 4) "be added to".
+- im with the Jubilee (36:4) "when": the Jubilee is commanded and certain (Lev 25:10), so "if" would be misheard.
+- dod (36:11) "uncle": bene dodehen "the sons of their uncles".
+- goral nachalatenu (36:3) "the lot of our inheritance"; adoni said to Moses (36:2) "my lord", lowercase.
