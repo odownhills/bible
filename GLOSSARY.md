@@ -4969,3 +4969,18 @@ closed. Close calls go in the chapter's decision log instead.
 - musabbot shem (32:38) "their names being changed".
 - chawwot (32:41; Deut 3:14; Judg 10:4) "villages"; Chawwot Ya'ir "Havvoth-Jair", with one bracketed note at 32:41.
 - Names: Atarot "Ataroth"; Nimrah "Nimrah" and Bet Nimrah (32:36) "Beth-Nimrah"; El'aleh "Elealeh"; Sevam (32:3) "Sebam" and Sivmah (32:38) "Sibmah", each as written; Nevo "Nebo"; Be'on (32:3) "Beon" and Ba'al Me'on (32:38) "Baal-Meon", each as written; Qadesh Barnea "Kadesh-Barnea"; haqqenizzi (32:12) "the Kenizzite", as at Gen 15:19; Aro'er "Aroer"; Atrot Shofan "Atroth-Shophan"; Yogbehah "Jogbehah"; Bet Haran "Beth-Haran"; Qiryatayim "Kiriathaim", as in Shaveh-Kiriathaim (Gen 14:5); Ya'ir "Jair"; Novach "Nobah"; Qenat "Kenath"; Menashsheh "Manasseh". Already published and spelled the same: Dibon, Jazer, Heshbon, Gilead, Machir, Sihon, Og, Bashan, Eshcol, Caleb, Jephunneh.
+
+## Settled in Numbers 33
+- motsa (33:2) "starting point": motsa'ehem lemas'ehem "their starting points according to their journeys", massa staying "journey" all through the chapter (Exod 17:1 has "by their stages").
+- beyad Mosheh we'Aharon (33:1) "by the hand of Moses and Aaron", as beyad Itamar (4:28); letsiv'otam "by their armies", the English of al-tsiv'otam (Exod 6:26).
+- mippene Hachirot (33:8) "from before Hahiroth" [alt at 33:8: from Pi-Hahiroth, other Hebrew copies and the Samaritan copy] (decision log, call: clear); midbar Etam (33:8) "the wilderness of Etham".
+- derekh sheloshet yamim (33:8) "a journey of three days".
+- hi Qadesh (33:36) "that is, Kadesh"; biqtseh erets Edom (33:37) "on the edge of the land of Edom", qetseh "edge" as at 33:6, beside al-gevul "on the border of" (20:23).
+- bigvul Mo'av (33:44) "on the border of Moab": gevul "border", as at 21:13, since Israel stayed outside Moab (21:11; Judg 11:18).
+- tsalme massekhot (33:52) "images of cast metal", tselem "image" and massekhah "cast metal" as listed; maskiyyot with no "stone" named (33:52) "figured stones", as even maskit (Lev 26:1).
+- hishmid of high places (33:52) "demolish", beside ibbed "destroy" twice in the verse.
+- horish with the land as its object (33:53) "take possession of", the same English as yarash beside it; with people as its object it stays "dispossess" (33:52, 55).
+- yatsa of the lot (33:54) "come out for"; lemattot avotekhem "according to your fathers' tribes".
+- sikkim (33:55; only here) "barbs"; tseninim (33:55; Josh 23:13) "thorns", sharing its English with chedeq; hotir "leave".
+- dimmah (33:56) "intend", leaving "plan" for chishshev.
+- Names: Dophkah, Alush, Rithmah, Rimmon-Perez (Perez as at Gen 38:29), Libnah, Rissah, Kehelathah, Mount Shepher, Haradah, Makheloth, Tahath, Terah (33:27; written as the name of Gen 11:24), Mithkah, Hashmonah, Moseroth, Bene-Jaakan (a place name here), Hor-Haggidgad (with one bracketed note at 33:32: its "Hor" is not the name of Mount Hor), Jotbathah, Abronah, Ezion-Geber, Zalmonah, Punon (not Pinon, Gen 36:41), Iyim (33:45, the short form of Iye-Abarim, as written), Dibon-Gad, Almon-Diblathaim, Beth-Jeshimoth, Abel-Shittim (Abel as in Abel-Mizraim, Shittim as at 25:1), Arad. Already published and spelled the same: Rameses, Succoth, Etham, Pi-Hahiroth, Baal-Zephon, Migdol, Marah, Elim, Rephidim, Kibroth-hattaavah, Hazeroth, Kadesh, Mount Hor, Oboth, Iye-Abarim, Nebo.
