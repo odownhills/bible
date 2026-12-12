@@ -4899,3 +4899,17 @@ closed. Close calls go in the chapter's decision log instead.
 - tsiwwah with Joshua as its object and no words given (27:19, 23; Deut 3:28; 31:14, 23) "command": the charge given to him, tsiwwah kept as "command".
 - hod (27:20) "majesty": natan mehod al "put some of one's majesty on", min "some of" as at Gen 8:20.
 - sha'al le- bemishpat ha'urim (27:21) "ask for (someone) by the judgment of the Urim"; al-piv (27:21) "at his command", as al-pi.
+
+## Settled in Numbers 28
+- olah tamid (28:3) "a burnt offering continually", beside olat tamid (28:6) "a continual burnt offering" and olat hattamid (28:10, 15, 23, 24, 31; Numbers 29) "the continual burnt offering".
+- al-olat hattamid (28:10, 15, 24) "in addition to the continual burnt offering", kept apart from milvad (28:23, 31; Numbers 29) "besides".
+- asah of the offerings in Numbers 28-29 "offer", as at Exod 10:25 and 29:39; ha'asuyah behar Sinay (28:6) "which was offered at Mount Sinai" [alt at 28:6: which was established at Mount Sinai] (decision log, call: clear).
+- olat shabbat beshabbatto (28:10) "the burnt offering of each Sabbath on its Sabbath"; olat chodesh bechodsho (28:14) "the burnt offering of each month in its month", chodesh "month" as listed.
+- solet minchah belulah bashemen (28:9, 12, 13) "fine flour as an offering, mixed with oil"; minchatam solet belulah bashemen (28:20, 28; Numbers 29) "their offering is fine flour mixed with oil": minchah stays "offering".
+- ha'echad after an animal in Numbers 28-29: lappar ha'echad, lakkeves ha'echad "for each bull", "for each lamb" (as at 15:5); la'ayil ha'echad where there is one ram (28:12, 28) "for the one ram"; lakkeves ha'echad of the first of the two daily lambs (28:7) "for the one lamb", as at Exod 29:40; lappar, la'ayil, lakkeves with no ha'echad (28:14, 20) "for a bull", "for the ram", "for a lamb".
+- issaron issaron (28:13, 21, 29) "a tenth of an ephah", the doubling carried by "each"; lakkeves ha'echad leshiv'at hakkevasim (28:21, 29) "for each lamb of the seven lambs".
+- temimim yihyu lakhem (28:19, 31; Numbers 29) "you are to have them without defect", as miqra-qodesh yihyeh lakhem "you are to have a holy gathering".
+- se'ir chattat echad (28:22; Numbers 29) "one goat for a sin offering"; se'ir izzim echad lechattat (28:15) "one male goat for a sin offering".
+- nesekh shekar (28:7) "a drink offering of strong drink", shekar as at Prov 20:1; hassekh nesekh "pour out a drink offering".
+- shamar lehaqriv (28:2) "be careful to bring near", as shamar la'asot; reach nichochi "my soothing aroma"; lachmi le'ishshay "my food for my offerings by fire".
+- yom habbikkurim (28:26) "the day of the firstfruits"; beshavu'otekhem "at your Festival of Weeks", with "Festival of" supplied (chag shavu'ot, Exod 34:22).
