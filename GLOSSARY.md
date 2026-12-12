@@ -4604,3 +4604,36 @@ closed. Close calls go in the chapter's decision log instead.
 - chatta'im benafshotam (16:38) "who sinned at the cost of their lives", benefesh as at Prov 7:23.
 - riqqu'e fachim (16:38) "hammered-out sheets", beside riqqa "hammer out" and pach "sheet" (Exod 39:3).
 - ne'etsar of a plague (16:48, 50; 25:8) "be held back", atsar as at Job 4:2.
+
+## Settled in Philippians 1
+- euangelion (Phil 1:5) "good news", not "gospel": it says what the word means; kept all through the chapter (1:5, 7, 12, 16, 27).
+- Christos in Paul, with or without the article (Phil 1:15, 17, 18, 27) "Christ": the article comes and goes in one passage with no change of sense; "the Christ" stays for the title in John and 1 John. Christos Iesous "Christ Jesus", the order kept as the Greek has it.
+- episkopos (Phil 1:1) "overseer"; diakonos stays "servant" (John 2), beside doulos "slave"; hoi hagioi "the holy ones", as in Jude.
+- mneia (Phil 1:3) "remembrance".
+- deesis (Phil 1:4, 19) "petition", kept distinct from proseuchomai "pray" (4:6 has both nouns).
+- koinonia (Phil 1:5) stays "fellowship"; synkoinonos (1:7) "sharer with", beside koinos "shared".
+- pepoitha, the perfect of peitho (Phil 1:6, 14, 25) "be confident".
+- enarchomai (Phil 1:6) "begin"; epiteleo "bring to completion", keeping the echo with teleioo "make complete".
+- phroneo (Phil 1:7) "think" (touto phronein hyper "think this about").
+- desmoi (Phil 1:7, 13, 14, 17) "bonds", as in Jude; apologia "defense"; bebaiosis "confirmation".
+- martys (Phil 1:8) "witness". epipotheo "long for".
+- splanchna (Phil 1:8) "affection" where it is longing and not pity; "compassion" stays where it fits.
+- perisseuo (Phil 1:9, 26) "overflow"; "be left over" stays for food (John 6). perissoteros (1:14) "all the more", sharing its English with mallon.
+- epignosis (Phil 1:9) "knowledge" (it shares its English with gnosis); aisthesis "insight".
+- eilikrines (Phil 1:10) "sincere", kept distinct from hagnos "pure" (hagnos, the adverb, 1:17 "purely"); aproskopos "without stumbling".
+- epainos (Phil 1:11) "praise". pleroo with fruit (1:11) "fill"; "make full" stays for joy.
+- ta kat' eme (Phil 1:12) "my circumstances"; prokope (1:12, 25) "progress".
+- praitorion (Phil 1:13) "headquarters".
+- kerysso (Phil 1:15) "preach"; katangello (1:17, 18) "proclaim", kept distinct from apangello "announce" and anangello "declare".
+- phthonos (Phil 1:15) "envy"; eris "strife"; eritheia (1:17) "selfish ambition"; eudokia "goodwill".
+- keimai eis (Phil 1:16) "be set for". oiomai (1:17) "suppose", kept distinct from dokeo and phroneo "think". thlipsis "affliction".
+- ti gar (Phil 1:18) "What does it matter?"; prophasis "pretense".
+- epichoregia (Phil 1:19) "supply"; apokaradokia (1:20) "eager expectation"; megalyno "magnify"; kerdos (1:21) "gain".
+- haireomai (Phil 1:22) "choose" (it shares its English with eklegomai); gnorizo "make known" (it shares its English with exegeomai).
+- synechomai (Phil 1:23) "be pressed"; analyo "depart"; kreisson "better".
+- epimeno (Phil 1:24) "remain on"; parameno (1:25) "remain alongside", keeping the echo with meno "remain".
+- kauchema (Phil 1:26) "boast". parousia (1:26) stays "coming".
+- politeuomai (Phil 1:27) "live as citizens": the image of a city is kept (3:20).
+- steko (Phil 1:27) "stand firm", beside histemi "stand"; synathleo "contend together"; agon (1:30) "struggle", like epagonizomai "struggle for".
+- ptyromai (Phil 1:28) "be frightened", kept distinct from phobeomai "fear"; hoi antikeimenoi "the opponents"; endeixis "proof"; apoleia "destruction".
+- charizomai (Phil 1:29) "graciously give", keeping the echo with charis "grace"; pascho "suffer".
