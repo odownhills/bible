@@ -4868,3 +4868,16 @@ closed. Close calls go in the chapter's decision log instead.
 - tsarar et / le- (25:17, 18; 33:55) "be a foe to", beside tsar and tsorer "foe".
 - nekhel, nikkel le- (25:18) "trick", noun and verb, leaving "deceit" for mirmah and "schemes" for mezimmot.
 - Names: Shittim "Shittim"; Zimri "Zimri"; Salu "Salu"; Kozbi "Cozbi"; Tsur "Zur"; hashim'oni "the Simeonites"; hammidyanit "the Midianite woman", hammidyanim "the Midianites".
+
+## Settled in Numbers 26
+- le-X mishpachat ha-X-i (26:5-58) "of X, the family of the X-ites": the Hebrew singular (hachanokhi, hare'uveni) is an English plural, as haqqorchi "the Korahites"; a name with no le- (26:5, 23, 30-32) has no "of". The family names follow the Hebrew where it differs from the father's name: Shelanites (Shelah), Punites (Puvah), Shuphamites (Shephupham), Naamites (Naaman), Imnites (Imnah).
+- lifqudehem (26:18-47) "according to those of them who were registered"; pequde bene Yisra'el (26:51), pequde hallewi (26:57) "those of the sons of Israel / of the Levites who were registered"; pequde Mosheh we-X (26:63, 64) "those who were registered by Moses and X"; lefi pequdav (26:54) "according to those of it who were registered".
+- hitstsah al (26:9; Ps 60 title) "fight against", as nitstsah "fight" (Exod 2:13).
+- nes of people made an example (26:10) "warning": a thing set up to be seen (21:8), translated by its meaning, leaving "sign" for ot (16:38; 17:10).
+- al-yarden Yericho (26:3, 63; 31:12; 33:48, 50; 35:1; 36:13) "by the Jordan at Jericho", beside me'ever leyarden Yericho "across the Jordan from Jericho" (22:1).
+- holid (26:29, 58) "father" (verb), as yalad of a father (Prov 17:21).
+- nechlaq of the land (26:53, 55, 56) "be divided", chalaq as chilleq "divide" (Gen 49:7); benachalah "as an inheritance"; begoral "by lot"; al-pi haggoral "according to the lot".
+- larav tarbeh nachalato welame'at tam'it nachalato (26:54; 33:54) "For a large one you are to make its inheritance large, and for a small one you are to make its inheritance small": rav and me'at of a body of people "large", "small", so that the adjective and its verb are heard together; ben rav lim'at (26:56) "between large and small".
+- lishmot mattot avotam (26:55) "according to the names of their fathers' tribes", as at 1:16.
+- amar le- with words about the people addressed in the third person (26:65) "say of".
+- Names (26:5-59), as Numbers spells them: Nemuel (two men, 26:9, 12), Zephon, Ozni, Arod, Jashub, Iezer, Helek, Asriel, Shechem (a man; the pointing differs from the city's), Shemida, Hepher, Zelophehad, Mahlah, Noah (the daughter; not the name of Gen 5:29 in Hebrew, and English has one spelling), Hoglah, Tirzah, Shuthelah, Tahan, Eran, Ahiram, Shephupham, Hupham, Shuham. Already published and spelled the same: Enoch, Pallu, Hezron, Carmi, Jamin, Jachin, Zerah, Shaul, Haggi, Shuni, Eri, Areli, Shelah, Perez, Hamul, Tola, Puvah, Shimron, Sered, Elon, Jahleel, Machir, Gilead, Becher (another man), Bela, Ashbel, Ard, Naaman, Imnah, Ishvi, Beriah, Heber, Malchiel, Serah, Jahzeel, Guni, Jezer, Shillem, Milcah (another woman), Jochebed, Miriam.
