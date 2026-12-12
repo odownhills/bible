@@ -4766,3 +4766,26 @@ closed. Close calls go in the chapter's decision log instead.
 - gevul (20:16, 17, 23) "border"; of the land inside it (20:21; 21:22-23) "territory".
 - am kaved (20:20) "a great many people", kaved of number as at Gen 50:9; raq en-davar (20:19) "Only—it is nothing—".
 - Hor hahar (20:22-27; 21:4; 33:37-41) "Mount Hor"; alah / he'elah with it "go up", "bring up Mount Hor".
+
+## Settled in Numbers 21
+- hecherim of peoples and cities in war (21:2, 3) "devote to destruction", as hochoram (Exod 22:20); one bracketed note at 21:3 on the name Hormah. nadar neder (21:2) "make a vow", the cognate not shown.
+- qatsar nefesh (21:4; Judg 16:16) "grow impatient", as qatsar ruach (Job 21:4); baddarekh there "on the way" [alt at 21:4: because of the way] (decision log, call: close).
+- qeloqel (21:5; only here) "worthless": from qalal "be of little account" (Job 40:4).
+- nachash saraf (21:6; Deut 8:15) "fiery snake", saraf "burn" as listed; saraf by itself of the creature (21:8) "fiery snake", with "snake" supplied; hannachash, the collective (21:7) "the snakes". nashakh "bite".
+- nes (21:8, 9) "pole": a thing set up high to be seen (Isa 30:17), leaving "standard" for degel and "sign" for ot.
+- nechash nechoshet (21:9; 2 Kgs 18:4) "bronze snake", with one bracketed note at 21:9 on the sound.
+- derekh with the name of a place (21:1, 4, 33) "by the way of"; derekh ha'atarim (21:1) "by the way of Atharim" [alt: by the way of the scouts] (decision log, call: close).
+- me'ever Arnon (21:13) "across the Arnon"; the Arnon and the Jabbok take "the", like the Jordan.
+- sefer milchamot YHWH (21:14) "the Book of the Wars of Yahweh"; besufah there "in Suphah" [alt: in a storm] (decision log, call: close).
+- eshed (21:15; only here) "slope", for ashdot (Deut 3:17; Josh 12:3); shevet Ar "the site of Ar"; nish'an le- "lean on".
+- ali be'er (21:17) "Spring up, well!"; anah le- in a song (21:17) "answer", as at Exod 15:21.
+- mechoqeq of a thing (21:18) "ruler's staff" [alt at 21:18: by the lawgiver] (decision log, call: clear); mish'enet "staff" (it shares its English with matteh).
+- yeshimon with the article (21:20; 23:28) "the wasteland"; rosh happisgah "the top of Pisgah".
+- yarash with a land as its object (21:24, 35) "take possession of"; with a people as its object (21:32) "dispossess".
+- banot of a city (21:25, 32; 32:42) "daughter towns": the idiom for the towns that belong to a city, leaving "villages" for chatserim.
+- hammoshelim (21:27) "those who speak in proverbs", mashal "proverb" as listed.
+- ba'ale bamot Arnon (21:28) "the lords of the heights of the Arnon", bamot "heights" as at Job 9:8.
+- oy le- (21:29) "Woe to"; peletim (21:29) "fugitives", beside palit "one who had escaped"; shevit "captivity".
+- hesham with no object (21:30) "bring desolation", as hesham "make desolate" (Lev 26:31).
+- raggel with a place as its object (21:32) "spy on", as at Gen 42:30.
+- Names: Arad, Atharim, Oboth, Iye-Abarim, Zered, the Arnon, Waheb, Suphah, Ar, Beer, Mattanah, Nahaliel, Bamoth, Pisgah, Sihon, Jahaz, Heshbon, Chemosh, Dibon, Nophah, Medeba, Jazer, Bashan, Og, Edrei. Already published and spelled the same: Hormah (14:45), Mount Hor, the Jabbok, the Negev.
