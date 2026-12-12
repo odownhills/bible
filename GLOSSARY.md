@@ -4637,3 +4637,34 @@ closed. Close calls go in the chapter's decision log instead.
 - steko (Phil 1:27) "stand firm", beside histemi "stand"; synathleo "contend together"; agon (1:30) "struggle", like epagonizomai "struggle for".
 - ptyromai (Phil 1:28) "be frightened", kept distinct from phobeomai "fear"; hoi antikeimenoi "the opponents"; endeixis "proof"; apoleia "destruction".
 - charizomai (Phil 1:29) "graciously give", keeping the echo with charis "grace"; pascho "suffer".
+
+## Settled in Philippians 2
+- paraklesis (Phil 2:1) "encouragement", beside parakaleo "urge"; paramythion "consolation".
+- oiktirmoi (Phil 2:1) "compassion", set beside splanchna "affection" (1:8); it shares its English with splanchna of pity (1 Jn 3:17).
+- sympsychos (Phil 2:2) "joined in soul"; isopsychos (2:20) "of like soul", keeping the echo with psyche "soul" (1:27); eupsycheo (2:19) "be cheered".
+- kenodoxia (Phil 2:3) "empty glory"; kenoo (2:7) "empty", keeping the echo; eis kenon (2:16) "for nothing".
+- tapeinophrosyne (Phil 2:3) "humility"; tapeinoo (2:8) "humble" (verb), keeping the echo.
+- hegeomai (Phil 2:3, 6, 25) "regard", kept distinct from phroneo and dokeo "think" and oiomai "suppose".
+- hyperecho (Phil 2:3) "surpass".
+- skopeo (Phil 2:4) "look at".
+- hyparcho (Phil 2:6) "exist", kept distinct from einai "be" and ginomai "come to be".
+- morphe (Phil 2:6, 7) "form" (it shares its English with eidos); homoioma (2:7) "likeness", like homoios "like"; schema (2:8) "appearance". Keep the three distinct.
+- harpagmos (Phil 2:6) "something to be seized", like harpazo "seize".
+- hypekoos (Phil 2:8) "obedient"; hypakouo (2:12) "obey". mechri thanatou (2:8, 30) "to the point of death".
+- stauros (Phil 2:8) "cross".
+- hyperypsoo (Phil 2:9) "lift up on high", keeping hypsoo "lift up".
+- dio (Phil 2:9) "Therefore"; hoste opening a sentence (2:12) "So then"; dia touto stays "for this reason".
+- exomologeomai (Phil 2:11) "confess" (it shares its English with homologeo). kampto (2:10) "bend".
+- parousia set against apousia "absence" (Phil 2:12) "presence"; "coming" stays elsewhere (1:26).
+- katergazomai (Phil 2:12) "work out"; energeo (2:13) "work" (ho energon en "the one who works in"), keeping the echo with ergon "work".
+- gongysmos (Phil 2:14) "grumbling" (plural "grumblings", as in Num 14:27); dialogismos "argument".
+- amemptos (Phil 2:15) "blameless"; akeraios "innocent", kept distinct from hagnos "pure" and eilikrines "sincere"; phoster "light" (it shares its English with phos).
+- epecho with an accusative (Phil 2:16) "hold fast to". trecho "run".
+- spendomai (Phil 2:17) "be poured out as a drink offering", as nesek in Exod 29:40; thysia "sacrifice"; leitourgia (2:17, 30) "service"; leitourgos (2:25) "servant" (it shares its English with diakonos). synchairo "rejoice with".
+- merimnao (Phil 2:20) "care about"; the same verb stands at 4:6.
+- dokime (Phil 2:22) "tested worth", keeping the echo with dokimazo "test"; douleuo "serve as a slave", like doulos "slave".
+- synergos (Phil 2:25) "fellow worker"; systratiotes "fellow soldier"; chreia "need".
+- apostolos of someone sent by a church (Phil 2:25) "messenger"; "apostle" stays for those sent by Christ.
+- lype (Phil 2:27) "grief"; alypos (2:28, comparative) "less grieved". ademoneo (2:26) "be distressed".
+- prosdechomai of a person arriving (Phil 2:29) "welcome" (it shares its English with dechomai); "look forward to" stays for Jude 21. entimos "in honor", like time "honor".
+- hysterema (Phil 2:30) "what is lacking", beside hystereo "run short"; anapleroo "fill up".
