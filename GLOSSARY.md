@@ -4935,3 +4935,19 @@ closed. Close calls go in the chapter's decision log instead.
 - nedareha aleha, asher aleha of vows and bonds (30:6, 8, 14) "on her" ("due from me" stays at Prov 7:14).
 - hayo tihyeh le'ish (30:6) "does come to have a husband", as hayetah le'ish (Lev 21:3).
 - beyom shom'o (30:5, 7, 12, 14) "on the day he hears"; miyyom el-yom (30:14) "from one day to the next".
+
+## Settled in Numbers 31
+- chaluts, hechalets (31:3, 5; 32:17-32; Deut 3:18; Josh 4:13) "equipped", "be equipped", kept apart from chamushim "armed" (Exod 13:18): chalutse tsava "equipped for the army".
+- nimsar (31:5) "be provided"; limsor ma'al be- (31:16) "bring to act unfaithfully against": the verb stands only in these two verses, and the echo is not shown.
+- tsava al (31:7, 42; Isa 29:7; Zech 14:12) "wage war against", leaving "make war" for asah milchamah and "fight" for nilcham; tseva hammilchamah (31:14) "service in the war", tsava "service" as at Job 7:1; latsava with "send" or "go out" (31:4, 6, 27, 28) "to the army"; hayyotse'im batsava (31:36) "those who went out with the army", as yotse tsava (1:3).
+- naqam niqmat X me'et (31:2) "take the vengeance of X on"; natan niqmat YHWH be- (31:3; Ezek 25:14, 17) "put the vengeance of Yahweh on".
+- malqoach (31:11, 12, 26, 27, 32; Isa 49:24, 25) "what was taken", heard with laqach "take", leaving "spoil" for shalal, "plunder" for baz and "prey" for ad and teref; malqoach hashevi (31:26) "what was taken captive"; shevi of people and animals together (31:12, 19) "captives".
+- mekhes (31:28, 37-41; only in this chapter) "levy": herim mekhes laYHWH "raise a levy for Yahweh"; mekhes terumat YHWH (31:41) "the levy, Yahweh's contribution".
+- achuz (31:30, 47) "seized", achaz as listed: echad achuz min hachamishshim "one seized out of every fifty"; echad nefesh mechamesh hamme'ot (31:28) "one life out of every five hundred", nefesh of people and animals together.
+- pequde hechayil, happequdim asher le- (31:14, 48) "those appointed over", paqad "appoint" as at 3:10; nifqad (31:49; 1 Sam 20:18; 25:7) "be missing".
+- tofse hammilchamah (31:27; only here) "those who handled the battle", tafas "handle" as at Gen 4:21; anshe hammilchamah (31:28, 49) "the men of war", as ish milchamah (Exod 15:3); anshe hatstsava (31:21, 53) "the men of the army"; am hatstsava (31:32) "the people of the army".
+- yada mishkav zakhar (31:18, 35; Judg 21:11, 12) "know lying with a male"; yoda'at ish lemishkav zakhar (31:17) "has been intimate with a man by lying with a male", yada as Obay decided at Gen 4:1.
+- tson in Numbers 31 (31:28-43) "sheep", of the animals counted, as at 22:40 and Job 1:3.
+- he'evir ba'esh, he'evir bammayim (31:23) "pass through the fire", "pass through water", as the Leviticus 18 line planned; asher yavo va'esh "that can go into the fire".
+- ets'adah (31:50; 2 Sam 1:10) "armlet"; agil (31:50; Ezek 16:12) "earring", leaving "ring" for nezem; bedil "tin"; oferet "lead"; keli ma'aseh (31:51) "worked article"; ma'aseh izzim (31:20) "everything made of goats' hair"; chatsotserot hatteru'ah (31:6; 2 Chr 13:12) "the trumpets for the blast".
+- Names: Ewi "Evi"; Reqem "Rekem"; Reva "Reba". Already published and spelled the same: Zur (25:15), Hur (Exod 17:10, another man), Phinehas, Eleazar, Balaam the son of Beor.
