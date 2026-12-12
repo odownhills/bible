@@ -4694,3 +4694,30 @@ closed. Close calls go in the chapter's decision log instead.
 - telos (Phil 3:19) "end"; koilia "belly" ("womb" stays for John 3:4); aischyne "shame".
 - politeuma (Phil 3:20) "citizenship", like politeuomai "live as citizens"; apekdechomai "eagerly await", kept distinct from ekdechomai "wait for".
 - tapeinosis (Phil 3:21) "humble state", like tapeinoo "humble"; energeia "working", like energeo "work"; hypotasso "subject" (verb).
+
+## Settled in Philippians 4
+- stephanos (Phil 4:1) "crown"; epipothetos "longed for", like epipotheo "long for".
+- gnesios (Phil 4:3) "genuine", kept distinct from alethes and alethinos "true"; syzygos "yoke partner": the yoke is kept, beside the other "together" words of the verse.
+- syllambanomai with a dative (Phil 4:3) "help"; biblos zoes "the book of life".
+- epieikes (Phil 4:5) "gentleness".
+- merimnao where it is forbidden (Phil 4:6) "be anxious": "care about nothing" would say the opposite in English; "care about" stays for 2:20.
+- proseuche (Phil 4:6) "prayer", like proseuchomai "pray"; eucharistia "thanksgiving", like eucharisteo "give thanks".
+- nous (Phil 4:7) "mind", kept distinct from dianoia "understanding"; noema (plural) "minds", keeping the echo with nous.
+- phroureo (Phil 4:7) "stand guard over": a soldier's word, kept distinct from phylasso "guard" and tereo "keep".
+- semnos (Phil 4:8) "worthy of respect", leaving "honor" for time; prosphiles "lovable"; euphemos "well spoken of"; arete "excellence".
+- logizomai with things as its object (Phil 4:8) "take account of", keeping "count" (3:13).
+- paralambano of teaching handed on (Phil 4:9) "receive"; "take in" stays for a person (John 1:11).
+- anathallo (Phil 4:10) "bloom again": the image is kept; akaireomai "have no opportunity".
+- hysteresis (Phil 4:11) "lack", beside hystereo "run short" and hysterema "what is lacking"; autarkes "content".
+- myeo (Phil 4:12) "initiate" (the verb behind mysterion "mystery").
+- ischyo (Phil 4:13) "have strength", like ischyros "strong"; endynamoo "give power to", like dynamis "power".
+- plen opening a sentence that turns back (Phil 4:14) "Still"; "Only" stays where it limits (3:16).
+- synkoinoneo (Phil 4:14) "share with"; koinoneo (4:15) "share", like synkoinonos "sharer with".
+- logos in a money sense (Phil 4:15, 17) "account"; dosis "giving"; lempsis "receiving", like lambano "receive".
+- kai hapax kai dis (Phil 4:16) "both once and twice", left as the Greek puts it (it stands again at 1 Thess 2:18).
+- epizeteo (Phil 4:17) "seek after", beside zeteo "seek"; doma "gift" (it shares its English with dorea); pleonazo "increase", kept distinct from perisseuo "overflow" and auxano "grow".
+- apecho (Phil 4:18) "have in full"; dechomai of a thing "accept" and dektos "acceptable", keeping their echo ("welcome" stays for a person); euarestos "well-pleasing", like arestos "pleasing".
+- osme euodias (Phil 4:18) "a soothing aroma", the published wording of Gen 8:21 and Exod 29:18, whose Greek phrase this is.
+- ploutos (Phil 4:19) "riches".
+- eis tous aionas ton aionon (Phil 4:20) "forever and ever"; "forever" stays for eis ton aiona and "for all time" for Jude 25.
+- aspazomai (Phil 4:21) "greet". Kaisar (4:22) "Caesar".
