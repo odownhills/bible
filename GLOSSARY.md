@@ -4881,3 +4881,21 @@ closed. Close calls go in the chapter's decision log instead.
 - lishmot mattot avotam (26:55) "according to the names of their fathers' tribes", as at 1:16.
 - amar le- with words about the people addressed in the third person (26:65) "say of".
 - Names (26:5-59), as Numbers spells them: Nemuel (two men, 26:9, 12), Zephon, Ozni, Arod, Jashub, Iezer, Helek, Asriel, Shechem (a man; the pointing differs from the city's), Shemida, Hepher, Zelophehad, Mahlah, Noah (the daughter; not the name of Gen 5:29 in Hebrew, and English has one spelling), Hoglah, Tirzah, Shuthelah, Tahan, Eran, Ahiram, Shephupham, Hupham, Shuham. Already published and spelled the same: Enoch, Pallu, Hezron, Carmi, Jamin, Jachin, Zerah, Shaul, Haggi, Shuni, Eri, Areli, Shelah, Perez, Hamul, Tola, Puvah, Shimron, Sered, Elon, Jahleel, Machir, Gilead, Becher (another man), Bela, Ashbel, Ard, Naaman, Imnah, Ishvi, Beriah, Heber, Malchiel, Serah, Jahzeel, Guni, Jezer, Shillem, Milcah (another woman), Jochebed, Miriam.
+
+## Settled in Numbers 27
+- ish asher ruach bo (27:18) "a man in whom there is spirit" [alt: a man in whom the spirit is] (decision log, call: close); ruach lowercase and with no "the", as the Hebrew has it.
+- he'evir nachalah le- (27:7, 8) "pass an inheritance on to": avar "pass" is heard, and "pass over" stays for pasach; natan nachalah le- (27:9-11) "give an inheritance to".
+- achuzzat nachalah (27:7) "a holding of inheritance", achuzzah "holding" and nachalah "inheritance" as listed.
+- chuqqat mishpat (27:11; 35:29) "a statute of judgment".
+- she'ero haqqarov elav mimmishpachto (27:11) "his kin who is nearest to him from his family": qarov with the article, of one out of a family, is the nearest.
+- hiqriv mishpat lifne (27:5) "bring a case near before": mishpat "case" as at Job 13:18, hiqriv "bring near" heard with qarav "come near" (27:1).
+- hanno'adim al YHWH (27:3) "that met together against Yahweh", no'ad "meet" as listed; betokh / mittokh in 27:3, 4, 7 "among", "from among".
+- har ha'avarim hazzeh (27:12; Deut 32:49) "this mountain of the Abarim", Abarim as in Iye-Abarim (21:11); hare ha'avarim (33:47, 48) can be "the mountains of the Abarim".
+- me merivat Qadesh (27:14; Deut 32:51) "the waters of Meribah of Kadesh"; merivat ha'edah (27:14) "the quarreling of the community", merivah as at Gen 13:8.
+- ka'asher giving the reason (27:14) "because": it shares its English with al asher (20:24).
+- paqad ish al (27:16) "appoint a man over", paqad "appoint" as at 3:10.
+- yatsa lifne, bo lifne, hotsi, hevi of a leader (27:17) "go out before", "come in before", "bring out", "bring in"; katson asher en lahem ro'eh (27:17; 1 Kgs 22:17) "like a flock that has no shepherd".
+- samakh yad al of Joshua (27:18, 23; Deut 34:9) "lay one's hand on": "your hand" singular (27:18) and "his hands" plural (27:23), as written.
+- tsiwwah with Joshua as its object and no words given (27:19, 23; Deut 3:28; 31:14, 23) "command": the charge given to him, tsiwwah kept as "command".
+- hod (27:20) "majesty": natan mehod al "put some of one's majesty on", min "some of" as at Gen 8:20.
+- sha'al le- bemishpat ha'urim (27:21) "ask for (someone) by the judgment of the Urim"; al-piv (27:21) "at his command", as al-pi.
