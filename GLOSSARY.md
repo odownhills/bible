@@ -4744,3 +4744,14 @@ closed. Close calls go in the chapter's decision log instead.
 - miqdesho (18:29; the form only here) "its holy part".
 - tevu'at goren, tevu'at yeqev (18:30) "the produce of the threshing floor", "the produce of the winepress", beside mele'ah "full yield" (18:27); sakhar (18:31) "wages".
 - nasa chet (18:22, 32) "bear sin", beside nasa avon "bear guilt" (18:1, 23); lo yinchalu nachalah (18:23, 24) "they will inherit no inheritance", the cognate object shown.
+
+## Settled in Numbers 19
+- chuqqat hattorah (19:2; 31:21) "the statute of the law".
+- parah adummah (19:2) "a red cow": parah "cow" as listed, leaving "heifer" for eglah; asher lo-alah aleha ol "on which no yoke has come".
+- me niddah, me hanniddah (19:9, 13, 20, 21; 31:23) "water of impurity", "the water of impurity", niddah "impurity" as listed [alt at 19:9: water of sprinkling] (decision log, call: clear), the bracket not repeated.
+- asaf of the ashes (19:9, 10) "gather": it shares its English with agar.
+- met (19:11, 13, 16, 18) "dead body"; nefesh adam beside it (19:11, 13) "human being", as at 9:6; chalal cherev (19:16) "one slain by the sword"; etsem adam "a human bone".
+- tsamid patil (19:15; only here) "a lid fastened with a cord": tsamid is "bracelet" elsewhere, patil "cord" as listed.
+- afar of the burned cow (19:17) "dust", kept apart from efer "ashes" (19:9, 10); serefat happarah, serefat hachattat (19:6, 17) "the burning of the cow", "the burning of the sin offering", serefah as at Lev 10:6.
+- keli in Numbers 19: "vessel" of a container (19:15, 17), "articles" of what is in the tent (19:18).
+- od tum'ato vo (19:13) "his uncleanness is still in him".
