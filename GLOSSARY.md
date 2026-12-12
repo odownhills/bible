@@ -4922,3 +4922,16 @@ closed. Close calls go in the chapter's decision log instead.
 - se'ir izzim echad chattat (29:5, 11, 16, 19, 25) "one male goat for a sin offering", the same English as with lechattat (28:15), beside se'ir chattat echad (29:22, 28, 31, 34, 38) "one goat for a sin offering".
 - levad min (29:39) "apart from", kept apart from milvad "besides" and al "in addition to"; bemo'adekhem (29:39) "at your set times", mo'ed as at 28:2; nedavah beside neder (29:39) "freewill offering".
 - chagag chag laYHWH (29:12) "hold a festival to Yahweh"; atseret tihyeh lakhem (29:35) "you are to have an assembly".
+
+## Settled in Numbers 30
+- issar (30:2-14) "bond": asar issar al-nefesh "bind a bond on oneself", nefesh as "oneself" as in innah et-nefesh; issar nafshah (30:12) "the bond on herself"; shevu'at issar (30:13) "oath of a bond", as shevu'at ha'alah (5:21).
+- hechel davar (30:2) "desecrate one's word": the causing form of chillel "desecrate", the picture kept ("break his word" is the meaning).
+- heni with a person as its object (30:5, 8, 11) "forbid"; with the heart as its object (32:7, 9) it is left for that chapter.
+- hefer of a vow (30:8, 12, 13, 15) "annul"; hafer yafer in a condition "does annul", hacharesh yacharish (30:14) "does keep silent".
+- qum of a vow or bond (30:4-12) "stand"; qum al (30:9) "stand on"; heqim of a vow (30:13, 14) "establish", as heqim et-hashevu'ah (Gen 26:3).
+- hecherish le- (30:4, 7, 11, 14) "keep silent toward".
+- mivta sefatayim (30:6, 8; only here) "the rash utterance of the lips": the noun of bitte "speak rashly" (Lev 5:4).
+- motsa sefatayim (30:12) "what has come out of the lips", heard with hayyotse mippiv (30:2) "all that comes out of his mouth".
+- nedareha aleha, asher aleha of vows and bonds (30:6, 8, 14) "on her" ("due from me" stays at Prov 7:14).
+- hayo tihyeh le'ish (30:6) "does come to have a husband", as hayetah le'ish (Lev 21:3).
+- beyom shom'o (30:5, 7, 12, 14) "on the day he hears"; miyyom el-yom (30:14) "from one day to the next".
