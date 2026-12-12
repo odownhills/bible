@@ -4813,3 +4813,23 @@ closed. Close calls go in the chapter's decision log instead.
 - baqar watson of animals sacrificed (22:40) "cattle and sheep", tson of the animals themselves as at Job 1:3.
 - qetseh ha'am (22:41; 23:13) "the edge of the people".
 - Names: Balaq "Balak"; Tsippor "Zippor"; Petor "Pethor"; Yericho "Jericho"; Qiryat Chutsot "Kiriath-Huzoth"; Bamot Ba'al "Bamoth-Baal", Bamoth as at 21:19. Already published and spelled the same: Balaam (Jude 11), Beor (Gen 36:32), Midian, Moab.
+
+## Settled in Numbers 23
+- niqrah of God and Balaam (23:3, 4, 15, 16) "meet": niqrah liqrat "come to meet"; with no object (23:15) "be met".
+- shefi (23:3; only here in the singular) "a bare height": the plural is the bare heights of Jer 3:2 and 14:6.
+- he'elah par wa'ayil bammizbeach (23:2, 4, 14, 30) "offer up a bull and a ram on each altar": "the altar" is each of the seven.
+- nasa meshalo of Balaam (23:7, 18; 24:3, 15, 20, 21, 23) "take up one's proverb": mashal "proverb", as at Job 13:12; "discourse" stays at Job 27:1 and 29:1.
+- harere qedem (23:7) "the mountains of the east".
+- za'am beside arar and qavav (23:7, 8) "be indignant with", as at Prov 24:24, where it stands beside qavav.
+- shur beside ra'ah (23:9; 24:17) "catch sight of", as at Job 7:8.
+- hitchashev (23:9; only here) "count oneself", beside chashav "count".
+- rova (23:10; 2 Kgs 6:25) "a fourth".
+- sedeh tsofim (23:14) "the field of the watchmen": the words are translated, not left as a name.
+- ha'azin ad (23:18) "give ear to", ozen "ear" kept.
+- hitnachem of God (23:19) "change one's mind", as nicham at Exod 32:12, 14; heqim of a word spoken (23:19) "make stand", beside qum "stand" (Prov 19:21).
+- barekh laqachti (23:20) "I have received a command to bless", with "a command" supplied; heshiv of a blessing "turn back", as at Job 9:12.
+- teru'at melekh (23:21) "the shout of a king".
+- keto'afot re'em lo (23:22; 24:8) "he has horns like those of a wild ox": to'afot is the peaks of the mountains at Ps 95:4, and what stands high on the wild ox is its horns (Deut 33:17; Ps 22:21).
+- nachash, the noun (23:23; 24:1) "omen", kept apart from qesem "divination"; ka'et (23:23) "now".
+- ari (23:24; 24:9) "lion", as aryeh; hitnasse "lift oneself up".
+- rosh happe'or (23:28) "the top of Peor", as rosh happisgah.
