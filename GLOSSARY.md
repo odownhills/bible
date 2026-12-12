@@ -5000,3 +5000,16 @@ closed. Close calls go in the chapter's decision log instead.
 - chatsi hammatteh (34:13, 15) "the half tribe"; laqach nachalah (34:14, 15) "receive one's inheritance", as at Job 27:13.
 - nasi echad nasi echad mimmatteh (34:18) "one chieftain from each tribe".
 - Names: Akrabbim, Hazar-Addar, Azmon, Zedad, Ziphron, Hazar-Enan (Enan as at 1:15), Shepham, Riblah, Ain, Chinnereth; Shemuel (34:20; the Hebrew name of Samuel; Obay can switch it), Elidad, Chislon, Bukki, Jogli, Hanniel, Ephod (the man; the same word as the garment), Shiphtan, Parnach, Paltiel, Azzan, Ahihud, Shelomi, Pedahel. Already published and spelled the same: Zin, Kadesh-Barnea, Mount Hor, Hamath, Ammihud (1:10), Kemuel (Gen 22:21), Elizaphan (3:30), Caleb, Jephunneh, Eleazar, Joshua the son of Nun.
+
+## Settled in Numbers 35
+- miqlat (35:6-32) "refuge": are miqlat "cities of refuge", ir miqlato "his city of refuge"; it shares its English with manos and machseh.
+- rotseach in Numbers 35 (35:6-31) by sense: "killer" of anyone who has killed a person (35:6, 11, 12, 25-28, 30, 31: the one who killed by mistake is called by the same word, and 35:31 has to add "who is guilty"), and "murderer" in the verdict rotseach hu and what follows it (35:16-19, 21), with one bracketed note at 35:16; ratsach, the verb, of the redeemer's act and of the execution (35:27, 30) "kill", the sense that the Deut 5:17 line gives as its alt.
+- go'el haddam (35:19-27) "the redeemer of blood", go'el "redeemer" as at Job 19:25; go'el alone (35:12) "the redeemer".
+- hakkohen haggadol (35:25, 28) "the high priest": the title in plain English (gadol is "great"; Lev 21:10 keeps "the priest who is greater than his brothers"); shemen haqqodesh (35:25) "the holy oil", like sheqel haqqodesh; asher mashach oto with no subject named "who was anointed", as at Lev 16:32.
+- hiqrah with cities as its object (35:11) "select" ("make it happen before" stays at Gen 24:12).
+- makkeh nefesh bishgagah (35:11, 15) "one who takes a life by mistake", hikkah nefesh as at Lev 24:17 and shegagah as at Lev 4:2; hikkah with wayyamot after it (35:16-21) "strike ... so that he died", as at Exod 21:12; hammakkeh (35:21, 24) "the one who struck".
+- tsediyyah (35:20, 22) "lying in wait", as tsadah (Exod 21:13); evah (35:21, 22) "enmity"; befeta (35:22) "in an instant", as at Prov 6:15; paga be- of the redeemer (35:19, 21) "come upon".
+- keli of what a man is struck with (35:16, 18, 22) "object"; even yad, keli ets-yad (35:17, 18) "a stone in the hand", "a wooden object in the hand"; asher yamut bah "by which a person can die".
+- hechenif with the land as its object (35:33) "pollute", kept apart from timme "make unclean" (35:34); its tie to chanef "godless" is not shown.
+- rasha lamut (35:31) "guilty and is to die": rasha in a court "guilty".
+- me'ever layyarden said in the plains of Moab of the east bank (35:14) "on this side of the Jordan", as at 32:19.
