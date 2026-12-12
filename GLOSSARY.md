@@ -4729,3 +4729,18 @@ closed. Close calls go in the chapter's decision log instead.
 - heshiv of a thing to its place (17:10) "put back"; lemishmeret le'ot "to be kept as a sign", as at Exod 16:34 and Num 16:38.
 - hotsi perach, hetsits tsits, gamal sheqedim (17:8) "put out flowers", "produce blossoms", "bear ripe almonds": perach "flower" and tsits "blossom" as in Exodus 25; gamal of a plant (Isa 18:5) "bear ripe".
 - tamam with le- and an infinitive (17:13; Deut 2:16) "come to an end, ...ing", tamam of people as at 14:33, 35 [alt at 17:13: Is there no end to our breathing our last?] (decision log, call: close).
+
+## Settled in Numbers 18
+- mishmeret terumotay (18:8) "the charge of my contributions" [alt: what is kept of my contributions] (decision log, call: close); mishmeret stays "charge" all through 18:3-8.
+- beqodesh haqqodashim of eating (18:10) "as a most holy thing" [alt: in the most holy place] (decision log, call: ask); miqqodesh haqqodashim (18:9) "from the most holy things".
+- choq-olam of what the priests receive (18:8, 11, 19) "an everlasting due", as published at Exod 29:28 (Lev 7:34 was published as "an everlasting allotment"; the two glossary lines disagree, for Obay).
+- chelev of produce (18:12, 29, 30, 32) "the best": the idiom is translated by its meaning; "fat" stays of an animal (18:17) and in chelev ha'arets "the fat of the land" (Gen 45:18).
+- yitshar (18:12) "fresh oil", leaving "oil" for shemen; tirosh beside it "new wine", leaving "wine" for yayin.
+- avodat mattanah (18:7) "a service that is a gift", like mattat shaqer "a gift that is a lie" (Prov 25:14); mattanah (18:6, 7, 29) and mattan (18:11) "gift".
+- peduyav (18:16; Num 3:46-51) "those of them that are to be ransomed", padah "ransom" as at Exod 13:13.
+- berit melach olam (18:19) "an everlasting covenant of salt"; berit melach (2 Chr 13:5) "a covenant of salt".
+- chelef (18:21, 31; only here) "in return for", leaving "exchange" for temurah.
+- ma'aser min hamma'aser (18:26) "a tenth of the tenth", ma'aser "tenth" as at Lev 27:30-32; ma'serotekhem (18:28) "your tenths".
+- miqdesho (18:29; the form only here) "its holy part".
+- tevu'at goren, tevu'at yeqev (18:30) "the produce of the threshing floor", "the produce of the winepress", beside mele'ah "full yield" (18:27); sakhar (18:31) "wages".
+- nasa chet (18:22, 32) "bear sin", beside nasa avon "bear guilt" (18:1, 23); lo yinchalu nachalah (18:23, 24) "they will inherit no inheritance", the cognate object shown.
