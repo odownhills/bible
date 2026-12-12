@@ -5021,3 +5021,23 @@ closed. Close calls go in the chapter's decision log instead.
 - im with the Jubilee (36:4) "when": the Jubilee is commanded and certain (Lev 25:10), so "if" would be misheard.
 - dod (36:11) "uncle": bene dodehen "the sons of their uncles".
 - goral nachalatenu (36:3) "the lot of our inheritance"; adoni said to Moses (36:2) "my lord", lowercase.
+
+## Settled in Deuteronomy 1
+- ha'aravah with the article (1:1, 7) "the plain", as in arvot Mo'av (Num 22:1), not written as a name; mul (1:1) "in front of"; shefelah (1:7) "the lowland"; chof hayyam (1:7) "the coast of the sea".
+- Names (1:1, 4, 7, 28, 40): Suf "Suph"; Tofel "Tophel"; Lavan "Laban" (the place, spelled as the man is); Di Zahav "Di-Zahab"; Ashtarot "Ashtaroth"; Levanon "Lebanon"; anaqim "the Anakim": bene anaqim (1:28; 9:2) "the sons of the Anakim", beside bene Anaq "the sons of Anak" (Num 13:33); yam suf (1:40) "the Sea of Rushes" (Exod 13:18; Num 14:25; 21:4).
+- ho'il with an infinitive, of Moses (1:5) "undertake to"; be'er (1:5; 27:8; Hab 2:2) "make clear".
+- rav lakhem with an infinitive (1:6; 2:3) "you have ... long enough": rav "enough" as listed.
+- natan lifne of the land (1:8, 21; 2:31) "set before", as at Gen 18:8, the perfect put in the English perfect.
+- torach (1:12; Isa 1:14) "load", beside hitriach "load" (Job 37:11), with massa "burden" and riv "strife" beside it.
+- yedu'im (1:13, 15) "known" [alt at 1:13: experienced] (decision log, call: close), the bracket not repeated at 1:15; leshivtekhem (1:13, 15) "for your tribes"; sim berosh (1:13) "set as heads".
+- shama ben (1:16) "hear between", with nothing supplied; shafat tsedeq (1:16) "judge with righteousness".
+- nora (1:19; 7:21; 8:15; 10:17) "fearsome", beside yare "fear".
+- al-tira we'al-techat (1:21; 31:8; Josh 8:1) "Do not be afraid and do not be frightened": the niphal of chatat "be frightened", as at Job 39:22, leaving "be dismayed" for nivhal.
+- ragan, the niphal (1:27; Ps 106:25) "mutter", leaving "grumble" for lun (Num 14:2).
+- hishmid of people (1:27; 2:12, 21-23) "destroy": it shares its English with ibbed ("demolish" stays of high places, Num 33:52).
+- hemes levav (1:28) "make the heart melt"; betsurot bashamayim (1:28; 9:1) "fortified up to the sky"; gedolot of cities "large", as at Num 13:28.
+- arats with no object (1:29; 7:21; 20:3; 31:6) "be in terror", beside arats "terrorize" (Job 13:25).
+- he'emin be- (1:32) "believe in", leaving "trust" for batach.
+- darakh be- (1:36; 11:24; Josh 14:9) "tread on".
+- hit'annaf be- (1:37; 4:21; 9:8, 20) "be angry with": it shares its English with charah.
+- hehin (1:41; only here) "think it easy" [alt: make ready] (decision log, call: close).
