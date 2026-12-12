@@ -4854,3 +4854,17 @@ closed. Close calls go in the chapter's decision log instead.
 - etan of a place to live (24:21) "enduring": what lasts and does not fail, as the Job 12 line says; moshav "the place where you live"; qen "nest", with one bracketed note at 24:21 on its sound.
 - Qayin of the Kenite people (24:22; Judg 4:11) "Kain", the name as English has it for the tribe, beside "the Kenites" (Gen 15:19); it is the Hebrew name of Cain (Gen 4:1), and Obay can switch it. hayah leva'er (24:22; Isa 5:5; 6:13) "be for burning".
 - tsim (24:24; Dan 11:30) "ships", sharing its English with oniyyah; miyyad Kittim "from the coast of the Kittim": yad of the side of a land or water.
+
+## Settled in Numbers 25
+- nitsmad le- (25:3, 5; Ps 106:28) "join oneself to"; Ba'al Pe'or "Baal of Peor", Peor as at 23:28; al-devar Pe'or (25:18; 31:16) "over the matter of Peor".
+- hoqia (25:4; 2 Sam 21:6, 9, 13) "hang up": the manner of the death is not certain (the simple form is a joint wrenched, Gen 32:25), but in both places the dead are left in the open for Yahweh; neged hashemesh (25:4; 2 Sam 12:12) "before the sun".
+- charon af (25:4; 32:14) "burning anger", the same English as chori af (Exod 11:8); shuv min of it "turn back from".
+- romach (25:7) "spear"; daqar (25:8; Zech 12:10) "pierce".
+- qubbah (25:8; only here) "tent chamber", kept apart from ohel "tent"; qovah (25:8) "belly", sharing its English with beten.
+- heshiv chemah me'al (25:11) "turn wrath back from"; qinne et-qin'ati "be jealous with my jealousy", the cognate shown; qinne le- (25:13) "be jealous for", as at 11:29.
+- berit shalom (25:12; Isa 54:10; Ezek 34:25; 37:26) "covenant of peace": beriti shalom "my covenant of peace"; berit kehunnat olam (25:13) "a covenant of everlasting priesthood".
+- tachat asher (25:13) "because".
+- nesi vet-av with no article (25:14) "a chieftain of a father's house"; rosh ummot bet-av (25:15) "the head of the tribes of a father's house", ummah "tribe" as at Gen 25:16.
+- tsarar et / le- (25:17, 18; 33:55) "be a foe to", beside tsar and tsorer "foe".
+- nekhel, nikkel le- (25:18) "trick", noun and verb, leaving "deceit" for mirmah and "schemes" for mezimmot.
+- Names: Shittim "Shittim"; Zimri "Zimri"; Salu "Salu"; Kozbi "Cozbi"; Tsur "Zur"; hashim'oni "the Simeonites"; hammidyanit "the Midianite woman", hammidyanim "the Midianites".
