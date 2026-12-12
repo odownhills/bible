@@ -4721,3 +4721,11 @@ closed. Close calls go in the chapter's decision log instead.
 - ploutos (Phil 4:19) "riches".
 - eis tous aionas ton aionon (Phil 4:20) "forever and ever"; "forever" stays for eis ton aiona and "for all time" for Jude 25.
 - aspazomai (Phil 4:21) "greet". Kaisar (4:22) "Caesar".
+
+## Settled in Numbers 17
+- matteh of the twelve rods (17:2-10) "staff", as listed, with one bracketed note at 17:2 that the word is also "tribe" (1:4 onward); matteh Levi (17:3) "the staff of Levi".
+- hishshikh me'al (17:5) "make subside from": the hiphil of shakhakh, the verb of the waters at Gen 8:1.
+- bene-meri (17:10) "the defiant": meri "defiance" as at Job 23:2, "sons of" translated by its meaning.
+- heshiv of a thing to its place (17:10) "put back"; lemishmeret le'ot "to be kept as a sign", as at Exod 16:34 and Num 16:38.
+- hotsi perach, hetsits tsits, gamal sheqedim (17:8) "put out flowers", "produce blossoms", "bear ripe almonds": perach "flower" and tsits "blossom" as in Exodus 25; gamal of a plant (Isa 18:5) "bear ripe".
+- tamam with le- and an infinitive (17:13; Deut 2:16) "come to an end, ...ing", tamam of people as at 14:33, 35 [alt at 17:13: Is there no end to our breathing our last?] (decision log, call: close).
