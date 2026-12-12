@@ -4833,3 +4833,24 @@ closed. Close calls go in the chapter's decision log instead.
 - nachash, the noun (23:23; 24:1) "omen", kept apart from qesem "divination"; ka'et (23:23) "now".
 - ari (23:24; 24:9) "lion", as aryeh; hitnasse "lift oneself up".
 - rosh happe'or (23:28) "the top of Peor", as rosh happisgah.
+
+## Settled in Numbers 24
+- kefa'am befa'am (24:1; Judg 16:20; 1 Sam 3:10) "as at the other times"; halakh liqrat nechashim "go to meet omens", liqrat "meet" as at 23:3 and nachash "omen" as at 23:23.
+- shokhen lishvatav (24:2) "living by its tribes", shakan of people as listed; hayah al of the spirit of God (24:2) "come upon".
+- shetum ha'ayin (24:3, 15; only here) "whose eye is opened" [alt at 24:3: whose eye is closed] (decision log, call: ask), the bracket not repeated at 24:15.
+- emer of God (24:4, 16; Ps 107:11) "sayings": imre-El "the sayings of God", leaving "word" for davar, the word God puts in Balaam's mouth (22:38; 23:5).
+- chazah machazeh (24:4, 16) "gaze on the vision of", chazah as at Job 19:26 and Exod 24:11, kept apart from ra'ah "see" (24:17); geluy enayim "with eyes uncovered", gillah as listed; nofel "falling down", left as open as the Hebrew.
+- Elyon by itself (24:16) "the Most High"; yada da'at "know the knowledge of", the cognate shown.
+- ahalim (24:6) "aloes", as at Prov 7:17 [alt at 24:6: like tents that Yahweh has pitched] (decision log, call: clear); nachal stays "torrent" and the niphal of natah "stretch out"; erez "cedar"; ale "beside".
+- deli (24:7; Isa 40:15) "bucket"; zera (24:7) "seed", of what is sown by water, left as open as the Hebrew ("offspring" stays of children); malkhut "kingdom", sharing its English with mamlakhah; hitnasse of the kingdom "lift itself up", as at 23:24.
+- Agag (24:7; 1 Sam 15:8) "Agag" [alt at 24:7: than Gog] (decision log, call: clear).
+- garam, the piel (24:8; Ezek 23:34) "gnaw", beside gerem "bone"; machats stays "wound" (24:8, 17).
+- safaq kappayim (24:10) "clap one's palms together", kaf "palm" as listed; zeh shalosh pe'amim "three times now", as zeh eser pe'amim (Job 19:3).
+- millibbi (24:13; 16:28) "from my own heart"; tovah o ra'ah "good or evil".
+- ya'ats with a person and what is to come (24:14) "advise".
+- darakh of the star (24:17) "march out"; pa'ate Mo'av "the sides of Moab's head", with "head" supplied (Jer 48:45; Lev 19:27); qarqar (24:17; Isa 22:5) "tear down" [alt at 24:17: and the crown of the head of] (decision log, call: close); bene Shet "the sons of Seth" [alt at 24:17: the sons of tumult] (decision log, call: ask).
+- yereshah (24:18; only here) "possession", as morashah (Exod 6:8); asah chayil of a people at war (24:18; Ps 60:12) "do valiantly", as the Proverbs 31 line planned; he'evid (24:19) "destroy", as ibbed.
+- ade oved (24:20, 24) "is to perish", avad "perish" as listed; reshit goyim "the first of the nations", "first" left open as at Job 40:19; acharit beside it "end", as at 23:10.
+- etan of a place to live (24:21) "enduring": what lasts and does not fail, as the Job 12 line says; moshav "the place where you live"; qen "nest", with one bracketed note at 24:21 on its sound.
+- Qayin of the Kenite people (24:22; Judg 4:11) "Kain", the name as English has it for the tribe, beside "the Kenites" (Gen 15:19); it is the Hebrew name of Cain (Gen 4:1), and Obay can switch it. hayah leva'er (24:22; Isa 5:5; 6:13) "be for burning".
+- tsim (24:24; Dan 11:30) "ships", sharing its English with oniyyah; miyyad Kittim "from the coast of the Kittim": yad of the side of a land or water.
