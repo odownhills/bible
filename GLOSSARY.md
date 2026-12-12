@@ -4668,3 +4668,29 @@ closed. Close calls go in the chapter's decision log instead.
 - lype (Phil 2:27) "grief"; alypos (2:28, comparative) "less grieved". ademoneo (2:26) "be distressed".
 - prosdechomai of a person arriving (Phil 2:29) "welcome" (it shares its English with dechomai); "look forward to" stays for Jude 21. entimos "in honor", like time "honor".
 - hysterema (Phil 2:30) "what is lacking", beside hystereo "run short"; anapleroo "fill up".
+
+## Settled in Philippians 3
+- to loipon (Phil 3:1) "As for the rest": the letter runs on, and the words stand again at 4:8.
+- blepo with an accusative, as a warning (Phil 3:2) "watch out for"; "see" stays elsewhere. kyon "dog"; ergates "worker", like ergon "work"; kakos stays "bad".
+- katatome (Phil 3:2) "mutilation"; peritome (3:3, 5) "circumcision", as in Gen 17; their play on each other is explained in one bracketed note (3:2).
+- latreuo (Phil 3:3) "serve" (of service given to God); "worship" stays for proskyneo.
+- kauchaomai (Phil 3:3) "boast", like kauchema; pepoithesis (3:4) "confidence", beside pepoitha "be confident".
+- genos (Phil 3:5) "race"; phyle "tribe"; Hebraios "Hebrew". nomos without the article in Paul (3:5, 6, 9) "law", without "the".
+- ekklesia (Phil 3:6) "assembly", not "church": it says what the word means, as "good news" does; it stands again at 4:15.
+- zemia (Phil 3:7, 8) "loss"; zemioo in the passive (3:8) "lose"; kerdaino "gain", like kerdos, keeping both echoes.
+- to hyperechon (Phil 3:8) "the surpassing worth", keeping hyperecho "surpass". skybala "dung".
+- pistis Christou (Phil 3:9) "faith in Christ"; the other reading, "the faithfulness of Christ", is the alt there. dikaioo (in the other reading at 3:12) "make righteous", like dikaios "righteous".
+- dynamis (Phil 3:10) "power", beside kratos "might" and exousia "authority"; pathema "suffering", like pascho "suffer".
+- symmorphizo (Phil 3:10) "conform to"; symmorphos (3:21) "conformed to": the "form" of morphe is inside the word. metaschematizo (3:21) "change the appearance of", keeping schema "appearance".
+- katantao eis (Phil 3:11) "attain to"; phthano eis (3:16) "reach"; exanastasis he ek nekron "the resurrection out from the dead".
+- lambano (Phil 3:12) "take"; katalambano (3:12, 13) "take hold of", keeping the echo; "overcome" stays for John 1:5.
+- dioko (Phil 3:12, 14) "pursue"; "persecute" stays where it is hostile (3:6).
+- logizomai (Phil 3:13) "count", as in Gen 15:6; the verb stands again at 4:8.
+- skopos (Phil 3:14) "goal"; brabeion "prize"; klesis "call", like kletos "called"; ano "upward".
+- apokalypto (Phil 3:15) "reveal": it shares its English with phaneroo; "uncover" is free for it where the two stand together.
+- stoicheo (Phil 3:16) "keep in step", kept distinct from peripateo "walk".
+- symmimetes (Phil 3:17) "fellow imitator", like "fellow worker"; typos "pattern", leaving "example" for deigma.
+- klaio (Phil 3:18) "weep"; echthros "enemy".
+- telos (Phil 3:19) "end"; koilia "belly" ("womb" stays for John 3:4); aischyne "shame".
+- politeuma (Phil 3:20) "citizenship", like politeuomai "live as citizens"; apekdechomai "eagerly await", kept distinct from ekdechomai "wait for".
+- tapeinosis (Phil 3:21) "humble state", like tapeinoo "humble"; energeia "working", like energeo "work"; hypotasso "subject" (verb).
