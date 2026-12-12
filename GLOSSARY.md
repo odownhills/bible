@@ -4984,3 +4984,19 @@ closed. Close calls go in the chapter's decision log instead.
 - sikkim (33:55; only here) "barbs"; tseninim (33:55; Josh 23:13) "thorns", sharing its English with chedeq; hotir "leave".
 - dimmah (33:56) "intend", leaving "plan" for chishshev.
 - Names: Dophkah, Alush, Rithmah, Rimmon-Perez (Perez as at Gen 38:29), Libnah, Rissah, Kehelathah, Mount Shepher, Haradah, Makheloth, Tahath, Terah (33:27; written as the name of Gen 11:24), Mithkah, Hashmonah, Moseroth, Bene-Jaakan (a place name here), Hor-Haggidgad (with one bracketed note at 33:32: its "Hor" is not the name of Mount Hor), Jotbathah, Abronah, Ezion-Geber, Zalmonah, Punon (not Pinon, Gen 36:41), Iyim (33:45, the short form of Iye-Abarim, as written), Dibon-Gad, Almon-Diblathaim, Beth-Jeshimoth, Abel-Shittim (Abel as in Abel-Mizraim, Shittim as at 25:1), Arad. Already published and spelled the same: Rameses, Succoth, Etham, Pi-Hahiroth, Baal-Zephon, Migdol, Marah, Elim, Rephidim, Kibroth-hattaavah, Hazeroth, Kadesh, Mount Hor, Oboth, Iye-Abarim, Nebo.
+
+## Settled in Numbers 34
+- totsa'ot of a border (34:4, 5, 8, 9, 12; Joshua 15-19) "come out at": wehayu totse'otav X "and it will come out at X", the noun put as a verb (in 34:4 the border goes on after it), heard with yatsa "go out to" beside it, leaving "end" for qetseh.
+- nasav of a border (34:4, 5) "turn"; avar of a border "pass on to"; yatsa of a border "go out to"; yarad of a border "go down".
+- ti'ah (34:7, 8) "mark out", with "it" (the border) supplied; hit'awwah (34:10; only here in this sense) "trace out", leaving "crave" for the same form at 11:4.
+- pe'at negev (34:3) "south side", pe'ah as at Exod 26:18; gevul negev / yam / tsafon / qedmah (34:3, 6, 7, 10) "the south / west / north / east border"; negev with no article "south", minnegev le- "south of"; qedmah (34:3, 11, 15) "on the east"; qedmah mizrachah (34:15) "on the east, toward the sunrise".
+- miqtseh yam-hammelach (34:3; Josh 15:2) "from the end of the Salt Sea": the tip of the sea, as Josh 15:2 shows ("edge" stays of a land or a people).
+- al-yede (34:3) "alongside".
+- nachal Mitsrayim (34:5; Josh 15:4) "the torrent of Egypt", nachal as listed, kept apart from nehar Mitsrayim "the river of Egypt" (Gen 15:18).
+- hayyam haggadol (34:6, 7) "the Great Sea"; ugevul after the name of a water (34:6; Deut 3:16, 17; Josh 13:23) "as the border".
+- ma'aleh Aqrabbim (34:4; Josh 15:3; Judg 1:36) "the ascent of Akrabbim".
+- machah al of a border (34:11; only here) "strike against": another verb than machah "wipe"; ketef of a sea (34:11) "shoulder"; yam Kinneret "the Sea of Chinnereth".
+- nachal, the qal, with lakhem (34:17, 18) "inherit ... for you", as the Masoretic vowels have it; nichel, the piel, with people as its object (34:29; Josh 13:32) "give ... their inheritance".
+- chatsi hammatteh (34:13, 15) "the half tribe"; laqach nachalah (34:14, 15) "receive one's inheritance", as at Job 27:13.
+- nasi echad nasi echad mimmatteh (34:18) "one chieftain from each tribe".
+- Names: Akrabbim, Hazar-Addar, Azmon, Zedad, Ziphron, Hazar-Enan (Enan as at 1:15), Shepham, Riblah, Ain, Chinnereth; Shemuel (34:20; the Hebrew name of Samuel; Obay can switch it), Elidad, Chislon, Bukki, Jogli, Hanniel, Ephod (the man; the same word as the garment), Shiphtan, Parnach, Paltiel, Azzan, Ahihud, Shelomi, Pedahel. Already published and spelled the same: Zin, Kadesh-Barnea, Mount Hor, Hamath, Ammihud (1:10), Kemuel (Gen 22:21), Elizaphan (3:30), Caleb, Jephunneh, Eleazar, Joshua the son of Nun.
