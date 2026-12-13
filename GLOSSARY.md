@@ -5217,3 +5217,21 @@ closed. Close calls go in the chapter's decision log instead.
 - tsevi, ayyal (12:15, 22; 14:5; 15:22) "gazelle", "deer".
 - lo tukhal of what is not allowed (12:17; 16:5; 17:15; 22:3) "may not".
 - hikhrit of nations (12:29; 19:1) "cut off"; noqash acharei (12:30) "be snared into following".
+
+## Settled in Deuteronomy 13
+- cholem chalom (13:1, 3, 5) "a dreamer of a dream", singular as written; cholem hachalom hahu "that dreamer of a dream".
+- bo of a sign or a word (13:2; 18:22) "come about", leaving "come true" for qarah (Num 11:23).
+- sarah (13:5; 19:16; Isa 1:5; Jer 28:16) "turning aside", heard with sur "turn aside" (11:28): dibber sarah al "speak of turning aside from" [alt at 13:5: speak falsely about] (decision log, call: clear), the bracket not repeated.
+- bi'er ... min (13:5; 17:7, 12; 19:19; 21:21; 22:21-24; 24:7; 26:13) "clear out of": uvi'arta hara miqqirbekha "And you are to clear the evil out of your midst". The verb has the letters of ba'ar "burn", but at 26:13 what is cleared out is given away, not burned.
+- hesit (13:6) "lure", with a person as object and no be-, as in Job 36:16, 18 ("entice" is kept for pittah, Prov 1:10)
+- eshet cheqekha (13:6; 28:54) "the wife in your arms", cheq "arms" as at Gen 16:5.
+- rea asher kenafshekha (13:6) "your friend who is like your own soul": rea "friend" here, "neighbor" in the laws about what is his.
+- miqtseh ha'arets we'ad qetseh ha'arets (13:7; 28:64) "from one end of the earth to the other end of the earth".
+- avah le- (13:8) "consent to", as avah at Prov 1:10; kissah al of a person (13:8) "cover for".
+- harog tahargennu (13:9) "you must certainly kill him" [alt: you must certainly report him, the old Greek] (decision log, call: clear).
+- saqal ba'avanim wamet (13:10; 17:5; 21:21; 22:21, 24) "stone with stones, and he is to die".
+- yishme'u weyira'u (13:11; 17:13; 19:20; 21:21) "will hear and fear", yare "fear" as in 13:4; lo yosifu la'asot kaddavar hara hazzeh "will not again do such an evil thing as this".
+- anashim bene veliyya'al (13:13) "worthless men", beliyya'al as at Prov 6:12, "sons of" translated by its meaning.
+- darash of looking into a report (13:14; 17:4; 19:18) "inquire", with hetev "thoroughly"; wehinneh emet nakhon haddavar (13:14; 17:4) "And look, if it is the truth and the matter is established", with "if" supplied for the finding of an inquiry.
+- kalil of the burned city (13:16) "entirely", as at Lev 6:22; tel olam (13:16; Josh 8:28) "a mound forever".
+- shama beqol (13:4, 18) "listen to the voice of", the same English as shama leqol.
