@@ -5201,3 +5201,19 @@ closed. Close calls go in the chapter's decision log instead.
 - asher beside im (11:27, 28) "when" beside "if", the two kept distinct.
 - mevo hashemesh (11:30; Josh 1:4; 23:4) "the sunset", beside mizrach "sunrise"; derekh mevo hashemesh "the way toward the sunset".
 - Names (11:29, 30): har Gerizzim "Mount Gerizim"; har Eval "Mount Ebal" (spelled as the man of Gen 36:23); haggilgal "Gilgal"; elone Moreh "the oaks of Moreh", plural as written, beside elon Moreh "the oak of Moreh" (Gen 12:6).
+
+## Settled in Deuteronomy 12
+- hammaqom asher yivchar YHWH (12:5, 11, 14, 18, 21, 26, and on through the book) "the place that Yahweh will choose"; sum shemo sham (12:5, 21; 14:24) "put his name there", sim "put" as listed.
+- shekhen (12:5; only here) "dwelling place", kept apart from mishkan "dwelling": leshikhno tidreshu "his dwelling place you are to seek out", read as the Masoretic accents divide the verse.
+- darash le- (12:5, 30) "seek out", as at Job 10:6, the same English for seeking Yahweh's place and for seeking the nations' gods.
+- shikken shemo sham (12:11; 14:23; 16:2, 6, 11; 26:2) "make his name live there": shakan "live" as listed, hishkin "let live" (Job 11:14).
+- terumat yad (12:6, 11, 17) "the contribution of your hand", yad singular as written.
+- mishlach yad (12:7, 18; 15:10; 23:20; 28:8, 20) "everything you put your hand to": the idiom ("the sending out of the hand") is translated by its meaning.
+- hayyashar be'ene (12:8, 25, 28; 13:18; 21:9) "what is right in the eyes of"; hattov wehayyashar (12:28) "what is good and right".
+- menuchah (12:9) "resting place", heard with heniach le- ... min (12:10; 25:19) "give rest from"; missaviv "on every side".
+- hinchil with the land (12:10; 19:3) "make inherit", as at Prov 8:21.
+- bekhol awwat nefesh (12:15, 20, 21; 18:6) "whenever one's soul desires": the phrase ("in all the desire of the soul") is as freely as one wishes, and "whenever" fits every place it stands; iwwah with nefesh as its subject (12:20; 14:26) "desire", as at Job 23:13, leaving "crave" for hit'awweh.
+- zavach of killing an animal for meat, not as a sacrifice (12:15, 21) "slaughter": it shares its English with shachat; "sacrifice" stays everywhere else.
+- tsevi, ayyal (12:15, 22; 14:5; 15:22) "gazelle", "deer".
+- lo tukhal of what is not allowed (12:17; 16:5; 17:15; 22:3) "may not".
+- hikhrit of nations (12:29; 19:1) "cut off"; noqash acharei (12:30) "be snared into following".
