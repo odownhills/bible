@@ -5247,3 +5247,15 @@ closed. Close calls go in the chapter's decision log instead.
 - natan be- of selling and buying (14:25, 26) "give for", be- of the price as at Gen 47:14; tsur of silver (14:25; 2 Kgs 5:23; 12:10) "bind up", beside tsarar "bind" and tseror "bundle".
 - sha'al with nefesh as its subject (14:26) "ask of"; tson of animals bought (14:26) "sheep", as at Num 22:40.
 - hinniach (14:28; 26:4, 10) "set down".
+
+## Settled in Deuteronomy 15
+- shemittah (15:1, 2, 9; 31:10) "release", the noun of shamat "release" (Exod 23:11): asah shemittah "make a release"; devar hashshemittah "the matter of the release"; shenat hashshemittah "the year of the release"; qara shemittah with no subject "a release has been proclaimed". It shares its English with deror (Lev 25:10).
+- mashsheh yado (15:2) "the loan of his hand", with ba'al before it "creditor", read as the accents divide; nashah be- (15:2; 24:10) "lend to"; nagas (15:2, 3) "press", beside noges "taskmaster".
+- he'evit (15:6, 8) "lend on pledge" and avat (15:6) "borrow on pledge": the verb of avot "pledge" (24:10-13), kept apart from nashah "lend" (15:2) and hilwah (28:12).
+- efes ki (15:4) "However", leaving "Only" for raq (15:5, 23).
+- immets levav (15:7) "make one's heart firm", immets as at Job 4:4; qafats yad min (15:7) "shut one's hand to"; patach yad le- (15:8, 11) "open one's hand to".
+- ra'ah ayin be- (15:9; 28:54, 56) "one's eye is grudging toward" and yera levav (15:10) "one's heart is grudging": the idiom ("be evil") is translated by its meaning, with the eye and the heart kept.
+- ani beside evyon (15:11; 24:14) "poor" and "needy", ani as at Exod 22:25.
+- he'eniq (15:14, only here) "supply richly": the verb of anaq "necklace" (Prov 1:9).
+- mishneh sekhar sakhir (15:18) "double the pay of a hired worker", mishneh as at Gen 43:12; qashah be'ene (15:18) "be hard in the eyes of".
+- avad be- of an animal (15:19) "put to work" ("make serve" stays of people); shanah veshanah (15:20) "year after year", beside shanah shanah "year by year" (14:22); pisseach (15:21) "lame"; mum ra "bad blemish".
