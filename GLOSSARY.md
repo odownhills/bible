@@ -5187,3 +5187,17 @@ closed. Close calls go in the chapter's decision log instead.
 - asah mishpat with the one it is for (10:18) "do justice for"; yatom "orphan", as at Exod 22:22.
 - tehillah of God (10:21) "praise", as at Exod 15:11; asah et (10:21) "do for".
 - be- with a number of people (10:22) "as": beshiv'im nefesh "as seventy people"; sim ke- "make like"; kekhokhve hashamayim larov (10:22; 1:10; 28:62) "like the stars of the sky in number".
+
+## Settled in Deuteronomy 11
+- yoreh (11:14; Jer 5:24; Joel 2:23) "autumn rain": the first rain of the season, beside malqosh "spring rain"; yoreh umalqosh "the autumn rain and the spring rain".
+- darash with a land as its object (11:12) "look after": "seek" would be heard as searching for it; darash stays "seek" elsewhere.
+- hetsif (11:4) "make flow over": hetsif mayim al-pene "make the waters flow over the faces of", the picture kept.
+- gan hayyaraq (11:10; 1 Kgs 21:2) "vegetable garden", yaraq as at Prov 15:17; hishqah beregel "water with one's foot", left as open as the Hebrew.
+- atsar et-hashamayim (11:17; 1 Kgs 8:35) "hold back the sky"; shamayim is "sky" where the rain comes from it (11:11, 17) and "the heavens" beside "the earth" (11:21): kime hashamayim al-ha'arets "like the days of the heavens above the earth".
+- horish with nations as its object, and yarash with nations as its object (11:23; 12:2, 29) both "dispossess": one root, one English word, leaving "drive out" for garash; yarash of the land stays "take possession of". Not checked against 4:38; 7:17; 9:1-5 (no line in the extract).
+- darakh (11:24, 25; Josh 1:3) "tread": asher tidrokh kaf-raglekhem bo "on which the sole of your foot treads".
+- hayyam ha'acharon (11:24; 34:2; Joel 2:20) "the western sea": the idiom ("the sea behind") is translated by its meaning, lowercase like "the sea of the plain".
+- natan pachad umora al-pene (11:25) "put the dread and the fear on the face of"; natan berakhah / qelalah al-har (11:29) "set the blessing / the curse on Mount", heard with natan lifne "set before" (11:26).
+- asher beside im (11:27, 28) "when" beside "if", the two kept distinct.
+- mevo hashemesh (11:30; Josh 1:4; 23:4) "the sunset", beside mizrach "sunrise"; derekh mevo hashemesh "the way toward the sunset".
+- Names (11:29, 30): har Gerizzim "Mount Gerizim"; har Eval "Mount Ebal" (spelled as the man of Gen 36:23); haggilgal "Gilgal"; elone Moreh "the oaks of Moreh", plural as written, beside elon Moreh "the oak of Moreh" (Gen 12:6).
