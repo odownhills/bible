@@ -5100,3 +5100,23 @@ closed. Close calls go in the chapter's decision log instead.
 - edot (4:45; 6:17, 20) "testimonies", beside edut "testimony".
 - Names: Betser "Bezer"; Ramot baGil'ad "Ramoth in Gilead"; Golan "Golan"; hamenashshi "the Manassites"; har Si'on (4:48) "Mount Sion", as the Hebrew spells it, with one bracketed note that it is not Zion (Tsiyyon).
 - be'ever hayyarden in the narrator's own words (4:41, 46, 47; ever hayyarden 4:49) "across the Jordan", as in 1:1, 1:5 and Num 22:1; Moses's speech closes at 4:40, so 4:41-49 are narration: "on this side of the Jordan" is only for a speaker standing east of the Jordan (3:8).
+
+## Settled in Deuteronomy 6
+- shema Yisra'el YHWH elohenu YHWH echad (6:4) "Hear, Israel: Yahweh our God, Yahweh is one" [alt: Yahweh is our God, Yahweh alone] (decision log, call: ask); the bracket is not repeated where the verse is quoted.
+- me'od as a noun (6:5; 2 Kgs 23:25) "strength": bekhol me'odekha "with all your strength", the same English as ischys where Mark 12:30 quotes it; its echo with me'od "greatly" (6:3) is not shown.
+- shinnen (6:7; this form only here) "impress on": the verb is "sharpen" (shanun "sharpened", Prov 25:18), translated by its meaning; 11:19 says the same thing with limmed "teach".
+- dibber be- of what is spoken about (6:7; 11:19) "speak of"; beshivtekha bevetekha uvelekhtekha vadderekh uveshokhbekha uvequmekha "when you sit in your house and when you walk along the way, and when you lie down and when you rise".
+- qashar le'ot al-yad (6:8; 11:18) "tie as a sign on one's hand"; wehayu letotafot ben enekha "and they are to be bands between your eyes", as at Exod 13:16; katav al-mezuzot betekha uvish'arekha (6:9; 11:20) "write on the doorposts of your house and on your gates" ("within your gates" stays where the gates stand for the towns, 5:14).
+- wehayah ki (6:10; Exod 13:14) "And it will happen that when"; ha'arets asher nishba la'avotekha le'Avraham leYitschaq uleYa'aqov latet lakh (6:10; 9:5; 30:20) "the land that he swore to your fathers, to Abraham, to Isaac, and to Jacob, to give you", as at Gen 50:24; nishba bishmo (6:13; 10:20) "swear by his name".
+- arim gedolot wetovot (6:10) "great and good cities"; kol-tuv (6:11) "every good thing"; borot chatsuvim "cisterns cut out", chatsav "cut" as at Job 19:24; zetim beside keramim "olive groves", as at Exod 23:11.
+- akhal wesava with no object (6:11; 8:10, 12; 11:15; 31:20) "eat and have one's fill", sava as at Job 7:4.
+- shakhach (6:12; 8:11, 14, 19) "forget": hishamer lekha pen-tishkach "be careful that you do not forget".
+- halakh acharei elohim acherim (6:14; 8:19; 11:28; 13:2; 28:14) "go after other gods"; me'elohe ha'ammim asher sevivotekhem (6:14; 13:7) "any of the gods of the peoples who are around you".
+- pen after a prohibition and its reason (6:15) "so that ... not", as listed, with the reason in parentheses; charah af be- "anger burn against"; hishmid me'al pene ha'adamah "destroy from off the face of the ground".
+- nissah with Yahweh as its object (6:16; Exod 17:2, 7) "test", beside massot "testings"; Massah "Massah", with one bracketed note at 6:16, as at Exod 17:7.
+- shamor tishmerun (6:17; 11:22) "carefully keep": the infinitive absolute with a command, as shim'u shamoa "Hear ... carefully" (Job 13:17).
+- hayyashar wehattov be'ene YHWH (6:18; 12:28) "what is right and good in the eyes of Yahweh"; ha'arets hattovah "the good land".
+- hadaf with enemies as its object (6:19; 9:4) "push out": hadaf "push" as at Job 18:18, with mippanekha "from before you".
+- otot umoftim gedolim wera'im (6:22) "signs and portents, great and harmful": ra of what Yahweh does "harmful", as ra'ah "harm" (Exod 32:12); natan otot umoftim be- "give signs and portents ... on".
+- letov lanu (6:24; 10:13 letov lakh) "for our good"; lechayyotenu "to keep us alive"; kehayyom hazzeh (6:24; 2:30; 4:20, 38; 8:18) "as it is this day".
+- tsedaqah tihyeh lanu (6:25; 24:13) "it will be righteousness for us"; tsedaqah "righteousness", as at Gen 18:19.
