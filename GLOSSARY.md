@@ -5041,3 +5041,21 @@ closed. Close calls go in the chapter's decision log instead.
 - darakh be- (1:36; 11:24; Josh 14:9) "tread on".
 - hit'annaf be- (1:37; 4:21; 9:8, 20) "be angry with": it shares its English with charah.
 - hehin (1:41; only here) "think it easy" [alt: make ready] (decision log, call: close).
+
+## Settled in Deuteronomy 2
+- yerushah (2:5, 9, 12, 19) "possession", beside yarash "take possession of", leaving "inheritance" for nachalah: natan yerushah "give as a possession"; erets yerushato (2:12) "the land of his possession".
+- yarash, the qal, with a people as its object (2:12, 21, 22) "dispossess", the same English as horish (Num 21:32); yashav tachtam (2:12, 21-23) "live in their place".
+- hitgarah be- (2:5, 19) "struggle against", as at Prov 28:4; with milchamah (2:9, 24) "struggle against ... in battle".
+- tsur with a people as its object (2:9, 19) "harass": "besiege" is left for a city (20:12, 19).
+- karah of water bought (2:6) "purchase", kept apart from shavar "buy" beside it; hishbir (2:28) "sell", as mashbir; bakkesef (2:6, 28) "for silver".
+- ad midrakh kaf-ragel (2:5) "not so much as the sole of a foot can tread on", darakh "tread" and kaf regel "the sole of the foot" as listed.
+- zeh arba'im shanah (2:7; 8:2, 4) "forty years now", zeh as at Job 19:3.
+- hamam (2:15) "rout".
+- hachel rash (2:24, 31) "Begin to take possession"; rash lareshet et-artso (2:31) "take possession, to possess his land".
+- natan lifne of a king and his people (2:31, 33, 36) "set before", as of the land (1:8).
+- kol-ir metim wehannashim wehattaf (2:34; 3:6) "every city, the men and the women and the little ones"; lo hish'ir sarid (2:34; 3:3) "leave no survivor"; bazaz le- (2:35; 3:7) "plunder for oneself", with shalal "spoil" beside it; behemah "livestock".
+- nachal Arnon, nachal Yabboq (2:24, 36, 37; 3:8, 12, 16) "the torrent of the Arnon", "the torrent of the Jabbok", as "the torrent of Zered"; sefat nachal (2:36; 4:48) "the edge of the torrent"; yad of a torrent (2:37) "side".
+- qiryah (2:36; 3:4) "town", as listed; sagav min (2:36) "be too high for".
+- badderekh badderekh (2:27) "by the road and only by the road": derekh "road" as in derekh hammelekh (Num 20:17), since "by the way" would be misheard.
+- chatserim (2:23) "villages".
+- Names: Elat "Elath"; zamzummim "Zamzummim"; ha'awwim "the Avvim"; Kaftor "Caphtor"; Qedemot "Kedemoth"; hammo'avim "the Moabites"; ha'ammonim "the Ammonites"; melekh Cheshbon "king of Heshbon". After "call them" and "counted as" the names of peoples stand without "the" (2:11, 20).
