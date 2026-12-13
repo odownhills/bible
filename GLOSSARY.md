@@ -5059,3 +5059,22 @@ closed. Close calls go in the chapter's decision log instead.
 - badderekh badderekh (2:27) "by the road and only by the road": derekh "road" as in derekh hammelekh (Num 20:17), since "by the way" would be misheard.
 - chatserim (2:23) "villages".
 - Names: Elat "Elath"; zamzummim "Zamzummim"; ha'awwim "the Avvim"; Kaftor "Caphtor"; Qedemot "Kedemoth"; hammo'avim "the Moabites"; ha'ammonim "the Ammonites"; melekh Cheshbon "king of Heshbon". After "call them" and "counted as" the names of peoples stand without "the" (2:11, 20).
+
+## Settled in Deuteronomy 3
+- chevel of land (3:4, 13, 14; 1 Kgs 4:13) "region": chevel Argov "the region of Argob", a measured tract; "rope" stays elsewhere.
+- delatayim uveriach (3:5) "double doors and a bar", the dual shown; are happerazi (3:5) "the cities of the open country".
+- hammishor (3:10; 4:43; Josh 13:9) "the plateau".
+- yeter of a people or a land (3:11, 13) "what remained of", "the rest of"; nish'ar "be left" beside it.
+- eres (3:11) stays "couch", as at Job 7:13; be'ammat ish "by the cubit of a man".
+- hare'uveni, haggadi (3:12, 16; 4:43) "the Reubenites", "the Gadites", beside bene Re'uven "the sons of Reuben".
+- al nachal Arnon (3:12) "by the torrent of the Arnon", beside al sefat nachal Arnon "on the edge of the torrent of the Arnon" (2:36; 4:48); Yabboq hannachal (3:16) "the Jabbok, the torrent".
+- qara al-shemo (3:14) "call after his own name", beside bishmo "by his own name" (Num 32:42).
+- yam ha'aravah (3:17; 4:49) "the sea of the plain", lowercase like ha'aravah "the plain"; ashdot happisgah "the slopes of Pisgah", not written as a name.
+- bene chayil (3:18) "capable men", chayil as in eshet chayil; "sons of" translated by its meaning.
+- be'ever hayyarden in Moses's mouth (3:8, 20, 25; 4:41-49) "on this side of the Jordan" of the east, where he is speaking, and "across the Jordan" of the west, as the Numbers 32 line does for me'ever layyarden.
+- enekha haro'ot (3:21; 4:3; 11:7) "Your eyes are the ones that have seen".
+- hitchannen el (3:23) "plead with".
+- gevurot (3:24) "mighty acts"; mi-el "what god", lowercase.
+- hit'abber be- (3:26) "be furious with", beside evrah "fury", kept apart from hit'annaf "be angry" (1:37), with one bracketed sound note at 3:26; lema'ankhem "on your account", leaving "because of you" for biglalkhem (1:37).
+- gay (3:29; 4:46; 34:6) "valley"; mul "in front of".
+- Names: Chermon "Hermon" (har Chermon "Mount Hermon"); Siryon "Sirion"; Senir "Senir"; Tsidonim "the Sidonians"; Salkhah "Salecah"; Argov "Argob"; Rabbat bene Ammon "Rabbah of the sons of Ammon"; haggeshuri "the Geshurites"; hamma'akhati "the Maacathites"; Levanon "Lebanon"; Bet Pe'or "Beth-Peor", Peor as at Num 23:28.
