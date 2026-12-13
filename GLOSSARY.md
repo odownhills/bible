@@ -5078,3 +5078,25 @@ closed. Close calls go in the chapter's decision log instead.
 - hit'abber be- (3:26) "be furious with", beside evrah "fury", kept apart from hit'annaf "be angry" (1:37), with one bracketed sound note at 3:26; lema'ankhem "on your account", leaving "because of you" for biglalkhem (1:37).
 - gay (3:29; 4:46; 34:6) "valley"; mul "in front of".
 - Names: Chermon "Hermon" (har Chermon "Mount Hermon"); Siryon "Sirion"; Senir "Senir"; Tsidonim "the Sidonians"; Salkhah "Salecah"; Argov "Argob"; Rabbat bene Ammon "Rabbah of the sons of Ammon"; haggeshuri "the Geshurites"; hamma'akhati "the Maacathites"; Levanon "Lebanon"; Bet Pe'or "Beth-Peor", Peor as at Num 23:28.
+
+## Settled in Deuteronomy 4
+- semel (4:16) "figure": temunat kol-samel "the form of any figure"; tavnit of what an image is made like (4:16-18) stays "pattern", as at Exod 25:9, so that it is heard with the pattern shown on the mountain.
+- tseva hashamayim (4:19; 17:3) "the host of the heavens"; shamayim is "the heavens" all through Deuteronomy 4, as at 5:8, except tachat kol-hashamayim (4:19) "under the whole sky", as at Gen 7:19.
+- niddach of turning to other gods (4:19; 30:17) "be driven astray", beside hiddiach "drive astray" (Prov 7:21).
+- chalaq of the sun, moon and stars (4:19; 29:26) "portion out", as at Job 27:17, left as open as the Hebrew.
+- kur habbarzel (4:20; 1 Kgs 8:51; Jer 11:4) "the iron furnace"; am nachalah (4:20) "a people of inheritance".
+- al-divrekhem (4:21) "because of your words", heard with qol divrekhem (1:34).
+- noshan of a people in its land (4:25) "grow old", yashan "old" as at Lev 26:10.
+- hikh'is (4:25; 9:18; 31:29; 32:16) "provoke": it shares its English with hamrot and hirgiz.
+- he'id be- with the heavens and the earth (4:26; 30:19; 31:28) "call ... as witnesses against", the wording the Exodus 19 line asked for; "caution" stays elsewhere.
+- he'erikh yamim (4:26, 40; 5:33; 11:9) "prolong one's days".
+- biqqesh and darash side by side (4:29) both "seek"; matsa with trouble as its subject (4:30; 31:17) "find", so that it is heard with "you will find him" (4:29).
+- shichet with a person as its object, of Yahweh (4:31) "ruin", so that it is heard against "bring ruin" (4:16, 25).
+- massot (4:34; 7:19; 29:3) "testings", massah as at Job 9:23; mora'im gedolim (4:34), mora gadol (26:8; 34:12) "great fearsome deeds", beside nora "fearsome".
+- hor'eta lada'at (4:35) "were shown this, so that you would know", with "this" supplied; en od milvaddo (4:35) "there is no other besides him", en od (4:39) "there is no other".
+- heshiv el-levav (4:39; 30:1) "take to heart": the idiom ("bring back to the heart") is translated by its meaning.
+- hivdil of cities (4:41; 19:2, 7) "separate", as listed; mizrechah shamesh, mizrach shemesh (4:41, 47) "toward the sunrise", the same English as mizrachah (4:49; 3:17).
+- ratsach of one who kills without meaning to (4:42; 19:4) "kill", with rotseach "killer" as in Numbers 35; bivli-da'at (4:42; 19:4) "unknowingly"; mittemol shilshom (4:42; 19:4, 6) "before": the idiom ("from yesterday, the day before") is translated by its meaning.
+- edot (4:45; 6:17, 20) "testimonies", beside edut "testimony".
+- Names: Betser "Bezer"; Ramot baGil'ad "Ramoth in Gilead"; Golan "Golan"; hamenashshi "the Manassites"; har Si'on (4:48) "Mount Sion", as the Hebrew spells it, with one bracketed note that it is not Zion (Tsiyyon).
+- be'ever hayyarden in the narrator's own words (4:41, 46, 47; ever hayyarden 4:49) "across the Jordan", as in 1:1, 1:5 and Num 22:1; Moses's speech closes at 4:40, so 4:41-49 are narration: "on this side of the Jordan" is only for a speaker standing east of the Jordan (3:8).
