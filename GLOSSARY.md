@@ -5294,3 +5294,16 @@ closed. Close calls go in the chapter's decision log instead.
 - darash me'im (18:19) "demand it of", with "it" supplied, as darash miyyad "demand" (Gen 9:5); gur min (18:22; 1:17) "be afraid of", leaving "fear" for yare.
 - hayah and bo of a prophet's word (18:22; Jer 28:9) "happen" and "come true"; haddavar stays "the word" all through 18:20-22.
 - qevah of an animal (18:3) "stomach"; lechayayim "cheeks"; reshit gez (18:4) "the first of the fleece"; cheleq kecheleq (18:8) "equal portions": the idiom ("portion like portion") is translated by its meaning.
+
+## Settled in Deuteronomy 19
+- hekhin (19:3) "prepare": takhin lekha hadderekh "prepare the way for yourself" [alt at 19:3: work out the distance for yourself] (decision log, call: clear); shillesh (19:3) "divide into three".
+- hikkah with no nefesh, of a blow that kills (19:4) "strike down"; hikkah nefesh stays "take the life of" (19:6, 11), and with wamet after it (19:11) "takes his life so that he dies".
+- chatav etsim (19:5; 29:11) "cut wood"; garzen (19:5; 20:19) "axe", niddach of the hand with it "swing"; karat of a tree (19:5; 20:19, 20) "cut down".
+- nashal with no object (19:5; 28:40) "slip off": nashal habbarzel min ha'ets "the iron slips off the wood", ets "wood" left as open as the Hebrew (the handle, or the tree being cut); matsa of the iron "find".
+- mishpat mawet (19:6; 21:22) "judgment of death": lo en mishpat mawet "there is no judgment of death for him".
+- damim (19:10; 22:8) "bloodguilt"; dam naqi (19:10; 21:8; 27:25) "innocent blood", dam hannaqi (19:13; 21:9) "the blood of the innocent".
+- gaval with gevul (19:14) "set", as asah of a boundary (Prov 22:28); rishonim (19:14) "those of earlier times".
+- qum be- of a witness (19:15, 16) "rise against", the same English as qum al (19:11); qum of a matter (19:15) "stand".
+- riv (19:17; 25:1) "dispute", as at 17:8: asher lahem hariv "who have the dispute".
+- zamam la'asot (19:19) "scheme to do", zamam as at Prov 30:32; hannish'arim (19:20) "those who are left"; lo yosifu ... od (19:20) "never again", beside "not again" where od is not written (13:11).
+- nefesh benefesh (19:21) "life for life": be- "for", the same English as tachat (Exod 21:23-24).
