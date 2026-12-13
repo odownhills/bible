@@ -5361,3 +5361,17 @@ closed. Close calls go in the chapter's decision log instead.
 - hecheziq be- of a man and a woman (22:25) "take hold of"; tafas of the same (22:28) "seize", as at 21:19.
 - chet mawet (22:26) "a sin that carries death", as chet mishpat-mawet (21:22); ratsach nefesh "murder ..., taking his life".
 - gillah kenaf aviv (22:30; 27:20) "uncover the corner of his father's garment": kanaf "corner" as at 22:12, with "garment" supplied and the picture kept.
+
+## Settled in Deuteronomy 23
+- mamzer (23:2; Zech 9:6) "a person born of a forbidden union" [alt at 23:2: of mixed descent] (decision log, call: ask).
+- bo biqhal YHWH (23:1, 2, 3, 8; Neh 13:1) "enter the assembly of Yahweh".
+- qiddem be- (23:4; Neh 13:2; Isa 21:14) "meet with" ("receive" stays at Job 3:12); sakhar al (23:4; Neh 13:2) "hire against".
+- darash shalom wetovah (23:6; Ezra 9:12) "seek the peace or the good of", shalom kept as "peace" (Jer 29:7).
+- miqreh laylah (23:10) "what happened in the night"; azen (23:13, only here) "gear"; tse'ah (23:13; Ezek 4:12) "excrement".
+- ervat davar (23:14; 24:1) "anything indecent", "something indecent": the phrase is "nakedness of a thing", and its tie to ervah "nakedness" is not shown.
+- hisgir el (23:15; Josh 20:5; 1 Sam 23:11) "hand over to"; hinnatsel el (23:15) "escape to" ("rescue oneself" stays at Prov 6:3).
+- qadesh (23:17; 1 Kgs 14:24; 15:12; 2 Kgs 23:7) "shrine prostitute", the same English as qedeshah; here the man is told from the woman by "sons" and "daughters".
+- etnan (23:18; Hos 9:1; Mic 1:7; Ezek 16:31) "fee": etnan zonah "a prostitute's fee", beside mechir "price".
+- hishshikh le- (23:19, 20) "charge interest to"; nashakh of the thing lent (23:19) "be lent at interest".
+- nedavah after nadar (23:23) "of your own free will", as at Hos 14:4 [alt at 23:23: as a freewill offering] (decision log, call: close); motsa sefatayim (23:23; Num 30:12; Ps 89:34) "what comes out of the lips".
+- melilot (23:25, only here) "ears of grain"; henif chermesh al (23:25) "swing a sickle at".
