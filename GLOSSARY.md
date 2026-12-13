@@ -5269,3 +5269,17 @@ closed. Close calls go in the chapter's decision log instead.
 - wehayita akh sameach (16:15) "and you will be nothing but joyful" [alt: and you are to be nothing but joyful] (decision log, call: close): akh "only" put as "nothing but"; the same build returns at 28:29, 33; sameach "joyful", beside simchah "joy" and samach "rejoice".
 - natan of judges (16:18) "appoint", as natan rosh (Num 14:4); mishpat-tsedeq "righteous judgment", tsedeq as in mozne tsedeq; tsedeq tsedeq (16:20) "Righteousness, righteousness", the word said twice as in the Hebrew.
 - asherah, singular, with nata and kol-ets (16:21) "plant any tree as an Asherah pole" [alt: an Asherah pole of any wood] (decision log, call: close), with "as" supplied; heqim matstsevah (16:22) "set up a pillar", the same English as hitsiv matstsevah.
+
+## Settled in Deuteronomy 17
+- avar berit (17:2; Josh 7:11, 15; 23:16; Judg 2:20) "overstep a covenant": avar heard as a step past a line, beside avar pi "go beyond the command of", leaving "break" for hefer.
+- hammet of a condemned person (17:6) "the one who is to die"; al-pi with witnesses (17:6; 19:15) "on the word of", beside lefi edim "according to the word of witnesses" (Num 35:30); al-pi haddavar, al-pi hattorah (17:10, 11) "according to the word", "according to the law".
+- nifla min of a matter for judgment (17:8) "be too difficult for", leaving "hard" for qashah (1:17; Exod 18:26).
+- ben dam ledam, ben din ledin, uven nega lanega (17:8) "between blood and blood, between lawsuit and lawsuit, and between blows and blows" [alt at 17:8: between plague and plague] (decision log, call: close), the bracket not repeated at 21:5; din "lawsuit" as at Prov 22:10; divre rivot "matters of dispute".
+- hakkohanim halwiyyim (17:9, 18; 18:1; 24:8; 27:9) "the Levitical priests": "the priests, the Levites" would be heard as two groups.
+- devar hammishpat (17:9) "the word of judgment"; higgid "tell", amar with mishpat (17:11) "say"; horah (17:10, 11; 24:8; 33:10) "teach", as listed, with torah "law" (its echo with horah is not shown).
+- zadon (17:12; 18:22) "arrogance", beside zed "arrogant": asah bezadon "act with arrogance"; the verb hezid (17:13; 18:20) "act arrogantly", as published at 1:43 and Exodus 21:14.
+- ha'omed lesharet sham et-YHWH (17:12; 18:5, 7) "who stands to attend Yahweh there", sheret "attend" as listed.
+- som tasim alekha melekh (17:15) "you may certainly set over you a king" [alt: you must certainly set] (decision log, call: ask); sim al and natan al of a king both "set over", as listed; ish nokhri "a foreign man".
+- lo tosifun lashuv ... od (17:16) "You must never again return"; heshiv with the people and Egypt "make return", so that it is heard with shuv "return".
+- mishneh hattorah (17:18; Josh 8:32) "a copy of the law"; kisse mamlakhto "the throne of his kingdom"; millifne of the priests "from before".
+- rum levav min (17:20) "one's heart rises above": the picture is kept; he'erikh yamim al "prolong one's days over".
