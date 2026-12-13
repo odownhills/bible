@@ -5259,3 +5259,13 @@ closed. Close calls go in the chapter's decision log instead.
 - he'eniq (15:14, only here) "supply richly": the verb of anaq "necklace" (Prov 1:9).
 - mishneh sekhar sakhir (15:18) "double the pay of a hired worker", mishneh as at Gen 43:12; qashah be'ene (15:18) "be hard in the eyes of".
 - avad be- of an animal (15:19) "put to work" ("make serve" stays of people); shanah veshanah (15:20) "year after year", beside shanah shanah "year by year" (14:22); pisseach (15:21) "lame"; mum ra "bad blemish".
+
+## Settled in Deuteronomy 16
+- bishel of the Passover (16:7) "boil" [alt: cook] (decision log, call: ask): the settled "boil" is kept, though Exod 12:8-9 has the Passover roasted and not boiled in water; with no object in the Hebrew, "it" is supplied twice.
+- asah pesach, zavach pesach, with no article (16:1, 2) "hold the Passover", "sacrifice the Passover", as zavach et-happesach (16:5, 6); tson uvaqar set beside it (16:2) "of the flock and of the cattle", "flock" since the animal may be a goat (Exod 12:5).
+- lechem oni (16:3) "the bread of affliction", oni as at Job 10:15; yom tsetekha, mo'ed tsetekha (16:3, 6) "the day of your going out", "the set time of your going out", heard against kevo hashemesh "at the going in of the sun".
+- chermesh (16:9; 23:25) "sickle"; hechel be- of it "begin on", so that it is heard with tachel "you are to begin"; shavu'ot (16:9) "weeks".
+- missah (16:10, only here) "measure": missat nidvat yadekha "by the measure of the freewill offering of your hand"; mattenat yado (16:17) "the gift of his hand".
+- wehayita akh sameach (16:15) "and you will be nothing but joyful" [alt: and you are to be nothing but joyful] (decision log, call: close): akh "only" put as "nothing but"; the same build returns at 28:29, 33; sameach "joyful", beside simchah "joy" and samach "rejoice".
+- natan of judges (16:18) "appoint", as natan rosh (Num 14:4); mishpat-tsedeq "righteous judgment", tsedeq as in mozne tsedeq; tsedeq tsedeq (16:20) "Righteousness, righteousness", the word said twice as in the Hebrew.
+- asherah, singular, with nata and kol-ets (16:21) "plant any tree as an Asherah pole" [alt: an Asherah pole of any wood] (decision log, call: close), with "as" supplied; heqim matstsevah (16:22) "set up a pillar", the same English as hitsiv matstsevah.
