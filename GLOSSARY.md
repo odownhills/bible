@@ -5324,3 +5324,19 @@ closed. Close calls go in the chapter's decision log instead.
 - kol neshamah (20:16; Josh 10:40; 11:11, 14) "anything that breathes", neshamah "breath" as at Gen 2:7; lo chiyyah "not let live".
 - tafas of a city (20:19; Josh 8:8) "seize".
 - ets ma'akhal (20:20) "a tree for food"; yarad of a besieged city (20:20; 28:52) "come down".
+
+## Settled in Deuteronomy 21
+- chalal of one found killed (21:1-6) "slain person".
+- eglat baqar (21:3) "a heifer of the cattle", as par ben-baqar; ubbad be-, ne'evad be- of an animal and of ground (21:3, 4) "be worked", the same English both times.
+- nachal etan (21:4; Amos 5:24) "an ever-flowing torrent" [alt at 21:4: a rugged torrent bed] (decision log, call: close), the bracket not to be repeated.
+- nega beside riv (21:5) "every dispute and every blow", as "blows" at 17:8 (the alt and its decision log entry are there; no bracket at 21:5).
+- al-pihem yihyeh (21:5) "by their word ... is to be decided", with "decided" supplied.
+- kipper le- (21:8) "make atonement for", the same English as kipper al; nikkapper lahem haddam "atonement for the blood will be made for them", as at Num 35:33.
+- asah et-tsipparnayim (21:12) "trim one's nails": asah of tending the body, as at 2 Sam 19:24.
+- ba'al, the verb (21:13; 24:1) "become her husband", beside ba'al "husband".
+- shillach lenafshah (21:14) "let go where she wishes"; hit'ammer be- (21:14; 24:7) "treat as a slave": only in these two places, each time beside selling a person.
+- innah of a man and a woman (21:14; 22:24, 29) "violate", as at Gen 34:2 [alt at 21:14: you have humbled her] (decision log, call: clear), the bracket not to be repeated in chapter 22.
+- bikker (21:16) "make the firstborn"; pi shenayim (21:17; 2 Kgs 2:9) "a double share" [alt at 21:17: two-thirds] (decision log, call: clear), and at Zech 13:8 "two parts"; mishpat habbekhorah (21:17) "the right of the firstborn".
+- moreh beside sorer (21:18, 20) "defiant", as marah "defy" (Num 20:10; Deut 9:7), leaving "rebel" for marad: ben sorer umoreh "a stubborn and defiant son"; yisser (21:18) "discipline", the verb of musar.
+- chet mishpat-mawet (21:22) "a sin that carries a judgment of death"; nevelah of a person (21:23) "corpse"; lin of a body (21:23) "stay overnight".
+- qilelat elohim (21:23) "cursed by God" [alt: is a curse against God] (decision log, call: clear), the English of Gal 3:13.
