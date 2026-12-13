@@ -5235,3 +5235,15 @@ closed. Close calls go in the chapter's decision log instead.
 - darash of looking into a report (13:14; 17:4; 19:18) "inquire", with hetev "thoroughly"; wehinneh emet nakhon haddavar (13:14; 17:4) "And look, if it is the truth and the matter is established", with "if" supplied for the finding of an inquiry.
 - kalil of the burned city (13:16) "entirely", as at Lev 6:22; tel olam (13:16; Josh 8:28) "a mound forever".
 - shama beqol (13:4, 18) "listen to the voice of", the same English as shama leqol.
+
+## Settled in Deuteronomy 14
+- hitgoded (14:1; 1 Kgs 18:28; Jer 16:6) "cut oneself", leaving "gash" for seret and saretet; lamet (14:1) "for the dead", beside lanefesh "for a dead person" (Lev 19:28).
+- seh khesavim, seh izzim (14:4) "the sheep", "the goat": one animal of each kind, with shor "the ox".
+- Wild beasts (14:5): ayyal "deer", tsevi "gazelle", yachmur "roe deer", aqqo "wild goat", dishon "ibex", te'o "antelope", zemer "mountain sheep". Several stand only here and cannot be identified from Scripture; no brackets.
+- shosa'at shesa shete ferasot (14:6) "has it split by a cleft into two hooves"; happarsah hashesu'ah (14:7) "the split hoof"; welo gerah (14:8) "but no cud", with no verb, as in the Hebrew.
+- ra'ah (14:13, only here) "kite": it stands where da'ah "kite" stands in the list of Lev 11:14; dayyah (14:13; Isa 34:15) "buzzard".
+- tsippor (14:11) "bird"; of by itself after sherets ha'of (14:20) "winged thing", left as open as the Hebrew.
+- isser (14:22; 26:12) "take a tenth of"; shanah shanah (14:22) "year by year", like babboqer babboqer.
+- natan be- of selling and buying (14:25, 26) "give for", be- of the price as at Gen 47:14; tsur of silver (14:25; 2 Kgs 5:23; 12:10) "bind up", beside tsarar "bind" and tseror "bundle".
+- sha'al with nefesh as its subject (14:26) "ask of"; tson of animals bought (14:26) "sheep", as at Num 22:40.
+- hinniach (14:28; 26:4, 10) "set down".
