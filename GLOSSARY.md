@@ -5140,3 +5140,18 @@ closed. Close calls go in the chapter's decision log instead.
 - noqash (7:25) "be snared", beside moqesh "snare".
 - cherem of a thing in the land (7:26; 13:17) "a thing devoted to destruction", beside hecherim "devote to destruction" (7:2).
 - shiqqets and ti'ev with the infinitive absolute (7:26) "utterly loathe", "utterly detest".
+
+## Settled in Deuteronomy 8
+- innah of Yahweh and Israel in the wilderness (8:2, 3, 16) "afflict", as listed [alt at 8:2: humble] (decision log, call: close), the bracket not repeated at 8:3 or 8:16.
+- holikh (8:2, 15; 29:5) "lead": it shares its English with nachah.
+- hir'iv (8:3) "make hungry"; kol motsa pi-YHWH (8:3) "everything that comes out of the mouth of Yahweh", with no "word" supplied, heard with hotsi "bring out" (8:14, 15).
+- batseq, the verb (8:4; Neh 9:21) "swell": it shares its English with tsavah (Num 5:21).
+- yada im levav (8:5) "know in one's heart".
+- zet shemen (8:8) "olive trees for oil", beside shemen zayit "olive oil"; gefen, te'enah and rimmon as collectives (8:8) "vines", "fig trees", "pomegranates".
+- miskenut (8:9; only here) "scarcity", leaving "poverty" for resh.
+- nechoshet of what is cut from the mountains (8:9) "copper"; "bronze" stays of things that are made.
+- ram levav (8:14; 17:20) "the heart becomes haughty", ram as the Proverbs 21 line says.
+- aqrav (8:15) "scorpion"; tsimma'on (8:15; Isa 35:7) "thirsty ground", beside tsama "thirst"; tsur hachallamish (8:15) "the rock of flint", challamish (32:13) "flint", sharing its English with tsor.
+- hetiv with a person as its object (8:16; 28:63; 30:5) "do good to"; be'acharitekha (8:16) "in your latter days", acharit as at Job 8:7.
+- otsem (8:17) "power", beside atsum "powerful", with koach beside it "strength"; asah chayil of goods (8:17, 18) "gain wealth", asah as at Gen 12:5.
+- shakhoach tishkach in a condition (8:19) "do forget", as amor yomar (Exod 21:5); ha'idoti vakhem hayyom (8:19; 30:19 has another construction) "I caution you today", the perfect of a thing done in the saying put in the English present.
