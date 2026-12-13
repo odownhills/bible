@@ -5155,3 +5155,17 @@ closed. Close calls go in the chapter's decision log instead.
 - hetiv with a person as its object (8:16; 28:63; 30:5) "do good to"; be'acharitekha (8:16) "in your latter days", acharit as at Job 8:7.
 - otsem (8:17) "power", beside atsum "powerful", with koach beside it "strength"; asah chayil of goods (8:17, 18) "gain wealth", asah as at Gen 12:5.
 - shakhoach tishkach in a condition (8:19) "do forget", as amor yomar (Exod 21:5); ha'idoti vakhem hayyom (8:19; 30:19 has another construction) "I caution you today", the perfect of a thing done in the saying put in the English present.
+
+## Settled in Deuteronomy 9
+- hiqtsif (9:7, 8, 22) "make furious", beside qatsaf al "be furious with" (9:19) and qetsef "fury"; maqtsifim heyitem (9:22) "you kept making ... furious"; hikh'is (9:18) "provoke".
+- himrah im (9:7, 24) "be defiant toward", beside marah et-pi "defy the command of" (9:23): mamrim heyitem "you have been defiant".
+- hit'annef be- (9:8, 20) "be angry with": it shares its English with charah; lehashmid after a verb of anger (9:8, 19, 20) "enough to destroy".
+- hikhnia of enemies (9:3) "subdue"; hu with a finite verb (9:3) "he himself", as attah "you yourself" (9:2).
+- hityatstsev lifne (9:2) "stand before".
+- luchot ha'avanim (9:9, 10, 11) "the tablets of stone"; luchot habberit (9:9, 11, 15) "the tablets of the covenant"; yom haqqahal (9:10; 10:4; 18:16) "the day of the assembly".
+- massekhah by itself (9:12) "an image of cast metal", with "image" supplied; egel massekhah (9:16) stays "a calf of cast metal".
+- heref min (9:14) "let go of", as rafah min (Exod 4:26), kept apart from hinniach le- "let be" (Exod 32:10).
+- hitnappel lifne (9:18, 25) "lie fallen before", keeping "fall"; karishonah (9:18) "as the first time".
+- katat beside shibber (9:21) "crush", as katut (Lev 22:24), leaving "shatter" in this chapter for shibber (9:17); tachon hetev "grinding it thoroughly".
+- qeshi (9:27; only here) "stubbornness": the noun of qasheh, whose picture is kept in "stiff-necked" (9:6, 13).
+- hishchit with a people as its object, of Yahweh (9:26; 10:10) "ruin", as shichet (4:31), heard against "have brought ruin" (9:12).
