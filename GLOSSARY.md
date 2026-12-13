@@ -5283,3 +5283,14 @@ closed. Close calls go in the chapter's decision log instead.
 - lo tosifun lashuv ... od (17:16) "You must never again return"; heshiv with the people and Egypt "make return", so that it is heard with shuv "return".
 - mishneh hattorah (17:18; Josh 8:32) "a copy of the law"; kisse mamlakhto "the throne of his kingdom"; millifne of the priests "from before".
 - rum levav min (17:20) "one's heart rises above": the picture is kept; he'erikh yamim al "prolong one's days over".
+
+## Settled in Deuteronomy 18
+- qosem qesamim (18:10) "practice divination", qosemim (18:14) "diviners": qesem "divination" as at Num 23:23; the cognate object is not shown.
+- nichesh beside qosem (18:10) "read omens", as nachash "omen" stands beside qesem "divination" at Num 23:23; "practice divination" stays at Lev 19:26, where qesem is not beside it. Reported for review.
+- me'onen (18:10, 14) "tell fortunes", "fortune-tellers", onen as at Lev 19:26; mekhashshef (18:10) "practice sorcery", beside "sorcerers" (Exod 7:11).
+- chover chaver (18:11; Ps 58:5) "cast spells": the verb is "join" (Exod 26:3), and the echo is not shown.
+- sha'al ov (18:11; 1 Chr 10:13) "ask a ghost"; darash el-hammetim (18:11; Isa 8:19) "inquire of the dead", darash of one who goes for an answer (Gen 25:22).
+- heqim navi (18:15, 18; Jer 29:15; Amos 2:11) "raise up a prophet", beside qum "rise".
+- darash me'im (18:19) "demand it of", with "it" supplied, as darash miyyad "demand" (Gen 9:5); gur min (18:22; 1:17) "be afraid of", leaving "fear" for yare.
+- hayah and bo of a prophet's word (18:22; Jer 28:9) "happen" and "come true"; haddavar stays "the word" all through 18:20-22.
+- qevah of an animal (18:3) "stomach"; lechayayim "cheeks"; reshit gez (18:4) "the first of the fleece"; cheleq kecheleq (18:8) "equal portions": the idiom ("portion like portion") is translated by its meaning.
