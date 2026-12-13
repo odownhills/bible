@@ -5340,3 +5340,24 @@ closed. Close calls go in the chapter's decision log instead.
 - moreh beside sorer (21:18, 20) "defiant", as marah "defy" (Num 20:10; Deut 9:7), leaving "rebel" for marad: ben sorer umoreh "a stubborn and defiant son"; yisser (21:18) "discipline", the verb of musar.
 - chet mishpat-mawet (21:22) "a sin that carries a judgment of death"; nevelah of a person (21:23) "corpse"; lin of a body (21:23) "stay overnight".
 - qilelat elohim (21:23) "cursed by God" [alt: is a curse against God] (decision log, call: clear), the English of Gal 3:13.
+
+## Settled in Deuteronomy 22
+- niddach of an animal (22:1) "driven astray", as at 4:19, leaving "straying" for to'eh (Exod 23:4).
+- hit'allem min (22:1, 3, 4; Isa 58:7) "hide oneself from": the picture is kept ("ignore" is the meaning).
+- asaf el-tokh bayit (22:2) "take inside one's house".
+- ken ta'aseh le- (22:3) "so you are to do with".
+- heqim im (22:4) "raise up with", like azav im "set free with" (Exod 23:5), the object supplied.
+- keli gever (22:5) "a man's article": keli left as wide as the Hebrew (clothing, gear or weapons).
+- em al-banim of birds (22:6, 7) "the mother with the young", ben as "young" as at Lev 1:14; ravats of a bird on its nest "sit".
+- he'erikh yamim (22:7) "prolong one's days", as settled at 4:26, 40; 5:33; 11:9 (so also 17:20), beside orekh yamim "length of days".
+- ma'aqeh (22:8, only here) "parapet"; gag "roof".
+- gedilim (22:12; 1 Kgs 7:17) "twisted cords", leaving "tassel" for tsitsit (Num 15:38).
+- sam alilot devarim le- (22:14, 17) "lay charges against"; hotsi shem ra al (22:14, 19) "bring a bad name on".
+- betulim (22:14-20) "virginity"; where it is brought out and shown (22:15, 17) "the evidence of ... virginity", with "the evidence of" supplied.
+- me'ah khesef, chamishshim kasef (22:19, 29) "a hundred pieces of silver", "fifty pieces of silver", with "pieces" supplied.
+- shillach of a wife (22:19, 29; 24:1) "send away".
+- liznot bet aviha (22:21) "by prostituting herself in her father's house" [alt: by bringing prostitution on her father's house] (decision log, call: clear).
+- al-devar asher (22:24; 23:4) "because".
+- hecheziq be- of a man and a woman (22:25) "take hold of"; tafas of the same (22:28) "seize", as at 21:19.
+- chet mawet (22:26) "a sin that carries death", as chet mishpat-mawet (21:22); ratsach nefesh "murder ..., taking his life".
+- gillah kenaf aviv (22:30; 27:20) "uncover the corner of his father's garment": kanaf "corner" as at 22:12, with "garment" supplied and the picture kept.
