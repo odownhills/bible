@@ -5169,3 +5169,21 @@ closed. Close calls go in the chapter's decision log instead.
 - katat beside shibber (9:21) "crush", as katut (Lev 22:24), leaving "shatter" in this chapter for shibber (9:17); tachon hetev "grinding it thoroughly".
 - qeshi (9:27; only here) "stubbornness": the noun of qasheh, whose picture is kept in "stiff-necked" (9:6, 13).
 - hishchit with a people as its object, of Yahweh (9:26; 10:10) "ruin", as shichet (4:31), heard against "have brought ruin" (9:12).
+
+## Settled in Deuteronomy 10
+- Names (10:6-7): Be'erot Bene-Ya'aqan "Beeroth Bene-Jaakan", kept as a name beside Bene-Jaakan (Num 33:31); Moserah "Moserah" (Num 33:30 Moseroth) and Gudgodah "Gudgodah" (Num 33:32 Hor-Haggidgad), each as written. Already published and spelled the same: Jotbathah (Num 33:33), Eleazar.
+- aron ets (10:1) "a chest of wood"; aron berit-YHWH (10:8; 31:9, 25) "the chest of the covenant of Yahweh".
+- kammikhtav harishon (10:4) "like the first writing", ke- as in karishonim "like the first ones".
+- kihen tachtav (10:6) "be priest in his place", kihen as at Exod 28:1 and tachat as at Gen 22:13.
+- cheleq wenachalah of Levi (10:9; 12:12; 14:27; 18:1) "portion or inheritance" / "portion and inheritance": cheleq "portion", as at Num 18:20, which the verse points back to ("a share and an inheritance" stays at Gen 31:14).
+- amad bahar (10:10) "stand on the mountain", kept apart from yashav bahar "stay on the mountain" (9:9); kayyamim harishonim "as in the first days".
+- massa (10:11) "journey", as mas'e (Num 10:28): lekh lemassa lifne ha'am "go before the people on the journey".
+- sha'al me'im (10:12) "ask of"; letov lakh (10:13) "for your good".
+- sheme hashamayim (10:14; 1 Kgs 8:27; Ps 148:4) "the heavens of the heavens": the picture is kept, so that it is heard with "the God of gods and the Lord of lords" (10:17).
+- orlat levav (10:16) "the foreskin of your heart", levav singular as written; hiqshah oref (10:16; 2 Kgs 17:14; Jer 7:26) "stiffen one's neck", heard with "stiff-necked" (9:6, 13).
+- elohe ha'elohim wa'adone ha'adonim (10:17) "the God of gods and the Lord of lords".
+- nora of God and of what he does (10:17, 21) "fearsome", heard with yare "fear" (10:12, 20); gibbor of God (10:17) "mighty".
+- nasa panim with no object, of God (10:17) "show favoritism"; laqach shochad "take a bribe".
+- asah mishpat with the one it is for (10:18) "do justice for"; yatom "orphan", as at Exod 22:22.
+- tehillah of God (10:21) "praise", as at Exod 15:11; asah et (10:21) "do for".
+- be- with a number of people (10:22) "as": beshiv'im nefesh "as seventy people"; sim ke- "make like"; kekhokhve hashamayim larov (10:22; 1:10; 28:62) "like the stars of the sky in number".
