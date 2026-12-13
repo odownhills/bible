@@ -5307,3 +5307,20 @@ closed. Close calls go in the chapter's decision log instead.
 - riv (19:17; 25:1) "dispute", as at 17:8: asher lahem hariv "who have the dispute".
 - zamam la'asot (19:19) "scheme to do", zamam as at Prov 30:32; hannish'arim (19:20) "those who are left"; lo yosifu ... od (19:20) "never again", beside "not again" where od is not written (13:11).
 - nefesh benefesh (19:21) "life for life": be- "for", the same English as tachat (Exod 21:23-24).
+
+## Settled in Deuteronomy 20
+- milchamah in 20:1-7 "battle" (yatsa lammilchamah al, 20:1; 21:10, "go out to battle against"; qarav el-hammilchamah "come near to the battle"; mut bammilchamah "die in the battle"): one scene, and the priest's words in 20:3 repeat 20:1; asah milchamah im (20:12, 20) "make war with".
+- nagash with no object, of the priest (20:2) "approach", as at Gen 18:23, beside qarav "come near".
+- rakhakh of the heart and rakh hallevav (20:3, 8) "be faint", "faint of heart": the idiom is translated by its meaning ("soft" stays of an answer, "tender" of a child); nimmas of the heart (20:8) "melt".
+- chanakh of a house (20:5; 1 Kgs 8:63) "dedicate", beside chanukkah "dedication" (Num 7:10); "train" stays of a person (Prov 22:6).
+- chillel of a vineyard (20:6; 28:30; Jer 31:5) "put to common use": the verb is "desecrate", and the fruit is holy until then (Lev 19:23-25), beside chol "common" (Lev 10:10).
+- eras (20:7; 22:23-28; 28:30) "become engaged to"; laqach after it "marry", as at Exod 2:1.
+- yasaf ledabber (20:8) "speak further".
+- sare tseva'ot (20:9) "commanders of armies", sar as at Job 39:25 and tseva'ot as at Exod 6:26; paqad berosh "appoint at the head of" [alt at 20:9: register] (decision log, call: clear).
+- qara el ... leshalom (20:10) "call to ... for peace"; anah shalom (20:11) "answer with peace"; hishlim im (20:12; Josh 10:1, 4; 11:19) "make peace with".
+- hayah lamas le- (20:11; Judg 1:30, 33, 35) "be forced labor for", mas as at Exod 1:11.
+- tsur al / el (20:12, 19) "besiege"; matsor (20:19) "siege", and of what is built (20:20) "siegeworks"; bo bammatsor (20:19; 2 Kgs 24:10; 25:2) "come under siege".
+- zekhur (20:13) "males".
+- kol neshamah (20:16; Josh 10:40; 11:11, 14) "anything that breathes", neshamah "breath" as at Gen 2:7; lo chiyyah "not let live".
+- tafas of a city (20:19; Josh 8:8) "seize".
+- ets ma'akhal (20:20) "a tree for food"; yarad of a besieged city (20:20; 28:52) "come down".
