@@ -5120,3 +5120,23 @@ closed. Close calls go in the chapter's decision log instead.
 - otot umoftim gedolim wera'im (6:22) "signs and portents, great and harmful": ra of what Yahweh does "harmful", as ra'ah "harm" (Exod 32:12); natan otot umoftim be- "give signs and portents ... on".
 - letov lanu (6:24; 10:13 letov lakh) "for our good"; lechayyotenu "to keep us alive"; kehayyom hazzeh (6:24; 2:30; 4:20, 38; 8:18) "as it is this day".
 - tsedaqah tihyeh lanu (6:25; 24:13) "it will be righteousness for us"; tsedaqah "righteousness", as at Gen 18:19.
+
+## Settled in Deuteronomy 7
+- nashal with nations as its object (7:1, 22) "clear away", leaving "drive out" for garash and "push out" for hadaf.
+- chanan of Israel and the nations (7:2) "be gracious to", as at Exod 33:19, leaving "pity" for chus: lo-tachos enekha al (7:16; 13:8; 19:13, 21) "your eye must not pity".
+- gidda (7:5; 12:3) "chop down", leaving "cut down" for karat (Exod 34:13); pesilim (7:5, 25; 12:3) "carved images", as pesel (5:8); saraf ba'esh "burn with fire".
+- am qadosh laYHWH (7:6; 14:2, 21; 26:19) "a holy people to Yahweh"; bachar be- (7:6, 7) "choose"; lihyot lo le'am segullah (7:6; 14:2; 26:18) "to be his people, his own treasure".
+- chashaq be-, of Yahweh (7:7; 10:15) "set one's heart on", as chashaq nefesh be- "his soul is set on" (Gen 34:8), with "heart" supplied; hame'at mikkol (7:7) "the fewest of all".
+- ha'el hanne'eman (7:9) "the trustworthy God": ne'eman "trustworthy", so that "faithful" is heard only in chesed "faithful love"; shomer habberit wehachesed (7:9, 12; 1 Kgs 8:23; Neh 1:5; Dan 9:4) "who keeps the covenant and the faithful love"; le'elef dor "to a thousand generations".
+- he'evid (7:10, 24; 8:20; 9:3) "make perish", beside avad "perish" (7:20), leaving "destroy" for hishmid; shillem le- with el-panav (7:10) "repay ... to his face".
+- eqev before a verb (7:12; 8:20) "because".
+- tirosh (7:13; 11:14) "new wine", beside yitshar "fresh oil"; ashterot tson (7:13; 28:4, 18, 51) "the offspring of your flock", beside shegar alafim "the young of your cattle".
+- aqar wa'aqarah (7:14) "barren male or barren female", of people and livestock alike.
+- choli (7:15; 28:59, 61) "illness", leaving "sickness" for machalah (Exod 15:26; 23:25); madweh (7:15; 28:60) "disease".
+- horish with a people as its object (7:17; 9:3-5; 11:23) "dispossess", beside yarash "take possession of".
+- nora of God (7:21; 10:17) "fearsome".
+- hamam mehumah gedolah (7:23) "throw into a great panic", hamam as at Exod 23:27 ("rout" stays at 2:15).
+- hityatsev bifne (7:24; 11:25) "take one's stand against".
+- noqash (7:25) "be snared", beside moqesh "snare".
+- cherem of a thing in the land (7:26; 13:17) "a thing devoted to destruction", beside hecherim "devote to destruction" (7:2).
+- shiqqets and ti'ev with the infinitive absolute (7:26) "utterly loathe", "utterly detest".
