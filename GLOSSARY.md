@@ -5375,3 +5375,13 @@ closed. Close calls go in the chapter's decision log instead.
 - hishshikh le- (23:19, 20) "charge interest to"; nashakh of the thing lent (23:19) "be lent at interest".
 - nedavah after nadar (23:23) "of your own free will", as at Hos 14:4 [alt at 23:23: as a freewill offering] (decision log, call: close); motsa sefatayim (23:23; Num 30:12; Ps 89:34) "what comes out of the lips".
 - melilot (23:25, only here) "ears of grain"; henif chermesh al (23:25) "swing a sickle at".
+
+## Settled in Deuteronomy 24
+- sefer keritut (24:1, 3; Isa 50:1; Jer 3:8) "a certificate of divorce": the phrase is "a document of cutting off", translated by its meaning.
+- huttamma'ah (24:4, only here) "be made unclean", as timme "make unclean" (Lev 15:31); hecheti et-ha'arets (24:4) "make the land sin", as at Exod 23:33.
+- naqi of a man exempt from service (24:5; 1 Kgs 15:22) "free" ("innocent" stays elsewhere); avar al with le-khol davar (24:5) "be laid on"; ishah chadashah "a new wife".
+- rekhev by itself (24:6; Judg 9:53; 2 Sam 11:21) "upper millstone", beside rechayim "handmill".
+- ganav nefesh (24:7) "steal a person", beside ganav ish "steal a man" (Exod 21:16); hit'ammer be- (24:7) "treat as a slave", as published at 21:14.
+- avat avot of the lender (24:10) "collect a pledge", leaving "take as a pledge" for chaval (24:6, 17); mashsha't me'umah "a loan of any kind".
+- beyomo of pay (24:15) "on his day", as at Job 1:4, left as open as the Hebrew; bo of the sun as a verb with al (24:15) "set on", beside kevo hashemesh "at the going in of the sun" (24:13; 16:6).
+- chavat of olive trees (24:20; Isa 27:12) "beat"; pe'er (24:20, only here) "go over the branches"; acharekha (24:20, 21) "behind you".
