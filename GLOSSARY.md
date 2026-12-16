@@ -5385,3 +5385,17 @@ closed. Close calls go in the chapter's decision log instead.
 - avat avot of the lender (24:10) "collect a pledge", leaving "take as a pledge" for chaval (24:6, 17); mashsha't me'umah "a loan of any kind".
 - beyomo of pay (24:15) "on his day", as at Job 1:4, left as open as the Hebrew; bo of the sun as a verb with al (24:15) "set on", beside kevo hashemesh "at the going in of the sun" (24:13; 16:6).
 - chavat of olive trees (24:20; Isa 27:12) "beat"; pe'er (24:20, only here) "go over the branches"; acharekha (24:20, 21) "behind you".
+
+## Settled in Deuteronomy 25
+- yavam (25:5, 7) "husband's brother"; yevamah (25:7, 9; Ruth 1:15) "brother's wife", as eshet-hammet "the wife of the dead man" (25:5), leaving "widow" for almanah.
+- bin hakkot (25:2) "deserves to be struck": "son of" translated by its meaning, hikkah "strike" as listed; hippil of the man to be struck (25:2) "make lie down"; hikkahu lefanav "have him struck in his presence".
+- rish'ah in a case at law (25:2) "wrong", beside rasha "the one in the wrong"; kede (25:2) "in proportion to"; bemispar "by number".
+- niqlah (25:3; Isa 3:5) "be degraded"; le'ene (25:3, 9) "before the eyes of".
+- chasam (25:4; Ezek 39:11) "muzzle"; bedisho "while it is threshing", dayish as at Lev 26:5.
+- hayah hachutsah le'ish zar (25:5) "become a stranger's wife outside the family", with "the family" supplied, as hayah le'ish at 24:2.
+- qum al shem (25:6) "stand in the name of", heard with heqim shem le- (25:7; Ruth 4:5, 10) "raise up a name for"; nimchah min (25:6) "be wiped from", as at Gen 7:23.
+- chalats na'al (25:9, 10; Isa 20:2) "pull off a sandal"; chaluts hanna'al "the one whose sandal was pulled off".
+- banah bayit of a family line (25:9) "build up a house"; kakhah ye'aseh le- "This is how ... is dealt with", as kakhah ta'aseh le- (Num 8:26).
+- ish we'achiv of two who fight (25:11) "one with another": the idiom ("a man and his brother") is translated by its meaning.
+- mevushim (25:11, only here) "private parts"; qatsats (25:12) "cut off".
+- zinnev (25:18; Josh 10:19) "attack the rear of"; nechshal (25:18, only here) "falter"; ayef weyagea "faint and weary"; qarah with a person as its object (25:18) "meet".
