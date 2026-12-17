@@ -5582,3 +5582,16 @@ closed. Close calls go in the chapter's decision log instead.
 - naqi min of the oath (2:17, 20) "clear of", as listed, and neqiyyim alone (2:19) "clear", so that the three are heard together; damo verosho (2:19) "his blood will be on his own head".
 - tiqwah (2:18, 21, only here in this sense) "cord": tiqwat chut hashani "cord of scarlet thread", tiqwat hashani "the scarlet cord", with one bracketed note at 2:18 that the word is also "hope" (Job 7:6).
 - kol hammots'ot otam (2:23) "all that had happened to them": the idiom ("all that had found them") is translated by its meaning.
+
+## Settled in Joshua 3
+- adon kol-ha'arets (3:11, 13) "the Lord of all the earth" [alt at 3:11: the Lord of all the land] (decision log, call: close), the bracket not repeated at 3:13; aron habberit adon kol-ha'arets (3:11) "the chest of the covenant of the Lord of all the earth" [alt: the chest of the covenant, the Lord of all the earth] (decision log, call: close).
+- Names (3:16): Tsaretan "Zarethan"; Adam, the city, "Adam", spelled as the man is, with no note; be'adam, the Ketiv, "at Adam" [alt: from Adam, the Qere] (decision log, call: clear).
+- nose'e ha'aron in narration (3:14, 15, 17; 4:9-18) "the priests carrying the chest", beside "who carry" in speech (3:8, 13; Deut 31:9); nasa of the chest in a command (3:6; 6:6) "take up".
+- avar lifne of the chest and the people (3:6, 11; 4:5, 11) "pass on ahead of", as at Exod 17:5; lifne ha'am (3:6, 14) "ahead of the people"; avar bayyarden (3:11) "pass ... into the Jordan".
+- horish mippene (3:10; 13:6; 23:9) "dispossess from before", heard with yarash "take possession of", leaving "drive out" for garash and "clear away" for nashal; horesh yorish "will certainly dispossess".
+- el chay (3:10; Hos 1:10) "a living God", with no "the", as the Hebrew has it.
+- ned echad (3:13, 16) "as one heap", ned as at Exod 15:8; amad of the waters and of the priests (3:8, 13, 16, 17) "stand", one word all through; qum of the waters (3:16) "rise".
+- qetseh me hayyarden, qetseh hammayim (3:8, 15) "the edge of the waters of the Jordan", "the edge of the water"; bo ad (3:1, 8, 15) "come as far as".
+- male al-kol-gedotav (3:15; 4:18; 1 Chr 12:15) "full over all its banks": gadah "bank".
+- hakhen (3:17; 4:3) "firm": amad hakhen "stand firm"; tammu with a second verb (3:16) "completely"; tammu la'avor (3:17; 4:1, 11) "finish crossing"; kol-haggoy "the whole nation".
+- rachoq yihyeh ben ... uven (3:4) "there is to be a distance between ... and"; bammiddah "by measure"; mittemol shilshom (3:4; 4:18) "before": the idiom ("yesterday or the day before") is translated by its meaning.
