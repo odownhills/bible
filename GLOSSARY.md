@@ -5684,3 +5684,20 @@ closed. Close calls go in the chapter's decision log instead.
 - kol-hannefesh asher bah (10:28-39; 11:11) "every person who was in it"; kol hanneshamah as the object of a verb with no "not" (10:40) "everything that breathed", beside "anything that breathes" (Deut 20:16).
 - ad bilti hish'ir lo sarid (10:33; 11:8) "until no survivor was left to him", the wording of 8:22.
 - pa'am echat of a campaign (10:42) "at one time".
+
+## Settled in Joshua 11
+- Names (11:1-8, 17, 21-22): Yavin "Jabin"; Chatsor "Hazor"; Madon "Madon"; Shimron, the city, "Shimron", spelled as the man of Gen 46:13; Akhshaf "Achshaph"; Kinarot (11:2) "Chinneroth", as the Hebrew spells it here; Dor "Dor"; Chermon "Hermon", har Chermon "Mount Hermon"; erets hammitspah (11:3) "the land of Mizpah" and biq'at Mitspeh (11:8) "the valley of Mizpeh", each as written; me Merom "the waters of Merom"; Tsidon rabbah (11:8; 19:28) "Great Sidon"; Misrefot Mayim (11:8; 13:6) "Misrephoth-Maim"; Ba'al Gad (11:17; 12:7; 13:5) "Baal-Gad"; Anav "Anab"; Gat "Gath"; Ashdod "Ashdod". Already published and spelled the same: Jobab (Gen 10:29, another man), Sidon, Gaza, Seir, Lebanon.
+- nafot Dor (11:2; nafat Dor 12:23; 1 Kgs 4:11) "the heights of Dor": the word stands only of Dor and is translated, not left as a name.
+- hahar hechalaq ha'oleh Se'ir (11:17; 12:7) "the smooth mountain that goes up to Seir": chalaq "smooth" as at Gen 27:11, the words translated, not left as a name, lowercase like "the city of palm trees".
+- biq'ah with the name of a place (11:8, 17; 12:7) "valley", as at Deut 34:3: biq'at hallevanon "the valley of Lebanon", lowercase, leaving "Valley" with a capital for emeq (10:12).
+- mitsafon, mimmizrach, miyyam of where peoples are (11:2, 3) "on the north", "on the east", "on the west"; mizrachah (11:8) stays "toward the sunrise".
+- natan chalalim lifne (11:6) "set slain before": natan lifne "set before" as at 10:12, chalal "slain".
+- nafal be- of an attack (11:7) "fall on".
+- lo notar kol neshamah (11:11) "nothing that breathed was left"; lo hish'ir kol neshamah (11:14) "not leave anything that breathed". notar (11:11, 22) "be left" and nish'ar beside it (11:22) "remain".
+- he'arim ha'omedot al-tillam (11:13) "the cities that stood on their mounds": tel "mound" as at Deut 13:16, the singular put in the plural.
+- lo hesir davar min (11:15) "not leave out a thing of".
+- techinnah (11:20) "favor" [alt at 11:20: plea for favor] (decision log, call: clear): the noun of chanan "be gracious to" (Deut 7:2) and chen "favor"; "plea" stays where it is what a person asks (1 Kgs 8:28).
+- liqrat hammilchamah et (11:20) "meet ... in battle".
+- hikhrit of a people (11:21) "cut off", as nikhrat "be cut off".
+- machleqot (11:23; 12:7; 18:10) "divisions": kemachleqotam leshivtehem "according to their divisions, by their tribes".
+- shaqat mimmilchamah (11:23; 14:15) "be quiet from war", shaqat as at Job 3:13.
