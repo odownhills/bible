@@ -5553,3 +5553,14 @@ closed. Close calls go in the chapter's decision log instead.
 - wayyiqbor oto with no subject named (34:6) "And he buried him" [alt at 34:6: And he was buried] (decision log, call: clear).
 - leach (34:7, only here) "vigor": the noun of lach "fresh" (Gen 30:37; Num 6:3); nas of it "flee"; kahatah eno "his eye had not grown dim", singular as written.
 - lo qam navi od (34:10) "no prophet has since risen"; le- before the signs and the strong hand (34:11, 12) "for", in the sense "in respect of".
+
+## Settled in Joshua 1
+- hagah be- of the book of the law (1:8; Ps 1:2) "ponder", as hagah of the heart (Prov 15:28) [alt at 1:8: recite it] (decision log, call: close), the bracket not to be repeated.
+- sefer hattorah (1:8; 8:31, 34) "the book of the law"; mush min (1:8) "depart from", the simple form of hemish min (Job 23:12).
+- hityatstsev lifne (1:5) "take one's stand before", beside hityatstsev bifne "take one's stand against" (Deut 11:25).
+- haskil beside hitsliach derekh (1:7, 8) both "succeed", each as listed: tatsliach et-derakhekha "you will make your ways succeed", plural as the vowels have it, then taskil "you will succeed"; bekhol asher telekh (1:7, 9) "wherever you go".
+- wenatan after the participle meniach (1:13) "and has given", the words of Deut 3:18 [alt at 1:13: and will give you this land] (decision log, call: close).
+- gibbore hachayil (1:14; 6:2; 8:3; 10:7) "mighty, capable men": gibbor "mighty man" and chayil "capable", as bene chayil (Deut 3:18), which the verse takes up; "all you" as there.
+- haRe'uveni, haGadi (1:12; 12:6; 13:8; 22:1) "the Reubenites", "the Gadites"; erets hachittim (1:4) "the land of the Hittites".
+- be'ever hayyarden in Joshua's mouth while he stands east of the Jordan (1:14, 15) "on this side of the Jordan", as in Moses's mouth (Deut 3:8); mizrach hashamesh (1:15) "toward the sunrise".
+- avar beqerev hammachaneh (1:11; 3:2) "pass through the midst of the camp"; hekhin tsedah (1:11) "prepare provisions"; be'od sheloshet yamim (1:11) "in three more days", as at Gen 40:13.
