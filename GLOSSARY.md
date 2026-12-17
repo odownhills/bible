@@ -5716,3 +5716,19 @@ closed. Close calls go in the chapter's decision log instead.
 - le- before a district, after a king's place (12:22, 23) "of": Yoqne'am lakKarmel "Jokneam of Carmel", Dor lenafat Dor "Dor of the heights of Dor", Goyim leGilgal "Goiim of Gilgal" [alt at 12:23: of Galilee, the old Greek] (decision log, call: clear).
 - lashSharon (12:18) "Sharon" [alt: Lasharon] (decision log, call: close): hashSharon elsewhere (Isa 33:9; 35:2; 65:10; Song 2:1) "Sharon", with no "the", like Lebanon, Bashan and Carmel.
 - Names (12:3-5, 13-24): yam Kinnerot "the sea of Chinneroth", lowercase like "the sea of the plain"; Bet haYeshimot "Beth-Jeshimoth"; Ashtarot "Ashtaroth"; hagGeshuri "the Geshurites"; Geder "Geder"; Adullam "Adullam"; Tappuach "Tappuah"; Chefer "Hepher"; Afeq "Aphek"; Shimron Mer'on "Shimron-Meron", one king as the Hebrew counts; Ta'nakh "Taanach"; Megiddo "Megiddo"; Qedesh "Kedesh" (not Kadesh); Yoqne'am "Jokneam"; Karmel "Carmel"; Tirtsah "Tirzah". Already published and spelled the same: Salecah, Edrei, the Maacathites, Aroer, Hormah, Arad, Libnah, Makkedah, Madon, Hazor, Achshaph, Dor, Goiim, Gilgal.
+
+## Settled in Joshua 13
+- zaqen ba bayyamim (13:1; 23:1, 2) "old, advanced in years", as published at Genesis 18:11 and 24:1; zaqanta ba'ta vayyamim "have grown old, advanced in years", zaqan "grow old" as listed.
+- nish'ar (13:1, 2, 12) "remain" of the land, "be left" of Og beside miyyeter "of what remained" (12:4).
+- gelilot (13:2; 22:10, 11; Joel 3:4) "districts": gelilot happelishtim "the districts of the Philistines", leaving "region" for chevel (Deut 3:13).
+- seren (13:3; Judg 3:3; 16:5; 1 Sam 5:8) "ruler": chameshet sarne Pelishtim "the five rulers of the Philistines", leaving "lord" for adon and ba'al, "commander" for sar and "chieftain" for nasi.
+- A gentilic set beside "the five rulers" (13:3) is singular, as written: ha'azzati "the Gazite", ha'ashdodi "the Ashdodite", ha'eshqeloni "the Ashkelonite", haggitti "the Gittite", ha'eqroni "the Ekronite"; of a whole people it stays plural ("the Geshurites").
+- nechshav le-, the niphal (13:3) "be counted as belonging to", chashav le- as listed.
+- hippil with the land and benachalah (13:6; 23:4; Ezek 45:1) "allot as an inheritance": the idiom ("make fall", of the lot) is translated by its meaning.
+- chilleq with the land (13:7; 18:10; 19:51) "divide", as at Gen 49:7, heard with machleqot "divisions" (12:7); le- after it "among".
+- gevul in the tribes' allotments (13:16, 25, 30) "territory" where a list of cities follows, and gevul hagGeshuri (13:11) "the territory of the Geshurites" where it is a land that was given; "border" stays where a line is meant (13:3, 4, 10, 23, 26, 27).
+- nasikh (13:21; Ps 83:11; Ezek 32:30; Mic 5:5) "prince": nesikhe Sichon "the princes of Sihon", a ruler set up under another (nasakh "set up", Prov 8:23), leaving "chieftain" for nasi.
+- haqqosem (13:22) "the diviner"; el-chalalehem (13:22) "in addition to their slain", the same English as al-chalalehem (Num 31:8).
+- nichel, the piel, with the thing given as its object (13:32; 19:51) "give as an inheritance"; with people as its object it stays "give ... their inheritance" (Num 34:29).
+- har ha'emeq (13:19) "the mountain of the valley": the words translated, lowercase.
+- Names (13:2-5, 9, 13, 17-19, 25-27): hashShichor "the Shihor"; Eqron "Ekron"; ha'avvim "the Avvim"; Me'arah "Mearah"; ha'arets haggivli "the land of the Gebalites"; Medeva "Medeba"; Bet Ba'al Me'on "Beth-Baal-Meon", as written, beside Baal-Meon (Num 32:38); Yahtsah "Jahaz"; Qedemot "Kedemoth"; Mefa'at "Mephaath"; Tseret hashShachar "Zereth-Shahar"; Ma'akhat (13:13) "Maacath", as written; Rabbah "Rabbah"; Ramat hamMitspeh "Ramath-Mizpeh"; Betonim "Betonim"; Lidvir "Lidebir"; Bet Haram "Beth-Haram", as written, beside Beth-Haran (Num 32:36); Sukkot "Succoth"; Tsafon "Zaphon"; yam Kinneret "the sea of Chinnereth", lowercase like "the sea of Chinneroth" (12:3).
