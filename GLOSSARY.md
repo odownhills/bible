@@ -5475,3 +5475,17 @@ closed. Close calls go in the chapter's decision log instead.
 - mahpekhah (29:23; Isa 13:19; Jer 49:18; Amos 4:11) "the overturning", as the Genesis 19 line planned.
 - natash, the verb with taw (29:28; Jer 1:10; 12:14) "uproot", kept apart from nasach "tear" (28:63) and from natash with tet "let lie"; kayyom hazzeh (29:28) "as it is this day".
 - hannistarot, hanniglot (29:29) "the hidden things", "the things that are uncovered", gillah "uncover" as listed.
+
+## Settled in Deuteronomy 30
+- heshiv el-levav (30:1) "take to heart", matching the published 4:39 (the same Hebrew); literally "bring back to one's heart"; the Hebrew has no object, so English supplies it from the context ("it" in 4:39, "them" in 30:1).
+- shuv shevut of a people (30:3) "restore the fortunes of", as at Job 42:10 [alt at 30:3: bring back your captives] (decision log, call: close), the bracket not repeated.
+- niddach as a noun with a suffix (30:4; Neh 1:9) "those of you who were driven away"; biqtseh hashamayim "at the end of the heavens", qetseh "end" as at 13:7.
+- shuv with a second verb, of Yahweh (30:3, 9) "again", as at Job 10:16; attah tashuv weshama'ta (30:8) "you yourself will return and listen", shuv kept as "return" beside 30:2 and 30:10.
+- mul et-levav (30:6) "circumcise the heart", as at 10:16; lema'an chayyekha (30:6) "for the sake of your life", beside lema'an tichyeh (30:19) "so that you may live".
+- sus al ... letov (30:9) "be glad over ... for your good": letovah and letov both "for your good", as at 28:11.
+- nifle't min (30:11) "too hard for".
+- hishmia with the commandment as its object (30:12, 13) "let hear"; me'ever layyam, el-ever hayyam (30:13) "across the sea", "to the other side of the sea".
+- hachayyim wehattov, hammawet wehara (30:15) "life and good", "death and evil": tov and ra left as wide as the Hebrew.
+- higgadti (30:18) "I tell you": the perfect of a thing done in the saying of it is an English present, as at Gen 9:2.
+- bachar be- (30:19) "choose".
+- ki hu chayyekha (30:20) "for that is your life" [alt at 30:20: for he is your life] (decision log, call: ask); 32:47 has the same words of the word.
