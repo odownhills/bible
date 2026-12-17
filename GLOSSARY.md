@@ -5595,3 +5595,11 @@ closed. Close calls go in the chapter's decision log instead.
 - male al-kol-gedotav (3:15; 4:18; 1 Chr 12:15) "full over all its banks": gadah "bank".
 - hakhen (3:17; 4:3) "firm": amad hakhen "stand firm"; tammu with a second verb (3:16) "completely"; tammu la'avor (3:17; 4:1, 11) "finish crossing"; kol-haggoy "the whole nation".
 - rachoq yihyeh ben ... uven (3:4) "there is to be a distance between ... and"; bammiddah "by measure"; mittemol shilshom (3:4; 4:18) "before": the idiom ("yesterday or the day before") is translated by its meaning.
+
+## Settled in Joshua 4
+- matstsav ragle hakkohanim (4:3, 9) "the place where the feet of the priests stood"; hakhin after it (4:3) "firm", as hakhen at 3:17 [alt at 4:3: making ready twelve stones] (decision log, call: close); hekhin of the twelve men (4:4) "make ready".
+- he'evir of the stones (4:3, 8) "bring across", heard with avar "cross"; herim of a stone (4:5) "raise", as herim yad (Exod 17:11), leaving "take up" for nasa (4:3, 8).
+- zikkaron (4:7) "remembrance": follows the glossary line and the published Exod 17:14 and 28:12 ("stones of remembrance for the sons of Israel").
+- avar lifne of the armed tribes (4:12, 13) "cross over before", as published at 1:14, beside "pass on ahead of" of the chest (4:5, 11) [alt at 4:11: crossed over in the presence of the people] (decision log, call: close); arvot Yericho (4:13; 5:10) "the plains of Jericho", as arvot Mo'av.
+- nittaq el (4:18) "be drawn out onto" (nittaq min returns at 8:16); shuv limqomam of the waters (4:18) "come back to their place", shuv as at Exod 14:26.
+- biqtseh mizrach Yericho (4:19) "on the eastern edge of Jericho": qetseh "edge", and mizrach with no "sun" beside it "eastern".
