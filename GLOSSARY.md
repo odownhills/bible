@@ -5506,3 +5506,28 @@ closed. Close calls go in the chapter's decision log instead.
 - mitsad (31:26) "at the side of".
 - we'af ki (31:27) "and how much more".
 - qara of ra'ah (31:29) "come to", as of ason (Gen 42:4).
+
+## Settled in Deuteronomy 32
+- he'ezin (32:1) "give ear", kept apart from shama "hear".
+- araf (32:2; 33:28) "drop"; se'irim (32:2, only here) "fine rain"; revivim (32:2) "showers".
+- tsur of Yahweh (32:4, 15, 18, 30, 31) "the Rock", capitalized; of other gods (32:31, 37) "rock".
+- emunah (32:4) and emun (32:20) "trustworthy", "trustworthiness", as ne'eman (7:9): el emunah "a trustworthy God".
+- petaltol (32:5, only here) "twisted", beside iqqesh "crooked".
+- Elyon by itself (32:8) "the Most High".
+- hinchil with nations as its object and no thing named (32:8) "give ... their inheritance".
+- chevel nachalato (32:9; Ps 105:11) "the allotment of his inheritance" ("region" stays of land, 3:4).
+- Yeshurun (32:15; 33:5, 26; Isa 44:2) "Jeshurun", with one bracketed note at 32:15.
+- shaman (32:15) "grow fat": it shares its English with dashen (31:20); nibbel (32:15) "treat as a fool", heard with naval "foolish" (32:6, 21).
+- hiqni (32:16, 21) "make jealous"; ka'as beside hikh'is "provoke" (32:19, 27) "provocation" ("resentment" stays in Job).
+- shedim (32:17; Ps 106:37) "demons"; sa'ar, the verb (32:17) "dread": it shares its English with pachad.
+- lo-el, lo-am (32:21) "what is no god", "what is no people"; hevel of idols (32:21; Jer 8:19) "things of mere breath", hevel "breath" as at Job 7:16.
+- reshef (32:24) "flame" [alt at 32:24: plague] (decision log, call: close); qetev (32:24; Ps 91:6) "destruction": it shares its English with shod.
+- tannin beside peten (32:33) "serpent" ("sea monster" stays at Gen 1:21 and Job 7:12).
+- naqam, the noun (32:35, 41, 43) "vengeance"; shillem, the noun (32:35) "repayment"; heshiv naqam le- (32:41, 43) "return vengeance to".
+- hitnachem al, of Yahweh and his servants (32:36; Ps 135:14) "relent toward", beside nicham al-hara'ah "change one's mind about the harm" (Exod 32:12).
+- atsur we'azuv (32:36; 1 Kgs 14:10; 21:21; 2 Kgs 9:8; 14:26) "held back or set free".
+- chasah be- (32:37) "take refuge in"; sitrah (32:38, only here) "shelter".
+- ani ani hu (32:39) "I, I am he".
+- pera'ot (32:42; Judg 5:2) "loose hair" [alt at 32:42: leaders] (decision log, call: close).
+- Hoshea bin-Nun (32:44) "Hoshea the son of Nun", as the Hebrew writes it, with one bracketed note; har Nevo (32:49; 34:1) "Mount Nebo"; al-pene Yericho "which faces Jericho".
+- ma'al be- (32:51) "act unfaithfully against"; qiddesh with Yahweh as its object (32:51) "treat as holy", as hiqdish (Num 20:12).
