@@ -5413,3 +5413,21 @@ closed. Close calls go in the chapter's decision log instead.
 - he'emir (26:17, 18, only here) "declare" [alt at 26:17: cause to say] (decision log, call: close), the bracket not repeated at 26:18.
 - natan elyon al (26:19; 28:1) "set high above".
 - tif'eret (26:19) "splendor", leaving "glory" for kavod: litehillah uleshem uletif'aret "for praise and for a name and for splendor", left as open as the Hebrew (Israel's or Yahweh's, Jer 13:11).
+
+## Settled in Deuteronomy 27
+- behar Eval (27:4) "on Mount Ebal" [alt at 27:4: on Mount Gerizim, the Samaritan copy] (decision log, call: clear); Joshua 8:30 has Ebal.
+- sid, the noun, and sid, the verb made from it (27:2, 4; Isa 33:12; Amos 2:1) "lime", "coat with lime": the pair ("lime them with lime") is translated by its meaning, leaving "plaster" for tuach and afar (Lev 14:42).
+- heqim of stones (27:2, 4) "set up", as heqim matstsevah; heqim et-divre hattorah (27:26) "uphold the words of the law": the same verb, and the echo is not shown; la'asot otam after it "by doing them".
+- avanim shelemot (27:6; Josh 8:31) "whole stones": stones no iron has cut; shalem stays "complete" elsewhere and even shelemah "a full weight".
+- he'elah olot al (27:6) "offer up burnt offerings on", he'elah as at Num 23:2.
+- ba'er hetev (27:8) "making them very clear", be'er "make clear" as at 1:5.
+- hiskit (27:9, only here) "be silent": it shares its English with hecherish.
+- nihyah le'am le- (27:9) "become a people to", le- as in am qadosh laYHWH (26:19).
+- qol ram (27:14) "with a loud voice", beside qol gadol "a great voice"; kol ish Yisra'el (27:14) "every man of Israel".
+- arur (27:15-26; 28:16-19) "Cursed is": arur ha'ish asher "Cursed is the man who"; arur with a participle "Cursed is the one who"; we'amar kol-ha'am amen "And all the people are to say, 'Amen.'"
+- pesel umassekhah (27:15; Judg 17:3) "a carved image or an image of cast metal", massekhah by itself as at 9:12; to'avat YHWH "a detestable thing to Yahweh"; ma'aseh yede charash "the work of a craftsman's hands"; bassater (27:15, 24; 13:6; 28:57) "in secret".
+- hiqlah (27:16) "treat with contempt", kept apart from qillel "curse" (Exod 21:17).
+- hishgah with a person as its object (27:18) "lead astray", as mashgeh at Job 12:16.
+- chotenet (27:23) "mother-in-law", beside choten "father-in-law".
+- makkeh re'ehu bassater (27:24) "strikes down his neighbor in secret" [alt at 27:24: strikes his neighbor in secret] (decision log, call: clear).
+- lehakkot nefesh dam naqi (27:25) "to take a life, innocent blood": hikkah nefesh and dam naqi as listed, the two set side by side as the accents divide them, with nothing added.
