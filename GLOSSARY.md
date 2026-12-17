@@ -5603,3 +5603,12 @@ closed. Close calls go in the chapter's decision log instead.
 - avar lifne of the armed tribes (4:12, 13) "cross over before", as published at 1:14, beside "pass on ahead of" of the chest (4:5, 11) [alt at 4:11: crossed over in the presence of the people] (decision log, call: close); arvot Yericho (4:13; 5:10) "the plains of Jericho", as arvot Mo'av.
 - nittaq el (4:18) "be drawn out onto" (nittaq min returns at 8:16); shuv limqomam of the waters (4:18) "come back to their place", shuv as at Exod 14:26.
 - biqtseh mizrach Yericho (4:19) "on the eastern edge of Jericho": qetseh "edge", and mizrach with no "sun" beside it "eastern".
+
+## Settled in Joshua 5
+- charvot tsurim (5:2, 3) "flint blades": cherev "blade", as of the stonecutter's tool (Exod 20:25), and tsur of the stone a blade is made of "flint", as tsor (Exod 4:25); "sword" stays at 5:13, and the echo is not shown.
+- shuv mol ... shenit (5:2) "circumcise ... again, a second time": shuv with a second verb "again", as at Job 10:16.
+- giv'at ha'aralot (5:3) "the Hill of the Foreskins": the name translated, giv'ah "hill" and orlah "foreskin" as listed.
+- arel (5:7) "uncircumcised"; chayah of men after circumcision (5:8) "recover".
+- cherpat Mitsrayim (5:9) "the disgrace of Egypt" [alt at 5:9: the insult of Egypt] (decision log, call: close); galal me'al "roll off", with one bracketed note at 5:9 on the sound of the name Gilgal.
+- avur ha'arets (5:11, 12; only here) "the crop of the land", kept apart from tevu'ah "produce" (5:12).
+- sar tseva YHWH (5:14, 15) "the commander of the army of Yahweh": sar "commander" as at Job 39:25, tsava "army" as at Num 1:3; lo ki in an answer (5:14; 24:21) "No, but" [alt at 5:14: to him] (decision log, call: clear).
