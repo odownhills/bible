@@ -5637,3 +5637,17 @@ closed. Close calls go in the chapter's decision log instead.
 - simlot of one man's clothing (7:6; Gen 37:34) "clothes" ("cloak" stays for the singular).
 - gal-avanim gadol ad hayyom hazzeh (7:26; 8:29) "a great heap of stones, to this day", with nothing supplied; heqim al "set up over".
 - qara shem hammaqom with no subject named (7:26) "the name of that place has been called".
+
+## Settled in Joshua 8
+- am hammilchamah (8:1, 3, 11; 10:7; 11:7) "the people of war", beside anshe hammilchamah "the men of war".
+- orev of the men in hiding (8:2, 7, 12, 14, 19, 21; Judg 20:33-38) "ambush"; ma'rav (8:9) "place of ambush"; arav le- (8:4) "lie in wait for", as at Prov 1:11.
+- hittiq min, nittaq min of fighters and their city (8:6, 16; Judg 20:31, 32) "draw away from", "be drawn away from", as the Joshua 4 line planned.
+- hitsit ba'esh (8:8, 19; Judg 9:49) "set on fire", kept apart from saraf "burn" (8:28).
+- paqad of a force before a battle (8:10; 1 Sam 11:8; 15:4) "muster"; "register" stays of a census.
+- gay (8:11) "ravine", kept apart from emeq "valley" (8:13).
+- aqev of a force (8:13) "rear": the Hebrew is "its heel", translated by its meaning.
+- mo'ed of where a force goes (8:14) "set place" [alt at 8:14: at the set time] (decision log, call: close); "set time" stays elsewhere.
+- nigga, the niphal (8:15, only here) "let oneself be beaten"; niz'aq, the niphal (8:16; Judg 6:34, 35) "be called out".
+- kidon (8:18, 26) "javelin", as at Job 39:23; natah be- with it "stretch out".
+- lo hayah bahem yadayim (8:20) "they had no power": "hands" translated by its meaning, as at Job 5:20; nehpakh el (8:20) "turn on"; hennah wahennah "this way or that".
+- barishonah (8:5, 6, 33) "as at first", "first" [alt at 8:33: at first, with "had commanded"] (decision log, call: close).
