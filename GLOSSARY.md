@@ -5399,3 +5399,17 @@ closed. Close calls go in the chapter's decision log instead.
 - ish we'achiv of two who fight (25:11) "one with another": the idiom ("a man and his brother") is translated by its meaning.
 - mevushim (25:11, only here) "private parts"; qatsats (25:12) "cut off".
 - zinnev (25:18; Josh 10:19) "attack the rear of"; nechshal (25:18, only here) "falter"; ayef weyagea "faint and weary"; qarah with a person as its object (25:18) "meet".
+
+## Settled in Deuteronomy 26
+- tene (26:2, 4; 28:5, 17) "basket", with "a" for the Hebrew article at 26:2.
+- higgid of a formal statement (26:3) "tell", the perfect put in the English present ("I tell Yahweh your God today"), leaving "declare" for he'emir (26:17, 18).
+- oved of the father (26:5) "perishing" [alt: wandering] (decision log, call: ask): avad "perish", as listed.
+- bimte me'at (26:5; 28:62) "as a few men": metim "men" as listed and be- "as", as at 10:22.
+- mora gadol (26:8; 34:12; Jer 32:21) "a great fearsome deed", singular as written, beside moraim gedolim "great fearsome deeds" (4:34); "fear" stays at 11:25.
+- avar min of commandments (26:13) "overstep any of", avar as in avar berit (17:2), min "any of".
+- oni (26:14; Hos 9:4) "mourning": be'oni "in my mourning".
+- lemet (26:14) "for a dead person", le- left as open as the Hebrew (set out for the dead, or given on account of a death).
+- ma'on of Yahweh (26:15; Jer 25:30; Zech 2:13; 2 Chr 30:27) "dwelling place": me'on qodshekha "your holy dwelling place", leaving "dwelling" for mishkan.
+- he'emir (26:17, 18, only here) "declare" [alt at 26:17: cause to say] (decision log, call: close), the bracket not repeated at 26:18.
+- natan elyon al (26:19; 28:1) "set high above".
+- tif'eret (26:19) "splendor", leaving "glory" for kavod: litehillah uleshem uletif'aret "for praise and for a name and for splendor", left as open as the Hebrew (Israel's or Yahweh's, Jer 13:11).
