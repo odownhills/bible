@@ -5564,3 +5564,21 @@ closed. Close calls go in the chapter's decision log instead.
 - haRe'uveni, haGadi (1:12; 12:6; 13:8; 22:1) "the Reubenites", "the Gadites"; erets hachittim (1:4) "the land of the Hittites".
 - be'ever hayyarden in Joshua's mouth while he stands east of the Jordan (1:14, 15) "on this side of the Jordan", as in Moses's mouth (Deut 3:8); mizrach hashamesh (1:15) "toward the sunrise".
 - avar beqerev hammachaneh (1:11; 3:2) "pass through the midst of the camp"; hekhin tsedah (1:11) "prepare provisions"; be'od sheloshet yamim (1:11) "in three more days", as at Gen 40:13.
+
+## Settled in Joshua 2
+- Rachav (2:1, 3; 6:17, 23, 25) "Rahab": the woman of Jericho; English spells her like Rahav (Job 9:13; 26:12), another Hebrew name, and no note is written.
+- meraggelim (2:1; 6:22, 23) "spies"; cheresh (2:1, only here) "secretly", set between commas so that it is left open what was secret (the sending, the spying or the speaking).
+- chafar et-ha'arets (2:2, 3) "search out the land", chafar "search" as listed.
+- tsafan (2:4) "hide away", taman (2:6) "hide", nechba (2:16) "hide oneself": the three kept distinct, as listed.
+- pishte ha'ets (2:6) "stalks of flax", pishtah "flax" as at Exod 9:31; arukhot "arranged".
+- ma'berot (2:7; Judg 3:28; 12:5) "fords", as ma'avar (Gen 32:22); harodefim (2:7, 16, 22) "the pursuers".
+- mug (2:9, 24) "melt away", as at Exod 15:15, beside masas of the heart (2:11; 5:1; 7:5) "melt": namogu kol-yoshve ha'arets mippenekhem "all who live in the land have melted away before you".
+- yam suf (2:10; 4:23) "the Sea of Rushes", as published in Exodus and Deuteronomy (Deut 11:4).
+- hovish (2:10; 4:23; 5:1) "dry up", the same English as yavesh and yibbesh.
+- lo qamah od ruach be'ish (2:11) "no spirit rose any longer in any man", ruach "spirit" as at Job 15:13 (5:1 has another verb).
+- asah chesed im between people (2:12, 14) "show loyalty to", as at Gen 24:49; ot emet (2:12) "a sign of truth".
+- nafshenu tachtekhem lamut (2:14) "Our life is to die in your place": nefesh "life" singular as written, tachat "in place of".
+- qir hachomah (2:15) "the side of the wall": chomah "wall", as at Exod 14:22, and qir "side" beside it.
+- naqi min of the oath (2:17, 20) "clear of", as listed, and neqiyyim alone (2:19) "clear", so that the three are heard together; damo verosho (2:19) "his blood will be on his own head".
+- tiqwah (2:18, 21, only here in this sense) "cord": tiqwat chut hashani "cord of scarlet thread", tiqwat hashani "the scarlet cord", with one bracketed note at 2:18 that the word is also "hope" (Job 7:6).
+- kol hammots'ot otam (2:23) "all that had happened to them": the idiom ("all that had found them") is translated by its meaning.
