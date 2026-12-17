@@ -5545,3 +5545,11 @@ closed. Close calls go in the chapter's decision log instead.
 - ga'avah of God and of Israel (33:26, 29; Ps 68:34) "majesty", the same English as ga'on; shechaqim (33:26) "the skies", beside shamayim "the heavens".
 - me'onah of God (33:27) "dwelling place", as ma'on (26:15).
 - nikchash le- (33:29; kichesh le-, Ps 18:44; 66:3; 81:15) "cringe before"; darakh al bamot (33:29; Amos 4:13; Mic 1:3) "tread on the heights of", bamot as at 32:13.
+
+## Settled in Deuteronomy 34
+- eved YHWH of Moses (34:5; Josh 1:1, 13, 15) "the servant of Yahweh": eved "servant", the listed default.
+- biq'ah beside kikkar (34:3) "valley": hakkikkar biq'at Yericho "the plain, the valley of Jericho", so that the two words side by side stay distinct; "plain" stays at Gen 11:2. It shares its English with gay (34:6).
+- ir hattemarim (34:3; Judg 1:16; 3:13; 2 Chr 28:15) "the city of palm trees", lowercase.
+- wayyiqbor oto with no subject named (34:6) "And he buried him" [alt at 34:6: And he was buried] (decision log, call: clear).
+- leach (34:7, only here) "vigor": the noun of lach "fresh" (Gen 30:37; Num 6:3); nas of it "flee"; kahatah eno "his eye had not grown dim", singular as written.
+- lo qam navi od (34:10) "no prophet has since risen"; le- before the signs and the strong hand (34:11, 12) "for", in the sense "in respect of".
