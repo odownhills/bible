@@ -5665,3 +5665,22 @@ closed. Close calls go in the chapter's decision log instead.
 - chotve etsim wesho'ave mayim (9:21, 23, 27) "cutters of wood and drawers of water", the verbs of Deut 29:11.
 - lo yikkaret mikkem eved (9:23) "there will never cease to be slaves from among you": the idiom ("a slave will not be cut off from you") is translated by its meaning; eved with arur "slave", as at Gen 9:25, though avadekha (9:8, 9, 11, 24) stays "your servants".
 - Names: Giv'on "Gibeon"; hakkefirah "Chephirah"; Be'erot "Beeroth"; Qiryat Ye'arim "Kiriath-Jearim".
+
+## Settled in Joshua 10
+- Names (10:1, 3, 10, 12, 29, 33): Adoni-Tsedeq "Adoni-Zedek"; Yerushalayim "Jerusalem"; Hoham "Hoham"; Pir'am "Piram"; Yarmut "Jarmuth"; Yafia "Japhia"; Lakhish "Lachish"; Devir, the king (10:3) and the city (10:38) "Debir"; Eglon "Eglon"; Bet Choron "Beth-Horon"; Azeqah "Azekah"; Maqqedah "Makkedah"; emeq Ayyalon "the Valley of Aijalon"; Livnah "Libnah"; Horam "Horam"; Gezer "Gezer". erets Goshen (10:41; 11:16) "the land of Goshen": a land in the south, spelled as the Goshen of Egypt, with no note.
+- are hammamlakhah (10:2) "the royal cities": the phrase ("the cities of the kingdom") is translated by its meaning.
+- chanah al of a city (10:5, 31, 34) "camp against"; nilcham al, nilcham im, nilcham be- and nilcham et (10:5, 25, 29, 31) all "fight against"; nilcham le- (10:14, 42; 23:3, 10) "fight for".
+- hirpah yad min (10:6) "let one's hands drop from": the verb of "let go of" (Deut 31:6), with the hands as its object.
+- hikkah makkah gedolah (10:10, 20) "strike down with a great blow", makkah "blow" as at Lev 26:21.
+- ma'aleh, morad (10:10, 11) "the ascent of", "the descent of"; derekh before it "along the way of".
+- avne habbarad (10:11) "the hailstones", heard with avanim gedolot "great stones" in the same verse.
+- damam of the sun (10:12, 13) "be still", as at Exod 15:16; amad of the sun and the moon (10:13) "stand"; al-ta'amodu of men (10:19) "do not stand still".
+- sefer hayyashar (10:13; 2 Sam 1:18) "the Book of the Upright": the title is translated by its meaning, yashar "upright" as listed.
+- bachatsi hashamayim (10:13) "in the middle of the sky"; uts (10:13) "hurry"; keyom tamim "for about a whole day", tamim "whole" as at Lev 23:15.
+- le'ene (10:12) "before the eyes of".
+- me'arah (10:16-27) "cave"; pi hamme'arah "the mouth of the cave"; nechba "hide".
+- sarad (10:20, only here) "survive", beside sarid "survivor"; are hammivtsar (10:20; 19:35) "the fortified cities".
+- qatsin of men of war (10:24) "commander", as at Prov 6:7.
+- kol-hannefesh asher bah (10:28-39; 11:11) "every person who was in it"; kol hanneshamah as the object of a verb with no "not" (10:40) "everything that breathed", beside "anything that breathes" (Deut 20:16).
+- ad bilti hish'ir lo sarid (10:33; 11:8) "until no survivor was left to him", the wording of 8:22.
+- pa'am echat of a campaign (10:42) "at one time".
