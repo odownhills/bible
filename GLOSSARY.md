@@ -5612,3 +5612,15 @@ closed. Close calls go in the chapter's decision log instead.
 - cherpat Mitsrayim (5:9) "the disgrace of Egypt" [alt at 5:9: the insult of Egypt] (decision log, call: close); galal me'al "roll off", with one bracketed note at 5:9 on the sound of the name Gilgal.
 - avur ha'arets (5:11, 12; only here) "the crop of the land", kept apart from tevu'ah "produce" (5:12).
 - sar tseva YHWH (5:14, 15) "the commander of the army of Yahweh": sar "commander" as at Job 39:25, tsava "army" as at Num 1:3; lo ki in an answer (5:14; 24:21) "No, but" [alt at 5:14: to him] (decision log, call: clear).
+
+## Settled in Joshua 6
+- sogeret umesuggeret (6:1) "had shut itself up and was shut up tight": the active and the passive of sagar "shut", both kept.
+- savav et-ha'ir (6:3, 4, 7, 14, 15) "go around the city"; hiqqif (6:3, 11) "circle"; hesev with the chest as its object (6:11) "make go around".
+- shofrot hayyovelim (6:4, 6, 8, 13) "ram's horns" and qeren hayyovel (6:5) "the ram's horn": shofar and yovel share "ram's horn", as the Exodus 19 line says; taqa bashofarot "blow the ram's horns"; halokh wetaqoa bashofarot (6:9, 13) "and the ram's horns were blown as they went", the blower left unnamed as in the Hebrew.
+- heria of the people (6:5, 10, 16, 20) "shout aloud"; teru'ah gedolah of voices "with a great shout" ("blast" stays of trumpets).
+- nafal tachteha of the wall (6:5, 20) "fall where it stands", tachat as in "stay where he is" (Exod 16:29); ish negdo "each one straight ahead".
+- hechaluts (6:7, 9, 13) "the equipped men"; hame'assef (6:9, 13) "the rear guard", as listed; avar with no object (6:7, 8) "pass on".
+- cherem of Jericho (6:17, 18; 7:1, 11-15) "a thing devoted to destruction", as at Deut 7:26 and 13:17, with laYHWH "for Yahweh" (Deut 13:16); shamar min (6:18) "keep oneself from"; sim lecherem "make a thing devoted to destruction"; akhar (6:18; 7:25) "bring trouble on", as at Prov 11:17.
+- otsar YHWH, otsar bet-YHWH (6:19, 24) "the treasury of Yahweh", "the treasury of the house of Yahweh"; qodesh hu laYHWH "holy to Yahweh".
+- hecheyah (6:25) "keep alive", as at 2:13; hinniach of people (6:23) "set"; kol mishpechoteha "all her families", plural as written.
+- hishbia with no object (6:26) "make them swear", as at 2:17, with "them" supplied; be- of the price (6:26; 1 Kgs 16:34) "at the cost of"; yissed "lay the foundation of"; hitsiv delatot "set up doors"; tsa'ir "youngest".
