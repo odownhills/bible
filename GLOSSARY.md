@@ -5701,3 +5701,18 @@ closed. Close calls go in the chapter's decision log instead.
 - hikhrit of a people (11:21) "cut off", as nikhrat "be cut off".
 - machleqot (11:23; 12:7; 18:10) "divisions": kemachleqotam leshivtehem "according to their divisions, by their tribes".
 - shaqat mimmilchamah (11:23; 14:15) "be quiet from war", shaqat as at Job 3:13.
+
+## Settled in Joshua 12
+- gevul of a king's land (12:4) "territory"; "border" stays where a line is meant (12:2, 5): gevul Og "the territory of Og", gevul Sichon (12:5) "the border of Sihon".
+- moshel of a king (12:2, 5) "governing", "governed": mashal "govern" as listed, leaving "reign" for malakh; mashal be- with places (12:5) takes them as its object, with no "in".
+- chatsi haggil'ad (12:2, 5; 13:31) "half of Gilead".
+- derekh before a place name, as an adverb (12:3) "by the way to": derekh Bet haYeshimot "by the way to Beth-Jeshimoth".
+- mitteman (12:3) "on the south", as mitsafon "on the north" (11:2).
+- yammah after be'ever hayyarden (12:7) "toward the west", beside mizrechah hashamesh "toward the sunrise" (12:1): "across the Jordan" stays in narration for both banks.
+- natan yerushah le- (12:6, 7) "give as a possession to", as at Deut 2:5.
+- ba'ashedot beside bahar and bashefelah (12:8) "on the slopes".
+- mitsad (12:9) "beside": it shares its English with im (7:2).
+- melekh X echad (12:9-24) "the king of X, one"; kol melakhim sheloshim we'echad (12:24) "All the kings: thirty-one."
+- le- before a district, after a king's place (12:22, 23) "of": Yoqne'am lakKarmel "Jokneam of Carmel", Dor lenafat Dor "Dor of the heights of Dor", Goyim leGilgal "Goiim of Gilgal" [alt at 12:23: of Galilee, the old Greek] (decision log, call: clear).
+- lashSharon (12:18) "Sharon" [alt: Lasharon] (decision log, call: close): hashSharon elsewhere (Isa 33:9; 35:2; 65:10; Song 2:1) "Sharon", with no "the", like Lebanon, Bashan and Carmel.
+- Names (12:3-5, 13-24): yam Kinnerot "the sea of Chinneroth", lowercase like "the sea of the plain"; Bet haYeshimot "Beth-Jeshimoth"; Ashtarot "Ashtaroth"; hagGeshuri "the Geshurites"; Geder "Geder"; Adullam "Adullam"; Tappuach "Tappuah"; Chefer "Hepher"; Afeq "Aphek"; Shimron Mer'on "Shimron-Meron", one king as the Hebrew counts; Ta'nakh "Taanach"; Megiddo "Megiddo"; Qedesh "Kedesh" (not Kadesh); Yoqne'am "Jokneam"; Karmel "Carmel"; Tirtsah "Tirzah". Already published and spelled the same: Salecah, Edrei, the Maacathites, Aroer, Hormah, Arad, Libnah, Makkedah, Madon, Hazor, Achshaph, Dor, Goiim, Gilgal.
