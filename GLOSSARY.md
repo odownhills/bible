@@ -5651,3 +5651,17 @@ closed. Close calls go in the chapter's decision log instead.
 - kidon (8:18, 26) "javelin", as at Job 39:23; natah be- with it "stretch out".
 - lo hayah bahem yadayim (8:20) "they had no power": "hands" translated by its meaning, as at Job 5:20; nehpakh el (8:20) "turn on"; hennah wahennah "this way or that".
 - barishonah (8:5, 6, 33) "as at first", "first" [alt at 8:33: at first, with "had commanded"] (decision log, call: close).
+
+## Settled in Joshua 9
+- hitstayyer (9:4, only here) "make oneself an envoy", beside tsir "envoy" [alt at 9:4: took provisions for themselves, other Hebrew copies and the ancient versions] (decision log, call: clear).
+- niqqudim (9:5, 12; 1 Kgs 14:3) "crumbs" [alt at 9:5: spotted with mold] (decision log, call: close), the bracket not repeated at 9:12.
+- tsayid of food for a journey (9:5, 14) "provisions", the same English as tsedah (9:11); hitstayyed (9:12) "take as provisions".
+- no'd yayin (9:4, 13) "wineskin"; mevuqqa, hitbaqqea of them "split"; metsorar (9:4) "bound up", tsarar "bind" as listed; metulla of sandals (9:5) "patched".
+- shefelah (9:1) "the lowland"; chof hayyam haggadol (9:1) "the coast of the Great Sea"; peh echad (9:2) "with one accord": the idiom ("one mouth") is translated by its meaning.
+- nilcham im (9:2) "fight against", the same English as nilcham al (Deut 20:10).
+- karat berit le- (9:6, 7, 11, 15, 16) "make a covenant with", the published English of Exod 23:32 and Deut 7:2.
+- sha'al et-pi YHWH (9:14) "ask for the command of Yahweh": pi "command" as in al-pi (Num 27:21).
+- chiyyah, hecheyah of the Gibeonites (9:15, 20) "let live", heard with yichyu "Let them live" (9:21).
+- chotve etsim wesho'ave mayim (9:21, 23, 27) "cutters of wood and drawers of water", the verbs of Deut 29:11.
+- lo yikkaret mikkem eved (9:23) "there will never cease to be slaves from among you": the idiom ("a slave will not be cut off from you") is translated by its meaning; eved with arur "slave", as at Gen 9:25, though avadekha (9:8, 9, 11, 24) stays "your servants".
+- Names: Giv'on "Gibeon"; hakkefirah "Chephirah"; Be'erot "Beeroth"; Qiryat Ye'arim "Kiriath-Jearim".
