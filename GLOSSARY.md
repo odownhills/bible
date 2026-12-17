@@ -5431,3 +5431,33 @@ closed. Close calls go in the chapter's decision log instead.
 - chotenet (27:23) "mother-in-law", beside choten "father-in-law".
 - makkeh re'ehu bassater (27:24) "strikes down his neighbor in secret" [alt at 27:24: strikes his neighbor in secret] (decision log, call: clear).
 - lehakkot nefesh dam naqi (27:25) "to take a life, innocent blood": hikkah nefesh and dam naqi as listed, the two set side by side as the accents divide them, with nothing added.
+
+## Settled in Deuteronomy 28
+- hissig of blessings and curses (28:2, 15, 45) "overtake": it shares its English with davaq of disaster (Gen 19:19).
+- niqra shem al (28:10; Jer 14:9; Amos 9:12) "be called by the name of": the idiom ("the name is called over") is translated by its meaning.
+- hotir with a person as its object (28:11; 30:9) "give a surplus", beside motar "surplus"; letovah "for your good", with "your" supplied so that it is not heard as "forever".
+- otsar of the sky (28:12) "treasury", so that it is kept apart from asam "storehouse" (28:8).
+- lerosh, lezanav (28:13, 44) "the head", "the tail"; lema'lah, lemattah (28:13) "above", "below"; ma'lah ma'lah, mattah mattah (28:43) "higher and higher", "lower and lower".
+- mehumah (28:20) "panic", as at 7:23; mig'eret (28:20, only here) "rebuke".
+- dalleqet, charchur (28:22, both only here) "inflammation", "burning heat"; shiddafon, yeraqon (28:22; 1 Kgs 8:37; Amos 4:9; Hag 2:17) "blight", "mildew".
+- cherev (28:22) "the sword" [alt at 28:22: with drought, the same letters as chorev] (decision log, call: close).
+- za'awah (28:25; Jer 15:4; 24:9; 29:18; 34:17) "a horror"; shammah of a people (28:37; Jer 25:9) "a thing that appalls", beside shamam al "be appalled at"; sheninah (28:37; 1 Kgs 9:7; Jer 24:9) "a taunt".
+- nevelah of a person (28:26; Jer 7:33) "dead body"; en macharid of birds and beasts (28:26; Jer 7:33) "there will be no one to scare them away" ("make tremble" stays of people).
+- ofalim, the Ketiv (28:27; 1 Sam 5:6) "tumors": the Qere techorim is another word for the same thing (1 Sam 6:4-5 beside 6:11, 17), so nothing is noted; cheres (28:27, only here) "the itch".
+- shigga'on, iwwaron, timmahon levav (28:28; Zech 12:4) "madness", "blindness", "bewilderment of heart"; meshugga (28:34) "driven mad".
+- moshia with no object (28:29, 31) "savior": en moshia "there will be no savior".
+- shagal, the Ketiv (28:30; Isa 13:16; Zech 14:2) "violate": the Qere "lie with" is a milder word for the same act, so nothing is noted.
+- gazul of a person (28:29) "robbed", of an animal (28:31) "seized", gazal as listed; ratsuts (28:33) "crushed".
+- en le'el yad (28:32; Neh 5:5) "there is no power in the hand of".
+- yegia (28:33) "what one has toiled for".
+- shechin ra (28:35; Job 2:7) "bad boils", and cholayim ra'im (28:59) "harmful illnesses", ra of sickness as at 7:15; shoqayim of a person (28:35) "legs".
+- chasal (28:38, only here) "consume"; tola'at (28:39) "the worms", a collective like arbeh; tselatsal (28:42) "the whirring insects"; yeresh, the piel (28:42, only here) "take possession of".
+- az panim (28:50; Dan 8:23) "fierce-faced"; nasa panim le- of an enemy and the old (28:50; Lam 4:16) "show regard for".
+- hetsar le- (28:52; 1 Kgs 8:37) "hem in"; matsor (28:53, 55, 57) "siege"; matsoq and hetsiq le- (28:53, 55, 57; Jer 19:9) "distress", "distress", with one bracketed note at 28:53 on the sound of the pair.
+- anog, hit'anneg (28:54, 56) "delicate", "delicacy", beside rakh "tender" and rokh "tenderness"; ish cheqah (28:56) "the husband in her arms", as eshet cheqo.
+- shilyah (28:57, only here) "afterbirth" [alt at 28:57: her newborn] (decision log, call: clear).
+- hashem hannikhbad wehannora (28:58) "this glorious and fearsome name"; ne'eman of blows and illnesses (28:59) "lasting".
+- bimte me'at (28:62; 26:5) "as a few men", beside mete mispar "few in number" (4:27).
+- sus al (28:63; 30:9) "be glad over"; he'evid (28:51, 63) "make perish", as at 8:20.
+- hirgia (28:65) "find respite"; lev raggaz "a heart in turmoil", beside rogez "turmoil"; killayon enayim, da'avon nefesh (28:65) "failing eyes", "a pining soul", as at Lev 26:16.
+- hitmakker (28:68) "offer oneself for sale": there is no buyer, so the sale is not made.
