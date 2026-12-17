@@ -5624,3 +5624,16 @@ closed. Close calls go in the chapter's decision log instead.
 - otsar YHWH, otsar bet-YHWH (6:19, 24) "the treasury of Yahweh", "the treasury of the house of Yahweh"; qodesh hu laYHWH "holy to Yahweh".
 - hecheyah (6:25) "keep alive", as at 2:13; hinniach of people (6:23) "set"; kol mishpechoteha "all her families", plural as written.
 - hishbia with no object (6:26) "make them swear", as at 2:17, with "them" supplied; be- of the price (6:26; 1 Kgs 16:34) "at the cost of"; yissed "lay the foundation of"; hitsiv delatot "set up doors"; tsa'ir "youngest".
+
+## Settled in Joshua 7
+- Names (7:1, 2, 5, 17, 24): Akhan "Achan"; Zavdi "Zabdi"; Bet Awen "Beth-Aven"; hashshevarim "the Shebarim" [alt at 7:5: until they were broken] (decision log, call: clear); hazzarchi "the Zerahites"; emeq Akhor "the Valley of Achor", with one bracketed note at 7:26 on the sound of the name. Already published and spelled the same: Carmi (Gen 46:9), Zerah (Gen 38:30), Ai, Bethel, Shinar.
+- lakad of the one the lot falls on (7:14-18; 1 Sam 14:41-42) "catch", the niphal "be caught", leaving "take" for laqach in the same chapter ("capture" stays of a city); hannilkad bacherem (7:15) "the one who is caught with the thing devoted to destruction".
+- niqrav, the niphal (7:14) "be brought near", beside hiqriv (7:16-18) "bring near" and qarav "come near"; lashevatim, lammishpachot, labbatim, laggevarim "by tribes", "by families", "by households", "man by man".
+- natan todah le- (7:19; Ezra 10:11) "make confession to" [alt at 7:19: give him thanks] (decision log, call: ask); todah of praise and of the offering is left to its own chapters; sim kavod le- (7:19; Isa 42:12) "give glory to".
+- hafakh oref lifne, panah oref lifne (7:8, 12) "turn one's back before": the idiom ("turn the back of the neck") is translated by its meaning; qum lifne (7:12, 13) "stand before".
+- nimmas levav (7:5; 2:11; 5:1) "the heart melted"; hayah lemayim "become water".
+- leshon zahav (7:21, 24) "bar of gold": the Hebrew is "a tongue of gold", translated by its meaning; adderet Shin'ar "coat of Shinar".
+- kazot wekhazot (7:20; 2 Sam 17:15; 2 Kgs 5:4) "this and this".
+- simlot of one man's clothing (7:6; Gen 37:34) "clothes" ("cloak" stays for the singular).
+- gal-avanim gadol ad hayyom hazzeh (7:26; 8:29) "a great heap of stones, to this day", with nothing supplied; heqim al "set up over".
+- qara shem hammaqom with no subject named (7:26) "the name of that place has been called".
