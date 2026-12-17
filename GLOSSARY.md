@@ -5461,3 +5461,17 @@ closed. Close calls go in the chapter's decision log instead.
 - sus al (28:63; 30:9) "be glad over"; he'evid (28:51, 63) "make perish", as at 8:20.
 - hirgia (28:65) "find respite"; lev raggaz "a heart in turmoil", beside rogez "turmoil"; killayon enayim, da'avon nefesh (28:65) "failing eyes", "a pining soul", as at Lev 26:16.
 - hitmakker (28:68) "offer oneself for sale": there is no buyer, so the sale is not made.
+
+## Settled in Deuteronomy 29
+- alah all through Deuteronomy 29 (29:12, 14, 19, 20, 21) "curse", as at Lev 5:1 and Num 5:21: the sworn curse that stands with the covenant; it shares its English with qelalah (29:27). avar bivrit (29:12) "pass into the covenant", leaving "overstep" for avar berit (17:2).
+- kol ha'alah / kol haqqelalah hakketuvah bassefer hazzeh (29:20, 27) "the whole curse that is written in this book", kol with a definite singular as in kol hammitswah "the whole commandment"; besefer hattorah hazzeh (29:21; 30:10) "in this book of the law", where "this" goes with "book", beside "the book of this law" (28:61).
+- haskil et kol asher (29:9; 1 Kgs 2:3) "succeed in all that" [alt at 29:9: act with insight in all that you do] (decision log, call: close).
+- shiqquts (29:17; 1 Kgs 11:5; Jer 7:30) "abhorrent thing", kept apart from to'evah "detestable thing" and beside gillulim "filthy idols".
+- rosh of a plant (29:18; 32:32; Hos 10:4) "poison": "venom" stays of snakes (Job 20:16); shoresh poreh "a root that bears".
+- sherirut lev (29:19; Jer 3:17; 7:24; Ps 81:12) "the stubbornness of the heart": it shares its English with qeshi (9:27).
+- safah (29:19; Gen 18:23) "sweep away": lema'an sefot haravah et-hatseme'ah "so as to sweep away the well-watered with the thirsty" [alt at 29:19: so as to add drinking deeply to thirst] (decision log, call: ask); raweh "well-watered", with nothing supplied (land, plant or person).
+- ravats of a curse (29:20) "lie on".
+- dor acharon (29:22; Ps 78:4) "the later generation"; tachalu'im (29:22; Jer 14:18; Ps 103:3) "illnesses", with chillah "make ill": it shares its English with choli.
+- mahpekhah (29:23; Isa 13:19; Jer 49:18; Amos 4:11) "the overturning", as the Genesis 19 line planned.
+- natash, the verb with taw (29:28; Jer 1:10; 12:14) "uproot", kept apart from nasach "tear" (28:63) and from natash with tet "let lie"; kayyom hazzeh (29:28) "as it is this day".
+- hannistarot, hanniglot (29:29) "the hidden things", "the things that are uncovered", gillah "uncover" as listed.
