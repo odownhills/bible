@@ -5531,3 +5531,17 @@ closed. Close calls go in the chapter's decision log instead.
 - pera'ot (32:42; Judg 5:2) "loose hair" [alt at 32:42: leaders] (decision log, call: close).
 - Hoshea bin-Nun (32:44) "Hoshea the son of Nun", as the Hebrew writes it, with one bracketed note; har Nevo (32:49; 34:1) "Mount Nebo"; al-pene Yericho "which faces Jericho".
 - ma'al be- (32:51) "act unfaithfully against"; qiddesh with Yahweh as its object (32:51) "treat as holy", as hiqdish (Num 20:12).
+
+## Settled in Deuteronomy 33
+- ish ha'elohim (33:1; Josh 14:6; Ps 90:1) "the man of God".
+- rivevot qodesh (33:2) "the holy ten thousands": we'atah "and he came" [alt at 33:2: and with him were holy ten thousands] (decision log, call: clear).
+- ashdot, the Ketiv at 33:2, "the slopes", as at 3:17 and 4:49 [alt: the Qere, a fire of law] (decision log, call: ask).
+- chasid (33:8; Ps 4:3; 16:10) "faithful", beside chesed "faithful love": ish chasidekha "your faithful man".
+- yedid (33:12; Ps 127:2; Isa 5:1) "beloved": yedid YHWH "the beloved of Yahweh".
+- meged (33:13-16; Song 4:13, 16) "choice gifts", with "gifts" supplied; rosh beside it (33:15) "the finest"; geresh (33:14, only here) "produce".
+- qedem beside olam (33:15, 27) "of old": harere qedem "the mountains of old" ("the mountains of the east" stays at Num 23:7), elohe qedem "the God of old".
+- zivche tsedeq (33:19; Ps 4:5; 51:19) "righteous sacrifices", as mozne tsedeq "righteous scales".
+- mechoqeq (33:21; Num 21:18; Judg 5:14) "ruler", as at Gen 49:10; safun (33:21) "reserved", sefunim (33:19) "stores".
+- ga'avah of God and of Israel (33:26, 29; Ps 68:34) "majesty", the same English as ga'on; shechaqim (33:26) "the skies", beside shamayim "the heavens".
+- me'onah of God (33:27) "dwelling place", as ma'on (26:15).
+- nikchash le- (33:29; kichesh le-, Ps 18:44; 66:3; 81:15) "cringe before"; darakh al bamot (33:29; Amos 4:13; Mic 1:3) "tread on the heights of", bamot as at 32:13.
