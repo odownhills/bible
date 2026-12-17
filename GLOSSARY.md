@@ -5489,3 +5489,20 @@ closed. Close calls go in the chapter's decision log instead.
 - higgadti (30:18) "I tell you": the perfect of a thing done in the saying of it is an English present, as at Gen 9:2.
 - bachar be- (30:19) "choose".
 - ki hu chayyekha (30:20) "for that is your life" [alt at 30:20: for he is your life] (decision log, call: ask); 32:47 has the same words of the word.
+
+## Settled in Deuteronomy 31
+- chazaq we'emats (31:6, 7, 23; Josh 1:6, 7, 9, 18) "Be strong and be firm": the simple forms of chizzeq "strengthen" and immets "make firm" (3:28), so that the charge is heard carried out.
+- lo yarpekha welo ya'azvekka (31:6, 8; Josh 1:5) "He will not let go of you, and he will not abandon you", hirpah as at 4:31 and azav as listed.
+- lo tira welo techat (31:8; Josh 8:1) "You must not be afraid, and you must not be frightened": lo "must not", kept apart from al-tira we'al-techat "Do not be afraid and do not be frightened" (1:21).
+- hityatsev (31:14) "take one's stand".
+- shakhav im avotav (31:16) "lie with one's fathers", as at Gen 47:30; hinnekha shokhev "you are about to lie".
+- elohe nekhar (31:16; el nekhar, 32:12) "foreign gods".
+- ra'ot rabbot wetsarot (31:17, 21) "many evils and troubles": ra'ah is "evil" all through 31:17-29, so that the evil the people does (31:18, 29) and the evils that find it are one word, as in the Hebrew; matsa of them "find".
+- hayah le'ekhol (31:17) "be devoured": the idiom ("be for eating") is translated by its meaning.
+- shirah (31:19, 21, 22, 30; 32:44) "song"; anah lefanav le'ed (31:21) "testify before it as a witness", beside hayah le'ed be- "be a witness against" (31:19, 26).
+- dashen, the simple form (31:20) "grow fat", beside dushshan "be richly fed".
+- yetser of what a people is making (31:21) "design", as the Genesis 6 line said of this verse.
+- ad tummam (31:24, 30) "to their end", tamam "come to an end" as at Num 14:33.
+- mitsad (31:26) "at the side of".
+- we'af ki (31:27) "and how much more".
+- qara of ra'ah (31:29) "come to", as of ason (Gen 42:4).
