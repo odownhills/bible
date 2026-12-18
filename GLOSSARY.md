@@ -5902,3 +5902,19 @@ closed. Close calls go in the chapter's decision log instead.
 - kol shamen (3:29) "every one stout"; ish chayil of fighting men (3:29) "a capable man", as bene chayil (Deut 3:18); nikhna tachat yad (3:30; 8:28; 11:33) "be subdued under the hand of", "be subdued before".
 - malmad habbaqar (3:31, only here) "ox goad", baqar of plow animals "oxen".
 - Names in Judges 3: har Ba'al Chermon "Mount Baal-Hermon"; har haLevanon "Mount Lebanon"; Kushan Rish'atayim "Cushan-Rishathaim", with one bracketed note at 3:8; Ehud "Ehud"; hasSe'irah "Seirah"; Shamgar ben-Anat "Shamgar the son of Anath". Already published and spelled the same: Othniel the son of Kenaz, Caleb, Aram-Naharaim, Eglon (the city, Josh 10:3), Gera (Gen 46:21), Gilgal, Amalek.
+
+## Settled in Judges 4
+- Names in Judges 4: Devorah (4:4) "Deborah"; Lappidot "Lappidoth"; Baraq ben-Avino'am (4:6) "Barak the son of Abinoam"; Sisera (4:2) "Sisera"; Charoshet hagGoyim (4:2, 13, 16) "Harosheth-Haggoyim", the name as English has it (the words are "Harosheth of the nations"; Obay can switch it); Qedesh Naftali (4:6) "Kedesh of Naphtali", like "Zoan of Egypt"; har Tavor (4:6, 12, 14) "Mount Tabor"; nachal Qishon (4:7, 13; 5:21) "the torrent of Kishon", like "the torrent of Kanah"; Ya'el (4:17) "Jael"; Chever haqQeni (4:11, 17) "Heber the Kenite", spelled as the Heber of Gen 46:17; Tsa'anayim, the Ketiv (4:11) "Zaanaim", as written here, beside Zaanannim (Josh 19:33). Already published and spelled the same: Jabin, Hazor, Ehud, Ramah, Bethel, Kedesh, Kain, Hobab.
+- eshet Lappidot (4:4) "the wife of Lappidoth" [alt at 4:4: a woman of torches] (decision log, call: clear).
+- ishah nevi'ah (4:4) "a woman who was a prophetess": ishah before a title is kept, as ish is (Exod 2:14); nevi'ah "prophetess" (not checked against Exod 15:20: the published line wins).
+- tomer (4:5; Jer 10:5) "palm tree": it shares its English with tamar, since "palm" by itself is kaf.
+- bechozqah (4:3; 8:1; 1 Sam 2:16; Ezek 34:4) "forcefully", leaving "ruthlessly" for beferekh and "hard", "harsh" for qashah.
+- mashakh with no object, of a force moving out (4:6; 20:37) "draw out", and with an enemy as its object (4:7) "draw out to", one English verb so that the echo of 4:6-7 is heard.
+- hamon of an army (4:7) "multitude".
+- hiz'iq (4:10, 13) "call out", beside niz'aq "be called out" (Josh 8:16).
+- hamam with lefi-cherev (4:15) "throw into panic by the edge of the sword", hamam as at Exod 14:24 and Josh 10:10.
+- semikhah (4:18, only here) "blanket": a covering, which is all Scripture shows of it.
+- no'd hechalav (4:19) "the skin of milk", no'd as in "wineskin" (Josh 9:4).
+- maqqevet (4:21; 1 Kgs 6:7) "hammer"; taqa of a peg (4:21; 16:14; Isa 22:23) "drive" ("thrust" stays of a sword, 3:21); raqqah (4:21, 22; 5:26) "temple"; balla't (4:21; Ruth 3:7) "quietly"; nirdam (4:21; Jonah 1:5) "be fast asleep"; tsanach of the peg (4:21) "go down".
+- hikhnia (4:23; Deut 9:3) "subdue", beside nikhna "be subdued" (3:30).
+- halakh halokh weqashah al (4:24) "grow harder and harder against", qashah "hard" as listed; hikhrit of a king (4:24) "cut off".
