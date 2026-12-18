@@ -5978,3 +5978,22 @@ closed. Close calls go in the chapter's decision log instead.
 - nafats of jars (7:19) "smash", beside shavar "break" (7:20): it shares its English with machaq (5:26); "scatter" stays for the other verb (Gen 9:19).
 - henis with no object (7:21, Ketiv) "make them flee", "them" supplied, beside nus "flee" (7:22).
 - sar of Midian (7:25; 8:3) "prince", beside melekh "king" (8:5); lakad of men taken in war (7:25; 8:12, 14) "capture", the same English as of the waters (7:24).
+
+## Settled in Judges 8
+- Names in Judges 8: Zevach, Tsalmunna (8:5) "Zebah", "Zalmunna"; Qarqor (8:10) "Karkor"; ma'aleh hechares (8:13) "the ascent of Heres" [alt at 8:13: at sunrise] (decision log, call: clear); Ba'al Berit (8:33; 9:4) "Baal-Berith", with one bracketed note at 8:33 (the name means "Baal of the covenant"); Yishme'elim (8:24) "Ishmaelites". Already published and spelled the same: Succoth, Penuel, Nobah, Jogbehah, Tabor, Jether (Exod 4:18, another man), Shechem, Abimelech (Gen 20:2, another man), Ophrah of the Abiezrites.
+- ayef, ya'ef (8:4, 5, 15) "exhausted", leaving "weary" for la'ah (not checked against Gen 25:29 or Deut 25:18: the published line wins).
+- olelot (8:2) "gleanings"; batsir (8:2) "grape harvest", beside batsar "pick" (not checked against Lev 26:5: the published line wins).
+- rafetah rucham me'alav (8:3) "their spirit against him eased": ruach of a temper stays "spirit", as at Prov 16:32.
+- sar of a town (8:6, 14) "prince", the same English as the sarim of Midian (8:3), beside zaqen "elder".
+- dush (8:7) "thresh"; qotse hammidbar (8:7, 16) "the thorns of the wilderness"; barqanim (8:7, 16, only here) "briers": Scripture shows only that they stand beside thorns.
+- ish sholef cherev (8:10; 20:2, 15, 17, 25, 35, 46) "men who drew the sword", shalaf as at Job 20:25.
+- hayah vetach of a camp (8:11) "feel secure", as boteach (Prov 14:16).
+- hodia with no object, of a punishment (8:16) "teach a lesson" [alt at 8:16: he threshed, the old versions] (decision log, call: clear).
+- to'ar (8:18) "form" (not checked against Gen 29:17: the published line wins); hecheyah (8:19) "let live".
+- paga be- of an attack that kills (8:21; 15:12; 18:25) "fall on": it shares its English with nafal be- (Josh 11:7) (not checked against Exod 5:3: the published line wins).
+- saharonim (8:21, 26; Isa 3:18) "crescents"; netifot (8:26; Isa 3:19) "pendants": it shares its English with kumaz (Num 31:50); anaqot of camels (8:26) "necklaces", as at Prov 1:9; bigde ha'argaman "the purple garments".
+- mashal be- of Gideon, his son and Yahweh (8:22, 23; 9:2) "govern", as listed, leaving "reign" for malakh (9:6, 8).
+- sha'al she'elah (8:24) "ask a request"; ish nezem shelalo (8:24, 25) "each man a ring from his spoil".
+- hitstsig of the ephod (8:27) "set"; hayah lemoqesh le- (8:27) "become a snare to".
+- sim et-shemo (8:31) "give him the name", beside qara shem "name".
+- sim lahem ... lelohim (8:33) "make ... their god".
