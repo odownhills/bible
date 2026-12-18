@@ -5940,3 +5940,23 @@ closed. Close calls go in the chapter's decision log instead.
 
 ## Settled in Judges 5 (correction)
 - he'ezin (5:3) "give ear", beside shama "hear" in the same line, as in Deuteronomy 32:1 (a song's opening call, with no object); this replaces the "listen" line for 5:3 above.
+
+## Settled in Judges 6
+- Names in Judges 6: Gid'on (6:11) "Gideon"; Yo'ash (6:11) "Joash"; avi ha'ezri (6:11) "the Abiezrite", Ofrat avi ha'ezri (6:24) "Ophrah of the Abiezrites", Abiezer as at Josh 17:2; Yerubba'al (6:32) "Jerubbaal", with one bracketed note at 6:32; YHWH Shalom, the altar's name (6:24) "Yahweh Is Peace", translated since the chapter files allow no transliteration, and heard with "Peace to you" (6:23). Already published and spelled the same: Ophrah (Josh 18:23, another town), Midian, Amalek, Gaza, Jezreel.
+- minharot (6:2, only here) "hollows": all Scripture shows is that they are in the mountains and beside caves; "dens" stays for me'onah.
+- metsad (6:2; 1 Sam 23:14) "fortress"; ma'oz (6:26) "stronghold", heard with azaz "be strong" (6:2).
+- dalal (6:6) "become poor", heard with dal (6:15): alpi haddal "my thousand is the poorest".
+- al odot (6:7) "on account of" (not checked against Gen 21:11: the published line wins).
+- chavat of grain (6:11; Ruth 2:17) "beat out", as of olive trees (Deut 24:20); gat (6:11) "winepress": it shares its English with yeqev (Num 18:30; Judg 7:25); henis (6:11) "get away": the verb is "make flee".
+- bi adoni (6:13) "Pardon, my lord", as Gen 43:20; 44:18: it opens a statement, not a request; bi adonay (6:15) "Please, Lord", as Exod 4:10, 13 [alt at 6:15: my lord] (decision log, call: close).
+- matsa of what befalls a people (6:13) "happen to", as at Josh 2:23; sipper (6:13) "tell of", leaving "recount" for tanah; natash of Yahweh and his people (6:13) "abandon".
+- kaf of an enemy's power (6:13, 14) "palm": natan bekaf "give into the palm of", hoshia mikkaf "save from the palm of", kept apart from yad "hand" (6:1, 2, 9).
+- elef of a man's own clan (6:15) "thousand", as in rashe alfe Yisra'el (Num 1:16).
+- minchah of what Gideon brings out (6:18) "offering" [alt: present] (decision log, call: close); gedi izzim (6:19) "a young goat"; maraq (6:19, 20) "broth"; sal "basket"; higgish with food (6:19) "bring close".
+- sela and tsur of the one rock (6:20, 21) both "rock"; mish'enet (6:21) "staff": it shares its English with matteh; halakh me'enav (6:21) "go out of his sight": the idiom ("go from his eyes") is translated by its meaning.
+- ahah Adonay YHWH (6:22) "Ah, Lord Yahweh!"; ki al-ken after it "For".
+- par hashshor (6:25) "the bull of the oxen"; par hashsheni (6:25) "a second bull" [alt: that is, the second bull] (decision log, call: close); haras of an altar (6:25) "tear down", beside natats "pull down" (6:28, 30, 31, 32); asherah asher alav (6:25, 28, 30) "the Asherah pole that is beside it".
+- bamma'arakhah (6:26) "in proper order": the noun of arakh "set in order".
+- riv be- (6:32) "contend against", beside riv le- "contend for" (6:31).
+- lavash with a person as its object, of the spirit (6:34; 1 Chr 12:18; 2 Chr 24:20) "clothe itself with": the picture is kept, lavash as listed.
+- gizzah (6:37-40) "fleece"; chorev of ground or fleece (6:37, 39, 40) "dryness" ("heat" stays at Gen 31:40); zur of a fleece (6:38) "squeeze"; matsah (6:38) "drain"; melo hassefel "a bowl full"; nissah be- (6:39) "test with"; akh happa'am and raq happa'am (6:39) both "only this once".
