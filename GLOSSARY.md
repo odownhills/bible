@@ -5836,3 +5836,12 @@ closed. Close calls go in the chapter's decision log instead.
 - en-lakhem cheleq baYHWH (22:25, 27) "You have no portion in Yahweh", cheleq "portion" as at Deut 10:9.
 - be'ever hayyarden in the mouth of Joshua at Shiloh (22:4) "across the Jordan" of the east: he now stands west of it ("on this side of the Jordan" stays at 1:14-15, spoken on the east).
 - machar (22:24, 27, 28) "in time to come", as at Exod 13:14; beside hayyom (22:18) "tomorrow".
+
+## Settled in Joshua 23
+- shotet (23:13, only here) "scourge": the same English as shot at Job 9:23; betsiddekhem "in your sides", as at Num 33:55.
+- derekh kol-ha'arets (23:14; 1 Kgs 2:2) "the way of all the earth": halakh bederekh "go in the way of", the picture kept.
+- hishbia with no object (23:7) "make anyone swear", with "anyone" supplied: the causing form, kept apart from nishba "swear" (Deut 10:20).
+- bo be- of mixing with the nations (23:7, 12) "go among".
+- nishmar me'od lenafshotekhem (23:11; Deut 4:15) "be very careful for your lives" (not checked against Deut 4:15: the published line wins).
+- hu hannilcham lakhem (23:3, 10; Deut 3:22) "is the one who fights for you" (not checked against Deut 3:22: the published line wins).
+- lo yosif le- with Yahweh as its subject (23:13; Judg 2:21) "will no longer".
