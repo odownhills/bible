@@ -5960,3 +5960,21 @@ closed. Close calls go in the chapter's decision log instead.
 - riv be- (6:32) "contend against", beside riv le- "contend for" (6:31).
 - lavash with a person as its object, of the spirit (6:34; 1 Chr 12:18; 2 Chr 24:20) "clothe itself with": the picture is kept, lavash as listed.
 - gizzah (6:37-40) "fleece"; chorev of ground or fleece (6:37, 39, 40) "dryness" ("heat" stays at Gen 31:40); zur of a fleece (6:38) "squeeze"; matsah (6:38) "drain"; melo hassefel "a bowl full"; nissah be- (6:39) "test with"; akh happa'am and raq happa'am (6:39) both "only this once".
+
+## Settled in Judges 7
+- Names in Judges 7: En Charod (7:1) "the spring of Harod", with one bracketed note at 7:3 (the name sounds like chared "trembling"); giv'at hamMoreh (7:1) "the Hill of Moreh", Moreh as at Gen 12:6; har hagGil'ad (7:3) "Mount Gilead", as written, of the place where the camp stands; Purah (7:10) "Purah"; Bet hashShittah (7:22) "Beth-Shittah"; Tsererah "Zererah"; Avel Mecholah "Abel-Meholah", like Abel-Mizraim; Tabbat "Tabbath"; Bet Barah (7:24) "Beth-Barah"; Orev, Ze'ev (7:25; 8:3) "Oreb", "Zeeb"; tsur Orev "the Rock of Oreb"; yeqev Ze'ev "the Winepress of Zeeb", yeqev "winepress" as listed.
+- chared (7:3) "trembling", beside charad "tremble"; tsafar (7:3, only here) "depart": all Scripture shows is that it is done "from" a place, after "return".
+- tsaraf of people (7:4) "refine", as tsaruf "refined": the smith's picture is kept.
+- laqaq (7:5, 6, 7) "lap"; kara al-birkav (7:5, 6) "kneel on one's knees", as the Judges 5 line planned ("sink down" stays of a man struck down); hitstsig levad (7:5) "set by himself".
+- hecheziq be- of men kept back (7:8) "keep hold of"; of torches (7:20) "take hold of".
+- yarad be- of a camp (7:9, 11) "go down against", beside yarad el (7:10, 11) "go down to".
+- na'ar of a man's attendant (7:10, 11) "young man", as of Job's servants (Job 1:15), leaving "servant" for eved.
+- rea of one soldier beside another (7:13, 14, 22) "friend": the same English in the dream and in the rout.
+- tselil, tselul (7:13, only here) "loaf", leaving "round loaf" for kikkar; hithappekh (7:13) "turn over and over", hafakh lema'lah "turn upside down", one root with "turn" heard in both.
+- mispar of a dream (7:15) "telling", beside sipper "tell" ("number" stays at 7:6, 12); shever of a dream (7:15, only here) "interpretation": it shares its English with pitron, and its tie to shavar "break" (7:20) is not shown.
+- rosh of a body of men (7:16, 20; 9:34, 43) "company": the idiom ("heads") is translated by its meaning.
+- kad (7:16, 19, 20) "jar" (not checked against Gen 24:14: the published line wins); lappid "torch", as at Gen 15:17.
+- ashmoret (7:19) "watch": rosh ha'ashmoret hattikhonah "the beginning of the middle watch", rosh as in rosh chodashim; heqim of guards (7:19) "post".
+- nafats of jars (7:19) "smash", beside shavar "break" (7:20): it shares its English with machaq (5:26); "scatter" stays for the other verb (Gen 9:19).
+- henis with no object (7:21, Ketiv) "make them flee", "them" supplied, beside nus "flee" (7:22).
+- sar of Midian (7:25; 8:3) "prince", beside melekh "king" (8:5); lakad of men taken in war (7:25; 8:12, 14) "capture", the same English as of the waters (7:24).
