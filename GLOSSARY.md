@@ -5820,3 +5820,19 @@ closed. Close calls go in the chapter's decision log instead.
 - nafal of a word spoken (21:45; 23:14) "fail": the idiom ("fall") is translated by its meaning; ba of a word (21:45; 23:14, 15) "come about".
 - kol haddavar hattov (21:45) "the whole good word": kol with a definite singular, as kol hammitswah "the whole commandment".
 - Names in Joshua 21 (a name spelled as an earlier one keeps its English): ha'Anoq (21:11) "Anok", as written here, beside Anak (15:13); Eshtemoa (21:14) "Eshtemoa", as written here, beside Eshtemoh (15:50); Elteqe (21:23) "Eltekeh", the same sound as 19:44 with another last letter; Yarmut (21:29) "Jarmuth", spelled as the city of 10:3; Anatot "Anathoth"; Almon "Almon"; Qivtsayim "Kibzaim"; Be'eshterah "Beeshterah"; Avdon "Abdon"; Chammot Do'r "Hammoth-Dor", Dor as at 17:11; Qartan "Kartan"; Qartah "Kartah"; Dimnah "Dimnah".
+
+## Settled in Joshua 22
+- El Elohim YHWH (22:22; Ps 50:1) "God, God, Yahweh": El and Elohim both "God", as listed [alt at 22:22: The God of gods, Yahweh] (decision log, call: ask).
+- shuv me'acharei YHWH (22:16, 18, 23, 29) "turn back from following Yahweh": shuv min "turn back from" as at Num 25:4, acharei "following" as in mille acharei.
+- mered (22:22, only here) "rebellion", beside marad be- "rebel against" (22:16, 18, 19, 29); marad with a plain object (22:19) "rebel against" [alt at 22:19: make us rebels] (decision log, call: close).
+- ma'al, the noun, with its verb where the noun must be shown (22:16, 31) "commit an unfaithful act"; ma'al by itself (22:22) "unfaithfulness"; ma'al ma'al be- (22:20) stays "act unfaithfully in", the words of 7:1.
+- ne'echaz (22:9, 19) "take holdings", heard with achuzzah "holding": erets achuzzatam asher nochazu-vah "the land of their holding, in which they had taken holdings" (not checked against Gen 34:10; 47:27; Num 32:30: the published line wins).
+- gelilot hayyarden (22:10, 11) "the districts of the Jordan", leaving "region" for chevel (not checked against Josh 13:2: the published line wins).
+- nekhasim (22:8; 2 Chr 1:11, 12; Eccl 5:19; 6:2) "property", leaving "wealth" for chayil, "riches" for osher and "possessions" for rekhush.
+- alah al ... latsava (22:12, 33) "go up against ... to wage war", as tsava al "wage war against" (Num 31:7).
+- mibbal'ade (22:19) "apart from", beside millevad (22:29) "besides".
+- de'agah (22:24) "anxiety"; middavar beside it "for a reason".
+- mah-lakhem we- (22:24) "What have you to do with": the idiom ("what to you and to") is translated by its meaning.
+- en-lakhem cheleq baYHWH (22:25, 27) "You have no portion in Yahweh", cheleq "portion" as at Deut 10:9.
+- be'ever hayyarden in the mouth of Joshua at Shiloh (22:4) "across the Jordan" of the east: he now stands west of it ("on this side of the Jordan" stays at 1:14-15, spoken on the east).
+- machar (22:24, 27, 28) "in time to come", as at Exod 13:14; beside hayyom (22:18) "tomorrow".
