@@ -5762,3 +5762,19 @@ closed. Close calls go in the chapter's decision log instead.
 - yatsa of the lot with a border after it (16:1) "go out", as of a border, with the wording of 15:1 ("the lot for ..."); halakh of a border (16:8; 17:7) "go"; nachal, the qal, with no object (16:4) "inherit it", the object supplied.
 - Bet Choron tachton, Bet Choron elyon (16:3, 5; 18:13; 21:22) "Lower Beth-Horon", "Upper Beth-Horon".
 - Names in Joshua 16: ha'Arki "the Archites"; hayYafleti "the Japhletites"; Atrot Addar (16:5; 18:13) "Atroth-Addar", as written, like Atroth-Shophan, beside Atarot (16:2, 7) "Ataroth"; hamMikhmetat (16:6; 17:7) "Michmethath"; Ta'anat Shiloh "Taanath-Shiloh"; Yanochah "Janoah"; Na'aratah "Naarah"; nachal Qanah (16:8; 17:9) "the torrent of Kanah"; Tappuach (16:8; 17:8) "Tappuah", spelled as the city of 15:34.
+
+## Settled in Joshua 17
+- chevel of a tribe's measured share (17:5, 14; 19:9) "allotment", as chevel nachalato (Deut 32:9), beside goral "lot"; "region" stays of Argob (Deut 3:4). nafal of the allotments (17:5) "fall".
+- hannotarim with bene Menashsheh (17:2, 6) "the rest of the sons of Manasseh".
+- yamin of a border's direction (17:7) "south": the idiom ("to the right", facing the sunrise; Ezek 16:46) is translated by its meaning; al-pene of a place (17:7) "which faces".
+- betokh with are (17:9) "among the cities of", beside betokh nachalat "within the inheritance of" (16:9).
+- sheloshet hannafet (17:11) "the three of the heights", nafet as in nafot Dor (11:2; 12:23), left as open as the Hebrew.
+- horish with cities as its object (17:12) "dispossess", as with nations; horesh lo horish (17:13; Judg 1:28) "did not dispossess ... at all": the doubled verb strengthens the "not".
+- ho'il lashevet of the Canaanites (17:12; Judg 1:27, 35) "be determined to live" (they stay against being driven out; in Exodus 2:21, where Moses accepts an invitation, "agreed to live").
+- natan lamas (17:13) "put to forced labor", mas as at Exod 1:11, beside hayah lemas oved "become forced laborers" (16:10).
+- bere, the piel (17:15, 18) "clear" (a forest; with no object "clear a place", the object supplied), not the verb bara "create".
+- uts le- of land (17:15) "be too narrow for".
+- nimtsa le-, the niphal (17:16) "be enough for", as matsa le- (Num 11:22).
+- rekhev barzel (17:16, 18; Judg 1:19; 4:3) "iron chariots"; erets ha'emeq (17:16) "the land of the valley".
+- tots'ot of a hill country (17:18) "outer limits" (of a border it stays "came out at").
+- Names in Joshua 17: Avi'ezer (17:2) "Abiezer", as written, beside Iezer (Num 26:30); En Tappuach "En-Tappuah"; Bet She'an "Beth-Shean"; Yivle'am "Ibleam"; En Dor "En-Dor"; Do'r (17:11) "Dor", as at 11:2; emeq Yizre'el "the Valley of Jezreel"; har Efrayim (17:15) "the hill country of Ephraim"; bet Yosef (17:17) "the house of Joseph".
