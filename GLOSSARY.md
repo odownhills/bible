@@ -5868,3 +5868,17 @@ closed. Close calls go in the chapter's decision log instead.
 - lachats with a direction (1:34) "press into" ("oppress" stays elsewhere); natan with an infinitive "let"; kavad yad (1:35) "the hand grew heavy".
 - hassela (1:36) "the rock": the word translated, lowercase, not left as the name Sela; wama'lah "and upward".
 - Names in Judges 1: Bezeq "Bezek"; Adoni-Vezeq "Adoni-Bezek", like Adoni-Zedek; Qiryat Arba "Kiriath-Arba"; Qeni with no article (1:16) "the Kenite"; Tsefat "Zephath"; Azzah "Gaza"; Ashqelon "Ashkelon"; Qitron "Kitron"; Nahalol (1:30) "Nahalol", as written here, beside Nahalal (Josh 19:15); Akko "Acco"; Achlav "Ahlab"; Chelbah "Helbah"; Afiq (1:31) "Aphik", as written here, beside Aphek (Josh 19:30); har Cheres "Mount Heres"; Sha'alvim (1:35) "Shaalbim", as written here, beside Shaalabbin (Josh 19:42). Already published and spelled the same: Hormah, Ekron, Luz, Bethel, Beth-Shean, Taanach, Dor, Ibleam, Megiddo, Gezer, Sidon, Achzib, Rehob, Beth-Shemesh, Beth-Anath, Aijalon, Akrabbim, Arad.
+
+## Settled in Judges 2
+- habBokhim, Bokhim (2:1, 5) "Bochim", with one bracketed note at 2:5 (the name is the word for "those who weep").
+- habba'al (2:13) "Baal", habbe'alim (2:11; 3:7; 8:33; 10:6) "the Baals"; ha'ashtarot of the goddesses (2:13; 10:6; 1 Sam 7:3, 4; 12:10) "the Ashtoreths", an English plural like "the Baals", leaving "Ashtaroth" for the city (Deut 1:4); avad le- with them (2:13) "serve", as avad et.
+- asah hara be'ene YHWH (2:11; 3:7, 12; 4:1; 6:1; 10:6; 13:1) "do what was evil in the eyes of Yahweh", the English of Deut 4:25.
+- shasah, shasas (2:14, 16; 1 Sam 14:48; 23:1) "plunder", shosim "plunderers": it shares its English with qava (Prov 22:23).
+- makhar beyad (2:14; 3:8; 4:2; 10:7) "sell into the hand of", beside natan beyad "give into the hand of".
+- heqim of judges and saviors (2:16, 18; 3:9, 15) "raise up" ("set up" stays of things, "establish" of a covenant).
+- nicham, the niphal, with min of what moves Yahweh (2:18) "relent at": pity and a change of course in one word (Ps 106:45); "change one's mind about the harm" stays where the harm is named (Exod 32:12, 14), and of people sorry for someone (21:6, 15) it can be "be sorry for".
+- dachaq (2:18; Joel 2:8) "press hard on", beside lachats "oppress".
+- hippil min (2:19) "drop any of"; ma'alalim (2:19) "practices", leaving "deed" and "work" for ma'aseh; derekh qashah "stubborn way", as qeshi "stubbornness" (Deut 9:27).
+- hinniach of the nations (2:23; 3:1) "let remain", beside azav of them (2:21) "leave".
+- Timnat Cheres (2:9) "Timnath-Heres", as written here, beside Timnath-Serah (Josh 19:50; 24:30), Heres as in Mount Heres (1:35).
+- wayyetser lahem me'od (2:15; 10:9) "they were in great distress", as yetser lo (Job 20:22).
