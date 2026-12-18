@@ -5809,3 +5809,14 @@ closed. Close calls go in the chapter's decision log instead.
 - natan of the cities of refuge (20:2, 8) "give", as at Num 35:13-14: tenu lakhem "Give for yourselves".
 - asaf of taking a person in (20:4) "take into": asaf oto ha'irah alehem "take him into the city to themselves".
 - hisgir beyad (20:5) "hand over into the hand of", beside hisgir el "hand over to"; dibber et-devarav be'ozne (20:4) "speak his words in the ears of".
+
+## Settled in Joshua 21
+- hannotarim (21:5, 20, 26, 34, 40) "who were left": the Kohathites other than Aaron's sons, and the Merarites as the last of the Levites.
+- migrasheha (21:11-42) "its pasturelands": plural as the Hebrew is pointed (21:42 writes it in full), as migreshehen "their pasturelands"; migrash by itself stays "pastureland" (Num 35:2).
+- yiqra ethen beshem (21:9) "are called by name", qara beshem as at Exod 31:2.
+- kol arim with a number (21:26, 39) "... cities in all", beside arim with a number "... cities".
+- ir ir (21:42) "each of these cities": a word said twice is "each".
+- amad bifne of enemies (21:44; 23:9) "stand before".
+- nafal of a word spoken (21:45; 23:14) "fail": the idiom ("fall") is translated by its meaning; ba of a word (21:45; 23:14, 15) "come about".
+- kol haddavar hattov (21:45) "the whole good word": kol with a definite singular, as kol hammitswah "the whole commandment".
+- Names in Joshua 21 (a name spelled as an earlier one keeps its English): ha'Anoq (21:11) "Anok", as written here, beside Anak (15:13); Eshtemoa (21:14) "Eshtemoa", as written here, beside Eshtemoh (15:50); Elteqe (21:23) "Eltekeh", the same sound as 19:44 with another last letter; Yarmut (21:29) "Jarmuth", spelled as the city of 10:3; Anatot "Anathoth"; Almon "Almon"; Qivtsayim "Kibzaim"; Be'eshterah "Beeshterah"; Avdon "Abdon"; Chammot Do'r "Hammoth-Dor", Dor as at 17:11; Qartan "Kartan"; Qartah "Kartah"; Dimnah "Dimnah".
