@@ -5740,3 +5740,17 @@ closed. Close calls go in the chapter's decision log instead.
 - himsah et-lev (14:8) "make the heart melt", the English of Deut 1:28, though the verb is spelled differently here.
 - lefanim of a former name (14:15; Judg 1:10, 11, 23) "formerly": weshem Chevron lefanim "the name of Hebron was formerly".
 - hahar hazzeh of the land around Hebron (14:12) "this hill country", hahar of a region as at Num 13:17 and Josh 11:21.
+
+## Settled in Joshua 15
+- lashon of a sea (15:2, 5; 18:19) "bay": the idiom ("the tongue of the sea", Isa 11:15) is translated by its meaning.
+- ta'ar of a border (15:9, 11; 18:14, 17) "be drawn": the root of outlining (Isa 44:13), kept apart from ti'ah "mark out" (Num 34:7).
+- Border verbs in Joshua 15, past tense, as Numbers 34: yatsa "go out", avar "pass on to" (avar mitsfon le- "pass on north of"), alah "go up", yarad "go down", nasav "turn", hayu tots'ot haggevul yammah (15:4, 11) "the border came out at the sea", hayu tots'otav el (15:7) "it came out at"; hayyam haggadol ugevul (15:12, 47) "the Great Sea as the border", as Num 34:6.
+- miqtseh teman (15:1) "at the end of the south"; miqtseh lematteh (15:21) "at the edge of the tribe"; qetseh hayyarden (15:5) "the end of the Jordan"; biqtseh emeq (15:8) "at the end of the Valley".
+- ketef of a ridge or a city (15:8, 10, 11; 18:12-19) "shoulder", as of a sea (Num 34:11), with minnegev, tsafonah "on the south", "on the north".
+- ge ven-Hinnom, ge Hinnom (15:8; 18:16) "the Valley of the Son of Hinnom", "the Valley of Hinnom": ge shares "Valley" with emeq (emeq Refa'im "the Valley of Rephaim").
+- hayyevusi as the name of the place, with hi Yerushalayim (15:8; 18:16, 28) "the Jebusite, that is, Jerusalem"; of the people (15:63) "the Jebusites".
+- gullot mayim (15:19; Judg 1:15) "pools of water", gullot illiyyot, gullot tachtiyyot "the upper pools", "the lower pools": gullah is a bowl (Zech 4:2; Eccl 12:6), kept apart from ma'yan "spring" (15:9).
+- hesit of Achsah (15:18; Judg 1:14) "urge" ("incite" stays at Job 2:3); tsanach me'al (15:18; Judg 1:14) "get down from", as the verb goes down in Judg 4:21; mah-lakh (15:18) "What do you want?"
+- benot of a city (15:45, 47; 17:11, 16) "daughter towns", beside chatserim "villages"; arim N wechatsrehen "N cities and their villages"; kol-arim (15:32) "All the cities: twenty-nine, and their villages", as 12:24.
+- hashshefelah (15:33) "the lowland", lowercase like "the hill country" (to be checked against Deut 1:7 and Josh 10:40); al-yad of a place (15:46) "alongside", as al-yede (Num 34:3); ir hammelach (15:62) "the City of Salt", as "the Salt Sea".
+- Names in Joshua 15 (a name spelled as an earlier one keeps its English): Chetsron, the place (15:3, 25) "Hezron"; Addar "Addar"; haqQarqa "Karka"; Bet Choglah "Beth-Hoglah"; Bet ha'Aravah "Beth-Arabah"; even Bohan ben-Re'uven "the stone of Bohan the son of Reuben"; ma'aleh Adummim "the ascent of Adummim"; En Shemesh "En-Shemesh"; En Rogel "En-Rogel"; Neftoach "Nephtoah"; har Efron "Mount Ephron"; Ba'alah "Baalah"; har Ye'arim "Mount Jearim"; Kesalon "Chesalon"; Bet Shemesh "Beth-Shemesh"; Eqron "Ekron"; Shikkeron "Shikkeron"; Yavne'el "Jabneel"; Qiryat Sefer "Kiriath-Sepher"; Akhsah "Achsah"; Otni'el ben-Qenaz "Othniel the son of Kenaz"; Yiftach, the city (15:43) "Jephthah", spelled as the man of Judges 11; haqQayin (15:57) "Kain"; Qiryat Sannah "Kiriath-Sannah"; Qiryat Ba'al "Kiriath-Baal"; Eshtemoh (15:50) "Eshtemoh", as written here; Yanim, the Ketiv (15:53) "Janim"; and the other city names as the chapter spells them.
