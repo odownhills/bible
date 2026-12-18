@@ -5845,3 +5845,13 @@ closed. Close calls go in the chapter's decision log instead.
 - nishmar me'od lenafshotekhem (23:11; Deut 4:15) "be very careful for your lives" (not checked against Deut 4:15: the published line wins).
 - hu hannilcham lakhem (23:3, 10; Deut 3:22) "is the one who fights for you" (not checked against Deut 3:22: the published line wins).
 - lo yosif le- with Yahweh as its subject (23:13; Judg 2:21) "will no longer".
+
+## Settled in Joshua 24
+- ma'afel (24:7, only here) "deep darkness", the same English as ofel (Job 10:22), leaving "darkness" for choshekh (Exod 14:20).
+- ba'ale with a city (24:11; Judg 9:2; 1 Sam 23:11) "the lords of", as ba'ale bamot Arnon (Num 21:28).
+- betamim uve'emet (24:14; Judg 9:16, 19) "in blamelessness and in truth", tamim as listed.
+- ra be'ene with an infinitive (24:15) "bad in the eyes of".
+- yaga be- (24:13) "labor on".
+- allah (24:26, only here) "terebinth": the letters of elah, the tree by Shechem (Gen 35:4), with other vowels.
+- he'erikh yamim acharei (24:31; Judg 2:7) "prolong their days after": the same wording as he'erikh yamim in Deuteronomy ("prolong your days", Deut 4:26, 4:40, 5:33, 22:7, 32:47); the Hebrew has no possessive there either, so it follows the subject.
+- giv'at Pinechas (24:33) "the hill of Phinehas": the words translated, lowercase, as har ha'emeq (13:19); har Ga'ash (24:30; Judg 2:9) "Mount Gaash".
