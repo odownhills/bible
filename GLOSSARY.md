@@ -5732,3 +5732,11 @@ closed. Close calls go in the chapter's decision log instead.
 - nichel, the piel, with the thing given as its object (13:32; 19:51) "give as an inheritance"; with people as its object it stays "give ... their inheritance" (Num 34:29).
 - har ha'emeq (13:19) "the mountain of the valley": the words translated, lowercase.
 - Names (13:2-5, 9, 13, 17-19, 25-27): hashShichor "the Shihor"; Eqron "Ekron"; ha'avvim "the Avvim"; Me'arah "Mearah"; ha'arets haggivli "the land of the Gebalites"; Medeva "Medeba"; Bet Ba'al Me'on "Beth-Baal-Meon", as written, beside Baal-Meon (Num 32:38); Yahtsah "Jahaz"; Qedemot "Kedemoth"; Mefa'at "Mephaath"; Tseret hashShachar "Zereth-Shahar"; Ma'akhat (13:13) "Maacath", as written; Rabbah "Rabbah"; Ramat hamMitspeh "Ramath-Mizpeh"; Betonim "Betonim"; Lidvir "Lidebir"; Bet Haram "Beth-Haram", as written, beside Beth-Haran (Num 32:36); Sukkot "Succoth"; Tsafon "Zaphon"; yam Kinneret "the sea of Chinnereth", lowercase like "the sea of Chinneroth" (12:3).
+
+## Settled in Joshua 14
+- al odot (14:6) "about": al odotai we'al odotekha "about me and about you", leaving "concerning" for dibber al.
+- qinyan by itself (14:4) "what they acquired", beside miqneh "herds", leaving "possessions" for rekhush (Num 35:3).
+- hayah le- lenachalah (14:9, 14) "be an inheritance for"; natan lenachalah (14:13) "give as an inheritance", the same English as benachalah.
+- himsah et-lev (14:8) "make the heart melt", the English of Deut 1:28, though the verb is spelled differently here.
+- lefanim of a former name (14:15; Judg 1:10, 11, 23) "formerly": weshem Chevron lefanim "the name of Hebron was formerly".
+- hahar hazzeh of the land around Hebron (14:12) "this hill country", hahar of a region as at Num 13:17 and Josh 11:21.
