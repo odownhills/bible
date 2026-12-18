@@ -5937,3 +5937,6 @@ closed. Close calls go in the chapter's decision log instead.
 - kara of a man struck down (5:27; 2 Kgs 9:24; Ps 20:8) "sink down" ("crouch" stays of a lion; of one who drinks, 7:5-6, it may need "kneel").
 - yibbev (5:28, only here) "wail"; tseva (5:30, only here) "dyed cloth"; riqmah (5:30) "embroidered work".
 - Names: Meroz (5:23) "Meroz". Already published and spelled the same: Seir, Edom, Sinai, Machir, Taanach, Megiddo, Amalek.
+
+## Settled in Judges 5 (correction)
+- he'ezin (5:3) "give ear", beside shama "hear" in the same line, as in Deuteronomy 32:1 (a song's opening call, with no object); this replaces the "listen" line for 5:3 above.
