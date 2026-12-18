@@ -5855,3 +5855,16 @@ closed. Close calls go in the chapter's decision log instead.
 - allah (24:26, only here) "terebinth": the letters of elah, the tree by Shechem (Gen 35:4), with other vowels.
 - he'erikh yamim acharei (24:31; Judg 2:7) "prolong their days after": the same wording as he'erikh yamim in Deuteronomy ("prolong your days", Deut 4:26, 4:40, 5:33, 22:7, 32:47); the Hebrew has no possessive there either, so it follows the subject.
 - giv'at Pinechas (24:33) "the hill of Phinehas": the words translated, lowercase, as har ha'emeq (13:19); har Ga'ash (24:30; Judg 2:9) "Mount Gaash".
+
+## Settled in Judges 1
+- sha'al baYHWH (1:1; 20:18, 23, 27) "ask Yahweh"; mi ya'aleh-lanu ... battechillah (1:1; 20:18) "Who will go up for us ... first".
+- behonot yadav weraglav (1:6, 7) "his thumbs and his big toes"; qitstsets of a part of the body (1:6, 7) "cut off", as qatsats (Deut 25:12) ("cut" stays of the sheets of gold, Exod 39:3).
+- liqqet with no object (1:7) "gather scraps", with "scraps" supplied.
+- shillach ba'esh (1:8; 20:48) "set on fire": the idiom ("send into the fire") is translated by its meaning.
+- horish with the hill country as its object (1:19) "take possession of"; lo lehorish (1:19) "there was no dispossessing": no "could" stands in the Hebrew, unlike lo yakhlu lehorish "could not dispossess" (Josh 15:63; 17:12).
+- hetir be- (1:23, the causing form of tur) "scout out"; hashomerim (1:24) "the men keeping watch"; mevo ha'ir (1:24, 25) "the way into the city"; asah chesed im of men (1:24; 8:35) "show loyalty to"; shillach of a man who is spared (1:25) "let go".
+- wayyihyu lamas (1:30, 35) "became forced labor", hayu lahem lamas (1:33) "became forced labor for them"; sim lamas (1:28) "put to forced labor", the same English as natan lamas (Josh 17:13).
+- A tribe with singular verbs and "his" in 1:27-33 is "they", "their", "them" (beqirbo "in their midst"); Judah stays "his" where he speaks as a brother (1:2-3).
+- lachats with a direction (1:34) "press into" ("oppress" stays elsewhere); natan with an infinitive "let"; kavad yad (1:35) "the hand grew heavy".
+- hassela (1:36) "the rock": the word translated, lowercase, not left as the name Sela; wama'lah "and upward".
+- Names in Judges 1: Bezeq "Bezek"; Adoni-Vezeq "Adoni-Bezek", like Adoni-Zedek; Qiryat Arba "Kiriath-Arba"; Qeni with no article (1:16) "the Kenite"; Tsefat "Zephath"; Azzah "Gaza"; Ashqelon "Ashkelon"; Qitron "Kitron"; Nahalol (1:30) "Nahalol", as written here, beside Nahalal (Josh 19:15); Akko "Acco"; Achlav "Ahlab"; Chelbah "Helbah"; Afiq (1:31) "Aphik", as written here, beside Aphek (Josh 19:30); har Cheres "Mount Heres"; Sha'alvim (1:35) "Shaalbim", as written here, beside Shaalabbin (Josh 19:42). Already published and spelled the same: Hormah, Ekron, Luz, Bethel, Beth-Shean, Taanach, Dor, Ibleam, Megiddo, Gezer, Sidon, Achzib, Rehob, Beth-Shemesh, Beth-Anath, Aijalon, Akrabbim, Arad.
