@@ -5778,3 +5778,14 @@ closed. Close calls go in the chapter's decision log instead.
 - rekhev barzel (17:16, 18; Judg 1:19; 4:3) "iron chariots"; erets ha'emeq (17:16) "the land of the valley".
 - tots'ot of a hill country (17:18) "outer limits" (of a border it stays "came out at").
 - Names in Joshua 17: Avi'ezer (17:2) "Abiezer", as written, beside Iezer (Num 26:30); En Tappuach "En-Tappuah"; Bet She'an "Beth-Shean"; Yivle'am "Ibleam"; En Dor "En-Dor"; Do'r (17:11) "Dor", as at 11:2; emeq Yizre'el "the Valley of Jezreel"; har Efrayim (17:15) "the hill country of Ephraim"; bet Yosef (17:17) "the house of Joseph".
+
+## Settled in Joshua 18
+- hishkin of the tent of meeting (18:1) "settle": shakan "settle" as of the cloud (Num 9:17), leaving "set up" for heqim and "put up" for sim.
+- chalaq, the qal, with nachalah (18:2) "share out", as "share" at Prov 17:2; hitchalleq (18:5) "divide among themselves", beside chilleq "divide" (18:10); chalaqim of the land (18:5, 6, 9) "portions".
+- hitrappah (18:3) "be lax": the same English as the same verb at Prov 18:9 and 24:10.
+- katav with the land as its object (18:4, 6, 8, 9) "write down"; hithallekh ba'arets (18:4, 8) "walk about in the land"; havu lakhem (18:4) "Provide for yourselves".
+- amad al-gevulo (18:5) "stay in his territory": amad of keeping one's place, gevul of a land that was given.
+- yarah goral (18:6) "cast a lot", hishlikh goral (18:8, 10) "throw a lot": hishlikh "throw" as listed, the two verbs kept distinct, goral singular as written; alah goral (18:11) "the lot came up", as at Lev 16:9.
+- gevul goralam (18:11) "the territory of their lot"; gaval of the Jordan (18:20) "border" (the verb); ligvuloteha saviv (18:20) "by its borders all around".
+- qetseh of a city (18:15) "edge", as at 4:19; qetseh hahar (18:16) "the end of the mountain"; leshon yam-hammelach (18:19) "the bay of the Salt Sea", as at 15:5; mul of the plain (18:18) "in front of", sharing its English with nokhach (18:17).
+- Names in Joshua 18: Gelilot (18:17) "Geliloth"; Emeq Qetsits (18:21) "Emek-Keziz", a city, the name not translated; Tsemarayim "Zemaraim"; ha'Awwim, the city (18:23) "Avvim"; hapParah "Parah"; Ofrah "Ophrah"; Kefar ha'Ammoni, the Ketiv (18:24) "Chephar-Ammoni"; ha'Ofni "Ophni"; Geva "Geba"; haRamah "Ramah"; hamMitspeh (18:26) "Mizpeh", as written; hamMotsah "Mozah"; Yirpe'el "Irpeel"; Tar'alah "Taralah"; Tsela "Zela"; ha'Elef "Haeleph"; Giv'at "Gibeath"; Qiryat (18:28) "Kiriath". Already published and spelled the same: Rekem (Num 31:8, a man), Luz, Beth-Aven, Atroth-Addar, Kiriath-Baal, Beth-Hoglah, Beth-Arabah, Gibeon, Chephirah, Beeroth.
