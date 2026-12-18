@@ -5882,3 +5882,23 @@ closed. Close calls go in the chapter's decision log instead.
 - hinniach of the nations (2:23; 3:1) "let remain", beside azav of them (2:21) "leave".
 - Timnat Cheres (2:9) "Timnath-Heres", as written here, beside Timnath-Serah (Josh 19:50; 24:30), Heres as in Mount Heres (1:35).
 - wayyetser lahem me'od (2:15; 10:9) "they were in great distress", as yetser lo (Job 20:22).
+
+## Settled in Judges 3
+- ha'asherot (3:7; 2 Chr 19:3; 33:3) "the Asherahs": an English plural like "the Baals" and "the Ashtoreths", where they are served beside the Baals; "Asherah poles" stays for asherim [alt at 3:7: the Ashtoreths] (decision log, call: clear).
+- moshia (3:9, 15; 2 Kgs 13:5; Neh 9:27) "savior", lowercase: heqim moshia le- "raise up a savior for"; za'aq el-YHWH (3:9, 15; 6:6; 10:10) "cry out to Yahweh".
+- wattehi alav ruach YHWH (3:10; 11:29) "the spirit of Yahweh came upon him", ruach lowercase (not checked against Num 24:2: the published line wins).
+- azaz yad al (3:10; 6:2) "the hand was strong against", az "strong" as at Num 13:28, beside kavad yad "the hand grew heavy" (1:35).
+- shaqat ha'arets with a number of years (3:11, 30; 5:31; 8:28) "the land was quiet for N years", shaqat as at Josh 11:23.
+- wayyosifu la'asot hara be'ene YHWH (3:12; 4:1; 10:6; 13:1) "again did what was evil in the eyes of Yahweh"; chizzeq al (3:12) "strengthen against".
+- itter yad yemino (3:15; 20:16) "left-handed": the idiom ("bound in his right hand") is translated by its meaning, with one bracketed note at 3:15; ben-hayemini (3:15; 1 Sam 9:21; 2 Sam 16:11) "the Benjaminite".
+- gomed (3:16, only here) "cubit": it shares its English with ammah, since Scripture does not say how long it is.
+- hiqriv minchah of a present to a king (3:17, 18) "bring the present near", hiqriv and minchah as listed; nose'e hamminchah "who had carried the present".
+- pesilim (3:19, 26) "carved images", as at Deut 7:5; has (3:19; Amos 6:10; Hab 2:20) "Silence!"; hammelekh spoken to a king (3:19) "king", with no "O".
+- aliyyah (3:20, 23, 24, 25; 1 Kgs 17:19) "upper room"; meqerah (3:20, 24; only here) "cool": aliyyat hammeqerah "the cool upper room", chadar hammeqerah "the cool inner room"; kisse of Eglon in that room (3:20) "seat".
+- nitsav (3:22, only here) "hilt"; lahav of a sword in a wound (3:22) "blade"; sagar be'ad (3:22, 23) "close around", "close behind", one English verb so that the echo is heard; parshedon (3:22, only here) "dung" [alt: and he went out to the vestibule] (decision log, call: ask).
+- misderon (3:23, only here) "porch"; na'al (3:23, 24; 2 Sam 13:17, 18) "lock"; mafteach (3:25) "key".
+- hesikh et-raglav (3:24; 1 Sam 24:3) "relieve oneself": the idiom ("cover one's feet") is translated by its meaning; ad bosh (3:25; 2 Kgs 2:17; 8:11) "until they were embarrassed".
+- radaf acharei with the leader as its object (3:28) "come after ... in pursuit"; lakad of fords (3:28; 7:24; 12:5) "capture"; ma'berot hayyarden le- (3:28; 12:5) "the fords of the Jordan against".
+- kol shamen (3:29) "every one stout"; ish chayil of fighting men (3:29) "a capable man", as bene chayil (Deut 3:18); nikhna tachat yad (3:30; 8:28; 11:33) "be subdued under the hand of", "be subdued before".
+- malmad habbaqar (3:31, only here) "ox goad", baqar of plow animals "oxen".
+- Names in Judges 3: har Ba'al Chermon "Mount Baal-Hermon"; har haLevanon "Mount Lebanon"; Kushan Rish'atayim "Cushan-Rishathaim", with one bracketed note at 3:8; Ehud "Ehud"; hasSe'irah "Seirah"; Shamgar ben-Anat "Shamgar the son of Anath". Already published and spelled the same: Othniel the son of Kenaz, Caleb, Aram-Naharaim, Eglon (the city, Josh 10:3), Gera (Gen 46:21), Gilgal, Amalek.
