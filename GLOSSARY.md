@@ -5997,3 +5997,22 @@ closed. Close calls go in the chapter's decision log instead.
 - hitstsig of the ephod (8:27) "set"; hayah lemoqesh le- (8:27) "become a snare to".
 - sim et-shemo (8:31) "give him the name", beside qara shem "name".
 - sim lahem ... lelohim (8:33) "make ... their god".
+
+## Settled in Judges 9
+- Names in Judges 9: Yotam (9:5) "Jotham"; Bet Millo (9:6, 20) "Beth-Millo"; Be'er (9:21) "Beer"; Ga'al ben-Eved (9:26) "Gaal the son of Ebed"; Zevul (9:28) "Zebul"; Arumah (9:41) "Arumah"; har Tsalmon (9:48) "Mount Zalmon"; Tevets (9:50; 2 Sam 11:21) "Thebez"; El Berit (9:46) "El-Berith", with one bracketed note at 9:46; migdal Shekhem (9:46, 47, 49) "the tower of Shechem", lowercase; elon me'onenim (9:37) "the oak of the fortune-tellers", the words translated; tabbur ha'arets (9:37; Ezek 38:12) "the navel of the land". Already published and spelled the same: Abimelech, Jerubbaal, Shechem, Ophrah, Baal-Berith, Mount Gerizim, Hamor, Lebanon, Midian.
+- elon mutstsav (9:6) "the oak of the pillar" [alt at 9:6: the oak of the outpost] (decision log, call: clear); elon "oak" (not checked against Gen 12:6: the published line wins).
+- anashim reqim ufochazim (9:4; reqim also 11:3) "empty and reckless men", req "empty" and pachaz "reckless" as listed.
+- chadal with a thing as its object (9:9, 11, 13) "give up"; deshen of the olive tree (9:9) "richness"; nua al (9:9, 11, 13) "sway over"; moteq (9:11) "sweetness"; tenuvah (9:11) "fruit"; tirosh (9:13) "new wine" (not checked against Gen 27:28: the published line wins); atad (9:14, 15; Ps 58:9) "bramble"; chasah be- (9:15) "take refuge in".
+- asher bi yekhabbedu elohim wa'anashim (9:9) "by which God and men are honored" [alt at 9:9: which God and men honor in me] (decision log, call: clear); elohim wa'anashim (9:9, 13) "God and men" [alt at 9:13: gods and men] (decision log, call: ask).
+- himlikh (9:6, 16, 18) "make king"; sarar, of Abimelech (9:22; Hos 8:4) "be prince", as at Prov 8:16, beside malakh "reign" and mashal "govern".
+- hishlikh nefesh minneged (9:17, only here) "risk one's life": the idiom ("throw one's life away from oneself") is translated by its meaning; gemul yadav (9:16) "what his hands did".
+- ruach ra'ah (9:23; 1 Sam 16:14) "an evil spirit", lowercase; bagad be- of the lords of Shechem (9:23) "be treacherous toward".
+- me'arevim (9:25) "men to lie in wait"; pashat with no object (9:44) "make a raid", as pashat al.
+- asah hillulim (9:27) "hold a celebration of praise": hillulim "praise" as at Lev 19:24, with "celebration" supplied.
+- ivdu (9:28) "Serve", a command, as the Masoretic vowels have it [alt at 9:28: the same letters read as "served"] (decision log, call: close).
+- mi yitten ... beyadi (9:29) "If only ... were given into my hand", mi yitten as at Job 6:8.
+- tormah (9:31, only here) "deceit": betormah "by deceit" [alt at 9:31: in Tormah] (decision log, call: close); tsarim et-ha'ir al (9:31) "stirring up the city against".
+- tseriach (9:46, 49; 1 Sam 13:6) "vault" [alt at 9:46: the stronghold] (decision log, call: close), the bracket not repeated at 9:49.
+- qardom (9:48; 1 Sam 13:20) "axe"; sokhah (9:48, 49, only here) "branch".
+- ratsats of a skull (9:53) "crush"; gulgolet (9:53) "skull"; hanna'ar nose kelav (9:54; 1 Sam 14:1; 31:4) "the young man who carried his weapons"; motet (9:54; 1 Sam 14:13; 2 Sam 1:9) "put to death", sharing its English with hemit.
+- heshiv ra'ah (9:56, 57; 1 Kgs 2:44) "bring back the evil": heshiv berosh "bring back on the head of"; qelalah (9:57) "curse".
