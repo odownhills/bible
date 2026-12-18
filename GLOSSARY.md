@@ -5918,3 +5918,22 @@ closed. Close calls go in the chapter's decision log instead.
 - maqqevet (4:21; 1 Kgs 6:7) "hammer"; taqa of a peg (4:21; 16:14; Isa 22:23) "drive" ("thrust" stays of a sword, 3:21); raqqah (4:21, 22; 5:26) "temple"; balla't (4:21; Ruth 3:7) "quietly"; nirdam (4:21; Jonah 1:5) "be fast asleep"; tsanach of the peg (4:21) "go down".
 - hikhnia (4:23; Deut 9:3) "subdue", beside nikhna "be subdued" (3:30).
 - halakh halokh weqashah al (4:24) "grow harder and harder against", qashah "hard" as listed; hikhrit of a king (4:24) "cut off".
+
+## Settled in Judges 5
+- hitnaddev (5:2, 9) "offer oneself willingly", beside nadav "make willing" and nedavah "freewill offering".
+- para pera'ot (5:2) "hair was let loose": para "let loose" and pera'ot "loose hair", as listed, the cognate shown once [alt at 5:2: When leaders took the lead in Israel] (decision log, call: close).
+- he'ezin (5:3) "listen", beside shama "hear" in the same line (not checked against Deut 32:1: the published line wins); zimmer (5:3) "make music".
+- ra'ash (5:4) "quake", leaving "tremble" for charad (Exod 19:18).
+- perazon (5:7, 11) "villagers" [alt at 5:7: The warriors] (decision log, call: clear), the bracket not repeated at 5:11.
+- choqeq as a noun (5:9) "ruler": it shares its English with mechoqeq (5:14) and rozen (5:3).
+- tanah, the piel (5:11; 11:40) "recount"; mash'abbim (5:11, only here) "watering places".
+- addir of people (5:13, 25) "noble": it shares its English with nadiv; "mighty" stays of waters (Exod 15:10).
+- pelaggot (5:15, 16) "streams", as at Job 20:17 [alt at 5:15: Among the divisions] (decision log, call: close); chiqeqe-lev, chiqre-lev (5:15, 16) "resolves of heart", "searchings of heart".
+- mesillah of the stars (5:20) "course" ("highway" stays of a road).
+- halam in Judges 5 (5:22, 26) "hammer", the verb, and halmut (5:26, only here) "mallet", leaving the noun "hammer" for maqqevet (4:21); "beat" stays at Prov 23:35.
+- abbir of horses (5:22; Jer 8:16; 47:3) "stallion"; daharah (5:22) "galloping".
+- oru aror (5:23) "utterly curse": the infinitive after the command.
+- sefel (5:25; 6:38) "bowl"; machaq (5:26, only here) "smash".
+- kara of a man struck down (5:27; 2 Kgs 9:24; Ps 20:8) "sink down" ("crouch" stays of a lion; of one who drinks, 7:5-6, it may need "kneel").
+- yibbev (5:28, only here) "wail"; tseva (5:30, only here) "dyed cloth"; riqmah (5:30) "embroidered work".
+- Names: Meroz (5:23) "Meroz". Already published and spelled the same: Seir, Edom, Sinai, Machir, Taanach, Megiddo, Amalek.
