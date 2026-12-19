@@ -6198,3 +6198,21 @@ closed. Close calls go in the chapter's decision log instead.
 - nasa nashim (21:23; Ruth 1:4) "take wives": the idiom ("lift") is translated by its meaning and shares "take" with laqach.
 - banah of cities that were burned (21:23) "rebuild" (not checked against 18:28: the published line wins).
 - hithallekh min (21:24) "go one's way from".
+
+## Settled in Ruth 1
+- Names in Ruth 1: Elimelekh "Elimelech"; No'omi "Naomi"; Machlon "Mahlon"; Kilyon "Chilion"; Orpah "Orpah"; Rut "Ruth"; Mara (1:20) "Mara", with one bracketed note at 1:20 (Naomi sounds like "pleasant", as na'em and ne'imim; Mara is "bitter"); efratim of people of Bethlehem (1:2; 1 Sam 17:12) "Ephrathites", since Ephrath is Bethlehem (Gen 35:19; 48:7), beside "Ephraimite" of a man of Ephraim (Judg 12:5).
+- sede Mo'av, sedeh Mo'av (1:1, 2, 6, 22; 2:6; 4:3) "the country of Moab", the same English for both spellings, sedeh with the name of a people as at Gen 14:7.
+- hammo'aviyyah (1:22; 2:2, 6, 21; 4:5, 10) "the Moabite"; nashim mo'aviyyot (1:4) "Moabite wives".
+- chamot (1:14; 2:11, 18, 19, 23; 3:1, 6, 16, 17) "mother-in-law", beside kallah "daughter-in-law".
+- yevimtekh said to a woman (1:15) "your husband's brother's wife": yevamah "brother's wife" as listed (Deut 25:7), with "husband's" because it is said to Ruth of Orpah ("your brother's wife" would be heard as the wife of Ruth's own brother; "sister-in-law" is the same meaning in other words).
+- nish'ar min (1:5) "be left without"; yeladeha of grown sons (1:5) "her children", so that it can be heard with hayyeled "the child" (4:16).
+- menuchah (1:9) "rest", the noun of nuach, beside manoach (3:1).
+- me'ayim of a mother (1:11) "body", following the settled Genesis line (beten of a mother "womb", 25:23, 24; me'ayim of a mother "body", as of a father, 15:4) and the published Gen 25:23.
+- sibber le- (1:13) "wait for": it shares its English with chikkah; ne'egan (1:13, only here) "shut oneself away".
+- shuv is "return" all through Ruth 1 (1:6, 7, 8, 10, 11, 12, 15, 22), except lashuv me'acharayikh (1:16) "turn back from following you", as at Josh 22:16; heshiv of a person (1:21) "bring back".
+- lin (1:16; 3:13) "spend the night" (not checked against Gen 19:2 or Judges 19: the published line wins).
+- koh ya'aseh YHWH li wekhoh yosif (1:17; 1 Sam 3:17; 14:44; 2 Sam 3:9, 35; 1 Kgs 2:23; 2 Kgs 6:31) "May Yahweh do so to me, and may he add more"; ki after it says what will happen and follows a colon, im after it is "if".
+- hit'ammets (1:18) "be firmly resolved", heard with immets "make firm".
+- nehom, of a city or the earth (1:19; 1 Sam 4:5; 1 Kgs 1:45) "be in a commotion", kept apart from hamam "rout", "throw into panic".
+- mar le- (1:13) "be bitter for" and hemar le- (1:20) "make it bitter for", so that 1:20 is heard taking up 1:13; reqam beside mele'ah "full" (1:21) stays "empty-handed", as listed, and returns at 3:17.
+- techillat qetsir se'orim (1:22) "the beginning of the barley harvest".
