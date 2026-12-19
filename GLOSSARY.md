@@ -6027,3 +6027,18 @@ closed. Close calls go in the chapter's decision log instead.
 - qatsar nefesh be- (10:16) "grow impatient with", as at Num 21:4, nefesh not shown; amal Yisra'el "the misery of Israel", amal as listed.
 - nits'aq, the niphal, of an army (10:17) "be called out".
 - sare Gil'ad (10:18) "the princes of Gilead", sar as at 8:6; hayah lerosh le- (10:18; 11:8) "be head over", rosh "head" as at Deut 5:23; hechel le- of a man (10:18; 13:5) "begin to".
+
+## Settled in Judges 11
+- Names in Judges 11: Yiftach "Jephthah", as the city of Josh 15:43; Tov (11:3, 5) "Tob"; Minnit (11:33) "Minnith"; Avel Keramim (11:33) "Abel-Keramim", like Abel-Meholah; Mitspeh Gil'ad (11:29) "Mizpeh of Gilead", like Kedesh of Naphtali. Already published and spelled the same: Chemosh, Balak the son of Zippor, Sihon, Heshbon, Jahaz, Kadesh, Aroer (the Hebrew spells it two ways, 11:26 and 11:33).
+- nilcham im (11:4, 5, 20) "fight with", beside nilcham be- "fight against" (11:6, 8, 9, 12, 25, 27, 32).
+- miyyamim (11:4; 14:8; 15:1) "after some time".
+- he'emin et with an infinitive (11:20) "trust ... to".
+- horish with the one who receives as its object (11:24) "give ... to possess", beside horish mippene "dispossess before" and yarash "take possession of" all through 11:21-24.
+- avar with a people, with or without el (11:29, 32; 12:1, 3) "pass on to"; avar et of a region (11:29) "pass through".
+- hayyotse asher yetse (11:31) "the one that comes out", then "that one": left as open as the Hebrew (a person or an animal).
+- hikhria (11:35; Ps 17:13; 18:39) "bring to one's knees", beside kara "kneel".
+- asah neqamot le- ... min (11:36) "take vengeance for ... on".
+- re'ah, ra'yah of a woman's companions (11:37, 38; Ps 45:14) "friend"; bakah al-betulim "weep over one's virginity".
+- shalach, the qal, of the daughter (11:38) "send off", leaving "send away" for shillach.
+- ad bo'akha with a place (11:33) "as far as you go toward", keeping "as you go toward" (Gen 10:19); yam suf (11:16) "the Sea of Rushes" as published.
+- tanah le- (11:40) "recount the story of", with "the story of" supplied.
