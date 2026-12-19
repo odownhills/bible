@@ -6233,3 +6233,19 @@ closed. Close calls go in the chapter's decision log instead.
 - asah of a day's work (2:19) "work"; asah im "work with".
 - barukh hu laYHWH asher (2:20) "Blessed is he by Yahweh, who" [alt at 2:20: Blessed by Yahweh is he who] (decision log, call: ask); qarov lanu "near to us"; miggo'alenu "one of our redeemers", go'el "redeemer" as listed.
 - paga be- of what may happen to a woman in a strange field (2:22) "fall on", as at Judg 8:21, beside "appeal to" (1:16).
+
+## Settled in Ruth 3
+- manoach (3:1) "a place of rest", heard with menuchah "rest" (1:9); biqqesh with it "seek"; asher yitav lakh "so that it may go well with you", yatav le- as at Deut 5:16.
+- moda'at (3:2) "relative", the same English as moda (2:1 Qere; Prov 7:4); zarah et-goren hasse'orim (3:2) "winnow the barley on the threshing floor": the floor stands for what lies on it.
+- sukh with no object (3:3) "rub oneself with oil", with "oil" supplied, sukh "rub" as at Exod 30:32; niwwada le-, the niphal of yada (3:3) "make oneself known to", and with no person (3:14) "be known".
+- margelot (3:4, 7, 8, 14; Dan 10:6) "feet": gillah margelotav "uncover his feet", and as a place (3:8, 14) "at his feet".
+- aremah (3:7; Song 7:2; Hag 2:16) "heap of grain", with "of grain" supplied, beside gal "stone heap"; qetseh with it "edge".
+- nilpat, the niphal of lafat (3:8) "turn over", beside "wind about" (Job 6:18) and the qal "grasp" (Judg 16:29); charad there stays "tremble".
+- kanaf of Boaz (3:9) "wing" [alt at 3:9: the corner of your garment] (decision log, kind: both meant, call: ask), with one bracketed note that the word is the "wings" of 2:12; amah (3:9) "female servant", beside shifchah "female slave" (2:13).
+- chesed of Ruth (3:10) "faithful love", as at 2:20; hetiv with min (3:10) "make better than"; bachur (3:10) "young man": it shares its English with na'ar.
+- kol sha'ar ammi (3:11) "the whole gate of my people": the gate is kept, since the matter is settled there (4:1, 10, 11).
+- ga'al, go'el in Ruth (3:9, 12, 13; chapter 4) "redeem", "redeemer" for every form; go'el qarov mimmenni (3:12) "a redeemer nearer than I"; lo chafets lig'ol (3:13) "not wish to redeem", chafets with an infinitive as at Deut 25:7.
+- lin with hallaylah (3:13) "spend this night", lin as at 1:16; chay-YHWH (3:13) "as Yahweh lives", as at Judg 8:19.
+- mitpachat (3:15; Isa 3:22) "shawl", beside simlah "cloak" (3:3); havi, the imperative of yahav, of a thing to be held ready (3:15) "hold out"; achaz be- of the shawl "take hold of".
+- shesh se'orim (3:15, 17) "six measures of barley", with "measures" supplied: the Hebrew names no measure.
+- nafal davar (3:18) "the matter turns out": the idiom ("how a matter falls") is translated by its meaning; shaqat of a man (3:18) stays "be quiet"; ki-im after a negative (3:18) "unless".
