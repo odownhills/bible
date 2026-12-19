@@ -6016,3 +6016,14 @@ closed. Close calls go in the chapter's decision log instead.
 - qardom (9:48; 1 Sam 13:20) "axe"; sokhah (9:48, 49, only here) "branch".
 - ratsats of a skull (9:53) "crush"; gulgolet (9:53) "skull"; hanna'ar nose kelav (9:54; 1 Sam 14:1; 31:4) "the young man who carried his weapons"; motet (9:54; 1 Sam 14:13; 2 Sam 1:9) "put to death", sharing its English with hemit.
 - heshiv ra'ah (9:56, 57; 1 Kgs 2:44) "bring back the evil": heshiv berosh "bring back on the head of"; qelalah (9:57) "curse".
+
+## Settled in Judges 10
+- Names in Judges 10: Pu'ah (10:1) "Puah", as written here, beside Puvah (Gen 46:13); Dodo (10:1) "Dodo" [alt at 10:1: his uncle] (decision log, call: clear); Shamir (10:1, 2) "Shamir"; Qamon (10:5) "Kamon"; Ma'on of a people (10:12) "Maon" [alt at 10:12: Midian, the old Greek] (decision log, call: clear); hamMitspah (10:17; 11:11, 34) "Mizpah". Already published and spelled the same: Tola, Jair, Havvoth-Jair (the note of Num 32:41 is not repeated), Abimelech.
+- ayarim of cities (10:4, only here) "cities", with one bracketed note that it is spelled like ayarim "colts"; lahem yiqre'u "these are called", the verb with no subject put in the passive.
+- ra'ats and ritstsats side by side (10:8) "shatter and crush", each as listed, with one bracketed note on the sound.
+- yatsar le- with me'od (10:9; 2:15) "be in great distress", beside tsarah "distress" (10:14).
+- lo hosif lehoshia (10:13) "not save again"; hosif la'asot hara (10:6) "again do what was evil".
+- bachar be- of gods (10:14) "choose"; et tsarah "the time of distress".
+- qatsar nefesh be- (10:16) "grow impatient with", as at Num 21:4, nefesh not shown; amal Yisra'el "the misery of Israel", amal as listed.
+- nits'aq, the niphal, of an army (10:17) "be called out".
+- sare Gil'ad (10:18) "the princes of Gilead", sar as at 8:6; hayah lerosh le- (10:18; 11:8) "be head over", rosh "head" as at Deut 5:23; hechel le- of a man (10:18; 13:5) "begin to".
