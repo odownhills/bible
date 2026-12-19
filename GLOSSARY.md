@@ -6317,3 +6317,22 @@ closed. Close calls go in the chapter's decision log instead.
 - kihah be- (3:13, only here in this sense) "restrain", with one bracketed note at 3:13 on its sound beside kehot "dim" (3:2); hitkapper (3:14, only here) "be atoned for", beside kuppar "atonement was made".
 - hippil artsah of words (3:19) "let fall to the ground": the picture is kept, since the ground is named ("fail" stays for nafal of a word, Josh 21:45).
 - ne'eman le-navi (3:20) "trustworthy as a prophet", ne'eman as at 2:35; midDan we'ad Be'er Sheva "from Dan to Beersheba", as at Judg 20:1.
+
+## Settled in 1 Samuel 4
+- aron in 1 Samuel 4 (4:3-22) "chest", as in the Law and Joshua (Num 10:35; Josh 7:6): aron berit YHWH "the chest of the covenant of Yahweh", aron berit ha'elohim "the chest of the covenant of God", aron YHWH "the chest of Yahweh", aron (ha)elohim "the chest of God"; 1 Sam 3:3 has "the ark of God" for the same Hebrew (reported, not changed).
+- YHWH tseva'ot (4:4) "Yahweh of armies", tseva'ot "armies" as at Exod 7:4 (not checked against 1 Sam 1:3, 11: the published line wins).
+- yoshev hakkeruvim (4:4; 2 Sam 6:2; 2 Kgs 19:15; Ps 80:1; 99:1) "who sits on the cherubim" [alt at 4:4: who lives between the cherubim] (decision log, call: close), the bracket not to be repeated.
+- Even ha'Ezer (4:1; 5:1; 7:12) "Ebenezer": the note on the name ("stone of help") is left for 7:12, where the text explains it.
+- ma'arakhah of an army (4:2, 12, 16) "battle line"; arakh with no object, of an army (4:2) "draw up in line"; natash, the qal, of a battle (4:2, only here) "spread", as nittash "spread out" (Judg 15:9).
+- kaf of an enemy's power (4:3) "palm", as settled at Judg 6:13, 14: hoshia mikkaf "save from the palm of" (published Judg 6:14 "save Israel from the palm of Midian"), kept apart from yad "hand" (4:8).
+- heria teru'ah gedolah (4:5) "raise a great shout", qol hatteru'ah (4:6) "the sound of the shout" (not checked against Josh 6:5, 20: the published line wins).
+- lo hayetah kazot etmol shilshom (4:7) "nothing like this has happened before": the idiom ("yesterday and the day before") is translated by its meaning, as at Exod 4:10.
+- elohim in the Philistines' mouths (4:7, 8): with a singular verb "God" [alt at 4:7: A god] (decision log, call: close); with plural words around it (4:8) "gods": ha'elohim ha'addirim ha'elleh "these mighty gods", addir "mighty".
+- hitchazzeq (4:9) "strengthen oneself", beside chazaq "be strong"; hayah la'anashim "be men".
+- makkah (4:8, 10) "blow", as listed; maggefah of an army (4:17) "defeat", heard with niggaf "be defeated" (4:2, 10) and nagaf "defeat" (4:3); "plague" stays where Yahweh strikes with sickness.
+- hamon of noise (4:14) "uproar", kept apart from nehom "be in a commotion" (4:5).
+- qum of eyes (4:15; 1 Kgs 14:4) "be set", kept apart from kehot "dim" (3:2).
+- mevasser (4:17) "the one who brought the news"; shemu'ah (4:19) "news".
+- be'ad yad hasha'ar (4:18) "by the side of the gate", beside yad derekh (4:13) "beside the road"; mafreqet (4:18, only here) "neck".
+- kara of a woman giving birth (4:19) "crouch down"; tsirim (4:19) "labor pains": nehefkhu aleha tsireha "her labor pains came over her".
+- I-khavod (4:21) "Ichabod", with one bracketed note at 4:21; galah kavod miYisra'el (4:21, 22) "Glory has gone into exile from Israel", galah as at Job 20:28 and kavod "glory" with no article.
