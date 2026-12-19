@@ -6052,3 +6052,15 @@ closed. Close calls go in the chapter's decision log instead.
 - shibbolet, sibbolet (12:6) "Shibboleth", "Sibboleth": the two words are left as they were spoken, since the verse turns on their sound, with one bracketed note on what the word means; hekhin with an infinitive (12:6) "manage to".
 - shillach hachutsah, hevi min hachuts, of daughters (12:9) "send outside", "bring in from outside", left as open as the Hebrew.
 - be'are Gil'ad (12:7) "in the cities of Gilead", plural as written [alt at 12:7: in his city in Gilead, the old Greek] (decision log, call: clear).
+
+## Settled in Judges 13
+- Names in Judges 13: Manoach (13:2) "Manoah"; Shimshon (13:24) "Samson"; mishpachat haddani (13:2) "the family of the Danites"; machaneh-Dan (13:25) "the camp of Dan", the words translated, lowercase (at 18:12, where the words are given to a place as its name, it may need "Mahaneh-Dan"). Already published and spelled the same: Zorah, Eshtaol (Josh 19:41).
+- hinnakh harah weyoladt ben (13:5, 7) "Look, you are pregnant, and you will give birth to a son", the words of Gen 16:11 [alt at 13:5: you are about to conceive] (decision log, call: ask), the bracket not repeated at 13:7.
+- morah (13:5; 16:17; 1 Sam 1:11) "razor": it shares its English with ta'ar (Num 6:5); alah al-rosh of it "come on the head", as of a yoke (Num 19:2).
+- nezir elohim (13:5, 7; 16:17) "one set apart to God", nazir as at Num 6:2.
+- kol-tame (13:4) "anything unclean"; kol-tum'ah (13:7, 14) "any unclean thing", the abstract for the thing.
+- atar el (13:8) "plead with" (not checked against Gen 25:21 or Exod 8:8: the published line wins).
+- bo of words spoken (13:12, 17) "come true"; mishpat hanna'ar (13:12) "the rule for the boy"; ma'asehu (13:12) "his work" [alt at 13:12: and what is to be done for him] (decision log, call: close).
+- atsar with a person as its object (13:15, 16) "detain"; asah of the young goat and of the burnt offering (13:15, 16) "prepare", as at 6:19, so that the angel is heard taking up Manoah's word.
+- peli (13:18) "wonderful"; mafli la'asot (13:19) "did a wonder", so that the two are heard together [alt at 13:19: to Yahweh, the one who does wonders] (decision log, call: clear).
+- pa'am, the qal (13:25, only here) "stir", beside nif'am "be disturbed" (Gen 41:8).
