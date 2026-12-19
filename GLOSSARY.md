@@ -6077,3 +6077,19 @@ closed. Close calls go in the chapter's decision log instead.
 - merea of the bridegroom's men (14:11, 20; 15:2, 6) "friend", as at Prov 12:26; re'ah le- (14:20, only here) "be a friend to".
 - hetsiq with a person as its object (14:17; 16:16) "press hard".
 - chalitsah (14:19; 2 Sam 2:21) "what he stripped from them".
+
+## Settled in Judges 15
+- Lechi, the place (15:9, 14, 19) "Lehi"; lechi of the bone (15:15, 16, 17) "jawbone" ("cheek" stays at Job 16:10); Ramat Lechi (15:17) "Ramath-Lehi", like Ramath-Mizpeh, with one bracketed note at 15:17; En haqQore (15:19) "En-Hakkore", with one bracketed note; asher ballechi (15:19) "that is in Lehi" [alt at 15:19: in the jawbone] (decision log, call: clear).
+- se'if sela Etam (15:8, 11) "the cleft of the rock of Etam": Etam (with ayin; 1 Chr 4:32; 2 Chr 11:6) is not the Etham of Exod 13:20.
+- shu'al (15:4) "fox", leaving "jackal" for tan.
+- kerem zayit (15:5, only here) "olive groves" [alt at 15:5: the vineyards and the olive groves] (decision log, call: close); hiv'ir esh be- (15:5) "light a fire in", as bi'er esh (Exod 35:3); hiv'ir of crops "burn up".
+- niqqah min with a people (15:3) "be free of guilt toward", as neqiyyim min (Num 32:22).
+- niqqam be- (15:7; 16:28 has min) "take vengeance on".
+- shoq al-yarekh (15:8, only here) "leg on thigh": the picture is kept, since the meaning of the idiom cannot be fixed from Scripture; shoq of a person "leg".
+- nittash, the niphal (15:9; 2 Sam 5:18, 22) "spread out".
+- asar (15:10, 12, 13; 16:5-21) "bind"; esurim (15:14) "bonds"; avotim chadashim (15:13; 16:11, 12) "new ropes", avot as listed.
+- ish Yehudah, a collective (15:10) "the men of Judah".
+- paqad of a husband going to his wife (15:1) "visit".
+- teshu'ah (15:18) "salvation": it shares its English with yeshu'ah (two forms of one root, beside hoshia "save"); natan beyad there "give into the hand of", so that it is heard with "fall into the hand of".
+- makhtesh (15:19; Prov 27:22 "mortar") "hollow"; baqa (15:19) "split"; chayah after shuv ruach (15:19) "revive".
+- chamor chamoratayim (15:16) "a heap, two heaps", as the Masoretic vowels have it, with one bracketed note on the sound it shares with "donkey".
