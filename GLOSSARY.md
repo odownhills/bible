@@ -6064,3 +6064,16 @@ closed. Close calls go in the chapter's decision log instead.
 - atsar with a person as its object (13:15, 16) "detain"; asah of the young goat and of the burnt offering (13:15, 16) "prepare", as at 6:19, so that the angel is heard taking up Manoah's word.
 - peli (13:18) "wonderful"; mafli la'asot (13:19) "did a wonder", so that the two are heard together [alt at 13:19: to Yahweh, the one who does wonders] (decision log, call: clear).
 - pa'am, the qal (13:25, only here) "stir", beside nif'am "be disturbed" (Gen 41:8).
+
+## Settled in Judges 14
+- tsalach al of the spirit of Yahweh (14:6, 19; 15:14; 1 Sam 10:6, 10) "rush upon", kept apart from hayetah al "come upon" (3:10), lavash "clothe itself with" (6:34) and pa'am "stir" (13:25).
+- yashar be'ene of a woman (14:3, 7) "be right in the eyes of", so that it is heard with "right in his own eyes" (17:6; 21:25).
+- to'anah (14:4, only here) "occasion": biqqesh to'anah min "seek an occasion against".
+- kefir arayot (14:5) "a young lion"; ari (14:18) "lion", the same English as aryeh.
+- mappelet of an animal (14:8) "the fallen lion", heard with nafal "fall" ("downfall" stays at Prov 29:16); gewiyyah (14:8, 9) "body"; adat devorim "a swarm of bees".
+- radah of honey (14:9) "scrape out", another verb than radah "rule over".
+- chud chidah (14:12, 13, 16) "put a riddle"; higgid of the riddle "tell", the same English as higgid all through the chapter; matsa of it (14:12, 18) "find out".
+- chalifot begadim (14:12, 13, 19) "changes of clothing", beside sadin "linen garment".
+- merea of the bridegroom's men (14:11, 20; 15:2, 6) "friend", as at Prov 12:26; re'ah le- (14:20, only here) "be a friend to".
+- hetsiq with a person as its object (14:17; 16:16) "press hard".
+- chalitsah (14:19; 2 Sam 2:21) "what he stripped from them".
