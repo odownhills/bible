@@ -6122,3 +6122,21 @@ closed. Close calls go in the chapter's decision log instead.
 - gur (17:7, 8, 9; 19:1) "stay", beside yashav im / et (17:10, 11) "live with"; ba'asher yimtsa (17:8, 9) "wherever he could find a place", with "a place" supplied; la'asot darko (17:8) "as he made his way".
 - layyamim (17:10) "a year": the idiom ("for the days") translated by its meaning; erekh begadim "a set of garments"; michyah of a hired man (17:10) "keep".
 - hetiv le- (17:13) "do good to", beside yatav le- "go well with".
+
+## Settled in Judges 18
+- Layish, the city (18:7, 14, 27, 29) "Laish", beside Leshem (Josh 19:47), each as written; Bet Rechov (18:28) "Beth-Rehob"; Yehonatan (18:30) "Jonathan"; Machaneh-Dan as the name given to a place (18:12) "Mahaneh-Dan", with one bracketed note, beside "the camp of Dan" (13:25).
+- shevet haDani, mishpachat haDani (18:1, 11, 30) "the tribe of the Danites", "the family of the Danites", beside bene Dan "the sons of Dan".
+- Menashsheh with the raised letter (18:30) "Manasseh" [alt at 18:30: Moses] (decision log, call: ask).
+- miqtsotam (18:2; 1 Kgs 12:31) "from their whole number": the idiom ("from their ends") is translated by its meaning, as miqqatseh at Gen 19:4.
+- sha'al be'lohim (18:5; 20:18) "ask God", as sha'al baYHWH "ask Yahweh" (1:1).
+- kemishpat of a people's way of life (18:7) "in the manner of"; shoqet uvoteach (18:7, 27) "quiet and feeling secure", am boteach (18:10) "a people that feels secure", as at 8:11.
+- yoresh etser (18:7, etser only here) "no one holding the power to restrain" [alt at 18:7: possessing wealth] (decision log, call: close).
+- davar en lahem im (18:7, 28) "have no dealings with"; im adam "with anyone" [alt at 18:7: with Aram] (decision log, call: clear), the bracket not repeated at 18:28.
+- mah attem (18:8) "What do you say?"; hecheshah (18:9; 1 Kgs 22:3) "keep still", leaving "keep silent" for hecherish (18:19); ne'etsal (18:9, only here) "be lazy", beside atsel.
+- en machsor kol-davar (18:10; 19:19) "there is no lack of anything".
+- chagur kele milchamah (18:11, 16, 17) "belted with weapons of war", chagar "belt" as listed.
+- achare of where a place lies (18:12) "west of": the idiom ("behind") is translated by its meaning, as hayyam ha'acharon "the western sea".
+- yatav lev (18:20; 19:6, 9) "the heart is cheered", beside tov-lev "with a cheerful heart".
+- kevuddah (18:21) "valuables".
+- asaf nefesh (18:25) "forfeit one's life"; mare nefesh of men ready to kill (18:25; 2 Sam 17:8) "bitter in soul", as listed.
+- sim of the image (18:31) "put up", leaving "set up" for heqim (18:30).
