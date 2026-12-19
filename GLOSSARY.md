@@ -6109,3 +6109,16 @@ closed. Close calls go in the chapter's decision log instead.
 - sicheq and tsicheq of Samson before the Philistines (16:25, 27) "perform": two spellings of one word, one English verb ("play" stays elsewhere).
 - nakhon al of a house and its pillars (16:26, 29) "rest on"; sha'an al (16:26) "lean on"; nismakh al (16:29) "brace oneself against"; lafat (16:29) "grasp".
 - Adonay YHWH (16:28) "Lord Yahweh"; neqam-achat (16:28) "one vengeance"; niqqam min (16:28) "take vengeance on", as the Judges 15 line planned.
+
+## Settled in Judges 17
+- Mikhayehu (17:1, 4) "Micaiah" and Mikhah (17:5-13; Judges 18) "Micah", each as written, one man, with one bracketed note at 17:5.
+- bet elohim of Micah's shrine (17:5) "a house of God" [alt at 17:5: a house of gods] (decision log, call: ask), the bracket not repeated; bet ha'elohim (18:31) "the house of God".
+- Bet Lechem Yehudah (17:7, 8, 9; 19:1, 2, 18) "Bethlehem of Judah", like Kedesh of Naphtali; mimmishpachat Yehudah (17:7) "from the family of Judah".
+- alah, the verb (17:2) "utter a curse", beside alah "curse"; amar be'ozne (17:2) "say in the hearing of", the idiom ("in the ears of") translated by its meaning, with "it" supplied.
+- heshiv of the silver (17:3, 4) "return", the same English three times.
+- pesel umassekhah (17:3, 4; 18:14) "a carved image and an image of cast metal", the nouns of Deut 27:15; terafim (17:5; 18:14-20) "teraphim", as at Gen 31:19; efod "ephod".
+- hayah lo lekhohen (17:5, 12, 13; 18:4) "become his priest"; hayah le'av ulekhohen (17:10; 18:19) "be a father and a priest to".
+- bayyamim hahem en melekh beYisra'el, ish hayyashar be'enav ya'aseh (17:6; 18:1; 19:1; 21:25) "In those days there was no king in Israel; each one did what was right in his eyes", the wording of Deut 12:8 ("in his eyes", not "in his own eyes").
+- gur (17:7, 8, 9; 19:1) "stay", beside yashav im / et (17:10, 11) "live with"; ba'asher yimtsa (17:8, 9) "wherever he could find a place", with "a place" supplied; la'asot darko (17:8) "as he made his way".
+- layyamim (17:10) "a year": the idiom ("for the days") translated by its meaning; erekh begadim "a set of garments"; michyah of a hired man (17:10) "keep".
+- hetiv le- (17:13) "do good to", beside yatav le- "go well with".
