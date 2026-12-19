@@ -6336,3 +6336,12 @@ closed. Close calls go in the chapter's decision log instead.
 - be'ad yad hasha'ar (4:18) "by the side of the gate", beside yad derekh (4:13) "beside the road"; mafreqet (4:18, only here) "neck".
 - kara of a woman giving birth (4:19) "crouch down"; tsirim (4:19) "labor pains": nehefkhu aleha tsireha "her labor pains came over her".
 - I-khavod (4:21) "Ichabod", with one bracketed note at 4:21; galah kavod miYisra'el (4:21, 22) "Glory has gone into exile from Israel", galah as at Job 20:28 and kavod "glory" with no article.
+
+## Settled in 1 Samuel 5
+- sabab of the chest (5:8, 9, 10; 1 Chr 13:3): the qal "go around", the hiphil hesev "bring around": the chest is passed around from city to city.
+- mehumah (5:9, 11) "panic": mehumah gedolah me'od "a very great panic", mehumat mawet "a panic of death", mawet "of death" as in mishpat mawet (not checked against Deut 7:23; 28:20: the published line wins).
+- nistar with sin (5:9, only here) "break out" [alt at 5:9: and they had tumors in their hidden parts] (decision log, call: close), the bracket not to be repeated.
+- shillach of the chest (5:10, 11; 6:2, 3, 8) "send away"; shuv limqomo, heshiv limqomo (5:3, 11; 6:2) "return to its place", "return him to his place", the same English for Dagon and for the chest.
+- miftan (5:4, 5; Ezek 9:3; Zeph 1:9) "threshold"; kappot yadav (5:4) "the palms of his hands", kaf "palm" as listed; hitsig of a thing (5:2) "set"; bet Dagon of the temple (5:2, 5) "the house of Dagon".
+- wattikhbad yad YHWH el (5:6) "the hand of Yahweh grew heavy on", as kavad yad (Judg 1:35); kavedah yad (5:11) "the hand was heavy"; qashetah yad al (5:7) "the hand is hard on", qashah "hard" as listed; hesham of people (5:6) "make desolate", as listed.
+- Names: ha'ashdodim "the Ashdodites"; ha'eqronim "the Ekronites"; elohe Yisra'el in the Philistines' mouths (5:7, 8, 10, 11) "the God of Israel", beside Dagon elohenu "Dagon our god".
