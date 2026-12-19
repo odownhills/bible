@@ -6345,3 +6345,16 @@ closed. Close calls go in the chapter's decision log instead.
 - miftan (5:4, 5; Ezek 9:3; Zeph 1:9) "threshold"; kappot yadav (5:4) "the palms of his hands", kaf "palm" as listed; hitsig of a thing (5:2) "set"; bet Dagon of the temple (5:2, 5) "the house of Dagon".
 - wattikhbad yad YHWH el (5:6) "the hand of Yahweh grew heavy on", as kavad yad (Judg 1:35); kavedah yad (5:11) "the hand was heavy"; qashetah yad al (5:7) "the hand is hard on", qashah "hard" as listed; hesham of people (5:6) "make desolate", as listed.
 - Names: ha'ashdodim "the Ashdodites"; ha'eqronim "the Ekronites"; elohe Yisra'el in the Philistines' mouths (5:7, 8, 10, 11) "the God of Israel", beside Dagon elohenu "Dagon our god".
+
+## Settled in 1 Samuel 6
+- argaz (6:8, 11, 15; only here) "box", leaving "chest" for aron; mitsiddo "at its side".
+- heshiv asham (6:3, 4, 8, 17) "return a payment for guilt", as at Num 5:7: heshiv kept as "return" (it is paying what is owed), so that it is heard with the chest "returned" (6:21) and the calves "returned home" (6:7); asham of the thing brought, here the gold things, "payment for guilt", as listed at Lev 5:6.
+- ofle zahav, techore hazzahav (6:4, 17) "gold tumors"; akhbere zahav (6:4, 11, 18) "gold mice"; tsalme "images of", tselem as listed.
+- qosemim (6:2) "diviners"; bammeh (6:2) "with what".
+- parot alot (6:7, 10) "nursing cows"; asar ba'agalah "harness to the wagon"; kala babbayit (6:10) "shut up at home"; benehem of cows "their calves", "sons of" translated by its meaning.
+- miqreh (6:9) "chance": miqreh hu hayah lanu "it happened to us by chance".
+- yashar, the verb, of the cows (6:12) "go straight"; mesillah (6:12) "highway"; halokh wega'o "lowing as they went", ga'ah as at Job 6:5.
+- bet hashshimshi (6:14, 18) "the Beth-Shemeshite"; Bet Shemesh with a plural verb (6:13) "Beth-Shemesh", the town for its people, with nothing supplied.
+- he'elah olah (6:14, 15) "offer up as a burnt offering", "offer up burnt offerings"; horid of the chest (6:15) "take down"; hinniach of a thing (6:18) "set down".
+- ir mivtsar, kofer happerazi (6:18) "fortified city", "unwalled village"; Avel haggedolah (6:18) "Great Abel", like "Great Sidon" [alt at 6:18: the great stone] (decision log, call: clear).
+- ra'ah be- of the chest (6:19) "look on", as at Job 3:9 [alt at 6:19: look into] (decision log, call: close); hikkah be- (6:19) "strike down some of", "strike down among"; hit'abbel "mourn".
