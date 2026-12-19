@@ -6270,3 +6270,21 @@ closed. Close calls go in the chapter's decision log instead.
 - omenet (4:16; 2 Sam 4:4) "guardian", as omen (Num 11:12); shit becheq of a child (4:16) "set in one's arms", cheq as at Gen 16:5; shekhenot (4:17) "the neighbor women".
 - toledot (4:18) "generations" (not checked against Gen 2:4; 5:1; 11:27; Num 3:1: the published line wins); holid "father" (verb), as at Gen 10:24.
 - Names in Ruth 4: Oved "Obed"; Yishay "Jesse"; Dawid "David"; Salmah (4:20) "Salmah" and Salmon (4:21) "Salmon", each as written, with one bracketed note at 4:21. Already published and spelled the same: Perez, Hezron (Gen 46:12), Ram (Job 32:2, another man), Amminadab, Nahshon, Tamar, Rachel, Leah, Judah.
+
+## Settled in 1 Samuel 1
+- YHWH tseva'ot (1:3, 11, its first occurrence) "Yahweh of armies": tseva'ot "armies" as at Exod 6:26 and 12:41 ("the armies of Yahweh"); "Yahweh of hosts" is only a second English wording, and Obay can switch it.
+- Names in 1 Samuel 1: haRamatayim Tsofim (1:1) "Ramathaim-Zophim"; haRamah (1:19; 2:11) "Ramah", as at Josh 18:25; Elqanah "Elkanah"; Yerocham "Jeroham"; Elihu (1:1) "Elihu", spelled as the man of Job 32; Tochu "Tohu"; Tsuf "Zuph"; Channah "Hannah"; Peninnah "Peninnah"; Eli "Eli"; Chofni "Hophni"; Shemu'el "Samuel", with one bracketed note at 1:20. Already published and spelled the same: Phinehas (another man), Shiloh, Ephraim.
+- sagar rechem (1:5) "close the womb"; sagar be'ad rechem (1:6) "close up the womb", beside atsar be'ad rechem "hold back a womb" (Gen 20:18) and patach rechem "open the womb".
+- hikh'is of Peninnah (1:6, 7) "provoke"; ka'as (1:6, 16) "resentment", as in Job; hir'im of a person (1:6, only here) "upset": the verb is "thunder" (2:10; 7:10), and its echo is not shown.
+- manah achat appayim (1:5) "one portion, a double one" [alt at 1:5: only one portion, yet] (decision log, call: ask).
+- hitpallel (1:10, 12, 26, 27) "pray": with el or al of Yahweh "pray to", with el of what is prayed for (1:27) "pray for"; hirbah lehitpallel (1:12) "pray at length".
+- nadar neder (1:11) "make a vow", as at Num 30:2; zera anashim (1:11, only here) "a male offspring", zera as listed.
+- hekhal YHWH (1:9; 3:3) "the temple of Yahweh"; kisse of Eli (1:9; 4:13, 18) "seat" ("throne" stays of a king or of God); mezuzah "doorpost".
+- dibber al-libbah of silent prayer (1:13) "speak to her heart", the wording of dibber al-lev (Gen 34:3); the sense is "in her heart".
+- hishtakker (1:14) "be drunk"; qeshat ruach (1:15, only here) "hard pressed in spirit", qasheh "hard" still heard; natan lifne of a person taken for something (1:16) "regard as", leaving "take for" for chashav le- (1:13); bat beliyya'al (1:16) "a worthless woman", as bene beliyya'al "worthless men".
+- she'elah (1:17, 27; 2:20) "request": natan she'elah "give a request", sha'al me'im "ask of"; sha'al with a person as its object (1:20) "ask for"; hish'il le- (1:28) "give to ... as one asked for", as at Exod 12:36 [alt at 1:28: lend] (decision log, call: clear), the bracket not to be repeated; sha'ul le- (1:28) "one asked for, for".
+- panim lo hayu lah od (1:18) "her face was no longer sad", with "sad" supplied, as the Job 9:27 line says.
+- litqufot hayyamim (1:20) "when the days had come round"; zevach hayyamim (1:21; 2:19; 20:6) "the yearly sacrifice": yamim "year", as in miyyamim yamimah "from year to year".
+- gamal of a child (1:22, 23, 24) "wean"; heniq (1:23) "nurse", as yanaq; nir'ah et-pene YHWH (1:22) "appear before Yahweh".
+- heqim davar of Yahweh (1:23) "establish his word" [alt at 1:23: what has come out of your mouth, a Dead Sea copy and the old Greek] (decision log, call: close).
+- bi adoni (1:26) "Please, my lord"; chey nafshekha (1:26; 17:55; 20:3; 25:26) "as you live": nefesh is "you", as nafshi is "I" at Gen 12:13.
