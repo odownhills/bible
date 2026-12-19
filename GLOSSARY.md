@@ -6093,3 +6093,19 @@ closed. Close calls go in the chapter's decision log instead.
 - teshu'ah (15:18) "salvation": it shares its English with yeshu'ah (two forms of one root, beside hoshia "save"); natan beyad there "give into the hand of", so that it is heard with "fall into the hand of".
 - makhtesh (15:19; Prov 27:22 "mortar") "hollow"; baqa (15:19) "split"; chayah after shuv ruach (15:19) "revive".
 - chamor chamoratayim (15:16) "a heap, two heaps", as the Masoretic vowels have it, with one bracketed note on the sound it shares with "donkey".
+
+## Settled in Judges 16
+- seren (16:5, 8, 18, 23, 27, 30; 1 Sam 5:8; 6:4) "ruler": sarne Pelishtim "the rulers of the Philistines", hasseranim "the rulers", as published at Josh 13:3 and Judg 3:3 ("the five rulers of the Philistines").
+- Names in Judges 16: Delilah (16:4) "Delilah"; nachal Soreq (16:4) "the torrent of Sorek", like "the torrent of Kanah"; azzatim (16:2) "Gazites"; Dagon (16:23; 1 Sam 5:2) "Dagon"; elohenu, elohehem of Dagon "our god", "their god", lowercase.
+- yeter of Samson's bonds (16:7, 8, 9) "cord", as listed: yetarim lachim asher lo-choravu "fresh cords that have not been dried"; petil beside it (16:9) "strand"; chut (16:12) "thread"; ne'oret (16:9; Isa 1:31) "flax fiber": the coarse fiber shaken out of flax.
+- nitteq and nittaq of cords (16:9, 12) "snap", one English verb for the active and the passive.
+- ha'orev of the men in Delilah's room (16:9, 12) "the men lying in wait", beside arav le- "lie in wait for" (16:2).
+- nasa of the gate and of the peg (16:3, 14) "pull up", as at Job 4:21.
+- bammeh in Delilah's questions (16:5, 6, 10, 13, 15) "what makes" of his strength and "with what" of the binding; chalah (16:7, 11, 17) "become weak"; ke'achad ha'adam (16:7, 11) "like any human being", kekhol-ha'adam (16:17) "like every human being".
+- machlefot (16:13, 19, only here) "locks"; massekhet (16:13, 14, only here) "web"; ereg (16:14) "loom" ("a weaver's shuttle" stays at Job 7:6).
+- illets (16:16, only here) "urge"; hetsiq le- (16:16) "press hard", as at 14:17.
+- innah of what is done to Samson (16:5, 6, 19) "afflict", as listed.
+- nechushtayim (16:21; 2 Sam 3:34; 2 Kgs 25:7) "bronze shackles"; bet ha'asirim (16:21, 25) "the house of the prisoners", asir as at Job 3:18; tachan "grind".
+- sicheq and tsicheq of Samson before the Philistines (16:25, 27) "perform": two spellings of one word, one English verb ("play" stays elsewhere).
+- nakhon al of a house and its pillars (16:26, 29) "rest on"; sha'an al (16:26) "lean on"; nismakh al (16:29) "brace oneself against"; lafat (16:29) "grasp".
+- Adonay YHWH (16:28) "Lord Yahweh"; neqam-achat (16:28) "one vengeance"; niqqam min (16:28) "take vengeance on", as the Judges 15 line planned.
