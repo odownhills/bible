@@ -6306,3 +6306,14 @@ closed. Close calls go in the chapter's decision log instead.
 - tsar ma'on (2:32) "distress in the dwelling place" [alt at 2:32: a foe] (decision log, call: ask).
 - lo hikhrit ish le- me'im (2:33) "not cut off every man of ... from", the idiom of 1 Kgs 2:4; yamutu anashim (2:33) "die in their manhood" [alt at 2:33: fall by the sword of men, a Dead Sea copy and the old Greek] (decision log, call: clear).
 - bayit ne'eman (2:35; 25:28) "a trustworthy house", ne'eman kept as "trustworthy" beside kohen ne'eman "a trustworthy priest"; agorat kesef (2:36, only here) "a bit of silver"; safach el (2:36) "attach to"; kehunnot (2:36) "priestly offices".
+
+## Settled in 1 Samuel 3
+- chazon (3:1) "vision": it shares its English with mar'ah (3:15; Num 12:6). nifrats, the niphal of parats (3:1, only here) "widespread"; yaqar of the word of Yahweh (3:1) "rare" ("precious" stays of things valued).
+- yasaf with an infinitive, of a call or an appearing that comes once more (3:6, 8, 21) "again": wayyosef qero od "called yet again"; bashshelishit "a third time".
+- hityatstsev of Yahweh (3:10) "take one's stand" (not checked against Exod 19:17; 34:5: the published line wins).
+- tsalal of ears (3:11; 2 Kgs 21:12; Jer 19:3) "ring": tetsillenah shete oznav "both his ears will ring".
+- heqim el of a word carried out on a person (3:12) "carry out against" ("establish his word" stays at 1:23); hachel wekhalleh (3:12) "from beginning to end", the idiom ("beginning and finishing") translated by its meaning.
+- qillel le- (3:13, only here) "bring a curse on (themselves)" [alt at 3:13: were cursing God, the old Greek] (decision log, call: clear); wehiggadti lo (3:13) "And I have told him" [alt: And I will tell him] (decision log, call: close).
+- kihah be- (3:13, only here in this sense) "restrain", with one bracketed note at 3:13 on its sound beside kehot "dim" (3:2); hitkapper (3:14, only here) "be atoned for", beside kuppar "atonement was made".
+- hippil artsah of words (3:19) "let fall to the ground": the picture is kept, since the ground is named ("fail" stays for nafal of a word, Josh 21:45).
+- ne'eman le-navi (3:20) "trustworthy as a prophet", ne'eman as at 2:35; midDan we'ad Be'er Sheva "from Dan to Beersheba", as at Judg 20:1.
