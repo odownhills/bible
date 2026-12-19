@@ -6216,3 +6216,20 @@ closed. Close calls go in the chapter's decision log instead.
 - nehom, of a city or the earth (1:19; 1 Sam 4:5; 1 Kgs 1:45) "be in a commotion", kept apart from hamam "rout", "throw into panic".
 - mar le- (1:13) "be bitter for" and hemar le- (1:20) "make it bitter for", so that 1:20 is heard taking up 1:13; reqam beside mele'ah "full" (1:21) stays "empty-handed", as listed, and returns at 3:17.
 - techillat qetsir se'orim (1:22) "the beginning of the barley harvest".
+
+## Settled in Ruth 2
+- meyudda, the Ketiv (2:1) "one whom her husband knew well" [alt at 2:1: the Qere moda, "a relative of her husband's"] (decision log, call: clear); ish gibbor chayil of Boaz (2:1) "a mighty, capable man", as gibbore hachayil (Josh 1:14), heard with eshet chayil "a capable woman" (3:11) [alt at 2:1: a man of great wealth] (decision log, call: close), the bracket not to be repeated.
+- qotser (2:3) "harvester", beside qatsar and qatsir "harvest".
+- wayyiqer miqreha (2:3) "as chance would have it, she happened upon": the idiom ("her chance chanced on") is translated by its meaning, qarah "happen" as in hiqrah (Gen 24:12).
+- nitsav al of the man over the harvesters (2:5, 6) "be stationed over", leaving "set over" for sim al and natan al; lemi with a person (2:5) "To whom does ... belong?"
+- liqqet (2:2-23) "gather" all twelve times, as at Lev 19:9; asaf beside it (2:7) "collect"; ba'omarim (2:7) "among the sheaves", like bashibbolim "among the ears of grain" (2:2).
+- zeh shivtah habbayit me'at (2:7) "this sitting of hers in the house is for a little while" [alt at 2:7: she has not rested in the field even a little, the old Greek] (decision log, call: close); amad there "be on one's feet".
+- hikkir of kind regard (2:10, 19) "take notice of" ("recognize" stays elsewhere), with one bracketed note at 2:10 on its sound beside nokhriyyah "foreigner".
+- huggad huggad (2:11) "be fully told"; erets moledet (2:11) "the land of one's birth" (not checked against Gen 11:28; 24:7; 31:13: the published line wins).
+- chasah tachat kenafav (2:12) "take refuge under his wings": kanaf "wing", to be heard with kanaf at 3:9; maskoret shelemah (2:12) "complete wages", shalem "complete" as listed; po'olekh "what you have done".
+- adoni as a polite address to a man who is not one's owner (2:13) "my lord" (not checked against Genesis or Judges: the published line wins); shifchah (2:13) "female slave", as listed, beside amah (3:9).
+- le'et ha'okhel (2:14) "at mealtime"; tsavat (2:14, only here) "hold out"; qali "roasted grain"; hotir (2:14, 18) "leave over"; sava of eating (2:14, 18) "have one's fill".
+- shalal min (2:16, only here in this sense) "pull out from"; tsevatim (2:16, only here) "bundles"; azav of grain left for the poor (2:16) "leave", as at Lev 19:10; ga'ar be- "rebuke".
+- asah of a day's work (2:19) "work"; asah im "work with".
+- barukh hu laYHWH asher (2:20) "Blessed is he by Yahweh, who" [alt at 2:20: Blessed by Yahweh is he who] (decision log, call: ask); qarov lanu "near to us"; miggo'alenu "one of our redeemers", go'el "redeemer" as listed.
+- paga be- of what may happen to a woman in a strange field (2:22) "fall on", as at Judg 8:21, beside "appeal to" (1:16).
