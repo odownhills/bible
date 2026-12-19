@@ -6140,3 +6140,21 @@ closed. Close calls go in the chapter's decision log instead.
 - kevuddah (18:21) "valuables".
 - asaf nefesh (18:25) "forfeit one's life"; mare nefesh of men ready to kill (18:25; 2 Sam 17:8) "bitter in soul", as listed.
 - sim of the image (18:31) "put up", leaving "set up" for heqim (18:30).
+
+## Settled in Judges 19
+- Yevus (19:10, 11) "Jebus"; ir hayYevusi (19:11) "city of the Jebusites"; Giv'ah (19:12-16; Judges 20) "Gibeah", beside Gibeath (Josh 18:28), each as written; bene yemini (19:16) "Benjaminites" (not checked against 3:15: the published line wins).
+- zanah al (19:2, only here) "prostitute oneself against" [alt at 19:2: was angry with, the old Greek] (decision log, call: ask).
+- lahashivo, the Ketiv (19:3) "to bring it back", of her heart [alt at 19:3: the Qere, to bring her back] (decision log, call: clear).
+- chazaq be-, the qal, of a host (19:4) "hold on to", beside hecheziq be- "take hold of" (19:25, 29).
+- hitmahmah (19:8) "linger" (not checked against Gen 19:16; 43:10: the published line wins).
+- netot hayyom (19:8) "the day declines"; rafah hayyom la'arov (19:9) "the day has waned toward evening"; chanot hayyom (19:9, only here) "the day is drawing to its close": the idiom ("the camping of the day") is translated by its meaning.
+- me'assef habbaytah (19:15, 18) "take into his house", with "his" supplied.
+- ha'ish ha'oreach (19:17) "the traveling man", beside arach "travel"; ba'al habbayit (19:22, 23) "the owner of the house".
+- et-bet YHWH ani holekh (19:18) "I am going to the house of Yahweh" [alt at 19:18: to my house, the old Greek] (decision log, call: close).
+- anshe bene-beliyya'al (19:22; 20:13) "worthless men": "sons of" translated by its meaning, beliyya'al "worthless" as at Prov 6:12 (not checked against Deut 13:13: the published line wins).
+- hitdappeq al (19:22, only here) "pound on".
+- devar hannevalah hazzot (19:24) "this outrageous thing", beside hannevalah hazzot (19:23) "this outrage".
+- innah of a woman who is forced (19:24; 20:5) "violate": it shares its English with shagal (not checked against Gen 34:2; Deut 21:14; 22:24, 29: the published line wins).
+- hit'allel be- of the woman (19:25) "abuse" (not checked against Exod 10:2; Num 22:29: the published line wins).
+- nittach of a human body (19:29; 20:6) "cut up"; la'atsameha "limb by limb": the idiom ("by her bones") is translated by its meaning; netachim "pieces".
+- sim lakhem al (19:30) "set your minds on", with no "heart" in the Hebrew ("consider" stays for sim lev); uts (19:30) "take counsel".
