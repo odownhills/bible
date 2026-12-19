@@ -6288,3 +6288,21 @@ closed. Close calls go in the chapter's decision log instead.
 - gamal of a child (1:22, 23, 24) "wean"; heniq (1:23) "nurse", as yanaq; nir'ah et-pene YHWH (1:22) "appear before Yahweh".
 - heqim davar of Yahweh (1:23) "establish his word" [alt at 1:23: what has come out of your mouth, a Dead Sea copy and the old Greek] (decision log, call: close).
 - bi adoni (1:26) "Please, my lord"; chey nafshekha (1:26; 17:55; 20:3; 25:26) "as you live": nefesh is "you", as nafshi is "I" at Gen 12:13.
+
+## Settled in 1 Samuel 2
+- ataq (2:3; Ps 31:18; 75:5; 94:4) "insolence", leaving "arrogance" for zadon; gevohah gevohah (2:3) "so very loftily", the doubled word put as "so very", govah "loftiness" as at Job 40:10.
+- welo nitkenu alilot, the Ketiv (2:3) "and are deeds not weighed?" [alt at 2:3: the Qere, and by him deeds are weighed] (decision log, call: close); takan "weigh", as at Prov 16:2.
+- chat, chatat of a bow and of those who contend with Yahweh (2:4, 10) "be shattered", the same English both times; azar chayil (2:4; 2 Sam 22:40) "belt oneself with strength": chayil "strength" shares its English with oz (2:10), and koach beside them (2:9) is "power", as at Exod 9:16.
+- umlal (2:5; Jer 15:9) "wither"; horish of Yahweh and a person (2:7) "make poor", beside rash "become poor" ("dispossess" stays of nations).
+- ramah, romem, herim in Hannah's prayer (2:1, 7, 8, 10) "is raised high", "raise high", "raise", so that the one root is heard; heqim of a person (2:8) "make rise" and (2:35) "raise up".
+- ashpot (2:8; Ps 113:7) "refuse heap"; kisse kavod (2:8) "a throne of honor", kavod "honor" as at Prov 29:23; metsuqe erets (2:8) "the pillars of the earth", matsuq sharing "pillar" with ammud.
+- chasid (2:9) "faithful one"; the niphal of damam (2:9) "be silenced", beside damam "be still"; mashiach of Yahweh's king (2:10, 35) "anointed one", lowercase.
+- mishpat hakkohanim et-ha'am (2:13) "the practice of the priests with the people" [alt at 2:13: joined to 2:12 as "the right of the priests from the people"] (decision log, call: close); na'ar hakkohen (2:13, 15) "the priest's young man", hanne'arim (2:17) "the young men", na'ar of Samuel "boy".
+- mazleg (2:13, 14) "fork", shelosh hashshinnayim "three-pronged"; kiyyor as a cooking vessel (2:14) "basin" ("washbasin" stays in the Law); dud "kettle"; qallachat "cauldron"; hikkah be- of the fork "thrust into".
+- ni'ets (2:17) "spurn", as na'ats; efod bad (2:18; 22:18; 2 Sam 6:14) "a linen ephod"; nasa efod (2:28; 14:3) "bear an ephod", left open between wearing and carrying.
+- pillel with God as its subject (2:25) "mediate for", with hitpallel le- "pray for" and one bracketed note at 2:25 that the two are one verb; chafets with an infinitive, of Yahweh (2:25) "wish to".
+- ish Elohim (2:27; 9:6) "a man of God"; ne'um YHWH (2:30) "the utterance of Yahweh", set between dashes; hinneh yamim ba'im (2:31) "Look, days are coming when".
+- ba'at be- (2:29; Deut 32:15) "kick at"; hivri (2:29) "fatten", beside bari "fat"; ma'on with no preposition (2:29, 32) "in the dwelling place"; gidda of an arm (2:31) "chop off".
+- tsar ma'on (2:32) "distress in the dwelling place" [alt at 2:32: a foe] (decision log, call: ask).
+- lo hikhrit ish le- me'im (2:33) "not cut off every man of ... from", the idiom of 1 Kgs 2:4; yamutu anashim (2:33) "die in their manhood" [alt at 2:33: fall by the sword of men, a Dead Sea copy and the old Greek] (decision log, call: clear).
+- bayit ne'eman (2:35; 25:28) "a trustworthy house", ne'eman kept as "trustworthy" beside kohen ne'eman "a trustworthy priest"; agorat kesef (2:36, only here) "a bit of silver"; safach el (2:36) "attach to"; kehunnot (2:36) "priestly offices".
