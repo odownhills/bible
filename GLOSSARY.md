@@ -6158,3 +6158,28 @@ closed. Close calls go in the chapter's decision log instead.
 - hit'allel be- of the woman (19:25) "abuse" (not checked against Exod 10:2; Num 22:29: the published line wins).
 - nittach of a human body (19:29; 20:6) "cut up"; la'atsameha "limb by limb": the idiom ("by her bones") is translated by its meaning; netachim "pieces".
 - sim lakhem al (19:30) "set your minds on", with no "heart" in the Hebrew ("consider" stays for sim lev); uts (19:30) "take counsel".
+
+## Settled in Judges 20
+- pinnot ha'am (20:2; 1 Sam 14:38) "the chiefs of the people": the idiom ("corners") is translated by its meaning; pinnah stays "corner" elsewhere.
+- ish Yisra'el as a body (20:17, 20, 22, 36-48) "the men of Israel"; kol ish Yisra'el (20:11, 33) "every man of Israel", as at Deut 27:14; ish Binyamin (20:41) "the men of Benjamin".
+- achaz be- of the concubine (20:6) "seize", as at Exod 4:4, kept apart from hecheziq be- "take hold of" (19:29); sedeh nachalat Yisra'el (20:6) "the country of the inheritance of Israel", beside gevul Yisra'el "the territory of Israel" (19:29).
+- havu lakhem davar we'etsah (20:7; 2 Sam 16:20) "give your word and counsel".
+- hitpaqed (20:15, 17; 21:9) "be mustered", paqad "muster" as at Josh 8:10.
+- ish bachur (20:15, 16, 34) "chosen men".
+- qala ba'even (20:16) "sling a stone"; hecheti of a slinger "miss".
+- hishchit with men as its object in battle (20:21, 25, 35, 42) "destroy", as mashchit (Exod 12:13): "ruin" does not fit; artsah with it "down to the ground".
+- nagash lammilchamah (20:23) "approach for battle".
+- kefa'am befa'am (20:30, 31) "as at the other times" (not checked against Num 24:1 or Judg 16:20: the published line wins).
+- hikkah chalalim (20:31, 39) "strike down slain", chalal as at Josh 11:6.
+- mesillah (20:31, 32, 45) "highway" (not checked against Num 20:19: the published line wins).
+- nagaf of Yahweh and an army (20:35) "defeat", beside niggaf lifne "be defeated before" (20:32, 36, 39).
+- natan maqom le- (20:36) "give ground to": the idiom ("give place") is translated by its meaning.
+- hechish (20:37) "hurry": it shares its English with mihar; mashakh of the ambush (20:37) "move out", as the Job 21 line describes it.
+- mo'ed of what two forces have agreed (20:38) "arrangement", as no'ad "meet by arrangement"; mas'et of smoke (20:38, 40) "signal".
+- kelil ha'ir (20:40) "the whole of the city", kalil "entirely" as listed.
+- hidbiq of a battle, with a person as its object (20:42) "catch up with", as at Gen 31:23; hidbiq acharei (20:45; 1 Sam 14:22) "follow close after".
+- kitter (20:43) "surround": it shares its English with savav; hidrikh (20:43) "tread down".
+- anshe chayil (20:44, 46) "capable men", as bene chayil (Deut 3:18).
+- olel with people as its object (20:45; Jer 6:9) "glean": the picture is kept, heard with olelot "gleanings" (8:2).
+- me'ir metom (20:48) "from the whole of each city".
+- Names in Judges 20: Be'er Sheva "Beersheba"; Geva (20:10, 33) "Geba", as written, beside Gibeah; Ba'al Tamar "Baal-Tamar"; sela haRimmon, sela Rimmon (20:45, 47; 21:13) "the rock of Rimmon", like "the rock of Etam"; Gid'om "Gidom". Already published and spelled the same: Mizpah, Gibeah, Bethel, Phinehas the son of Eleazar, Gilead.
