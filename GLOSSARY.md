@@ -6183,3 +6183,18 @@ closed. Close calls go in the chapter's decision log instead.
 - olel with people as its object (20:45; Jer 6:9) "glean": the picture is kept, heard with olelot "gleanings" (8:2).
 - me'ir metom (20:48) "from the whole of each city".
 - Names in Judges 20: Be'er Sheva "Beersheba"; Geva (20:10, 33) "Geba", as written, beside Gibeah; Ba'al Tamar "Baal-Tamar"; sela haRimmon, sela Rimmon (20:45, 47; 21:13) "the rock of Rimmon", like "the rock of Etam"; Gid'om "Gidom". Already published and spelled the same: Mizpah, Gibeah, Bethel, Phinehas the son of Eleazar, Gilead.
+
+## Settled in Judges 21
+- Yavesh Gil'ad (21:8, 9, 10, 12, 14; 1 Sam 11:1) "Jabesh of Gilead", like Mizpeh of Gilead and Kedesh of Naphtali (the familiar "Jabesh-Gilead"; Obay can switch it); Levonah (21:19) "Lebonah".
+- nifqad, the niphal of paqad (21:3) "be missing", beside hitpaqed "be mustered" (21:9); the echo is not shown.
+- nigda, the niphal of gidda (21:6) "be chopped off", gidda "chop down" as listed, leaving "cut off" for karat.
+- nicham el / le- of people sorry for someone (21:6, 15) "be sorry for", as the Judges 2 line planned.
+- mot yumat (21:5) "is certainly to be put to death" (not checked against Exod 21:12 or Lev 20:2: the published line wins).
+- qara le- with shalom as its object (21:13) "proclaim peace to", beside qara el ... leshalom (Deut 20:10).
+- yerushat peletah (21:17) "a possession for those who escaped": yerushah "possession" and peletah "what escaped", as listed, with "There must be" supplied.
+- chul bammecholot (21:21) "dance in the dances", mecholot "dances" as at 11:34; mecholelot (21:23) "dancers".
+- chataf (21:21) "snatch" (not checked against Job 9:12: the published line wins).
+- chanan with two objects (21:22; Gen 33:5; Ps 119:29) "graciously grant" (not checked against Gen 33:5: the published line wins).
+- nasa nashim (21:23; Ruth 1:4) "take wives": the idiom ("lift") is translated by its meaning and shares "take" with laqach.
+- banah of cities that were burned (21:23) "rebuild" (not checked against 18:28: the published line wins).
+- hithallekh min (21:24) "go one's way from".
