@@ -6249,3 +6249,24 @@ closed. Close calls go in the chapter's decision log instead.
 - mitpachat (3:15; Isa 3:22) "shawl", beside simlah "cloak" (3:3); havi, the imperative of yahav, of a thing to be held ready (3:15) "hold out"; achaz be- of the shawl "take hold of".
 - shesh se'orim (3:15, 17) "six measures of barley", with "measures" supplied: the Hebrew names no measure.
 - nafal davar (3:18) "the matter turns out": the idiom ("how a matter falls") is translated by its meaning; shaqat of a man (3:18) stays "be quiet"; ki-im after a negative (3:18) "unless".
+
+## Settled in Ruth 4
+- peloni almoni (4:1; 1 Sam 21:2; 2 Kgs 6:8) "So-and-so" of a person whose name is not given; of a place "such and such a place".
+- qanah in Ruth 4 (4:4, 5, 8, 9, 10) "buy" for the field and for Ruth alike, one verb as in the Hebrew; qanah li le'ishah (4:10) "buy as my wife", like laqach li le'ishah; 4:5 the Ketiv qaniti "I buy" [alt: the Qere, you buy] (decision log, call: ask), with eshet hammet "the wife of the dead man" read as its object.
+- makhar, the perfect, of a sale being offered (4:3) "is selling" [alt: has sold] (decision log, call: clear).
+- galah ozen of telling a person something (4:4; 1 Sam 9:15; 20:2) "uncover the ear", as at Job 36:10.
+- we'im lo yig'al (4:4) "But if he will not redeem", the Masoretic third person [alt: you, many Hebrew copies and the old versions] (decision log, call: clear).
+- ge'ullati (4:6) "my redemption": ge'al lekha attah et-ge'ullati "You redeem my redemption for yourself", ge'ullah as at Lev 25:24.
+- qiyyem (4:7; Esth 9:21, 27, 29, 31, 32; Ps 119:106) "confirm"; temurah "exchange", as at Job 15:31.
+- shalaf na'al (4:7, 8) "draw off a sandal", shalaf as listed, kept apart from chalats "pull off" (Deut 25:9); ish ... lere'ehu (4:7) "a man ... the other", as at 3:14.
+- te'udah (4:7; Isa 8:16, 20) "attestation", leaving "testimony" for edut.
+- heqim shem hammet al nachalato (4:5, 10) "raise up the name of the dead man on his inheritance", beside heqim shem le- "raise up a name for" (Deut 25:7); welo yikkaret shem hammet (4:10) "so that the name of the dead man is not cut off", like Deut 25:6.
+- asah chayil of Boaz (4:11) "do capably", as at Prov 31:29, heard with "a capable woman" (3:11); the "wealth" bracket of 2:1 is not repeated.
+- qara shem with no name given (4:11) "give a name" [alt: win a name] (decision log, call: close); qara lo shem (4:17) "give him a name"; niqra shemo beYisra'el (4:14) "his name be called in Israel", the words of Deut 25:10.
+- Efratah as the name itself (4:11; Mic 5:2) "Ephrathah", as written, beside "Ephrath" (Gen 35:16, 19).
+- herayon (4:13; Hos 9:11) "conception": natan herayon le- "give conception to"; bo el of a man and a woman (4:13) "sleep with", as published at Gen 30:3; 38:8.
+- hishbit le- with a person and what she would lack (4:14) "leave without": the idiom ("make cease for") is translated by its meaning.
+- meshiv nefesh (4:15) "one who restores the soul", heshiv nefesh as at Prov 25:13; kilkel (4:15; Gen 45:11; 47:12; 50:21) "provide for" (not checked against Genesis: the published line wins); sevah with it "old age", as at Gen 15:15.
+- omenet (4:16; 2 Sam 4:4) "guardian", as omen (Num 11:12); shit becheq of a child (4:16) "set in one's arms", cheq as at Gen 16:5; shekhenot (4:17) "the neighbor women".
+- toledot (4:18) "generations" (not checked against Gen 2:4; 5:1; 11:27; Num 3:1: the published line wins); holid "father" (verb), as at Gen 10:24.
+- Names in Ruth 4: Oved "Obed"; Yishay "Jesse"; Dawid "David"; Salmah (4:20) "Salmah" and Salmon (4:21) "Salmon", each as written, with one bracketed note at 4:21. Already published and spelled the same: Perez, Hezron (Gen 46:12), Ram (Job 32:2, another man), Amminadab, Nahshon, Tamar, Rachel, Leah, Judah.
