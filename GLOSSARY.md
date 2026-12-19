@@ -6042,3 +6042,13 @@ closed. Close calls go in the chapter's decision log instead.
 - shalach, the qal, of the daughter (11:38) "send off", leaving "send away" for shillach.
 - ad bo'akha with a place (11:33) "as far as you go toward", keeping "as you go toward" (Gen 10:19); yam suf (11:16) "the Sea of Rushes" as published.
 - tanah le- (11:40) "recount the story of", with "the story of" supplied.
+
+## Settled in Judges 12
+- Names in Judges 12: Ivtsan (12:8) "Ibzan"; Elon hazZevuloni (12:11) "Elon the Zebulunite", Elon as the city of Josh 19:43; Avdon ben-Hillel (12:13) "Abdon the son of Hillel"; happir'atoni, Pir'aton (12:13, 15) "the Pirathonite", "Pirathon"; har ha'amaleqi (12:15) "the hill country of the Amalekites"; efrati of a man of Ephraim (12:5; 1 Sam 1:1; 1 Kgs 11:26) "Ephraimite". Already published and spelled the same: Bethlehem (the one of Josh 19:15), Aijalon.
+- tsafonah (12:1) "northward" [alt at 12:1: to Zaphon] (decision log, call: close); avar with it "pass on", so that it is heard with "Why did you pass on" in the same verse.
+- pelite Efrayim (12:4, 5) "fugitives of Ephraim", the same English both times, so that the taunt of 12:4 is heard coming back on Ephraim in 12:5; palit elsewhere stays "one who had escaped".
+- ish riv (12:2; Jer 15:10) "in a dispute": the idiom ("a man of dispute") is translated by its meaning, riv "dispute" as at Deut 19:17.
+- za'aq, the qal, with a person as its object (12:2; Neh 9:28) "cry out to", the words of 10:12; "be called out" stays for the niphal (12:1).
+- shibbolet, sibbolet (12:6) "Shibboleth", "Sibboleth": the two words are left as they were spoken, since the verse turns on their sound, with one bracketed note on what the word means; hekhin with an infinitive (12:6) "manage to".
+- shillach hachutsah, hevi min hachuts, of daughters (12:9) "send outside", "bring in from outside", left as open as the Hebrew.
+- be'are Gil'ad (12:7) "in the cities of Gilead", plural as written [alt at 12:7: in his city in Gilead, the old Greek] (decision log, call: clear).
