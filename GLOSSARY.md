@@ -6585,3 +6585,21 @@ closed. Close calls go in the chapter's decision log instead.
 - shinnah ta'am (21:13; Ps 34 title) "change one's behavior": ta'am is a person's sense or judgment ("discernment", Job 12:20), here as others see it.
 - hitholel (21:13) "act like a madman", beside holel "drive mad"; hishtaggea (21:14, 15) "rave"; meshugga (21:15) "madman".
 - tiwwah (21:13) "make marks", beside taw "mark" (Job 31:35; Ezek 9:4).
+
+## Settled in 1 Samuel 22
+- Names in 1 Samuel 22: me'arat Adullam (22:1) "the cave of Adullam", Adullam as at Josh 12:15; Mitspeh Mo'av (22:3) "Mizpeh of Moab", like Mizpeh of Gilead; Gad hannavi (22:5) "Gad the prophet", spelled as the tribe; ya'ar Cheret (22:5) "the forest of Hereth"; Evyatar (22:20) "Abiathar". Already published and spelled the same: Nob, Ahimelech, Ahitub, Doeg the Edomite, Goliath, Gibeah, Jesse.
+- sar of David over the men who gathered to him (22:2) "chief": wayehi alehem lesar "he became chief over them", heard with sare alafim wesare me'ot "chiefs of thousands and chiefs of hundreds" (22:7); sim with them "set as", as at 8:12 and 18:13.
+- ish matsoq (22:2) "man in distress"; asher lo noshe "who had a creditor".
+- nitsav al of servants and runners around the seated king (22:6, 7, 17) "stand around", as at Exod 18:14; of Doeg and the servants (22:9) "standing with" [alt at 22:9: stationed over] (decision log, call: close).
+- baggiv'ah ... baramah of where Saul sits (22:6) "in Gibeah ... on the height" [alt at 22:6: on the hill ... in Ramah] (decision log, call: clear); eshel (22:6; 31:13) "tamarisk" (not checked against Gen 21:33: the published line wins).
+- noda of a man in hiding (22:6) "be discovered".
+- qashar al (22:8, 13) "conspire against" ("tie on" stays of a thread, Gen 38:28).
+- choleh al (22:8) "be pained over": the word is "sick".
+- heqim al ... le'orev (22:8) "raise up against ... to lie in wait", qum el ... le'orev (22:13) "rise against ... to lie in wait"; kayyom hazzeh (22:8, 13) "as it is this day".
+- sha'al le- baYHWH, sha'al le- be'lohim (22:10, 13, 15) "ask Yahweh for", "ask God for", as at Judg 1:1; 18:5 and Num 27:21.
+- sar el mishma'at (22:14) "turn aside to (his) bidding" [alt at 22:14: chief over your bodyguard, the old Greek] (decision log, call: clear); mishma'at at 2 Sam 23:23 is left for its chapter.
+- sim davar be- (22:15) "hold anything against".
+- ratsim of the king's men (22:17) "runners", rats as at Job 9:25.
+- paga be- of an attack (22:17, 18) "fall on", leaving "strike down" for hikkah (not checked against Judg 8:21; 15:12; 18:25: the published line wins).
+- savav be- (22:22) "bring this on", with one bracketed note at 22:22 that it is the verb "turn" of 22:17-18; nefesh there and in 22:23 "life".
+- mishmeret of a person (22:23) "in safekeeping": mishmeret attah immadi "you are in safekeeping with me".
