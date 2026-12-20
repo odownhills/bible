@@ -6358,3 +6358,14 @@ closed. Close calls go in the chapter's decision log instead.
 - he'elah olah (6:14, 15) "offer up as a burnt offering", "offer up burnt offerings"; horid of the chest (6:15) "take down"; hinniach of a thing (6:18) "set down".
 - ir mivtsar, kofer happerazi (6:18) "fortified city", "unwalled village"; Avel haggedolah (6:18) "Great Abel", like "Great Sidon" [alt at 6:18: the great stone] (decision log, call: clear).
 - ra'ah be- of the chest (6:19) "look on", as at Job 3:9 [alt at 6:19: look into] (decision log, call: close); hikkah be- (6:19) "strike down some of", "strike down among"; hit'abbel "mourn".
+
+## Settled in 1 Samuel 7
+- Avinadav (7:1) "Abinadab"; Bet Kar (7:11) "Beth-Car"; hashShen (7:12) "Shen" [alt at 7:12: Jeshanah] (decision log, call: clear); hamMitspah (7:5-16) "Mizpah", as at Judg 10:17. Already published and spelled the same: Eleazar (another man), Kiriath-Jearim, Bethel, Gilgal, Ramah, Ekron, Gath, Ebenezer.
+- baggiv'ah of Abinadab's house (7:1; 2 Sam 6:3, 4) "on the hill" [alt at 7:1: in Gibeah] (decision log, call: clear), the bracket not to be repeated.
+- ninhah acharei (7:2, only here) "lament after": the verb of nehi "lamentation" [alt at 7:2: looked toward Yahweh, the old Greek] (decision log, call: clear).
+- hekhin levav el (7:3; 2 Chr 20:33) "set one's heart on", as konen le- "set one's mind on" (Job 8:8); avad levaddo (7:3, 4) "serve him alone".
+- hecherish min with an infinitive (7:8) "be silent and leave ... without", as hecherish min at Job 13:13; hoshia miyyad (7:8) "save from the hand of", kept apart from hitstsil miyyad "rescue from the hand of" (7:3, 14).
+- teleh chalav (7:9) "suckling lamb"; olah kalil (7:9) "an entire burnt offering", kalil as at Deut 33:10.
+- hir'im al, of Yahweh (7:10; 2:10) "thunder against"; beqol gadol with it "with a great voice", as at Deut 5:22.
+- Even ha'Ezer as the name given to the stone (7:12) "Ebenezer", with the bracketed note that the 1 Samuel 4 line left for this verse; ad hennah (7:12) "up to this point", left as open as the Hebrew between place and time.
+- midde shanah beshanah (7:16; Zech 14:16; 2 Chr 24:5) "from year to year", beside shanah shanah "year by year" and shanah veshanah "year after year"; savav of Samuel's round (7:16) "go around to", as of the chest (5:8); teshuvah (7:17) "return", beside shuv.
