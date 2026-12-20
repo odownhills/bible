@@ -6482,3 +6482,21 @@ closed. Close calls go in the chapter's decision log instead.
 - padah of the people and Jonathan (14:45) "ransom", as listed; alah me'acharei (14:46) "go up from following".
 - lakad hammelukhah (14:47) "take the kingship"; hirshia with no object, of a king and his enemies (14:47) "deal out punishment"; asah chayil in war (14:48) "do capably", as at Ruth 4:11; ben chayil (14:52) "capable man", as bene chayil.
 - Names in 1 Samuel 14: Migron "Migron"; Botsets "Bozez"; Senneh "Seneh"; Achiyyah "Ahijah"; Achituv "Ahitub"; Tsovah "Zobah"; Malki-Shua "Malchi-Shua"; Merav "Merab"; Mikhal "Michal"; Achino'am "Ahinoam"; Achima'ats "Ahimaaz"; Ner "Ner"; Aviner (14:50) "Abiner" and Avner (14:51) "Abner", each as written, one man, with one bracketed note at 14:51. Already published and spelled the same: Ichabod, Phinehas, Eli, Shiloh, Michmash, Geba, Gibeah of Benjamin, Beth-Aven, Aijalon, Ishvi (Gen 46:17, another man), Kish, Abiel, Amalek.
+
+## Settled in 1 Samuel 15
+- paqad with a deed as its object (15:2) "take note of", as "attend to" at Exod 3:16 [alt at 15:2: punish] (decision log, call: close).
+- shimma, the piel (15:4; 23:8) "summon": it shares its English with ho'id; Tela'im (15:4) "Telaim".
+- wayyarev (15:5) "lay in wait", read as a short spelling of arav [alt at 15:5: contended] (decision log, call: close); nachal there "torrent bed", as at Job 21:33.
+- haqQeni of the people (15:6) "the Kenites", with "you yourselves" for the Hebrew singular; asaf im (15:6; Ps 26:9) "sweep away with": the idiom ("gather with") is translated by its meaning.
+- mishnim of animals (15:9) "the second best" [alt at 15:9: the fat ones] (decision log, call: clear); melakhah of what a people owns (15:9) "stock"; names (15:9) "wasting away".
+- nicham, the niphal, in 1 Samuel 15: with ki (15:11, 35) "regret", the words of Gen 6:6-7; with no object (15:29) "change his mind", as hitnachem at Num 23:19, with one bracketed note at 15:29.
+- heqim davar of a person (15:11, 13) "establish", as of Yahweh (1:23).
+- yad of a thing set up (15:12; 2 Sam 18:18) "monument".
+- heref with no object (15:16) "Stop", beside heref le- "let up on" (11:3).
+- killah with otam and no subject named (15:18) "an end is made of them", killah "make an end of" as at Job 9:22.
+- reshit hacherem (15:21) "the first of what was devoted to destruction", reshit "first" left open as at Exod 23:19.
+- chefets le- with be- (15:22) "care about", as at Job 21:21 and 22:3.
+- hiftsir (15:23, only here) "stubbornness": the verb is "press" (Gen 19:3), and it shares its English with sorer; awen uterafim "harm and teraphim", awen as listed.
+- mamlekhut (15:28; 2 Sam 16:3) "kingdom": it shares its English with mamlakhah, beside melukhah "kingship".
+- netsach Yisra'el (15:29) "the Enduring One of Israel" [alt at 15:29: the Splendor of Israel] (decision log, call: close); shiqqer with no object (15:29) "deal falsely".
+- ma'adannot of Agag (15:32) "cheerfully" [alt at 15:32: in bonds] (decision log, call: ask); shissef (15:33, only here) "cut to pieces"; shakhal minnashim (15:33) "be bereaved among women".
