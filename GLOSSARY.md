@@ -6556,3 +6556,19 @@ closed. Close calls go in the chapter's decision log instead.
 - ke'etmol shilshom (19:7) "as in the past", as at Exod 4:10 and 1 Sam 10:11.
 - dibber tov be- (19:4) "speak good of", beside dibber be- "speak of" (19:3).
 - gam hu, gam hemmah (19:20-24) "he also", "they also", the same "also" as in "Is Saul also among the prophets?"
+
+## Settled in 1 Samuel 20
+- chodesh of the day (20:5, 18, 24, 27, 34) "the new moon": mimmochorat hachodesh hasheni "on the day after the new moon, the second day", beyom hachodesh hasheni "on the second day of the new moon"; "month" stays elsewhere.
+- paqad of noticing that someone is absent (20:6) "miss"; nifqad of the person (20:18) "be missed" and of a seat or place (20:18, 25, 27) "be empty", with one bracketed note at 20:18; "be missing" stays of people who are counted (Num 31:49; Judg 21:3).
+- nish'al min, the niphal of sha'al (20:6, 28; Neh 13:6) "ask leave of": nish'ol nish'al "earnestly asked leave".
+- kalah me'im of harm that has been decided (20:7, 9, 33; 25:17) "be determined by"; hara'ah there "harm".
+- chesed between David and Jonathan (20:8, 14, 15) "loyalty", as at Gen 47:29: chesed YHWH (20:14; chesed Elohim, 2 Sam 9:3) "the loyalty of Yahweh", since it is what David is to show, heard with "your loyalty" (20:15); "faithful love" stays of what God shows.
+- karat im with no "covenant" (20:16; 22:8) "make a covenant with"; its echo with hikhrit "cut off" (20:15) is not shown.
+- ha'even ha'Azel (20:19) "the stone Ezel".
+- mimmekha wahennah, mimmekha wahal'ah (20:21, 22, 37) "on this side of you", "beyond you".
+- kefa'am befa'am (20:25; 3:10; Judg 16:20; Num 24:1) "as at the other times" (the settled wording, as published at 3:10).
+- mardut (20:30, only here) "rebellious": ben na'awat hammardut "son of a perverse, rebellious woman".
+- malkhut (20:31) "kingdom": it shares its English with mamlakhah.
+- ben mawet (20:31; 26:16; 2 Sam 12:5) "deserves to die", as bin hakkot "deserves to be struck" (Deut 25:2).
+- hikhlim (20:34; 25:7) "put to shame" (the settled wording, as published at Ruth 2:15 and Judg 18:7; "disgrace" is left for chissed).
+- mo'ed of a meeting that was arranged (20:35) "the time set".
