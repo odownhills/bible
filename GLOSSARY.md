@@ -6382,3 +6382,19 @@ closed. Close calls go in the chapter's decision log instead.
 - raqqachah, tabbachah, ofah (8:13) "perfumer", "cook", "baker": raqqachah beside roqeach "perfumer" (Exod 30:25); tabbach (9:23, 24) can be "cook".
 - kele rekhev (8:12) "the equipment of chariots", beside kele milchamah "weapons of war"; merkavah (8:11) "chariot", singular as written, beside rekhev "chariots".
 - asah le-melakhto (8:16) "use for his work", asah "use" as at Lev 7:24; za'aq millifne (8:18) "cry out because of".
+
+## Settled in 1 Samuel 9
+- Sha'ul, the king (9:2) "Saul", beside "Shaul" for the other men (Gen 36:37; 46:10), with one bracketed note at 9:2 that the name is the word for "asked for" (8:10).
+- Names in 1 Samuel 9: Qish (9:1) "Kish"; Avi'el "Abiel"; Tseror "Zeror"; Bekhorat "Becorath"; Afiach "Aphiah"; erets Shalishah (9:4) "the land of Shalishah"; erets Sha'alim (9:4) "the land of Shaalim"; erets Tsuf (9:5) "the land of Zuph", Zuph as at 1:1.
+- ish yemini (9:1), ben-yemini (9:21) "a Benjaminite", as ben-hayemini "the Benjaminite" (Judg 3:15); erets yemini (9:4) "the land of the Benjaminites", beside erets Binyamin (9:16) "the land of Benjamin".
+- aton (9:3, 5, 20; 10:2, 14, 16) "female donkey", as at Gen 49:11, leaving "donkey" for chamor (8:16).
+- chadal min of a thing one stops caring for (9:5) "give up on", as chadal "give up" (Judg 9:9); da'ag le- (9:5; 10:2) "worry about".
+- ro'eh, the word from ra'ah "see" (9:9, 11, 18, 19) "seer", heard with "I have seen" and "Samuel saw" (9:16, 17); not the word for "shepherd".
+- teshurah (9:7, only here) "gift": it shares its English with mattanah, leaving "present" for minchah (10:27).
+- bamah of a place of sacrifice (9:12, 13, 14, 19, 25; 10:5, 13) "high place", as at Lev 26:30 ("heights" stays at Job 9:8).
+- haqqeru'im (9:13, 22) "those who are invited", qara of guests "invite" (9:24), as at Job 1:4.
+- mashach lenagid al (9:16; 10:1) "anoint as leader over", nagid "leader" as at Prov 28:16.
+- atsar be- with a people as its object (9:17, only here) "restrain", as etser (Judg 18:7): the verb is "hold back", and "rule" is not written.
+- lishkah (9:22) "hall"; of the rooms of the temple "chamber" may fit better.
+- kehayyom (9:13) "right now"; kayyom (9:27) "now"; hishmia with a person (9:27) "let hear".
+- hemmah with a participle or perfect, followed by "and" with a new subject (9:5, 11, 14, 27) "When they had ...", "As they were ...": one sentence, as od zeh medabber (Job 1:16).
