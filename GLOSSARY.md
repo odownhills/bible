@@ -6500,3 +6500,15 @@ closed. Close calls go in the chapter's decision log instead.
 - mamlekhut (15:28; 2 Sam 16:3) "kingdom": it shares its English with mamlakhah, beside melukhah "kingship".
 - netsach Yisra'el (15:29) "the Enduring One of Israel" [alt at 15:29: the Splendor of Israel] (decision log, call: close); shiqqer with no object (15:29) "deal falsely".
 - ma'adannot of Agag (15:32) "cheerfully" [alt at 15:32: in bonds] (decision log, call: ask); shissef (15:33, only here) "cut to pieces"; shakhal minnashim (15:33) "be bereaved among women".
+
+## Settled in 1 Samuel 16
+- Names in 1 Samuel 16: Eli'av (16:6) "Eliab", spelled as the man of Num 1:9; Shammah (16:9) "Shammah", spelled as at Gen 36:13; bet hallachmi (16:1, 18; 17:58) "the Bethlehemite". Already published and spelled the same: Jesse, David, Abinadab (7:1, another man), Bethlehem, Ramah.
+- hitqaddesh (16:5) "make oneself holy", beside qiddesh "make holy" (not checked against Exod 19:22 or Josh 3:5: the published line wins).
+- ra'ah la'enayim, ra'ah lallevav (16:7) "see what is before the eyes", "see the heart": ra'ah stays "see" all through the chapter (16:1, 6, 7, 18), with hibbit "look" beside it; ra'ah li of a man to be picked out (16:17) "look for ... for me", as at Gen 41:33.
+- savav of those at a sacrifice meal (16:11) "sit down": the idiom ("go around") is translated by its meaning.
+- tov ro'i (16:12) "good to look at", leaving "appearance" for mar'eh; admoni of David (16:12; 17:42) "red", as at Gen 25:25.
+- tsalach el of the spirit of Yahweh (16:13) "rush upon", the same English as tsalach al (10:6, 10); mehayyom hahu wama'lah (16:13; 30:25) "from that day onward".
+- sur me'im, sur me'al of a spirit (16:14, 23; 18:12; 28:15) "depart from", as sar at 15:32; ruach-elohim ra'ah (16:15, 16; 18:10) "an evil spirit of God", beside ruach ra'ah me'et YHWH (16:14) "an evil spirit from Yahweh" and ruach hara'ah (16:23) "the evil spirit"; bi'et of it "terrify", as in Job.
+- kinnor (16:16, 23) "lyre", as at 10:5; niggen "play", niggen beyado (16:16, 23; 18:10; 19:9) "play with his hand"; metiv lenaggen (16:17) "who plays well".
+- nevon davar (16:18) "discerning in speech" [alt at 16:18: discerning in a matter] (decision log, call: close); ish to'ar (16:18) "a man of good form", to'ar "form" as listed, with "good" supplied.
+- amad lifne of one who serves a king (16:21, 22) "stand before": the picture is kept; rawach le- (16:23; Job 32:20) "there is relief for", beside rewachah "relief" (Exod 8:15).
