@@ -6369,3 +6369,16 @@ closed. Close calls go in the chapter's decision log instead.
 - hir'im al, of Yahweh (7:10; 2:10) "thunder against"; beqol gadol with it "with a great voice", as at Deut 5:22.
 - Even ha'Ezer as the name given to the stone (7:12) "Ebenezer", with the bracketed note that the 1 Samuel 4 line left for this verse; ad hennah (7:12) "up to this point", left as open as the Hebrew between place and time.
 - midde shanah beshanah (7:16; Zech 14:16; 2 Chr 24:5) "from year to year", beside shanah shanah "year by year" and shanah veshanah "year after year"; savav of Samuel's round (7:16) "go around to", as of the chest (5:8); teshuvah (7:17) "return", beside shuv.
+
+## Settled in 1 Samuel 8
+- Yo'el (8:2) "Joel"; Aviyyah (8:2) "Abijah". Already published and spelled the same: Beersheba, Ramah.
+- mishpat hammelekh (8:9, 11) "the practice of the king", as mishpat hakkohanim (2:13) [alt at 8:9: the right of the king] (decision log, call: close), the bracket not repeated at 8:11, with one bracketed note at 8:9 that the word is "justice" (8:3) and comes from "judge"; mishpat hammelukhah (10:25) is left to that chapter.
+- sim with a person and le- (8:1, 5, 11, 12) "set ... for": sim shoftim le- "set as judges for", simah lanu melekh "set for us a king" (the verb of Deut 17:14-15), kept apart from tenah lanu melekh (8:6) "Give us a king"; himlikh melekh le- (8:22) "make a king for".
+- ma'as (8:7; 10:19; 15:23, 26; 16:1) "reject": ma'as mimmelokh al "reject from reigning over" (not checked against Lev 26:15 or Num 14:31: the published line wins).
+- he'id be- with its infinitive absolute (8:9) "solemnly warn": the verb is also "testify against"; the warning is the testimony.
+- saris (8:15) "court official" [alt at 8:15: eunuch] (decision log, call: clear), as settled at Gen 37:36; 39:1; 40:2, 7 and kept distinct from sar "official"; the bracket not to be repeated.
+- asar, the qal (8:15, 17) "take a tenth of", as isser (Deut 14:22); zera'im of what is grown (8:15) "sown crops", so that it is not heard as "offspring".
+- bachur (8:16; 9:2) "young man": bachurekhem hattovim "your best young men" [alt at 8:16: your best cattle, the old Greek] (decision log, call: close); hattovim of fields and groves (8:14) "the best of them".
+- raqqachah, tabbachah, ofah (8:13) "perfumer", "cook", "baker": raqqachah beside roqeach "perfumer" (Exod 30:25); tabbach (9:23, 24) can be "cook".
+- kele rekhev (8:12) "the equipment of chariots", beside kele milchamah "weapons of war"; merkavah (8:11) "chariot", singular as written, beside rekhev "chariots".
+- asah le-melakhto (8:16) "use for his work", asah "use" as at Lev 7:24; za'aq millifne (8:18) "cry out because of".
