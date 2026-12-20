@@ -6543,3 +6543,16 @@ closed. Close calls go in the chapter's decision log instead.
 - mille of the foreskins (18:27) "give in full", heard with male'u hayyamim "the days were full" (18:26).
 - sare Pelishtim (18:30; 29:3, 4, 9) "the commanders of the Philistines", sar of an army as at Job 39:25.
 - Names: Adri'el "Adriel"; hamMecholati "the Meholathite", as Abel-Meholah (Judg 7:22).
+
+## Settled in 1 Samuel 19
+- Nayot, the Qere (19:18, 19, 22, 23) "Naioth": the Ketiv has two of the letters in the other order and its vowels are not written, so only the spelling of the name differs and nothing is noted; Nayot baRamah "Naioth in Ramah".
+- Sekhu (19:22) "Secu"; bor haggadol "the great cistern", bor with water as at Lev 11:36.
+- lahaqah (19:20, only here) "company": lahaqat hannevi'im "the company of the prophets", leaving "band" for chevel (10:5, 10).
+- kevir ha'izzim (19:13, 16, only here) "the woven goats' hair": the word goes with those for a sieve (Amos 9:9), a grating (Exod 27:4) and a cloth spread over a face (2 Kgs 8:15), which is all Scripture shows of it.
+- hatterafim of the one figure in the bed (19:13, 16) "the teraphim", with "it", since the Hebrew has "at its head"; "them" stays at Gen 31:34.
+- patar mippene (19:10, only here in this sense) "slip away from before".
+- hayah al of the spirit (19:20, 23) "come upon", beside hayah el "come to" (16:23; 19:9).
+- millet et-nefesh (19:11) "escape with one's life", so that it is heard with nimlat "escape" (19:10, 12, 17, 18); "deliver" stays for millet elsewhere.
+- ke'etmol shilshom (19:7) "as in the past", as at Exod 4:10 and 1 Sam 10:11.
+- dibber tov be- (19:4) "speak good of", beside dibber be- "speak of" (19:3).
+- gam hu, gam hemmah (19:20-24) "he also", "they also", the same "also" as in "Is Saul also among the prophets?"
