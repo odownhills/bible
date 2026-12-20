@@ -6572,3 +6572,16 @@ closed. Close calls go in the chapter's decision log instead.
 - ben mawet (20:31; 26:16; 2 Sam 12:5) "deserves to die", as bin hakkot "deserves to be struck" (Deut 25:2).
 - hikhlim (20:34; 25:7) "put to shame" (the settled wording, as published at Ruth 2:15 and Judg 18:7; "disgrace" is left for chissed).
 - mo'ed of a meeting that was arranged (20:35) "the time set".
+
+## Settled in 1 Samuel 21
+- Names in 1 Samuel 21: Nov (21:1) "Nob"; Achimelekh (21:1) "Ahimelech"; Do'eg ha'adomi (21:7) "Doeg the Edomite"; Akhish (21:10) "Achish". Already published and spelled the same: Goliath, the Valley of Elah, Gath.
+- mah-yesh tachat yadkha, el-tachat yadi (21:3, 4, 8) "have on hand": the idiom ("under the hand") is translated by its meaning, with "hand" kept.
+- lechem chol, lechem qodesh (21:4) "common bread", "holy bread", chol as at Lev 10:10; qodesh by itself (21:6) "what was holy"; derekh chol (21:5) "a common journey" ("way" would be heard as "manner").
+- nishmar min of men and women (21:4) "keep oneself from", as shamar min (Josh 6:18); atsurah le- (21:5) "held back from" and ne'tsar lifne YHWH (21:7) "held back before Yahweh": atsar "hold back" as listed, so that the two are heard together.
+- keli in 21:5 "vessel", left as open as the Hebrew (a bag, gear, or the body); kelay (21:8) "my weapons", as at 17:54 and 20:40.
+- abbir haro'im (21:7) "the mightiest of the shepherds", abbir "mighty" as listed.
+- nachuts (21:8, only here) "urgent".
+- lut (21:9; 1 Kgs 19:13) "wrap".
+- shinnah ta'am (21:13; Ps 34 title) "change one's behavior": ta'am is a person's sense or judgment ("discernment", Job 12:20), here as others see it.
+- hitholel (21:13) "act like a madman", beside holel "drive mad"; hishtaggea (21:14, 15) "rave"; meshugga (21:15) "madman".
+- tiwwah (21:13) "make marks", beside taw "mark" (Job 31:35; Ezek 9:4).
