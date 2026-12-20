@@ -6398,3 +6398,23 @@ closed. Close calls go in the chapter's decision log instead.
 - lishkah (9:22) "hall"; of the rooms of the temple "chamber" may fit better.
 - kehayyom (9:13) "right now"; kayyom (9:27) "now"; hishmia with a person (9:27) "let hear".
 - hemmah with a participle or perfect, followed by "and" with a new subject (9:5, 11, 14, 27) "When they had ...", "As they were ...": one sentence, as od zeh medabber (Job 1:16).
+
+## Settled in 1 Samuel 10
+- Giv'at ha'elohim (10:5) "Gibeah of God" [alt at 10:5: the hill of God] (decision log, call: close), the bracket not repeated; haggiv'atah (10:10) and giv'atah (10:26) "to Gibeah", as at Judg 19:12.
+- netsiv of the Philistines (10:5; 13:3, 4) "garrison": netsive Pelishtim "the garrisons of the Philistines"; its other sense, "governor" (1 Kgs 4:19), is not noted.
+- chevel of prophets (10:5, 10) "band": chevel nevi'im "a band of prophets" ("rope", "region" and "allotment" stay elsewhere).
+- nevel of an instrument (10:5) "harp" ("jar" stays of a vessel, 10:3); chalil "flute"; kinnor "lyre"; tof "tambourine", as at Exod 15:20.
+- hitnabbe and nibba (10:5, 6, 10, 11, 13) both "prophesy": two forms of one verb.
+- nehpakh le- (10:6) "be changed into"; hafakh lo lev acher (10:9) "change his heart into another heart", leaving "turn" for hifnah (10:9): hifnah shikhmo "turn one's shoulder", the picture kept, shekhem "shoulder" as at 9:2.
+- bo of signs (10:7, 9) "come true", as bo yavo at 9:6.
+- asah asher timtsa yad (10:7; Judg 9:33; Eccl 9:10) "do what your hand finds", the picture kept.
+- hits'iq with the people as its object (10:17) "call out", beside niz'aq "be called out" (Judg 12:1).
+- hityatsev (10:19, 23) "take one's stand" (not checked against Josh 24:1: the published line wins).
+- melukhah (10:16, 25) "kingship", beside mamlakhah (10:18) "kingdom": devar hammelukhah "the matter of the kingship"; mishpat hammelukhah (10:25) "the practice of the kingship", as mishpat hammelekh (8:9) [alt at 10:25: the rule for the kingship] (decision log, call: close).
+- lo, the Masoretic "to him" (10:19) [alt: "No", many Hebrew copies and the old versions, the words of 8:19] (decision log, call: clear); ki-melekh tasim alenu "You are to set a king over us", sim al "set over" as listed.
+- kelim of a gathering's gear (10:22; 17:22; 25:13; 30:24) "baggage" ("bags" stays at 9:7); nechba el "hide oneself among".
+- yechi hammelekh (10:24; 2 Sam 16:16; 1 Kgs 1:25) "May the king live!": the Hebrew as it stands, with no "long".
+- hachayil of those who went with Saul (10:26) "the capable men", chayil as at 9:1 and Deut 3:18, set against bene veliyya'al "worthless men" (10:27); naga belev "touch the heart", lev singular as written.
+- kemacharish (10:27) "like one who keeps silent", hecherish as at Gen 24:21 [alt at 10:27: And it was about a month later, a Dead Sea copy and the old Greek] (decision log, call: clear).
+- pakh (10:1; 2 Kgs 9:1, 3) "flask"; natash et-divre (10:2) "abandon the matter of", beside chadal min "give up on" (9:5).
+- Names in 1 Samuel 10: Tseltsach (10:2) "Zelzah"; elon Tavor (10:3) "the oak of Tabor" (elon "oak" as in Gen 12:6, "the oak of Moreh"); qevurat Rachel (10:2) "Rachel's grave" (as in Gen 35:20, "the pillar of Rachel's grave"); hamMatri (10:21) "the Matrites". Already published and spelled the same: Tabor, Bethel, Gilgal, Mizpah, Gibeah, Kish, Rachel.
