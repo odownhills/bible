@@ -6526,3 +6526,20 @@ closed. Close calls go in the chapter's decision log instead.
 - YHWH tseva'ot (17:45) "Yahweh of armies", tseva'ot as at Exod 6:26 (not checked against 1 Sam 1:3, 11; 4:4; 15:2: the published line wins).
 - siggar beyad (17:46; 24:18; 26:8) "deliver into the hand of", beside natan beyad "give into the hand of" (17:47); chazaq min (17:50) "be stronger than"; motet (17:51) "put to death", as Judg 9:54 and 1 Sam 14:13, sharing its English with the hiphil of mut in 17:50, which is the same root; shasas (17:53) "plunder", as Judg 2:14 and 1 Sam 14:48, sharing its English with bazaz and leaving "spoil" for shalal.
 - behemat hassadeh (17:44) "the animals of the field", beside chayyat ha'arets "the wild animals of the earth" (17:46).
+
+## Settled in 1 Samuel 18
+- haskil, sakhal of David (18:5, 14, 15, 30) "succeed", as at Josh 1:7 and 1 Kgs 2:3; the bracket of Deut 29:9 ("act with insight") is not repeated.
+- shalishim of music (18:6, only here) "three-stringed instruments": the word is from "three", and Scripture does not show what the instrument was.
+- sicheq of the women who meet the army (18:7) "play", the listed default; anah with no le-, of their song (18:7; 21:11; 29:5) "answer", as at Exod 15:21.
+- alafav, rivevotav (18:7; 21:11; 29:5) "his thousands", "his ten thousands": hikkah Sha'ul ba'alafav weDawid berivevotav "Saul has struck down his thousands, and David his ten thousands".
+- ayan, oyen (18:9, only here) "eye" (verb), the verb of ayin "eye".
+- hetil of a spear (18:11; 20:33) "hurl"; hikkah be- ... uvaqqir (18:11; 19:10) "strike through ... and into the wall".
+- gur mippene (18:15) "be afraid of", the settled wording (Job 19:29; Deut 1:17; Num 22:3): it shares its English with yare millipne (18:12) and yare mippene (18:29), as at Deut 5:5, and "in dread" stays with quts (Num 22:3).
+- yatsa wava lifne (18:13, 16) "go out and come in before": the picture is kept.
+- amar of what a person says inwardly (18:17, 21) "think".
+- milchamot YHWH (18:17; 25:28) "the wars of Yahweh", as at Num 21:14.
+- hitchatten be- of one man and a king (18:21-27) "become son-in-law to", beside chatan "son-in-law"; "intermarry with" stays of peoples (Gen 34:9).
+- neqallah, niqleh (18:23) "a light thing", "lightly regarded": two roots that sound alike, both heard in "light".
+- mille of the foreskins (18:27) "give in full", heard with male'u hayyamim "the days were full" (18:26).
+- sare Pelishtim (18:30; 29:3, 4, 9) "the commanders of the Philistines", sar of an army as at Job 39:25.
+- Names: Adri'el "Adriel"; hamMecholati "the Meholathite", as Abel-Meholah (Judg 7:22).
