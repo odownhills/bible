@@ -6430,3 +6430,18 @@ closed. Close calls go in the chapter's decision log instead.
 - pachad YHWH (11:7; 2 Chr 14:14; 17:10) "the dread of Yahweh", pachad as listed, left as open as the Hebrew.
 - himlikh (11:15; 12:1; 15:11, 35) "make king"; chiddesh hammelukhah (11:14) "renew the kingship".
 - sipper (11:5) "recount", leaving "tell" for higgid (11:9).
+
+## Settled in 1 Samuel 12
+- nishpat et (12:7; Ezek 17:20; 20:35) "enter into judgment with", beside hevi bemishpat im "bring into judgment with".
+- tsidqot YHWH (12:7; Judg 5:11; Mic 6:5) "the righteous acts of Yahweh" (not checked against Judg 5:11: the published line wins).
+- hoshiv (12:8) "make live", as yashav "live" (not checked against Lev 23:43: the published line wins).
+- ratsats with a person as its object (12:3, 4) "crush", as ratsuts (Deut 28:33), beside ashaq "oppress"; kofer taken by a judge (12:3; Amos 5:12) "ransom", as listed.
+- Bedan (12:11; 1 Chr 7:17) "Bedan" [alt at 12:11: Barak, the old Greek and Syriac] (decision log, call: clear). Already published and spelled the same: Jerubbaal, Jephthah, Sisera, Hazor, Nahash.
+- hayah achar (12:14; 2 Sam 2:10; 1 Kgs 12:20; 16:21) "be following", as acharei in sur / shuv me'acharei "turn aside / turn back from following" (12:20).
+- tohu of false gods (12:21; Isa 44:9) "empty things", "empty": it shares its English with shaw; "the waste" stays of a place.
+- ho'il of what is no help (12:21; Isa 44:9; Jer 2:8) "bring gain": lo yo'ilu "bring no gain", ho'il "gain" as at Job 15:3.
+- ho'il, the other verb, of Yahweh (12:22; 2 Sam 7:29) "be pleased to" (not checked against Exod 2:21; Deut 1:5; Josh 7:7; Judg 17:11; 19:6; Job 6:9: the published line wins).
+- hitpallel be'ad ... el (12:19, 23) "pray for ... to"; chadal with lehitpallel (12:23) "cease to".
+- horah bederekh (12:23; 1 Kgs 8:36; Ps 25:8) "teach in the way": derekh hattovah wehayesharah "the good and straight way", yashar of a way as at Prov 14:12.
+- higdil im (12:24; Ps 126:2, 3) "do great things for".
+- nispah (12:25; 26:10; 27:1) "be swept away" (not checked against Gen 18:23; 19:15: the published line wins); harea tare'u (12:25) "really do evil".
