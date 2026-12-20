@@ -6418,3 +6418,15 @@ closed. Close calls go in the chapter's decision log instead.
 - kemacharish (10:27) "like one who keeps silent", hecherish as at Gen 24:21 [alt at 10:27: And it was about a month later, a Dead Sea copy and the old Greek] (decision log, call: clear).
 - pakh (10:1; 2 Kgs 9:1, 3) "flask"; natash et-divre (10:2) "abandon the matter of", beside chadal min "give up on" (9:5).
 - Names in 1 Samuel 10: Tseltsach (10:2) "Zelzah"; elon Tavor (10:3) "the oak of Tabor" (elon "oak" as in Gen 12:6, "the oak of Moreh"); qevurat Rachel (10:2) "Rachel's grave" (as in Gen 35:20, "the pillar of Rachel's grave"); hamMatri (10:21) "the Matrites". Already published and spelled the same: Tabor, Bethel, Gilgal, Mizpah, Gibeah, Kish, Rachel.
+
+## Settled in 1 Samuel 11
+- Nachash, the king of Ammon (11:1, 2; 12:12; 2 Sam 10:2) "Nahash": the name is the word for "snake", with no note, since the text makes nothing of it; Ammon of the people (11:11) "Ammon", singular as written, beside ha'ammoni "the Ammonite".
+- Giv'at Sha'ul (11:4; 15:34; 2 Sam 21:6; Isa 10:29) "Gibeah of Saul", like Gibeah of God.
+- heref le- (11:3) "let up on": the verb of hirpah "let go of", said to a besieger.
+- teshu'ah (11:9, 13; 19:5; 2 Sam 23:10, 12) "salvation", heard with hoshia "save" (10:27; 11:3): hayah teshu'ah le- "have salvation"; asah teshu'ah "accomplish salvation", asah as at Exod 14:13.
+- sim with rashim of a force divided (11:11; 13:17; Judg 7:16; 9:43) "put in ... companies" (not checked against Judg 7:16: the published line wins).
+- ish Yehudah as a body (11:8; 15:4) "the men of Judah", like ish Yisra'el "the men of Israel".
+- chom hashemesh (11:9, the Ketiv with be-) "the heat of the sun"; chom hayyom (11:11; Gen 18:1) "the heat of the day".
+- pachad YHWH (11:7; 2 Chr 14:14; 17:10) "the dread of Yahweh", pachad as listed, left as open as the Hebrew.
+- himlikh (11:15; 12:1; 15:11, 35) "make king"; chiddesh hammelukhah (11:14) "renew the kingship".
+- sipper (11:5) "recount", leaving "tell" for higgid (11:9).
