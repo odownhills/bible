@@ -6445,3 +6445,18 @@ closed. Close calls go in the chapter's decision log instead.
 - horah bederekh (12:23; 1 Kgs 8:36; Ps 25:8) "teach in the way": derekh hattovah wehayesharah "the good and straight way", yashar of a way as at Prov 14:12.
 - higdil im (12:24; Ps 126:2, 3) "do great things for".
 - nispah (12:25; 26:10; 27:1) "be swept away" (not checked against Gen 18:23; 19:15: the published line wins); harea tare'u (12:25) "really do evil".
+
+## Settled in 1 Samuel 13
+- Mikhmas (13:2, 5, 11, 16, 23) "Michmash"; Shu'al (13:17) "Shual"; ge hatsTsevo'im (13:18) "the Valley of Zeboim", another name than the Zeboiim of Gen 14:2; Giv'at Binyamin (13:2, 15) "Gibeah of Benjamin" and Geva Binyamin (13:16) "Geba of Benjamin", each as written. Already published and spelled the same: Jonathan (Judg 18:30, another man), Geba, Bethel, Beth-Aven, Beth-Horon, Ophrah (Josh 18:23), Gad, Gilead.
+- ben shanah ... bemolkho (13:1) "was a year old when he became king", the set words of 2 Sam 2:10 and 5:4, ben N shanah as listed [alt at 13:1: had been king for a year] (decision log, call: ask).
+- niv'ash be- (13:4; 2 Sam 10:6; 16:21) "become a stench to", ba'ash "stink" as listed; nits'aq acharei (13:4) "be called out after", heard with tsa'aq "cry out".
+- niggas (13:6; 14:24) "be hard pressed", nagas "press" as listed; chavachim (13:6, only here) "thickets"; borot as hiding places (13:6) "pits".
+- charad acharei (13:7) "follow trembling", as charad el (Gen 42:28).
+- mo'ed of the days Samuel set (13:8, 11) "the time set by", "the set time of the days".
+- hit'appeq (13:12) "control oneself", as settled at Gen 43:31; 45:1: the Hebrew does not force another word. Same sequence as Gen 43:31 (he masters what he feels, then acts), and everywhere else the verb is holding oneself in (Isa 42:14; Esth 5:10); "force oneself" would add a plea of reluctance that the verb does not state.
+- niskal (13:13; 26:21; 2 Sam 24:10) "act foolishly"; ish kilvavo (13:14) "a man according to his own heart", left as open as the Hebrew; tsiwwah lenagid al (13:14; 25:30; 2 Sam 6:21) "command to be leader over", tsiwwah kept as "command".
+- hammashchit of the Philistine force (13:17; 14:15) "the destroyers", as hishchit "destroy" in battle (Judg 20:21); rashim of its divisions (13:17) "companies" (not checked against Judg 7:16; 9:34; 1 Sam 11:11: the published line wins).
+- charash with no material named (13:19) "craftsman", leaving "smith" for masger (2 Kgs 24:14).
+- machareshet "plowshare", et (13:20, 21; Isa 2:4; Joel 3:10; Mic 4:3) "mattock", machareshah "plow blade", shelosh qilleshon "three-pronged fork", dorvan "goad", hitsiv of it "set" (13:20, 21): several cannot be identified from Scripture.
+- petsirah (13:21, only here) "charge" and pim (only here) "pim", the unit kept like gerah [alt at 13:21: a file with edges] (decision log, call: ask).
+- matstsav of the Philistines (13:23; 14:1, 4, 6, 11, 15) "outpost", kept apart from netsiv "garrison"; ma'avar of a ravine (13:23; ma'berot 14:4) "pass" ("ford" stays of a river).
