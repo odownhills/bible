@@ -6460,3 +6460,25 @@ closed. Close calls go in the chapter's decision log instead.
 - machareshet "plowshare", et (13:20, 21; Isa 2:4; Joel 3:10; Mic 4:3) "mattock", machareshah "plow blade", shelosh qilleshon "three-pronged fork", dorvan "goad", hitsiv of it "set" (13:20, 21): several cannot be identified from Scripture.
 - petsirah (13:21, only here) "charge" and pim (only here) "pim", the unit kept like gerah [alt at 13:21: a file with edges] (decision log, call: ask).
 - matstsav of the Philistines (13:23; 14:1, 4, 6, 11, 15) "outpost", kept apart from netsiv "garrison"; ma'avar of a ravine (13:23; ma'berot 14:4) "pass" ("ford" stays of a river).
+
+## Settled in 1 Samuel 14
+- nose kelav with no "young man" (14:7, 12, 13, 14, 17; 16:21; 31:4) "the one who carried his weapons", the words of hanna'ar nose kelav.
+- shen hassela (14:4, 5; Job 39:28) "a tooth of rock", the picture kept; matsuq (14:5) "pillar" (not checked against 2:8: the published line wins).
+- ma'tsor (14:6) "nothing to hold back", heard with atsar "hold back".
+- niglah el of men (14:8, 11) "show oneself to"; amad tachtenu (14:9) "stand where we are", as at Exod 16:29.
+- cherdat elohim (14:15) "a trembling of God", left as open as the Hebrew (sent by God, or very great), like pachad YHWH (11:7).
+- hamon (14:16) "multitude" of the men, as Judg 4:7; hamon (14:19) "uproar" of their noise, as 4:14; namog (14:16) "melt away".
+- paqad with no object (14:17) "take a muster", beside "muster" with one (13:15).
+- higgish (14:18, 34; 15:32; 23:9; 30:7) "bring close", beside nagash "come close", leaving "bring near" for hiqriv.
+- asaf yad (14:19) "draw back one's hand"; halakh halokh warav (14:19) "grow greater and greater", as at Judg 4:24.
+- he'elah, the hiphil of alah (14:24) "put under a curse"; hishbia (14:27, 28) "make swear", as Gen 24:3; hashbea hishbia (14:28) "certainly make swear", as Exod 13:19.
+- ya'ef, the verb (14:28, 31; 2 Sam 21:15) "be exhausted", as ayef, ya'ef "exhausted" at Judg 8:4, 5, 15.
+- or of eyes (14:27 Qere, 29) "brighten".
+- helekh devash (14:26) "a flow of honey"; ya'rat hadevash (14:27) "the honeycomb"; hissig yad el-peh (14:26) "reach one's hand to one's mouth".
+- at el, the Qere (14:32; 15:19) "swoop on".
+- bene vaqar beside tson uvaqar (14:32) "young cattle", leaving "calf" for egel.
+- havah tamim (14:41) "Give a perfect lot", with "lot" supplied as with hippil (14:42); yatsa of those the lot does not catch (14:41) "go free".
+- koh ya'aseh elohim wekhoh yosif (14:44) "May God do so, and may he add more" (not checked against Ruth 1:17; 1 Sam 3:17: the published line wins).
+- padah of the people and Jonathan (14:45) "ransom", as listed; alah me'acharei (14:46) "go up from following".
+- lakad hammelukhah (14:47) "take the kingship"; hirshia with no object, of a king and his enemies (14:47) "deal out punishment"; asah chayil in war (14:48) "do capably", as at Ruth 4:11; ben chayil (14:52) "capable man", as bene chayil.
+- Names in 1 Samuel 14: Migron "Migron"; Botsets "Bozez"; Senneh "Seneh"; Achiyyah "Ahijah"; Achituv "Ahitub"; Tsovah "Zobah"; Malki-Shua "Malchi-Shua"; Merav "Merab"; Mikhal "Michal"; Achino'am "Ahinoam"; Achima'ats "Ahimaaz"; Ner "Ner"; Aviner (14:50) "Abiner" and Avner (14:51) "Abner", each as written, one man, with one bracketed note at 14:51. Already published and spelled the same: Ichabod, Phinehas, Eli, Shiloh, Michmash, Geba, Gibeah of Benjamin, Beth-Aven, Aijalon, Ishvi (Gen 46:17, another man), Kish, Abiel, Amalek.
